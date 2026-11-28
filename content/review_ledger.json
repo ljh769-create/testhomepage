@@ -3796,6 +3796,54 @@
   "cervical-spondylosis-neck-cracking-sound": {
    "date": "2026-11-29",
    "fix": "읽음 — 고칠 것 없음"
+  },
+  "year-end-gathering-personal-questions-job-marriage-mood": {
+   "date": "2026-11-29",
+   "fix": "첫 문단·요약의 109 반복 빼고 '먼저 확인'에만 한 줄, 진료 설명 진맥 먼저로, 확인 안 된 '진료 뒤 누워 쉬기' 문장 삭제, '편이 좋습니다' 순화, 긴 문단 나눔·요약 160자 이내"
+  },
+  "year-end-bus-train-seat-nap-stiff-neck-chuna": {
+   "date": "2026-11-29",
+   "fix": "예시 속 응급 안내 반복 삭제, '회복이 빠릅니다' 단정 순화, 긴 진료 문단 나눔, 요약 160자 이내"
+  },
+  "year-end-night-designated-driving-side-job-split-sleep": {
+   "date": "2026-11-29",
+   "fix": "수면 글 '먼저 확인'의 109 줄 삭제(2줄+한 문장), 첫머리 코골이 안내 반복 삭제, 진료 설명 진맥 먼저로, 긴 문단 나눔·요약 정리"
+  },
+  "year-end-checkup-colonoscopy-three-days-diet-bowel-prep": {
+   "date": "2026-11-29",
+   "fix": "진료 설명 진맥 먼저로 순서 바꿈, 긴 문단 나눔, 요약 160자 이내(응급 반복 삭제)"
+  },
+  "flu-vaccine-while-taking-herbal-medicine-schedule": {
+   "date": "2026-11-29",
+   "fix": "요약의 응급 안내 반복 삭제, 긴 진료 문단 나눔"
+  },
+  "winter-morning-mouth-leak-eye-not-closing-facial-palsy": {
+   "date": "2026-11-29",
+   "fix": "응급 목록 6줄+문단을 '먼저 확인' 소제목 2줄+한 문장으로 줄임, 신경과 무관한 109 삭제, 처음 오시면 진맥 먼저로, 긴 문단 나눔"
+  },
+  "first-winter-after-childbirth-joints-cold-draft-sanhupung": {
+   "date": "2026-11-29",
+   "fix": "응급 목록 7줄+문단을 '먼저 확인' 2줄+한 문장(+109 한 줄)으로 줄임, 처음 오시면 진맥 먼저로, 긴 문단 나눔·요약 정리"
+  },
+  "winter-nose-side-eyebrow-redness-flaky-seborrheic-face": {
+   "date": "2026-11-29",
+   "fix": "응급 목록 6줄+문단을 '먼저 확인' 2줄+한 문장으로 줄이고 피부과 먼저 볼 경우는 본문으로, 진맥 먼저로, 긴 문단 나눔"
+  },
+  "year-end-missing-departed-family-grief-sleep-mind": {
+   "date": "2026-11-29",
+   "fix": "요약·FAQ의 109 반복 정리(먼저 확인에만 한 줄), 응급 목록 5줄을 2줄로, 확인 안 된 '치료 뒤 누워 쉬기' 문장 삭제, 진맥 먼저로, 긴 문단 나눔"
+  },
+  "after-suneung-first-part-time-job-wrist-back-sole-pain": {
+   "date": "2026-11-29",
+   "fix": "응급 목록 6줄+문단을 '먼저 확인' 2줄+한 문장으로 줄임, 진맥 먼저로, 긴 문단 나눔·요약 정리"
+  },
+  "shockwave-fresh-injury-first-days-timing": {
+   "date": "2026-11-29",
+   "fix": "응급 목록 5줄+문단을 '먼저 확인' 2줄+한 문장으로 줄이고 골절 의심은 본문으로, 진맥 먼저로, '편이 좋습니다' 순화, 긴 문단 나눔"
+  },
+  "navel-pulsing-felt-lying-down-abdominal-exam": {
+   "date": "2026-11-29",
+   "fix": "사실 오류 수정: 진료실 초음파가 근골격 용도뿐이라던 문장을 '필요하면 배도 살핌, 대동맥은 내과 복부 초음파 확인'으로, 109 삭제, 응급 목록 2줄로, 진맥 먼저로, 긴 문단 나눔"
   }
  }
 }

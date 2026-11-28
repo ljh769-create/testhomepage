@@ -4468,6 +4468,54 @@
   "upper-heat-lower-cold-sangyeol-haham-meaning": {
    "date": "2026-11-29",
    "fix": "다리 움직임 체험담 문장 순화, clinic 상자 뒤 빈 줄 추가"
+  },
+  "shoulder-joint-clicking-pain": {
+   "date": "2026-11-29",
+   "fix": "잠자리 자세 효과 단정(한결 편합니다) 순화"
+  },
+  "mid-back-thoracic-stiffness-chronic": {
+   "date": "2026-11-29",
+   "fix": "효과적인 방법·좋은 방법 단정 2곳 → 도움이 될 수 있습니다로 순화"
+  },
+  "pectoral-chest-muscle-strain": {
+   "date": "2026-11-29",
+   "fix": "한결 편합니다·가능성이 높습니다 단정 2곳 순화"
+  },
+  "recurrent-jaw-dislocation-yawning": {
+   "date": "2026-11-29",
+   "fix": "찜질 효과 단정(근육이 한결 편해집니다) 순화"
+  },
+  "facial-asymmetry-jaw-balance": {
+   "date": "2026-11-29",
+   "fix": "체험담형 문장(편안해지는 것을 느끼시는 분이 많습니다) 등 3곳 순화·이중 조사 고침"
+  },
+  "adult-dark-circles-under-eyes": {
+   "date": "2026-11-29",
+   "fix": "체험담형 문장(달라지는 것을 느끼시는 분이 많습니다) 순화"
+  },
+  "scalp-acne-pimples-folliculitis": {
+   "date": "2026-11-29",
+   "fix": "다시 자라는 경우가 대부분 → 많아서로 순화"
+  },
+  "heat-intolerance-easy-sweating-guide": {
+   "date": "2026-11-29",
+   "fix": "체험담형(땀이 줄었다고 말씀하시는 분이 많습니다) 등 효과 단정 3곳 순화"
+  },
+  "head-face-sweating-duhan-guide": {
+   "date": "2026-11-29",
+   "fix": "체험담형 효과 문장 4곳(땀이 줄었다는 분이 많다 등) → 도움이 될 수 있습니다"
+  },
+  "chronic-loose-stool-soft-bowel-guide": {
+   "date": "2026-11-29",
+   "fix": "체험담형 효과 문장 3곳(아침 변이 달라졌다는 분 등) 순화"
+  },
+  "urgent-bowel-after-meals-guide": {
+   "date": "2026-11-29",
+   "fix": "체험담형 효과 문장 7곳(FAQ 포함, 덜 급해졌다는 분이 많다 등) 순화"
+  },
+  "adult-drooling-during-sleep-guide": {
+   "date": "2026-11-29",
+   "fix": "모호한 '신경 쓰는 약' → 근육을 풀어 주는 약, 효과 단정 1곳 순화"
   }
  }
 }

@@ -2099,6 +2099,23 @@ def strip_internal_utm():
         print(f"내부 링크 UTM 제거: {n_files}개 파일, {n_links}개 링크")
 
 
+def build_redirects():
+    """content/redirects.json: 내린 글의 옛 주소로 오는 방문을 다른 페이지로 보낸다(guide/ 는 매번 새로 만들어지므로 여기서 다시 둔다)."""
+    f = ROOT / "content" / "redirects.json"
+    if not f.exists():
+        return
+    import os.path
+    for old, new in json.loads(f.read_text(encoding="utf-8")).items():
+        if old.startswith("_") or (ROOT / old).exists():
+            continue
+        rel = os.path.relpath(new, os.path.dirname(old) or ".")
+        canon = f"{BASE}/{new}" if BASE else rel
+        write(ROOT / old, f"<!DOCTYPE html>\n<html lang='ko'><head><meta charset='utf-8'><title>페이지를 옮겼습니다 | {CFG['clinic_name']}</title>"
+              f"<meta name='robots' content='noindex, follow'><link rel='canonical' href='{canon}'>"
+              f"<meta http-equiv='refresh' content='0; url={rel}'></head>"
+              f"<body><h1>페이지를 옮겼습니다</h1><p>이 글은 정리되었습니다. <a href='{rel}'>안내 페이지로 이동</a></p></body></html>\n")
+
+
 def main():
     posts = load_posts()
     if not posts:
@@ -2124,6 +2141,7 @@ def main():
     for p in posts:
         build_post(p, posts)
     build_lists(posts)
+    build_redirects()
     build_sitemap(posts)
     build_llms(posts)
     write_posts_json(posts)

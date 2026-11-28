@@ -1,0 +1,4 @@
+{
+ "_note": "내린 글의 옛 주소 → 옮겨 갈 페이지. build.py 가 guide/ 를 새로 만든 뒤 작은 이동 페이지(meta refresh·canonical·noindex)를 둔다. sitemap 에는 넣지 않는다.",
+ "guide/chuna/craniosacral-chuna-what-to-know-first-session.html": "guide/chuna/index.html"
+}

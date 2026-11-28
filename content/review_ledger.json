@@ -5956,6 +5956,54 @@
   "student-study-headache": {
    "date": "2026-11-29",
    "fix": "'가벼워졌다는 분들이 계세요. 너무 좋죠' 체험담 삭제·순화, 효과 표현 3곳 순화"
+  },
+  "three-line-night-note": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인'의 생활 문제 항목을 가슴 통증·숨참 신호로 교체, 체험담식 문장 2곳 순화"
+  },
+  "thumb-base-pain-phone": {
+   "date": "2026-11-29",
+   "fix": "점검표 '번호'→'줄' 표현 정리, 단정형 문장 1곳 순화"
+  },
+  "thyroid-weight-fatigue": {
+   "date": "2026-11-29",
+   "fix": "263자 문단 나누고 진맥을 먼저 오도록 순서 정리"
+  },
+  "ultrasound-moving-joint-view": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "ultrasound-normal-result-still-pain": {
+   "date": "2026-11-29",
+   "fix": "'잠 깊으면 덜하다는 분이 많다' 체험담식 문장 순화"
+  },
+  "ultrasound-report-terms-explained": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인'의 모호한 항목을 외상 뒤 근력 저하 신호로 교체"
+  },
+  "walking-leg-heaviness-rest": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인'에 급성 하지 혈류 이상·대소변 장애 신호로 교체(생활 항목 제거), 비교 단정 문장 순화"
+  },
+  "winter-bath-dizziness": {
+   "date": "2026-11-29",
+   "fix": "'어지럼이 줄었다는 분이 꽤 계세요' 체험담 순화, 진료실 혈압 측정 가능 문장 추가"
+  },
+  "women-pms-sweet-cravings": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인'의 우울·불안 항목을 고혈당 신호로 교체, 정신과 연상 표현(식사 문제 병원·우울감) 순화, 체험담식 2곳 순화, summary 정리"
+  },
+  "women-spotting-between-periods": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "year-end-pressure-anxiety": {
+   "date": "2026-11-29",
+   "fix": "첫 두 문단 같은 말 반복 정리, 체험담식 문장 1곳 순화"
+  },
+  "accident-jaw-ear-symptoms": {
+   "date": "2026-11-29",
+   "fix": "체험담식 문장 2곳 순화"
   }
  }
 }

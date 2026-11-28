@@ -4612,6 +4612,54 @@
   "child-frequent-loose-stool": {
    "date": "2026-11-29",
    "fix": "'회복에 도움이 됩니다' 단정 두 곳(본문·FAQ) → '도움이 될 수 있습니다'"
+  },
+  "child-winter-dry-itchy-skin": {
+   "date": "2026-11-29",
+   "fix": "효과 단정 순화('눈에 띄게 달라집니다/차이가 납니다'→'보습에 잘 반응/도움'), '도움이 될 수 있' 반복 줄임"
+  },
+  "lupus-sjogren-autoimmune-daily-care": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "behcet-worry-mouth-ulcers-eye-skin": {
+   "date": "2026-11-29",
+   "fix": "'증상이 잦아졌다고 말씀하시는 분이 많습니다' 체험담식 표현 → 일반 서술로"
+  },
+  "dry-eyes-and-mouth-together-guide": {
+   "date": "2026-11-29",
+   "fix": "진료 흐름 진맥 먼저로 순서 바로잡음, '도움이 됩니다'→'될 수 있습니다', 200자 넘는 clinic 문단 나눔"
+  },
+  "body-wide-burning-tingling-paresthesia-guide": {
+   "date": "2026-11-29",
+   "fix": "진료 흐름 진맥 먼저로, '커졌다고 말씀하십니다' 체험담식 → 일반 서술, 긴 clinic 문단 나눔"
+  },
+  "eating-problem-worry-purging-restricting": {
+   "date": "2026-11-29",
+   "fix": "clinic 상자·진료 흐름 진맥 먼저로, '병원에서 마음을 돌보는 동안'(정신과 암시) → '다른 곳에서 치료를 이어 가는 동안'"
+  },
+  "hangover-next-day-heartburn-care": {
+   "date": "2026-11-29",
+   "fix": "'가장 확실한 방법' 단정 → '첫걸음'"
+  },
+  "weekend-headache-body-ache-why-care": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "seasonal-change-body-ache-chills-care": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "athlete-foot-toe-web-itch-peeling": {
+   "date": "2026-11-29",
+   "fix": "중복 소제목 '오래 편안한 발을 위해' 삭제, clinic 첫 문장 맥 중복 정리"
+  },
+  "ingrown-toenail-big-toe-swelling": {
+   "date": "2026-11-29",
+   "fix": "중복 소제목 삭제, '통증이 덜어지는 분도 계십니다' 체험담식 → '한결 편할 수 있습니다', 맥 문장 정리"
+  },
+  "paronychia-nail-fold-swelling": {
+   "date": "2026-11-29",
+   "fix": "중복 소제목 '오래 편안한 손끝을 위해' 삭제, clinic 첫 문장 맥 중복 정리"
   }
  }
 }

@@ -4804,6 +4804,54 @@
   "daily-habits-for-brain-health": {
    "date": "2026-11-29",
    "fix": "읽음 — 고칠 것 없음"
+  },
+  "excessive-daytime-sleepiness": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "fibromyalgia": {
+   "date": "2026-11-29",
+   "fix": "진맥 문장 두 번 반복된 곳 하나로 합침"
+  },
+  "trigger-finger": {
+   "date": "2026-11-29",
+   "fix": "진맥 반복 문장 정리, '편하다는 분이 많습니다' 체험담 말투를 권유로, '편이 좋습니다' 순화"
+  },
+  "hip-osteoarthritis-pain": {
+   "date": "2026-11-29",
+   "fix": "진맥 반복 정리, 찜질 '편하다는 분이 많습니다' 체험담 말투 고침, '편이 좋습니다' 순화"
+  },
+  "bunion-hallux-valgus-pain": {
+   "date": "2026-11-29",
+   "fix": "진맥 문장 반복 정리"
+  },
+  "teen-winter-intensive-academy-sitting-neck-eyes": {
+   "date": "2026-11-29",
+   "fix": "첫머리 응급 안내 반복 삭제, 먼저 확인 목록 5줄→2줄+한 문장+109 한 줄, 200자 넘는 문단 나눔, '편이' 순화"
+  },
+  "snowy-road-low-speed-collision-next-day-neck": {
+   "date": "2026-11-29",
+   "fix": "응급 안내 반복 2곳 삭제·목록 5줄→2줄, '마음을 돌볼 수 있는 곳 안내'(외부 정신과 연상) 삭제→진료실에서 함께 살핌, 109 한 줄, 문단 나눔, updated"
+  },
+  "herbal-pouch-cold-day-warming-carry-outside": {
+   "date": "2026-11-29",
+   "fix": "첫머리 응급 반복 삭제, 목록 5줄→2줄(임신·새 약은 전화 문의 문장으로), '네 가지'→원장님 다섯 가지 원칙, '반드시' 순화, 문단 나눔, updated, 약재 산지 문장을 일반 설명으로 다듬음"
+  },
+  "winter-first-visit-what-to-wear-thick-clothes": {
+   "date": "2026-11-29",
+   "fix": "첫머리 응급 반복 삭제, 목록 5줄→2줄, '네 가지'→다섯 가지 원칙, '편이 좋습니다' 순화, 문단 나눔, updated"
+  },
+  "electric-blanket-too-warm-night-waking-sweat": {
+   "date": "2026-11-29",
+   "fix": "'네 가지'→다섯 가지 원칙, 109를 목록 밖 한 줄로, '편이' 순화, updated"
+  },
+  "rainy-snowy-day-route": {
+   "date": "2026-11-29",
+   "fix": "문단 나눔, updated(복지관 강연 문장은 사실 확인돼 유지)"
+  },
+  "child-first-visit-what-to-bring": {
+   "date": "2026-11-29",
+   "fix": "첫머리 응급 반복 삭제, '네 가지'→다섯 가지 원칙, 문단 나눔, updated(교의·복지관 문장은 사실 확인돼 유지)"
   }
  }
 }

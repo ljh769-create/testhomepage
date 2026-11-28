@@ -3940,6 +3940,54 @@
   "body-odor-underarm-osmidrosis": {
    "date": "2026-11-29",
    "fix": "읽음 — 고칠 것 없음"
+  },
+  "teen-depression-mood-withdrawal": {
+   "date": "2026-11-29",
+   "fix": "clinic 상자·진료 문단을 맥 먼저 순서로 정리"
+  },
+  "teen-puberty-acne-guide": {
+   "date": "2026-11-29",
+   "fix": "진료 문단을 맥 먼저로 다듬음"
+  },
+  "exam-student-stamina-focus-guide": {
+   "date": "2026-11-29",
+   "fix": "진료 문단을 맥 먼저로 다듬음"
+  },
+  "teen-extreme-diet-skipping-meals": {
+   "date": "2026-11-29",
+   "fix": "clinic 상자·진료 문단을 맥 먼저 순서로 정리"
+  },
+  "teen-anemia-after-menarche": {
+   "date": "2026-11-29",
+   "fix": "진료 문단을 맥 먼저로 다듬음"
+  },
+  "thyroid-nodule-after-diagnosis": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "hashimoto-thyroiditis-daily-care": {
+   "date": "2026-11-29",
+   "fix": "clinic 상자 맥 먼저로 정리, '혈액 검사는 한의원에서 하지 않을 수 있다'(혈액 검사기 있음과 어긋남) → 갑상선 수치는 내분비내과 결과지 기준으로 고침"
+  },
+  "pcos-weight-management": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "unexplained-weight-loss-what-to-check": {
+   "date": "2026-11-29",
+   "fix": "clinic 상자 맥 먼저로 정리, '혈액 검사는 한의원에서 하지 않을 수 있다'(사실 어긋남) → 진료실 혈액 검사기 있음+원인 검사는 내과 먼저로 고침"
+  },
+  "premature-ejaculation-guide": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "low-libido-decreased-desire": {
+   "date": "2026-11-29",
+   "fix": "clinic 상자 맥 먼저로 정리, '먼저 확인'의 자해 생각 항목 뒤에 109 한 줄 추가"
+  },
+  "testicular-pain-varicocele": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
   }
  }
 }

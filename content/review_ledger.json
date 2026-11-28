@@ -4036,6 +4036,54 @@
   "teen-orthostatic-dysregulation-morning": {
    "date": "2026-11-29",
    "fix": "진료 흐름 '진찰을 먼저'를 맥부터로, '불안이 줄어듭니다'를 가능성으로, 진료 상자와 겹치는 검사 FAQ 삭제(4개)"
+  },
+  "lingering-low-grade-fever": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "adult-adhd-attention-worry": {
+   "date": "2026-11-29",
+   "fix": "109 안내 한 줄로 정리, '진단 내리지 않음' 세 번 반복 중 한 곳 정리"
+  },
+  "caffeine-dependence-coffee-daily-reliance": {
+   "date": "2026-11-29",
+   "fix": "'확연히·훨씬' 효과 말투 순화"
+  },
+  "bedtime-smartphone-habit-insomnia": {
+   "date": "2026-11-29",
+   "fix": "자해 생각 신호 아래 109 한 줄 추가"
+  },
+  "older-adult-depression-loneliness": {
+   "date": "2026-11-29",
+   "fix": "109 안내 한 줄로 정리, 동작구 프로그램 구체 예시(확인 안 됨)를 주민센터 문의로, 보청기 사례담 일반 문장으로"
+  },
+  "radiation-therapy-fatigue-skin-care": {
+   "date": "2026-11-29",
+   "fix": "방사선 설명 '빛'→'방사선'으로 바로잡음"
+  },
+  "irregular-periods-after-stopping-pill": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "postpartum-night-sweats-care": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "child-frequent-vomiting-guide": {
+   "date": "2026-11-29",
+   "fix": "'부드러운 침'(안 아픈 침으로 읽힘)→'아이 나이에 맞춘 침'"
+  },
+  "non-cardiac-chest-pain-normal-heart-tests": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "hyperventilation-sudden-fast-breathing": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "breathless-feeling-normal-tests-air-hunger": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
   }
  }
 }

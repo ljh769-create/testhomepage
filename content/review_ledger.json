@@ -4996,6 +4996,54 @@
   "same-pain-different-body-signals": {
    "date": "2026-11-29",
    "fix": "'한결 편하다는 분이 많아요' 체험담 말투 순화, '그런데 그러니까' 다듬음"
+  },
+  "sangdo-winter-uphill-evening-calf-tightness": {
+   "date": "2026-11-29",
+   "fix": "첫 문단 응급 문장을 '먼저 확인' 안내로 줄이고 FAQ·지켜보기의 응급 반복 정리, 체험담형 문장 순화, 진맥 먼저로 순서 바꿈, 확인 안 된 '오시는 길이 오르막과 닮음' 삭제, 긴 문단 나눔"
+  },
+  "seeing-the-person-not-only-the-illness": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "shockwave-stronger-is-not-better": {
+   "date": "2026-11-29",
+   "fix": "진료 설명 두 곳을 진맥 먼저로 바꾸고 첫 문단 원장님 말투로 다듬음"
+  },
+  "sleep-is-the-best-tonic-meaning": {
+   "date": "2026-11-29",
+   "fix": "진료 설명 두 곳을 진맥 먼저로 순서 바꿈"
+  },
+  "strength-check-before-after-correction": {
+   "date": "2026-11-29",
+   "fix": "FAQ '대개 아프지 않습니다'를 '부담이 크지 않은 편'으로 순화"
+  },
+  "what-is-ultrasound-guided-pharmacopuncture": {
+   "date": "2026-11-29",
+   "fix": "진료 흐름 세 곳을 진맥 먼저로 바꾸고 같은 문장 반복('더 확신을 가질 수 있습니다') 정리"
+  },
+  "what-to-check-before-taking-tonic-herbs": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "why-check-neck-and-back-movement": {
+   "date": "2026-11-29",
+   "fix": "체험담형 문장('달라졌다고 느끼는 분이 있습니다') 순화, 진료 설명 두 곳 진맥 먼저로"
+  },
+  "why-look-at-appetite-before-weight": {
+   "date": "2026-11-29",
+   "fix": "혈압 문장에 진료실 측정 사실 반영, 효과 단정형 문장 두 곳 순화"
+  },
+  "why-low-back-pain-keeps-coming-back": {
+   "date": "2026-11-29",
+   "fix": "진료 설명 두 곳을 진맥 먼저로 순서 바꿈"
+  },
+  "why-pulse-diagnosis-for-pain-patients": {
+   "date": "2026-11-29",
+   "fix": "'어떻게 아셨어요' 자랑형 문장 삭제, '시원한 날이 늘어나요' 효과 단정 순화, 혈압 문장에 진료실 측정 반영"
+  },
+  "winter-hot-soup-eating-fast-throat-stomach": {
+   "date": "2026-11-29",
+   "fix": "체험담형 문장 4곳('편했다는 분이 많습니다' 등) 순화, 효과 단정 순화, 진맥 먼저로, 첫머리 원장님 말투로"
   }
  }
 }

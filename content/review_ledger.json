@@ -2980,6 +2980,54 @@
   "shockwave-shoulder-blade-inner-knot-months": {
    "date": "2026-11-29",
    "fix": "첫 문단·지켜보기·FAQ의 가슴 통증 응급 반복 줄임, 예시 나이 흐림·표시, 긴 문단 나눔"
+  },
+  "winter-skipped-after-dinner-walk-indoor-glucose-movement": {
+   "date": "2026-11-29",
+   "fix": "첫 문단·진료 흐름 문단 200자 넘는 곳 나눔"
+  },
+  "winter-upper-arm-thigh-goosebump-bumps": {
+   "date": "2026-11-29",
+   "fix": "긴 문단 나눔, 근거 없는 '3분이 차이를 만든다' 문장을 순화"
+  },
+  "winter-weekend-indoors-in-bed-all-day-night-insomnia": {
+   "date": "2026-11-29",
+   "fix": "먼저 확인 구역 109 목록 줄을 한 문장으로, FAQ 109 반복 삭제, '기분이 가라앉으면 다른 진료' 문구 삭제, 어색한 문장·긴 문단 정리"
+  },
+  "year-end-bowling-next-day-wrist-elbow-back": {
+   "date": "2026-11-29",
+   "fix": "응급 안내 반복 FAQ 1개 삭제, '준비가 덜 된 것입니다' 단정 순화, 긴 문단 나눔"
+  },
+  "year-end-concert-cramped-seat-knee-back-stiff": {
+   "date": "2026-11-29",
+   "fix": "응급 안내 반복 FAQ 1개 삭제, 긴 문단 나눔"
+  },
+  "year-end-drinking-next-day-loose-stool-belly-ache": {
+   "date": "2026-11-29",
+   "fix": "첫 문단·진료 흐름 문단 나눔"
+  },
+  "year-end-highball-makgeolli-sweet-alcohol-glucose-triglyceride": {
+   "date": "2026-11-29",
+   "fix": "첫 문단·진료 흐름 문단 나눔"
+  },
+  "year-end-in-laws-visit-schedule-couple-tension": {
+   "date": "2026-11-29",
+   "fix": "첫 문단 109 반복 삭제, 먼저 확인 구역 109 중복 줄 정리, 자해 문구 반복 줄임, 109·112·응급실 반복 FAQ 삭제, 긴 문단 나눔"
+  },
+  "year-end-karaoke-next-day-hoarse-throat": {
+   "date": "2026-11-29",
+   "fix": "지켜볼 기준의 응급 신호 반복 줄 삭제, 긴 문단 나눔"
+  },
+  "year-end-review-results-waiting-sleep": {
+   "date": "2026-11-29",
+   "fix": "요약문 109 삭제, 점검 목록·지켜볼 기준의 자해 문구 반복 줄임, 먼저 확인 구역 109 중복 정리, 긴 문단 나눔"
+  },
+  "year-end-trip-accident-away-from-home-follow-up": {
+   "date": "2026-11-29",
+   "fix": "첫 문단·진료 흐름 문단 나눔(보험 문장은 '방문 전 전화로 확인' 그대로 둠)"
+  },
+  "year-end-visit-parents-home-winter-health-look": {
+   "date": "2026-11-29",
+   "fix": "응급 안내 반복 FAQ 삭제, 긴 문단 나눔"
   }
  }
 }

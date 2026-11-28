@@ -3988,6 +3988,54 @@
   "testicular-pain-varicocele": {
    "date": "2026-11-29",
    "fix": "읽음 — 고칠 것 없음"
+  },
+  "contact-dermatitis-metal-rubber-hair-dye": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "sole-callus-corn-pain": {
+   "date": "2026-11-29",
+   "fix": "사실 목록에 없는 체형·발바닥 압력 검사(2곳)를 발 모양·밑창으로 가늠+측정 장비는 방문 전 전화 확인으로, '먼저 확인' 반복 삭제, 깔창 '큰 차이를 만듭니다'를 가능성으로"
+  },
+  "hidradenitis-suppurativa-recurring-boils": {
+   "date": "2026-11-29",
+   "fix": "체험담처럼 읽히는 '답답함이 풀렸다는 분이 많습니다'·'멍울이 덜 생긴다는 분이 계십니다'를 일반 설명으로"
+  },
+  "laryngopharyngeal-reflux-throat-clearing": {
+   "date": "2026-11-29",
+   "fix": "한의원 진료 흐름 단락의 '먼저 확인' 신호 반복을 빼고 맥부터로, '느끼시는 분이 많습니다' 체험 표현을 일반 설명으로, 응급 목록을 되풀이하던 FAQ 5번째 삭제(4개)"
+  },
+  "pneumonia-recovery-period-care": {
+   "date": "2026-11-29",
+   "fix": "한의원 진료 흐름 단락의 '먼저 확인' 신호 반복을 빼고 맥부터로, 본문과 겹치는 FAQ 5번째(입맛) 삭제(4개)"
+  },
+  "deviated-septum-one-side-nasal-block": {
+   "date": "2026-11-29",
+   "fix": "한의원 진료 흐름 단락의 '먼저 확인' 신호 반복을 빼고 맥부터로, '수술 없이 지내 보고 싶은 경우'를 수술 회피로 읽히지 않게, '편해지는 분이 많습니다'를 가능성으로, 본문과 겹치는 스프레이 FAQ 삭제(4개)"
+  },
+  "itchy-ear-otitis-externa": {
+   "date": "2026-11-29",
+   "fix": "한의원 진료 흐름 단락의 '먼저 확인' 신호 반복을 빼고 맥부터로, 일반적인 약 병용 FAQ 삭제(4개)"
+  },
+  "glaucoma-macular-degeneration-eye-care": {
+   "date": "2026-11-29",
+   "fix": "한의원 진료 흐름 단락의 '먼저 확인' 신호 반복을 빼고 맥부터로, 식사·찜질·스트레칭 효과 단정 3곳을 가능성으로, 커피 FAQ 삭제(4개)"
+  },
+  "watery-eyes-epiphora-tearing": {
+   "date": "2026-11-29",
+   "fix": "한의원 진료 흐름 단락의 '먼저 확인' 신호 반복을 빼고 맥부터로, '마음이 가벼워집니다'를 가능성으로, 일반적인 약 병용 FAQ 삭제(4개)"
+  },
+  "frequent-red-eyes-bloodshot": {
+   "date": "2026-11-29",
+   "fix": "한의원 진료 흐름 단락의 '먼저 확인' 신호 반복을 빼고 맥부터로, '충혈이 줄어드는 걸 확인하시는 분이 많습니다' 체험 표현을 일반 설명으로, 약 병용 FAQ 삭제(4개)"
+  },
+  "food-allergy-worry-guide": {
+   "date": "2026-11-29",
+   "fix": "진료 흐름을 '먼저 확인 신호부터'에서 맥부터로, 본문과 겹치는 아이 FAQ 삭제(4개)"
+  },
+  "teen-orthostatic-dysregulation-morning": {
+   "date": "2026-11-29",
+   "fix": "진료 흐름 '진찰을 먼저'를 맥부터로, '불안이 줄어듭니다'를 가능성으로, 진료 상자와 겹치는 검사 FAQ 삭제(4개)"
   }
  }
 }

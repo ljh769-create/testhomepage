@@ -3604,6 +3604,54 @@
   "winter-glutinous-rice-patjuk-tteok-chest-blocked": {
    "date": "2026-11-29",
    "fix": "첫 문단 원장님 말투로 나눔·응급 안내 반복 제거(첫 문단·지켜보기·FAQ→'먼저 확인' 안내), 진료 흐름 진맥 먼저로 나눔, clinic 상자 1인칭·습관 하나; 먼저 확인에 가슴 통증 합치고 기도 막힘은 119 안내 추가, 오해 구역 응급 반복 삭제, '대부분 편해집니다' 단정 순화"
+  },
+  "ibs-diarrhea-morning-urgency": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "ibs-constipation-type": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "leaky-gut-worry": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "post-cholecystectomy-diarrhea-indigestion": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "post-gastrectomy-meals-weight": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "ibd-ulcerative-colitis-crohn-care": {
+   "date": "2026-11-29",
+   "fix": "clinic 상자 진맥 먼저로 순서 바꾸고 원장님 말투로, 첫머리 둘로 나눠 정의·맺음말에 역할 나누기 한 줄"
+  },
+  "anal-fissure-painful-bowel": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "anal-itching-pruritus-ani": {
+   "date": "2026-11-29",
+   "fix": "커피 줄여 덜 가려웠다는 체험담식 문장·FAQ 효과 암시 순화"
+  },
+  "knee-replacement-surgery-rehab-guide": {
+   "date": "2026-11-29",
+   "fix": "진료 흐름 문단 진맥 먼저로 순서 수정, 한 문장 문단 합침"
+  },
+  "ankle-fracture-rehab-after-cast": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "wrist-fracture-rehab-after-cast": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "heel-fat-pad-pain-guide": {
+   "date": "2026-11-29",
+   "fix": "진료 흐름 문단 진맥 먼저로 순서 수정, '그거 하나면 돼요' 단정 삭제"
   }
  }
 }

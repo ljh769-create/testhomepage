@@ -3844,6 +3844,54 @@
   "navel-pulsing-felt-lying-down-abdominal-exam": {
    "date": "2026-11-29",
    "fix": "사실 오류 수정: 진료실 초음파가 근골격 용도뿐이라던 문장을 '필요하면 배도 살핌, 대동맥은 내과 복부 초음파 확인'으로, 109 삭제, 응급 목록 2줄로, 진맥 먼저로, 긴 문단 나눔"
+  },
+  "cervical-dysplasia-hpv-worry": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "breast-lump-fibroadenoma-worry": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "low-amh-ovarian-reserve-pregnancy-prep": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "pregnancy-headache-care": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "pregnancy-hand-numbness-wrist-carpal-tunnel": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "pregnancy-itchy-skin-care": {
+   "date": "2026-11-29",
+   "fix": "clinic 상자 첫머리 '맥부터 짚어요·맥을 먼저 짚고' 겹친 말 한 문장으로"
+  },
+  "gestational-diabetes-daily-care": {
+   "date": "2026-11-29",
+   "fix": "clinic 상자 첫머리 '맥부터 짚어요·맥을 먼저 짚고' 겹친 말 한 문장으로"
+  },
+  "pregnancy-anemia-iron-care": {
+   "date": "2026-11-29",
+   "fix": "clinic 상자 첫머리 '맥부터 짚어요·맥을 먼저 짚고' 겹친 말 한 문장으로"
+  },
+  "pregnancy-rhinitis-nasal-congestion": {
+   "date": "2026-11-29",
+   "fix": "clinic 상자 첫머리 '맥부터 짚어요·맥을 먼저 짚고' 겹친 말 한 문장으로·맺음말 '괜찮아요' 반복 정리"
+  },
+  "postpartum-knee-ankle-heel-pain": {
+   "date": "2026-11-29",
+   "fix": "clinic 상자 첫머리 '맥부터 짚어요·맥을 먼저 짚고' 겹친 말 한 문장으로"
+  },
+  "postpartum-constipation-hemorrhoids": {
+   "date": "2026-11-29",
+   "fix": "clinic 상자 첫머리 '맥부터 짚어요·맥을 먼저 짚고' 겹친 말 한 문장으로"
+  },
+  "child-recurrent-fever-guide": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
   }
  }
 }

@@ -5188,6 +5188,54 @@
   "why-press-abdomen-arm-in-pain-visit": {
    "date": "2026-11-29",
    "fix": "연달아 반복되던 진료 흐름 문단(맥 먼저 짚고 두 번) 하나로 합침, 먼저 확인 구역 \"바로 응급실\" 반복 제거, 체험담 문장 순화"
+  },
+  "rounded-shoulder-neck-back-overwork": {
+   "date": "2026-11-29",
+   "fix": "체험담처럼 읽히는 문장(화면 옮기면 덜해짐)을 권유로, FAQ 단정 순화"
+  },
+  "seoljin-back-papillae-tiredness": {
+   "date": "2026-11-29",
+   "fix": "정신과 흔적 문장(두 곳을 함께 다니셔도) 삭제, 진맥 먼저로 순서 정리, 혀 뒤쪽 반복 문장 삭제, 긴 단락 나눔"
+  },
+  "seoljin-before-after-photo-compare": {
+   "date": "2026-11-29",
+   "fix": "재진 설명 반복 문장·중복 FAQ 삭제, 긴 단락 나눔"
+  },
+  "seoljin-chest-tightness-heart-check-first": {
+   "date": "2026-11-29",
+   "fix": "진맥 먼저로 순서 정리, 빈 줄 정리"
+  },
+  "seoljin-clear-spots-swelling-tendency": {
+   "date": "2026-11-29",
+   "fix": "체험담 문장(한결 가볍다고 하시는 분)을 도움 표현으로, 중복 생활 목록 삭제, 진맥 먼저, 단정 순화, 긴 단락 나눔"
+  },
+  "seoljin-coating-one-side-what-we-check": {
+   "date": "2026-11-29",
+   "fix": "진맥 먼저로 순서 정리, 복진 반복 설명 줄임"
+  },
+  "seoljin-color-shape-change-act-first": {
+   "date": "2026-11-29",
+   "fix": "진맥 먼저로 순서 정리·진료실 혈압 반영, 응급 안내 반복 줄임, 단정 순화, 긴 단락 나눔"
+  },
+  "seoljin-crack-without-coating-digestion": {
+   "date": "2026-11-29",
+   "fix": "진맥 먼저·복진은 필요할 때로 정리, 긴 단락 나눔"
+  },
+  "seoljin-edge-rough-ask-thyroid-history": {
+   "date": "2026-11-29",
+   "fix": "진맥 먼저로 순서 정리, 재진 반복 문장 삭제, 긴 단락 나눔"
+  },
+  "seoljin-family-similar-tongue-history": {
+   "date": "2026-11-29",
+   "fix": "진맥 먼저로 순서 정리, 고혈압 항목에 진료실 혈압 반영, 단정 순화"
+  },
+  "seoljin-how-results-explained": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "seoljin-older-adult-irregular-coating": {
+   "date": "2026-11-29",
+   "fix": "진맥 먼저로 순서 정리, 진료실 혈압 반영, 긴 단락 나눔"
   }
  }
 }

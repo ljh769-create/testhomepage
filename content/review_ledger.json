@@ -3172,6 +3172,54 @@
   "flying-with-stuffy-nose-ear-pain-year-end-trip": {
    "date": "2026-11-29",
    "fix": "첫 문단·진료 문단 말투·문단 나눔, '효과가 좋습니다' 순화"
+  },
+  "mid-cycle-ovulation-pain": {
+   "date": "2026-11-29",
+   "fix": "응급 안내 반복(본문 2줄·예시) 줄이고 '먼저 확인'에 임신 가능성+출혈 항목 합침, 긴 문단 나눔"
+  },
+  "morning-grogginess-sleep-inertia": {
+   "date": "2026-11-29",
+   "fix": "진맥을 첫 순서로, 109 줄을 목록 밖 한 문장으로, FAQ '비용' 빼기, 긴 문단 나눔"
+  },
+  "noryangjin-student-desk-grazing-snacks-no-hunger-at-meals": {
+   "date": "2026-11-29",
+   "fix": "진맥을 첫 순서로, '확실하게'→'눈에 띄게', 반복된 체중·구토 경고 줄임, 긴 문단 나눔"
+  },
+  "nummular-eczema-coin-patches-winter": {
+   "date": "2026-11-29",
+   "fix": "진맥을 첫 순서로, '먼저 확인'과 겹친 감염 경고 줄 삭제, 긴 문단 나눔"
+  },
+  "recurring-mouth-ulcers-tongue-sores": {
+   "date": "2026-11-29",
+   "fix": "본문의 응급실 안내 중복 줄 삭제, 긴 문단 나눔"
+  },
+  "several-clinic-tests-same-day-order-prep": {
+   "date": "2026-11-29",
+   "fix": "첫 문단 '비용·보험 적용 여부' 문장 빼기, 진맥을 첫 순서로(설명·진료 흐름 목록), 가슴 통증 중복 경고 줄임, 긴 문단 나눔"
+  },
+  "shockwave-sitting-bone-buttock-pain": {
+   "date": "2026-11-29",
+   "fix": "진맥을 첫 순서로, 브리지 동작 설명 바로잡음(엎드려→등 대고 누워), 긴 문단 나눔"
+  },
+  "ski-snowboard-next-day-knee-wrist-ache": {
+   "date": "2026-11-29",
+   "fix": "진맥을 첫 순서로(본문·FAQ), 본문 응급 안내 3줄 정리하고 머리 부딪힘을 '먼저 확인' 구역으로 옮김, 긴 문단 나눔"
+  },
+  "sleep-talking-acting-out-dreams": {
+   "date": "2026-11-29",
+   "fix": "진맥을 첫 순서로, 몽유 위험 행동 중복 줄 삭제, 109 줄을 목록 밖으로, 긴 문단 나눔"
+  },
+  "small-decisions-hard-hesitation-tired": {
+   "date": "2026-11-29",
+   "fix": "진맥을 첫 순서로, 위기 안내 중복 줄 삭제(109 한 줄만), 긴 문단 나눔"
+  },
+  "small-symptom-big-illness-worry-searching": {
+   "date": "2026-11-29",
+   "fix": "진맥을 첫 순서로, 109 줄을 목록 밖으로, 긴 문단 나눔"
+  },
+  "sofa-doze-after-work-wide-awake-in-bed": {
+   "date": "2026-11-29",
+   "fix": "진맥을 첫 순서로, 109 줄을 목록 밖으로, 긴 문단 나눔"
   }
  }
 }

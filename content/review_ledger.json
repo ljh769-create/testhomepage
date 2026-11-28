@@ -4852,6 +4852,54 @@
   "child-first-visit-what-to-bring": {
    "date": "2026-11-29",
    "fix": "첫머리 응급 반복 삭제, '네 가지'→다섯 가지 원칙, 문단 나눔, updated(교의·복지관 문장은 사실 확인돼 유지)"
+  },
+  "recurrent-vaginitis-discharge": {
+   "date": "2026-11-29",
+   "fix": "겹친 소제목 '치료를 이어 갈 때' 하나로, 방광염 문단 같은 말 반복과 '다시 오시면' 반복 문장 정리"
+  },
+  "pregnancy-nausea-morning-sickness": {
+   "date": "2026-11-29",
+   "fix": "겹친 소제목 정리, '다시 오시면' 반복 삭제, FAQ '거의 못 먹는데'에 물도 못 넘기면 산부인과에 바로 알리라는 안전 문장 추가"
+  },
+  "heavy-menstrual-bleeding": {
+   "date": "2026-11-29",
+   "fix": "겹친 소제목 '지금 받는 치료와 함께 지내기' 하나로, '다시 오시면' 반복 문장 삭제"
+  },
+  "child-tic-disorder": {
+   "date": "2026-11-29",
+   "fix": "'다시 오시면' 반복 문장 삭제, 첫머리 '부모 탓이 아니에요' 문단을 원장님 말투로 다듬음"
+  },
+  "child-allergic-rhinitis": {
+   "date": "2026-11-29",
+   "fix": "겹친 소제목 정리, 체험담식 문장 2곳('수월해졌다는 부모님이 많습니다' 등) 순화, 반복 문장 삭제"
+  },
+  "asthma-care-alongside-inhaler": {
+   "date": "2026-11-29",
+   "fix": "겹친 소제목 '이렇게 기록해 오시면' 하나로 정리"
+  },
+  "chronic-pharyngitis-globus-throat": {
+   "date": "2026-11-29",
+   "fix": "겹친 소제목 정리, 체험담식 문장 5곳('~했다는 분들이 많습니다'·'편해졌다는 표정') 순화·삭제, 반복 문장 삭제"
+  },
+  "alopecia-areata-round-patches": {
+   "date": "2026-11-29",
+   "fix": "'다시 오시면' 반복 문장 삭제"
+  },
+  "facial-seborrheic-dermatitis": {
+   "date": "2026-11-29",
+   "fix": "체험담식 문장 4곳 순화('얼굴의 짐을 덜 수 있습니다'·'손을 덜 가게 한다는 분들' 등), 반복 문장 삭제"
+  },
+  "shingles-band-rash-care": {
+   "date": "2026-11-29",
+   "fix": "체험담식 문장('화끈거림이 덜하다는 분') 순화, 반복 문장 삭제"
+  },
+  "hyperhidrosis-palms-soles-underarms": {
+   "date": "2026-11-29",
+   "fix": "체험담식 문장('마음이 가벼워진다는 분들이 많습니다') 순화, 반복 문장 삭제"
+  },
+  "generalized-anxiety": {
+   "date": "2026-11-29",
+   "fix": "막연한 '상담 받아 보세요'(다른 진료과 권유로 읽힘) 4곳을 '진료실에서 말씀해 주세요'로, 109 안내를 '109로 바로 연락하세요'로"
   }
  }
 }

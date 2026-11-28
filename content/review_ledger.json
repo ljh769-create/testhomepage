@@ -4324,6 +4324,54 @@
   "fall-injury-pain-fear-of-falling-recovery": {
    "date": "2026-11-29",
    "fix": "'회복을 앞당깁니다'·'두려움을 줄여 줍니다' 등 단정 3곳 순화"
+  },
+  "sleep-paralysis-gawi-nulim-guide": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "cervical-dystonia-torticollis-head-turning": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "trigeminal-neuralgia-face-electric-pain": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "pre-work-anxiety-monday-morning-stomachache": {
+   "date": "2026-11-29",
+   "fix": "clinic 상자 진맥을 먼저로 순서 바꿈, 첫 부분·맺음말 원장님 말투(역할 나누기)로 다듬음"
+  },
+  "jet-lag-after-overseas-trip-adjust-guide": {
+   "date": "2026-11-29",
+   "fix": "미주에서 돌아올 때 '밤이 길어집니다'→'하루가 길어집니다'(사실 바로잡음)"
+  },
+  "crps-complex-regional-pain-syndrome-guide": {
+   "date": "2026-11-29",
+   "fix": "200자 넘는 문단 나눔, 한의원 진료 문단 진맥 먼저로 순서 바꿈"
+  },
+  "morning-hand-stiffness-swelling-guide": {
+   "date": "2026-11-29",
+   "fix": "clinic 상자 200자 넘는 문단 나눔"
+  },
+  "musician-hand-arm-pain-guide": {
+   "date": "2026-11-29",
+   "fix": "한의원 진료 문단 진맥 먼저로 순서 바꿈, 반복 문장 정리, FAQ '편이 좋습니다'→'권합니다'"
+  },
+  "hairdresser-wrist-shoulder-pain-guide": {
+   "date": "2026-11-29",
+   "fix": "200자 넘는 문단 나눔, 한의원 진료 문단 진맥 먼저로 순서 바꿈"
+  },
+  "cook-kitchen-wrist-low-back-pain-guide": {
+   "date": "2026-11-29",
+   "fix": "한의원 진료 문단 진맥 먼저로 순서 바꿈"
+  },
+  "delivery-logistics-low-back-knee-pain-guide": {
+   "date": "2026-11-29",
+   "fix": "한의원 진료 문단 진맥 먼저로 순서 바꿈, '다리 역할'→'연결 고리 역할', '지키는 길입니다' 단정 순화"
+  },
+  "standing-job-sole-leg-fatigue-guide": {
+   "date": "2026-11-29",
+   "fix": "200자 넘는 문단 나눔, 한의원 진료 문단 진맥 먼저로 순서 바꿈, 물 섭취 근거 약한 문장 순화"
   }
  }
 }

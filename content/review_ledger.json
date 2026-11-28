@@ -3268,6 +3268,102 @@
   "meal-time-runny-nose-hot-spicy-food": {
    "date": "2026-11-29",
    "fix": "첫 문단 끝 알레르기 경고 반복 줄임(이비인후과 안내만), 진맥 먼저로 순서 정리, 문단 나눔"
+  },
+  "swallowing-sore-throat-early-days": {
+   "date": "2026-11-29",
+   "fix": "첫 문단·진료 문단 200자 넘게 나눔, 진맥을 진료 설명 맨 앞으로, 첫 문단과 지켜보기 목록의 응급 신호 반복을 줄여 아래 구역으로 안내, 말투 조금 다듬음"
+  },
+  "ultrasound-winter-boots-top-of-foot-pain": {
+   "date": "2026-11-29",
+   "fix": "첫 문단·진료 문단 200자 넘게 나눔, 말투 조금 다듬음"
+  },
+  "winter-baby-carrier-padded-coat-shoulder-upper-back": {
+   "date": "2026-11-29",
+   "fix": "첫 문단 나눔·응급 신호 반복(첫 문단·지켜보기 목록) 줄임, 진료 문단 진맥 먼저로 순서 바꾸고 나눔"
+  },
+  "winter-curled-sleep-morning-back-pelvis-stiff": {
+   "date": "2026-11-29",
+   "fix": "첫 문단 원장님 말투로 다듬고 응급 반복 줄임, 지켜볼 기준의 응급 신호 2줄을 아래 구역 안내 1줄로 합침, 진료 문단 진맥 먼저·나눔"
+  },
+  "winter-heavy-duvet-laundry-shoulder-front-ache": {
+   "date": "2026-11-29",
+   "fix": "첫 문단 나눔·'가능성이 큽니다' 단정 순화, 진료 문단 진맥 먼저·나눔, 응급 반복 1줄을 아래 구역 안내로"
+  },
+  "winter-less-activity-same-weight-body-fat-up": {
+   "date": "2026-11-29",
+   "fix": "첫 문단 나눔·말투 다듬음, 확인 안 되는 '상도역처럼 계단이 긴 역' 표현 일반화, 진료 문단 진맥 먼저·나눔"
+  },
+  "winter-street-snacks-sweet-potato-bungeoppang-glucose-log": {
+   "date": "2026-11-29",
+   "fix": "첫 문단 나눔, 진료 문단 진맥 먼저로 순서 바꾸고 나눔"
+  },
+  "wrist-soft-lump-ultrasound-check": {
+   "date": "2026-11-29",
+   "fix": "첫 문단 나눔·응급 반복 줄임, 지켜볼 기준의 같은 신호 2줄을 아래 구역 안내 1줄로, 진료 문단 진맥 먼저·나눔, 긴 문단 나눔"
+  },
+  "year-end-checkup-recheck-advised-before-retest": {
+   "date": "2026-11-29",
+   "fix": "첫 문단 나눔·안심시키는 말 한마디 추가, 진료 문단 진맥 먼저·나눔"
+  },
+  "year-end-dress-shoes-standing-forefoot-burning": {
+   "date": "2026-11-29",
+   "fix": "첫 문단 나눔·응급 반복 줄임, '가능성이 큽니다' 순화, 진료 문단 진맥 먼저·나눔"
+  },
+  "year-end-overtime-revenge-bedtime-delay": {
+   "date": "2026-11-29",
+   "fix": "첫 문단 나눔·탓하지 않는 말투로 다듬음, 진료 문단 진맥 먼저·나눔"
+  },
+  "winter-snooze-alarm-repeat-groggy-morning": {
+   "date": "2026-11-29",
+   "fix": "첫 문단 나눔·'가능성이 큽니다' 순화, 응급 신호 반복(첫 문단·지켜보기 목록) 줄임, 진료 문단 진맥 먼저·나눔"
+  },
+  "winter-late-evening-workout-wired-sleep": {
+   "date": "2026-11-29",
+   "fix": "첫 문단 원장님 말투로 다듬고 문단 나눔, 수면 글에 잘못 들어간 109 줄과 여러 곳에 반복된 가슴 통증 안내(첫 문단·지켜보기·FAQ) 정리, 혈압은 '필요한 분은 진료실에서 잰다'로"
+  },
+  "year-end-nothing-accomplished-empty-feeling": {
+   "date": "2026-11-29",
+   "fix": "위기 문장 7곳 반복을 '먼저 확인' 109 한 줄로 줄임(첫 문단·구분·질문·점검·지켜보기·FAQ 삭제), 첫 문단 '원래 그래요' 말투, 긴 문단 나눔"
+  },
+  "year-end-spending-money-worry-tense-mood": {
+   "date": "2026-11-29",
+   "fix": "위기 문장 반복 정리(109 한 줄만), 진료비 문장 삭제(치료비 언급 금지), 혈압은 진료실에서 재는 문장으로, 긴 문단 나눔"
+  },
+  "year-end-mouse-work-forearm-ache": {
+   "date": "2026-11-29",
+   "fix": "체험담처럼 읽히는 '달라졌다는 분이 있습니다'를 순화, 진료 흐름에서 진맥을 앞으로, 긴 문단 나눔"
+  },
+  "year-end-floor-seating-cross-legged-pelvis-chuna": {
+   "date": "2026-11-29",
+   "fix": "확인 안 된 '동네 식당 의자 자리가 많다' 문장 삭제, 진료 흐름에서 진맥을 앞으로, 응급 안내 반복 줄임, 긴 문단 나눔"
+  },
+  "kimjang-night-exhausted-but-cannot-sleep": {
+   "date": "2026-11-29",
+   "fix": "'돌아옵니다' 단정을 '경우가 많아요'로, 수면 글에 들어간 109 줄 삭제, 가슴 증상 안내 반복(첫 문단·지켜보기·FAQ) 정리, 긴 문단 나눔"
+  },
+  "year-end-party-return-home-empty-low-mood": {
+   "date": "2026-11-29",
+   "fix": "위기 문장 반복 정리(109 한 줄만), '대개 가라앉습니다·다시 올라옵니다' 단정 순화, 긴 문단 나눔"
+  },
+  "craniosacral-chuna-what-to-know-first-session": {
+   "date": "2026-11-29",
+   "fix": "응급 안내 반복 1곳 삭제, 긴 문단 나눔 — 단 11/28 원장님 지시로 이 글은 내릴 대상(director_brief A-3)"
+  },
+  "pulse-diagnosis-poor-sleep-tired-mind": {
+   "date": "2026-11-29",
+   "fix": "위기 문장 반복 정리('먼저 확인'에 109 한 줄로), 첫 문단 원장님 말투, 긴 문단 나눔"
+  },
+  "winter-dry-room-dawn-dry-mouth-waking": {
+   "date": "2026-11-29",
+   "fix": "건조 글에 잘못 들어간 109 줄 삭제, 응급 안내 반복(첫 문단·지켜보기·FAQ) 정리, 긴 문단 나눔"
+  },
+  "inbody-770-left-right-limb-muscle-gap-winter": {
+   "date": "2026-11-29",
+   "fix": "첫 문단 '원래 그래요' 말투, 응급 안내 반복 1곳 삭제, 긴 문단 나눔"
+  },
+  "winter-accident-cold-morning-commute-neck-back-stiff": {
+   "date": "2026-11-29",
+   "fix": "사실 목록에 없는 '온열 치료' 삭제, 응급 안내 반복(지켜보기·FAQ) 정리, 긴 문단 나눔"
   }
  }
 }

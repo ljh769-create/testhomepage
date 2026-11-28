@@ -3460,6 +3460,54 @@
   "cant-drink-year-end-dinner-dread-days-before": {
    "date": "2026-11-29",
    "fix": "긴 문단(첫 문단·진료 흐름) 나눔"
+  },
+  "year-end-trip-adult-motion-sickness-headache-dizzy": {
+   "date": "2026-11-29",
+   "fix": "첫 문단·'지켜보기'·FAQ에 반복된 응급 안내를 '먼저 확인' 2줄로 모음(뇌졸중 신호 포함), 진료 흐름을 진맥 먼저로 바꾸고 문단 나눔, 맺음말 틀 바꿈"
+  },
+  "family-several-unwell-who-visits-clinic-first": {
+   "date": "2026-11-29",
+   "fix": "1단계의 응급 신호 나열을 '먼저 확인' 구역으로 연결해 반복 줄임, 첫날 흐름·진료 흐름을 진맥 먼저로 바꾸고 문단 나눔, 맺음말 틀 바꿈"
+  },
+  "moved-to-sangdo-noryangjin-first-winter-hills-drafty-home": {
+   "date": "2026-11-29",
+   "fix": "진료 흐름 긴 문단을 200자 안으로 나눔, 초음파 문장 다듬음"
+  },
+  "accident-older-parent-passenger-says-fine-family-watch": {
+   "date": "2026-11-29",
+   "fix": "첫머리 응급 안내 반복 삭제하고 팔다리 힘 빠짐·말 어눌함을 '먼저 확인'에 합침, 진료 흐름 긴 문단을 200자 안으로 나눔"
+  },
+  "pulse-irregular-pause-noticed-next-check": {
+   "date": "2026-11-29",
+   "fix": "진료 흐름 긴 문단을 200자 안으로 나눔(진료 흐름·clinic 상자)"
+  },
+  "ultrasound-exam-day-painkiller-patch-hot-pack": {
+   "date": "2026-11-29",
+   "fix": "진료 흐름 긴 문단을 200자 안으로 나눔"
+  },
+  "year-end-checkup-kidney-creatinine-egfr-borderline": {
+   "date": "2026-11-29",
+   "fix": "진료 흐름 긴 문단을 200자 안으로 나눔"
+  },
+  "year-end-checkup-date-overlaps-period-scheduling": {
+   "date": "2026-11-29",
+   "fix": "진료 흐름 긴 문단을 200자 안으로 나눔"
+  },
+  "winter-windshield-frost-scraping-elbow-shoulder": {
+   "date": "2026-11-29",
+   "fix": "첫머리·예시의 응급 안내 반복 삭제하고 가슴 답답함 신호를 '먼저 확인' 2줄에 합침, 사실 확인 안 된 'IS400 온열 치료' 연결 뺌, 진료 흐름 긴 문단을 200자 안으로 나눔"
+  },
+  "winter-bus-stop-one-leg-standing-pelvis-chuna": {
+   "date": "2026-11-29",
+   "fix": "진료 흐름 긴 문단을 200자 안으로 나눔"
+  },
+  "winter-ginger-yuja-honey-tea-many-cups-stomach": {
+   "date": "2026-11-29",
+   "fix": "진료 흐름 긴 문단을 200자 안으로 나눔"
+  },
+  "winter-couple-different-bedroom-temperature-blanket-sleep": {
+   "date": "2026-11-29",
+   "fix": "마음 건강 글이 아닌데 '먼저 확인'에 들어간 109 줄을 빼서 2줄로 맞춤, 진료 흐름 긴 문단을 200자 안으로 나눔"
   }
  }
 }

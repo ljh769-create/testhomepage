@@ -3076,6 +3076,54 @@
   "feeling-unwell-on-appointment-day": {
    "date": "2026-11-29",
    "fix": "반복 응급 줄을 먼저 확인 구역에 합침, 첫 문단 응급실 표현 정리, 가라앉습니다 단정 순화, 문단 나눔"
+  },
+  "ultrasound-kneecap-front-swelling-after-kneeling-cleaning": {
+   "date": "2026-11-29",
+   "fix": "응급 안내 반복 줄임(첫 문단·지켜보기 목록), '절대' 순화, 진맥 먼저로 진료 문단 순서·문단 나눔, 말투 한두 문장"
+  },
+  "winter-evening-pedestrian-slow-car-contact-check": {
+   "date": "2026-11-29",
+   "fix": "첫 문단 응급 안내를 '먼저 확인' 안내로 줄임, 진맥 먼저로 진료 문단 순서 바꿈, 문단 나눔"
+  },
+  "weekend-sleep-in-headache-holiday": {
+   "date": "2026-11-29",
+   "fix": "첫 문단·FAQ 응급 안내 반복을 '먼저 확인' 안내로 줄임, '나아지는'→'편해지는', 긴 문단 나눔, 말투 한 문장"
+  },
+  "winter-cough-fits-ending-in-gagging": {
+   "date": "2026-11-29",
+   "fix": "첫 문단 응급 안내 줄임, 진료 문단을 진맥 먼저로 순서 바꿈, 문단 나눔, 말투 한 문장"
+  },
+  "winter-bathhouse-hot-cold-tub-blood-pressure-check": {
+   "date": "2026-11-29",
+   "fix": "진료실 혈압계 사실 반영(필요한 분은 진료실에서 혈압 잼, 본문·FAQ), 응급 안내 반복 줄임, 긴 문단 나눔"
+  },
+  "winter-oyster-shellfish-vomiting-diarrhea-fluids-recovery": {
+   "date": "2026-11-29",
+   "fix": "첫 문단·진료 문단·FAQ의 응급실 반복 줄임, 진맥 먼저 순서, 문단 나눔, 말투 한 문장"
+  },
+  "winter-chilblains-red-swollen-toes-fingers": {
+   "date": "2026-11-29",
+   "fix": "첫 문단·지켜볼 기준·FAQ의 응급 안내 반복 줄임, 긴 문단 나눔, 말투 한 문장"
+  },
+  "winter-cold-fingers-home-glucose-test": {
+   "date": "2026-11-29",
+   "fix": "진료 문단을 진맥 먼저로 순서 바꿈, 목록 사이 빈 줄 정리, 긴 문단 나눔, 말투 한 문장"
+  },
+  "winter-cold-medicine-painkiller-stomach-burning": {
+   "date": "2026-11-29",
+   "fix": "summary·첫 문단·FAQ 응급 반복 줄임, '대개 편해집니다' 단정 순화, 진맥 먼저로 순서 바꿈, 문단 나눔"
+  },
+  "winter-fingertip-split-cracks-sting-water": {
+   "date": "2026-11-29",
+   "fix": "첫 문단·구분 목록 응급 반복 줄임, '쪽이 낫다' 순화, 목록 빈 줄 정리, 진맥 먼저 순서, 문단 나눔"
+  },
+  "winter-heating-vaginal-dryness-itch-sting": {
+   "date": "2026-11-29",
+   "fix": "전기장판 '온도를 높게 올려'(뜻 반대) 오류를 '높게 올리지 않아'로 바로잡음, 진맥 먼저 순서, 문단 나눔"
+  },
+  "winter-outdoor-running-cough-chest-tight": {
+   "date": "2026-11-29",
+   "fix": "첫 문단·지켜보기 목록 응급 반복 줄임, 목록 빈 줄 정리, 진맥 먼저 순서, 문단 나눔"
   }
  }
 }

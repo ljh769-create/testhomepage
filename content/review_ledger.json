@@ -4516,6 +4516,54 @@
   "adult-drooling-during-sleep-guide": {
    "date": "2026-11-29",
    "fix": "모호한 '신경 쓰는 약' → 근육을 풀어 주는 약, 효과 단정 1곳 순화"
+  },
+  "liver-qi-stagnation-ganki-meaning": {
+   "date": "2026-11-29",
+   "fix": "산책 체험담형 문장→도움이 될 수 있다로, 열에 아홉→대부분, 봄 문장 순화, 병원 검사·상담 권유에서 상담 뺌"
+  },
+  "sciatica-buttock-leg-radiating-pain": {
+   "date": "2026-11-29",
+   "fix": "맺음말 어색한 표현(최대한 천천히) 정리"
+  },
+  "lumbar-disc-nonsurgical-care-guide": {
+   "date": "2026-11-29",
+   "fix": "진료 흐름을 진맥 먼저로 순서 바꿈, 운전 중 걷기 효과 단정 순화"
+  },
+  "stenosis-vs-disc-leg-numbness-compare": {
+   "date": "2026-11-29",
+   "fix": "FAQ 답 첫머리 그렇지는 않습니다→꼭 그렇지는 않습니다"
+  },
+  "piriformis-syndrome-deep-buttock-pain": {
+   "date": "2026-11-29",
+   "fix": "큰 차이를 만든다·부담이 줄어든다 단정 2곳 순화"
+  },
+  "cervical-disc-nonsurgical-daily-care": {
+   "date": "2026-11-29",
+   "fix": "다시 도지지 않는다 등 효과 단정 3곳 순화"
+  },
+  "chronic-low-back-pain-recurring-guide": {
+   "date": "2026-11-29",
+   "fix": "진료 흐름 진맥 먼저로, 효과 단정 3곳(본문·FAQ) 순화, 최대한 천천히 정리"
+  },
+  "morning-low-back-pain-waking-stiff": {
+   "date": "2026-11-29",
+   "fix": "수월하게 시작하는 분이 많다(체험담형)·빨리 풀린다 단정 순화"
+  },
+  "quadratus-lumborum-side-low-back-pain": {
+   "date": "2026-11-29",
+   "fix": "큰 차이·크게 줄어든다 등 단정 4곳(본문·FAQ) 순화"
+  },
+  "child-herbal-medicine-age-start": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "herbal-medicine-weight-gain-myth": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "knee-cracking-popping-sound": {
+   "date": "2026-11-29",
+   "fix": "한의원 진료 문단에 진맥 먼저 추가, 차이를 느낀다 단정 순화"
   }
  }
 }

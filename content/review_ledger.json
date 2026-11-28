@@ -5044,6 +5044,54 @@
   "winter-hot-soup-eating-fast-throat-stomach": {
    "date": "2026-11-29",
    "fix": "체험담형 문장 4곳('편했다는 분이 많습니다' 등) 순화, 효과 단정 순화, 진맥 먼저로, 첫머리 원장님 말투로"
+  },
+  "acupuncture-chuna-order-and-choice": {
+   "date": "2026-11-29",
+   "fix": "첫머리 '대표원장은…' 기계 말투를 1인칭으로, 물리치료 후기성 문장 순화, 삐끗한 날 중복 설명 줄임"
+  },
+  "body-life-mind-asked-together": {
+   "date": "2026-11-29",
+   "fix": "200자 넘는 첫 문단 나누고 1인칭으로, '잠드는 게 덜 힘들었다는 분' 체험담 순화"
+  },
+  "borderline-blood-pressure": {
+   "date": "2026-11-29",
+   "fix": "체험담 두 곳 순화, 첫 진료에 '필요한 분은 진료실 혈압계로 잰다' 사실 추가"
+  },
+  "bump-bruise-lingering-pain": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "chuna-acupuncture-whole-body-view": {
+   "date": "2026-11-29",
+   "fix": "'가볍다고 하시는 분이 많아요'·'덜 흔들린다고 하시는 분' 체험담 순화"
+  },
+  "drink-water-before-muscle-check": {
+   "date": "2026-11-29",
+   "fix": "첫머리 기계 말투 1인칭으로, 변비 효과 암시 문장 순화"
+  },
+  "exercise-intensity-during-treatment": {
+   "date": "2026-11-29",
+   "fix": "200자 넘는 첫 문단 나누고 1인칭으로, 샤워 후기성 문장 순화"
+  },
+  "far-away-residents-visit-plan": {
+   "date": "2026-11-29",
+   "fix": "주말 진료시간에 '점심시간 없음' 추가, 어색한 문장 두 곳 다듬음"
+  },
+  "foot-numbness-self-massage-ball": {
+   "date": "2026-11-29",
+   "fix": "200자 넘는 문단 나누고 1인칭으로, '시원하다는 분이 많아요' 등 체험담 4곳 순화"
+  },
+  "frequent-cramps-and-back-pain": {
+   "date": "2026-11-29",
+   "fix": "'깨는 일이 줄었다는 분' 등 체험담 3곳 순화"
+  },
+  "frozen-shoulder-daily": {
+   "date": "2026-11-29",
+   "fix": "200자 넘는 문단 2곳 나눔, '먼저 확인' 반복 안내 2곳 삭제, 맥 먼저 순서 반영, 효과 단정·체험담 순화"
+  },
+  "headache-neck-scalp-loosen-together": {
+   "date": "2026-11-29",
+   "fix": "체험담·효과 단정 3곳 순화, 두개천골추나로 읽힐 '머리 주변 아주 가볍게' 문장 삭제"
   }
  }
 }

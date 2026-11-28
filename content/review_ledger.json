@@ -4372,6 +4372,54 @@
   "standing-job-sole-leg-fatigue-guide": {
    "date": "2026-11-29",
    "fix": "200자 넘는 문단 나눔, 한의원 진료 문단 진맥 먼저로 순서 바꿈, 물 섭취 근거 약한 문장 순화"
+  },
+  "premenstrual-cravings-sweet-binge-guide": {
+   "date": "2026-11-29",
+   "fix": "'가장 빠른 길' 단정 순화"
+  },
+  "abnormal-uterine-bleeding-spotting-guide": {
+   "date": "2026-11-29",
+   "fix": "FAQ '침 받으실 수 있습니다' → '진찰 뒤 함께 정합니다'로 순화"
+  },
+  "hysterectomy-recovery-care": {
+   "date": "2026-11-29",
+   "fix": "clinic 상자 진맥 먼저·원장님 말투로, 맺음말 말투(제 몫/하나만), '가장 든든한' 순화"
+  },
+  "repeated-ivf-implantation-failure-care": {
+   "date": "2026-11-29",
+   "fix": "clinic 상자 진맥 먼저·말투, '난임·우울 상담 기관' 안내를 진료실 상담으로, 맺음말 말투, 체험담식 '많은 분이 편안' 순화"
+  },
+  "female-chronic-pelvic-pain-guide": {
+   "date": "2026-11-29",
+   "fix": "체험담식 문장 2곳('통증이 덜하다는 분이 많습니다', FAQ '많은 분이 편안') → '도움이 될 수 있습니다'"
+  },
+  "early-menopause-worry-forties": {
+   "date": "2026-11-29",
+   "fix": "체험담식 '몸이 가벼워지는 분이 많습니다' → '도움이 될 수 있습니다'"
+  },
+  "vulvar-itch-pain-not-infection": {
+   "date": "2026-11-29",
+   "fix": "체험담식 '불편이 줄어드는 분이 적지 않습니다' → '도움이 될 수 있습니다'"
+  },
+  "smoking-cessation-withdrawal-irritability-sleep": {
+   "date": "2026-11-29",
+   "fix": "clinic 상자 진맥 먼저·말투, 맺음말 말투, 체험담식 문장 2곳 순화"
+  },
+  "drinking-less-moderation-start-guide": {
+   "date": "2026-11-29",
+   "fix": "체험담식 문장 3곳(술 줄였더니 달라졌다는 분 등) → '도움이 될 수 있습니다'"
+  },
+  "parenting-burnout-exhausted-parent-guide": {
+   "date": "2026-11-29",
+   "fix": "'전문 상담' 권유 → 진료실 상담, 109 한 줄로, 체험담식 문장 순화"
+  },
+  "family-caregiver-burnout-long-term-care": {
+   "date": "2026-11-29",
+   "fix": "clinic 상자 진맥 먼저·말투, 맺음말 말투, 109 한 줄로"
+  },
+  "after-retirement-lethargy-low-energy-guide": {
+   "date": "2026-11-29",
+   "fix": "109 한 줄로, 체험담식 '밤잠이 길게 이어지는 분이 많습니다' 순화"
   }
  }
 }

@@ -5092,6 +5092,102 @@
   "headache-neck-scalp-loosen-together": {
    "date": "2026-11-29",
    "fix": "체험담·효과 단정 3곳 순화, 두개천골추나로 읽힐 '머리 주변 아주 가볍게' 문장 삭제"
+  },
+  "herbal-medicine-15-day-check-in": {
+   "date": "2026-11-29",
+   "fix": "'편이 좋습니다' 순화, 200자 넘는 문단 2개 나눔"
+  },
+  "how-long-care-takes-told-first": {
+   "date": "2026-11-29",
+   "fix": "200자 넘는 도입 문단 나눔(보험 문구는 매뉴얼 문구라 그대로)"
+  },
+  "irritable-bowel-pattern": {
+   "date": "2026-11-29",
+   "fix": "체험담식 효과 문장 5곳('~해졌다는 분도 있습니다') 순화, 단정 2곳 완화, 떨어진 목록·FAQ 줄 붙임, 긴 문단 나눔"
+  },
+  "joint-pain-redness-warmth-check": {
+   "date": "2026-11-29",
+   "fix": "'잠 못 잔 분이 꽤 많아요' 단정 완화"
+  },
+  "joint-pain-with-cold-hands-feet": {
+   "date": "2026-11-29",
+   "fix": "체험담식 효과 문장 2곳('덜 시리다고 느끼는 분들', '체감이 바뀐다는 분이 많아요') 순화"
+  },
+  "leg-thinning-weakness-low-back": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "lower-back-curve-sit-stand-lie": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "meal-time-walk-warm-bath-routine": {
+   "date": "2026-11-29",
+   "fix": "다른 진료과 안내(정신과로 읽힘) 문장을 한의원 진맥·상담 방식으로 고침, 체험담식 문장 1곳 순화, 긴 문단 나눔"
+  },
+  "older-adult-sleep": {
+   "date": "2026-11-29",
+   "fix": "체험담식 효과 문장 순화, '도움이 될 수 있어요' 4회→2회, 먼저 확인 구역 109 안내를 한 줄 문장으로 정리"
+  },
+  "one-sided-rotation-sport-pelvis": {
+   "date": "2026-11-29",
+   "fix": "200자 넘는 도입 문단 나눔(조영기 원장 기존 문장 유지)"
+  },
+  "pain-moves-to-other-side-during-care": {
+   "date": "2026-11-29",
+   "fix": "200자 넘는 도입 문단 나눔"
+  },
+  "poor-sleep-and-joint-pain": {
+   "date": "2026-11-29",
+   "fix": "체험담식 효과 문장 4곳('덜 깬다는 분들', '잠드는 시간이 짧아졌다는 분들' 등) 순화"
+  },
+  "seoljin-reading-order-whole-to-detail": {
+   "date": "2026-11-29",
+   "fix": "어색한 연결어(그런데 그러니까 사실은) 다듬음, 부탁 하나가 두 번 겹치던 곳 정리"
+  },
+  "seoljin-red-dots-tip-throat-condition": {
+   "date": "2026-11-29",
+   "fix": "clinic 상자·진료 흐름을 진맥 먼저 순서로, 체험담처럼 읽히는 문장 순화"
+  },
+  "seoljin-throat-lump-feeling-what-we-see": {
+   "date": "2026-11-29",
+   "fix": "clinic 상자·진료 문단을 진맥 먼저 순서로, 헛기침 효과 체험담 문장 순화"
+  },
+  "seoljin-with-blood-pressure-pulse": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "shin-press-swelling-joint-pain": {
+   "date": "2026-11-29",
+   "fix": "\"덜 무겁다고 하시는 분이 많아요\" 등 체험담식 문장 2곳 순화"
+  },
+  "spine-joint-pain-first-visit-steps": {
+   "date": "2026-11-29",
+   "fix": "먼저 확인 구역의 \"바로 응급실\" 반복 제거"
+  },
+  "spine-joint-pain-structure-and-function": {
+   "date": "2026-11-29",
+   "fix": "\"구조를 바로잡는 일…추나와 침이 그런 역할\" 효과 단정 순화"
+  },
+  "tell-only-the-feeling-during-acupuncture": {
+   "date": "2026-11-29",
+   "fix": "호흡 효과 체험담 문장 순화, 침 뒤 어지럼 응급 기준을 \"쉬어도 가라앉지 않는 경우\"로 명확히"
+  },
+  "ultrasound-in-spine-joint-pain-when": {
+   "date": "2026-11-29",
+   "fix": "\"걱정이 줄었다는 분들이 많아요\" 체험담 순화"
+  },
+  "ultrasound-screen-shown-during-care": {
+   "date": "2026-11-29",
+   "fix": "\"걱정이 줄어드는 분들이 많아요\"·\"마음이 훨씬 편해지시는\" 체험담 순화"
+  },
+  "when-clinic-suggests-other-department": {
+   "date": "2026-11-29",
+   "fix": "\"대부분은 큰 문제가 없다는 답을 듣고 오세요\" 결과 단정 순화"
+  },
+  "why-press-abdomen-arm-in-pain-visit": {
+   "date": "2026-11-29",
+   "fix": "연달아 반복되던 진료 흐름 문단(맥 먼저 짚고 두 번) 하나로 합침, 먼저 확인 구역 \"바로 응급실\" 반복 제거, 체험담 문장 순화"
   }
  }
 }

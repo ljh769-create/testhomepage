@@ -3700,6 +3700,54 @@
   "snapping-scapula-shoulder-blade-clicking": {
    "date": "2026-11-29",
    "fix": "읽음 — 고칠 것 없음"
+  },
+  "home-body-fat-scale-vs-inbody-770-numbers": {
+   "date": "2026-11-29",
+   "fix": "응급 목록 5줄→2줄+한 문장으로 줄임, 마음 질환 글이 아니라 109 줄 뺌, 200자 넘는 단락 나눔"
+  },
+  "herbal-medicine-liver-worry-before-during": {
+   "date": "2026-11-29",
+   "fix": "사실 목록에 없는 '15일마다' 재진 간격을 '처음에 정한 간격'으로 순화, 멈출 신호 목록 5줄→2줄, 처음 진료 설명을 진맥 먼저로, 긴 단락 나눔"
+  },
+  "accident-care-return-to-exercise-steps": {
+   "date": "2026-11-29",
+   "fix": "응급 목록 5줄→2줄+한 문장, 109 줄 빼고 진료실 상담 안내로, 처음 진료 설명을 진맥 먼저로, 긴 단락 나눔"
+  },
+  "chronic-gastritis-guide": {
+   "date": "2026-11-29",
+   "fix": "검색 설명 겹친 말 정리, 처음 진료 설명을 진맥 먼저로"
+  },
+  "gout-uric-acid-flare": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "thyroid-hypo-hyper-care": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인' 목록의 '정신이 흐려지는'을 '의식이 흐려지는'으로"
+  },
+  "hemorrhoids-anal-discomfort": {
+   "date": "2026-11-29",
+   "fix": "검색 설명의 같은 말 반복 정리"
+  },
+  "obesity-weight-care": {
+   "date": "2026-11-29",
+   "fix": "clinic 상자·처음 진료 설명을 진맥 먼저로, clinic 상자와 맺음말을 원장님 말투(1인칭·제 몫/하실 일 하나)로 다듬음"
+  },
+  "frequent-indigestion-sikche": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "shin-splints-running-shin-pain": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "gluteus-medius-outer-hip-pain": {
+   "date": "2026-11-29",
+   "fix": "clinic 상자 첫 문장 어색한 말 다듬음"
+  },
+  "biceps-tendinitis-front-shoulder-pain": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
   }
  }
 }

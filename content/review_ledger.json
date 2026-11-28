@@ -5812,6 +5812,54 @@
   "post-meal-sleepiness": {
    "date": "2026-11-29",
    "fix": "체험담식 효과 표현 3곳 순화, 진맥 먼저로 정리, 긴 문단 나눔"
+  },
+  "postpartum-hair-loss-fatigue": {
+   "date": "2026-11-29",
+   "fix": "체험 투 문장 2곳 순화, 진료 설명을 진맥 먼저로 정리"
+  },
+  "remember-consultation-notes-method": {
+   "date": "2026-11-29",
+   "fix": "첫 방문 순서를 진맥 먼저로 고침(그 외 고칠 것 없음)"
+  },
+  "seasonal-hair-shedding": {
+   "date": "2026-11-29",
+   "fix": "헷갈리는 '대개 앞쪽이에요'를 '빠지는 개수가 늘어난 쪽'으로, 걷기 체험담 투 순화"
+  },
+  "teen-posture-backpack": {
+   "date": "2026-11-29",
+   "fix": "영상 검사는 병원에서로 명확히, 스트레칭 효과 단정·'훨씬 효과적' 순화, 진료 설명 진맥 먼저"
+  },
+  "ultrasound-ask-about-results": {
+   "date": "2026-11-29",
+   "fix": "200자 넘는 문단 나눔, 진료 설명 진맥 먼저로 맞춤(중복 정리)"
+  },
+  "ultrasound-compare-both-sides": {
+   "date": "2026-11-29",
+   "fix": "진료 순서 진맥 먼저로, 중복된 판독지 가져오기 항목 교체"
+  },
+  "ultrasound-follow-up-timing": {
+   "date": "2026-11-29",
+   "fix": "사실 목록에 없는 '초음파를 따로 익혀' 경력 삭제, 긴 문단 2곳 나눔, 진맥 먼저, 같은 문장 틀 바꿈"
+  },
+  "ultrasound-neck-shoulder-muscle-check": {
+   "date": "2026-11-29",
+   "fix": "효과 암시(조금씩 가벼워지는 경우가 많아)·체험 투 순화, 긴 문단 나눔, 진맥 먼저, 문장 틀 바꿈"
+  },
+  "visit-when-symptoms-are-mild": {
+   "date": "2026-11-29",
+   "fix": "체험담 투 문장 순화, 진료 설명 진맥 먼저"
+  },
+  "winter-low-mood": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인' 목록의 우울감 2주(병원 권유로 읽힘)를 갑상선 의심 신호로 교체, 체험 투 3곳 순화, 맥 먼저"
+  },
+  "work-stress-chest-tightness": {
+   "date": "2026-11-29",
+   "fix": "호흡·자리 바꾸기 체험 투 순화, 어긋난 문장 순서 정리, 진료 설명 맥 먼저"
+  },
+  "accident-backseat-passenger-check": {
+   "date": "2026-11-29",
+   "fix": "'한결 편하다는 분이 많아요' 체험 투 순화"
   }
  }
 }

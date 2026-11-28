@@ -4276,6 +4276,54 @@
   "period-diarrhea-loose-stool-guide": {
    "date": "2026-11-29",
    "fix": "읽음 — 고칠 것 없음"
+  },
+  "late-pregnancy-rib-pain-care": {
+   "date": "2026-11-29",
+   "fix": "윗배 통증 5줄 목록·clinic 상자의 산부인과 경고 반복을 한 문장으로 줄임, '편이 덜 힘들게 합니다' 단정 순화"
+  },
+  "pregnancy-anxiety-low-mood-care": {
+   "date": "2026-11-29",
+   "fix": "clinic 상자·진료 흐름을 진맥 먼저로 고침, 109를 목록 밖 한 줄로, 첫 문단·맺음말 원장님 말투로 다듬음"
+  },
+  "low-breast-milk-supply-care": {
+   "date": "2026-11-29",
+   "fix": "진료 흐름 문단을 진맥 먼저로 고침"
+  },
+  "postpartum-hands-feet-numbness-care": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "menopause-joint-pain-finger-stiffness": {
+   "date": "2026-11-29",
+   "fix": "'움직이는 쪽이 대개 덜 무겁게 합니다' 단정 순화"
+  },
+  "menopause-insomnia-sleep-guide": {
+   "date": "2026-11-29",
+   "fix": "'잠을 단단하게 만듭니다'·'서늘한 방이 유리합니다' 단정 순화"
+  },
+  "menopause-mood-swings-depression-guide": {
+   "date": "2026-11-29",
+   "fix": "먼저 확인 구역: 자살예방상담전화 이름 빼고 109 한 줄로, 목록 2줄 정리"
+  },
+  "older-adult-light-sleep-insomnia-guide": {
+   "date": "2026-11-29",
+   "fix": "'밤을 바꾸려면 낮부터 바꿔야 합니다' 단정 순화"
+  },
+  "older-adult-appetite-loss-eating-less": {
+   "date": "2026-11-29",
+   "fix": "clinic 상자 진맥 먼저로, 첫 문단·맺음말 원장님 말투로 다듬음(둘로 나눠 정의·역할 나누기)"
+  },
+  "older-adult-swallowing-choking-guide": {
+   "date": "2026-11-29",
+   "fix": "'컵 대신 입구가 넓은 컵' 어색한 문장 고침"
+  },
+  "age-related-hearing-loss-worry": {
+   "date": "2026-11-29",
+   "fix": "clinic 상자의 돌발성 난청 경고 반복 뺌, '바로 달라집니다'·'훨씬 편해집니다' 순화"
+  },
+  "fall-injury-pain-fear-of-falling-recovery": {
+   "date": "2026-11-29",
+   "fix": "'회복을 앞당깁니다'·'두려움을 줄여 줍니다' 등 단정 3곳 순화"
   }
  }
 }

@@ -4660,6 +4660,54 @@
   "paronychia-nail-fold-swelling": {
    "date": "2026-11-29",
    "fix": "중복 소제목 '오래 편안한 손끝을 위해' 삭제, clinic 첫 문장 맥 중복 정리"
+  },
+  "raynaud-phenomenon-white-fingers-cold": {
+   "date": "2026-11-29",
+   "fix": "맺음말 소제목 두 번 겹친 것 정리"
+  },
+  "back-chest-body-acne": {
+   "date": "2026-11-29",
+   "fix": "겹친 소제목 정리, 체험담 투 2곳(샤워 순서·맺음말)을 도움이 될 수 있다로 순화"
+  },
+  "exercise-dark-urine-check": {
+   "date": "2026-11-29",
+   "fix": "겹친 소제목 정리, 어색한 문장(사우나 같은 헬스장) 다듬음"
+  },
+  "high-liver-enzyme-ast-alt-guide": {
+   "date": "2026-11-29",
+   "fix": "첫 문장 어색한 말 다듬음, 다음 검사 숫자 변화를 경험하신다는 체험담 투 3곳 순화"
+  },
+  "navel-area-stabbing-abdominal-pain-guide": {
+   "date": "2026-11-29",
+   "fix": "식사 속도만 늦춰도 통증이 줄었다는 체험담 등 효과 표현 5곳 순화"
+  },
+  "morning-empty-stomach-nausea-retching-guide": {
+   "date": "2026-11-29",
+   "fix": "편하다는 분·울렁임이 줄었다는 분 등 체험담 투 3곳 순화"
+  },
+  "medial-scapula-stabbing-pain": {
+   "date": "2026-11-29",
+   "fix": "겹친 소제목 정리, 덜어지는 분이 많다 등 효과 표현 4곳 순화"
+  },
+  "top-of-foot-pain-swelling": {
+   "date": "2026-11-29",
+   "fix": "겹친 소제목 정리, 가벼워지는 분이 많다 등 효과 표현 3곳 순화"
+  },
+  "subconjunctival-hemorrhage-red-patch-eye": {
+   "date": "2026-11-29",
+   "fix": "겹친 소제목 정리, FAQ의 혈압을 늘 재는 것처럼 읽히는 말을 필요하면 재는 것으로, 혈액 검사 안 한다는 말은 진료 때 같이 본다로 고침"
+  },
+  "slow-eye-focus-blurry-after-screen": {
+   "date": "2026-11-29",
+   "fix": "겹친 소제목 정리, 편안해지는 분이 많다 등 효과 표현 3곳 순화"
+  },
+  "child-easily-upset-stomach-chehae": {
+   "date": "2026-11-29",
+   "fix": "겹친 소제목 정리, 체하는 날이 줄어든다는 체험담 투 4곳 순화"
+  },
+  "older-adult-constipation-guide": {
+   "date": "2026-11-29",
+   "fix": "신호가 돌아오는 분이 많다는 체험담 투 2곳 순화"
   }
  }
 }

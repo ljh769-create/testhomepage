@@ -6196,6 +6196,102 @@
   "accident-after-care-daily-watch-points": {
    "date": "2026-11-29",
    "fix": "체험담식 효과 문장·'대부분 가라앉아요' 순화"
+  },
+  "accident-during-care-tell-changes": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "accident-housework-lifting-child-adjust": {
+   "date": "2026-11-29",
+   "fix": "첫 문단 같은 말 반복(몸에 실리는 부담) 정리"
+  },
+  "accident-pregnant-after-collision": {
+   "date": "2026-11-29",
+   "fix": "'편하다는 분이 많아요' 체험담 투 2곳 순화, 200자 넘는 문단 나눔, 임신 중 진료 범위 '방문 전 전화로 확인' 추가"
+  },
+  "acne-marks-linger": {
+   "date": "2026-11-29",
+   "fix": "'인상이 달라 보이는 분들이 많아요' 등 효과 돌려 말하기 2곳 순화"
+  },
+  "after-failed-exam-low-energy": {
+   "date": "2026-11-29",
+   "fix": "'상담 받아 보세요' 권유 3곳을 '진료실에서 편하게 말씀해 주세요'로, 먼저 확인 목록에서 생활 문제(흥미 상실) 빼고 109 한 줄 형식으로 정리"
+  },
+  "afternoon-meeting-focus-drop": {
+   "date": "2026-11-29",
+   "fix": "'~다는 분이 많아요' 체험담 투 9곳 순화"
+  },
+  "carbs-rice-bread-noodles": {
+   "date": "2026-11-29",
+   "fix": "체험담 투 2곳 순화, 먼저 확인 목록을 실제 응급 신호(저혈당 증상·의식 흐림)로 교체"
+  },
+  "child-appetite-after-cold": {
+   "date": "2026-11-29",
+   "fix": "체험담 투 2곳 순화, 아이 나이별 진료 '방문 전 전화로 확인' 추가"
+  },
+  "child-school-lunch-appetite": {
+   "date": "2026-11-29",
+   "fix": "아이 나이별 진료 '방문 전 전화로 확인' 추가, 먼저 확인 항목 구체화(반복 구토·심한 복통)"
+  },
+  "child-teeth-grinding": {
+   "date": "2026-11-29",
+   "fix": "체험담 투 1곳 순화, 아이 나이별 진료 전화 확인 추가, 먼저 확인 목록을 치과 문제 대신 병원이 먼저 필요한 신호(수면 중 호흡 멈춤·턱 부종과 열)로 교체"
+  },
+  "chuna-describe-discomfort-what-to-say": {
+   "date": "2026-11-29",
+   "fix": "200자 넘는 문단 나눔"
+  },
+  "chuna-meal-clothing-before-visit": {
+   "date": "2026-11-29",
+   "fix": "진맥 먼저 순서로 고침(2곳), 단정 1곳 순화, 먼저 확인 목록을 모호한 항목 대신 실제 신호(외상 뒤 심한 통증·근력 저하/대소변 이상)로 교체"
+  },
+  "chuna-posture-habits-between-visits": {
+   "date": "2026-11-29",
+   "fix": "'~분이 많습니다' 체험담식 효과 문장 3곳을 '~수 있습니다/해 볼 만해요'로 순화"
+  },
+  "chuna-stomach-sleeping-habit": {
+   "date": "2026-11-29",
+   "fix": "효과 단정('아침이 편해집니다')·'바뀌는 분이 많습니다' 2곳 순화"
+  },
+  "chuna-with-acupuncture-order": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인' 목록의 생활 항목(혈액 묽게 하는 약 복용)을 실제 병원 필요 신호(가라앉지 않는 어지럼·새 저림/힘 빠짐)로 교체"
+  },
+  "cold-drink-triggers-cough": {
+   "date": "2026-11-29",
+   "fix": "본문 중 검사 안내 반복 1문장 삭제, 맺음말 '줄어드는 경우가 많습니다' 순화"
+  },
+  "cough-rib-side-pain": {
+   "date": "2026-11-29",
+   "fix": "도입부 응급 안내 반복 문장 삭제"
+  },
+  "crowded-subway-dizzy-nausea": {
+   "date": "2026-11-29",
+   "fix": "'~분이 많아요' 체험담식 효과 문장 6곳 순화(도움이 될 수 있어요 반복 피해 표현 바꿈)"
+  },
+  "daylight-walk-sleep": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인' 목록의 피부 붉어짐(생활 문제)을 실제 응급 신호로 교체, 조명 문장 순화"
+  },
+  "exam-palpitations-shaking-hands": {
+   "date": "2026-11-29",
+   "fix": "체험담식 효과 문장 4곳 순화, 내과 안내 중복 1문장 삭제, '먼저 확인' 목록 2줄+문장+109 한 줄로 정리"
+  },
+  "family-history-metabolic": {
+   "date": "2026-11-29",
+   "fix": "202자 문단 나눔, 진료실 혈압 측정 사실 한 문장 추가, '먼저 확인' 생활 항목(혈압 반복 높음)을 응급 신호로 교체"
+  },
+  "fast-eating-habit": {
+   "date": "2026-11-29",
+   "fix": "clinic 문단에 진맥 먼저 넣음, 체험담식 문장 2곳 순화"
+  },
+  "fine-dust-day-throat-nose-care": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "friday-afternoon-headache-week-end": {
+   "date": "2026-11-29",
+   "fix": "'~분이 많아요' 체험담식 효과 문장 4곳 순화"
   }
  }
 }

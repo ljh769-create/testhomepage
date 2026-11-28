@@ -3412,6 +3412,54 @@
   "december-predawn-wake-home-lighting-curtain-plan": {
    "date": "2026-11-29",
    "fix": "먼저 확인 구역 목록 2줄로 맞추고 109 안내를 한 문장으로, 긴 문단 나눔, 말투 한 문장"
+  },
+  "year-end-cleaning-window-high-shelf-side-shoulder-ache": {
+   "date": "2026-11-29",
+   "fix": "첫 문단·'나눠 보기'·예시·FAQ에 반복된 응급 안내(심장·갈비뼈) 줄여 '먼저 확인'으로 모음, '편이 편한' 말투 다듬기, 긴 문단 나눔"
+  },
+  "dual-income-parents-winter-break-child-daily-rhythm-plan": {
+   "date": "2026-11-29",
+   "fix": "FAQ의 응급실 반복 문장 삭제, 긴 문단 나눔"
+  },
+  "ultrasound-before-winter-exercise-return-tendon-check": {
+   "date": "2026-11-29",
+   "fix": "첫 문단·'얼마나 지켜보고'·FAQ 마지막(응급 전용 문답)에 반복된 '뚝 소리' 응급 안내 줄임, 긴 문단 나눔"
+  },
+  "winter-thermal-underwear-padding-back-chest-breakouts": {
+   "date": "2026-11-29",
+   "fix": "첫 문단 응급 문장 짧게, '얼마나 지켜보고'의 응급 반복 삭제, 긴 문단 나눔"
+  },
+  "year-end-review-disappointment-stay-or-leave-sleep-tension": {
+   "date": "2026-11-29",
+   "fix": "요약·첫 문단의 109 안내 빼고 '먼저 확인' 구역 한 줄만 남김, 긴 문단 나눔"
+  },
+  "december-indoor-outdoor-temperature-gap-stuffy-nose-morning-cough": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "long-stay-heated-room-headache-dizziness-fresh-air-check": {
+   "date": "2026-11-29",
+   "fix": "'얼마나 지켜보고'의 일산화탄소 반복 줄임(119는 일산화탄소 예외라 둠), 긴 문단 나눔"
+  },
+  "snow-forecast-night-icy-commute-worry-sleep": {
+   "date": "2026-11-29",
+   "fix": "FAQ 오타('깨는 일이 날은'→'깬 날은'), 긴 문단 나눔"
+  },
+  "winter-studying-at-home-instead-of-reading-room-sleep-rhythm": {
+   "date": "2026-11-29",
+   "fix": "오타('골고'→'골며'), 긴 문단 나눔"
+  },
+  "parent-hospital-stay-guardian-cot-broken-sleep": {
+   "date": "2026-11-29",
+   "fix": "맺음말의 같은 문장 반복 삭제, 긴 문단 나눔"
+  },
+  "cold-medicine-daytime-foggy-night-light-sleep": {
+   "date": "2026-11-29",
+   "fix": "마음 건강 글이 아닌데 들어간 109 줄 삭제, 첫 문단 응급 반복 문장 삭제, 긴 문단 나눔"
+  },
+  "cant-drink-year-end-dinner-dread-days-before": {
+   "date": "2026-11-29",
+   "fix": "긴 문단(첫 문단·진료 흐름) 나눔"
   }
  }
 }

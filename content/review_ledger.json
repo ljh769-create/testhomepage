@@ -3124,6 +3124,54 @@
   "winter-outdoor-running-cough-chest-tight": {
    "date": "2026-11-29",
    "fix": "첫 문단·지켜보기 목록 응급 반복 줄임, 목록 빈 줄 정리, 진맥 먼저 순서, 문단 나눔"
+  },
+  "after-kimjang-cold-water-finger-joints-morning-stiff": {
+   "date": "2026-11-29",
+   "fix": "첫 문단·진료 흐름 문단 원장님 말투로 나눠 다듬음, '지켜볼 기준'의 응급·류마티스 반복 3줄을 1줄로 줄임"
+  },
+  "boiler-timer-off-dawn-cold-room-waking": {
+   "date": "2026-11-29",
+   "fix": "첫 문단·진료 문단 말투·문단 나눔, 진료 문단의 '마음이 힘든 신호·다른 진료 권유' 삭제, 먼저 확인 3줄→2줄(109 줄 제거, 마음 건강 글 아님), 떨어진 오해 목록 합치고 줄임"
+  },
+  "child-growth-consult-prep-before-winter-break": {
+   "date": "2026-11-29",
+   "fix": "첫 문단·진료 문단 말투·문단 나눔, 떨어진 예시 목록 합치고 200자 아래로"
+  },
+  "child-holding-pee-poop-cold-school-restroom": {
+   "date": "2026-11-29",
+   "fix": "첫 문단·진료 문단 말투·문단 나눔, 오타 '교실에서 먼지부터'→'멀리 있는지부터', 떨어진 예시 목록 합침"
+  },
+  "chuna-dual-monitor-head-turned-one-side-neck": {
+   "date": "2026-11-29",
+   "fix": "첫 문단·진료 문단 말투·문단 나눔, '편이 오래갑니다' 순화, 지켜볼 기준의 팔 저림 응급 반복 1줄 삭제"
+  },
+  "cold-wind-ear-ache-behind-ear-pulling": {
+   "date": "2026-11-29",
+   "fix": "첫 문단·진료 문단 말투·문단 나눔, 지켜볼 기준 응급 2줄→1줄, FAQ 응급 목록 반복 문항을 '보통 얼마나 가나요'로 바꿈"
+  },
+  "cold-wind-outdoor-belly-cramp-urgent-stool": {
+   "date": "2026-11-29",
+   "fix": "첫 문단·진료 문단 말투·문단 나눔, '편이' 단정 순화, 떨어진 오해 목록 합치고 줄임"
+  },
+  "diagnosis-pulse-fine-but-feel-unwell": {
+   "date": "2026-11-29",
+   "fix": "첫 문단·진료 문단 원장님 말투('두 개가 다른 얘기')로 다듬고 문단 나눔"
+  },
+  "dizziness-after-cold-constant-spinning-days": {
+   "date": "2026-11-29",
+   "fix": "첫 문단의 응급 신호 목록을 '먼저 확인' 안내로 줄이고 말투·문단 나눔, 진료 문단 나눔, 지켜볼 기준 응급 반복 줄임, '편이' 2곳 순화"
+  },
+  "dongjak-hangang-winter-riverside-walk-wind": {
+   "date": "2026-11-29",
+   "fix": "첫 문단·진료 문단 말투·문단 나눔, 사실 목록에 없는 '온열 치료'→'뜸'"
+  },
+  "first-visit-vague-unwell-no-single-symptom": {
+   "date": "2026-11-29",
+   "fix": "첫 문단·진료 문단 말투·문단 나눔"
+  },
+  "flying-with-stuffy-nose-ear-pain-year-end-trip": {
+   "date": "2026-11-29",
+   "fix": "첫 문단·진료 문단 말투·문단 나눔, '효과가 좋습니다' 순화"
   }
  }
 }

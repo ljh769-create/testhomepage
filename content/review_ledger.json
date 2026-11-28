@@ -4132,6 +4132,54 @@
   "holiday-syndrome-body-ache-wrist-back": {
    "date": "2026-11-29",
    "fix": "읽음 — 고칠 것 없음"
+  },
+  "brain-fog-foggy-head-guide": {
+   "date": "2026-11-29",
+   "fix": "clinic 상자 200자 넘는 문단 나눔"
+  },
+  "scalp-pain-burning-tender-guide": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "morning-facial-swelling-edema-guide": {
+   "date": "2026-11-29",
+   "fix": "clinic 상자 200자 넘는 문단 나눔"
+  },
+  "photophobia-light-sensitivity-glare-guide": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "presbyopia-near-vision-eye-strain-headache": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "blepharospasm-eyes-closing-involuntarily": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "hyperacusis-sound-sensitivity-guide": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "patulous-eustachian-tube-autophony-guide": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "breech-baby-pregnancy-told-guide": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "pregnancy-dizziness-lightheaded-care": {
+   "date": "2026-11-29",
+   "fix": "첫머리의 응급 신호 반복 문장 삭제('먼저 확인' 구역만 남김)"
+  },
+  "early-pregnancy-fatigue-sleepiness": {
+   "date": "2026-11-29",
+   "fix": "'가장 효과적인 휴식' 최상급 표현 순화"
+  },
+  "pregnancy-frequent-urination-care": {
+   "date": "2026-11-29",
+   "fix": "임신 중 혈당을 진료실 당화혈색소로 본다는 문장 → 산부인과 검사 기준으로 고침"
   }
  }
 }

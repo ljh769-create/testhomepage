@@ -3748,6 +3748,54 @@
   "biceps-tendinitis-front-shoulder-pain": {
    "date": "2026-11-29",
    "fix": "읽음 — 고칠 것 없음"
+  },
+  "bppv-recurrent-vertigo-relapse": {
+   "date": "2026-11-29",
+   "fix": "집 자세 운동 문단의 '편이 마음이 편합니다'를 '진찰을 먼저 받아 보세요'로 순화"
+  },
+  "post-concussion-headache-dizziness": {
+   "date": "2026-11-29",
+   "fix": "효과 단정 2곳 순화(긴장이 줄어듭니다·산책이 더 도움이 됩니다 → ~분이 많습니다·될 수 있습니다)"
+  },
+  "muscle-twitching-fasciculation-arms-legs": {
+   "date": "2026-11-29",
+   "fix": "clinic 상자와 진료 흐름 문단을 진맥 먼저 순서로 바꾸고 원장님 말투로 다듬음"
+  },
+  "hypertension-headache-neck-stiffness": {
+   "date": "2026-11-29",
+   "fix": "첫 장면의 '아버지가 쓰러지셨다' 가족 사연을 일반 표현으로 순화, '~쪽이 맞습니다' 단정 순화"
+  },
+  "dyspareunia-painful-intercourse": {
+   "date": "2026-11-29",
+   "fix": "첫 장면을 특정 환자 사연이 아닌 일반 장면으로 바꿈, 초음파 설명을 '골반 긴장'에서 '아랫배·허리·골반 주변 근육 상태'로 사실에 맞게 고침(clinic·FAQ)"
+  },
+  "ovarian-cyst-after-diagnosis": {
+   "date": "2026-11-29",
+   "fix": "초음파 설명을 '아랫배 근육 상태'로 고침, '배 속이 가벼워집니다' 단정 순화"
+  },
+  "hypomenorrhea-light-periods": {
+   "date": "2026-11-29",
+   "fix": "clinic 상자를 진맥 먼저 순서로 바꾸고 원장님 말투로 다듬음, '차이가 있습니다' 단정 순화"
+  },
+  "prolonged-menstrual-bleeding-long-period": {
+   "date": "2026-11-29",
+   "fix": "진료실 혈액 검사 문장에 '검사 항목은 방문 전 전화로 확인' 추가, 마음의 피로 문단 나눔"
+  },
+  "facial-palsy-sequelae-synkinesis-tearing": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "barometric-pressure-weather-headache": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "caffeine-withdrawal-headache-cutting-coffee": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "cervical-spondylosis-neck-cracking-sound": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
   }
  }
 }

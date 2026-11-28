@@ -4900,6 +4900,54 @@
   "generalized-anxiety": {
    "date": "2026-11-29",
    "fix": "막연한 '상담 받아 보세요'(다른 진료과 권유로 읽힘) 4곳을 '진료실에서 말씀해 주세요'로, 109 안내를 '109로 바로 연락하세요'로"
+  },
+  "december-postponed-first-visit-scheduling": {
+   "date": "2026-11-29",
+   "fix": "첫 문단 응급 안내 반복 삭제, 200자 넘는 첫 문단·진료 흐름 문단 나눔, 첫 문단 원장님 말투 한 줄"
+  },
+  "disc-on-image-not-always-the-pain": {
+   "date": "2026-11-29",
+   "fix": "'덜 긴장하는 분이 많아요'·'가벼워지시는 분이 많거든요' 체험담식 표현을 '도움이 될 수 있어요'로, FAQ 단정('편이 좋습니다'·'대부분 그대로') 순화"
+  },
+  "explaining-both-possibilities-and-limits": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "health-is-more-than-no-pain": {
+   "date": "2026-11-29",
+   "fix": "'잠드는 게 달라지는 분들이 있어요' 체험담식 표현 순화, 빈 줄 정리"
+  },
+  "herbal-consultation-while-breastfeeding": {
+   "date": "2026-11-29",
+   "fix": "'달라지는 분들이 있거든요'·'몸이 달라지는 걸 느끼시는 분들이 많아요' 체험담식 표현 순화, '번지는 경우가 많거든요' 겁주는 말 완화"
+  },
+  "inviting-hesitant-family-first-hanbang-visit": {
+   "date": "2026-11-29",
+   "fix": "첫 문단·FAQ 응급 안내 반복 삭제, 같은 날 두 분 진료 가능 단정을 '전화로 확인'으로, '부담이 줄어드는 분이 많습니다' 등 체험담식 표현 순화, 긴 문단 나눔"
+  },
+  "is-chuna-just-bone-setting": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "is-diet-herbal-medicine-an-appetite-suppressant": {
+   "date": "2026-11-29",
+   "fix": "진료실 혈압 측정 사실 반영(집 기록만→필요하면 진료실에서도 잼), '먼저 확인' 2번째 줄을 응급 신호(숨참·어지러움)로 교체"
+  },
+  "knee-pain-rest-or-keep-moving": {
+   "date": "2026-11-29",
+   "fix": "'무릎이 편한 분이 많습니다'·'편하다고 느끼는 분이 있습니다' 체험담식 표현 순화, 진료 문단에 진맥 먼저 추가, 도입 문단 원장님 말투로"
+  },
+  "noryangjin-quiet-study-room-holding-back-cough": {
+   "date": "2026-11-29",
+   "fix": "첫 문단·FAQ 응급 신호 반복 줄임, '가라앉는 분이 있습니다'·'편하다는 분이 있습니다' 체험담식 표현 순화, 긴 문단 나눔"
+  },
+  "not-daily-bowel-movement-is-it-constipation": {
+   "date": "2026-11-29",
+   "fix": "'수월하다는 분이 많아요' 등 체험담식 표현 3곳 순화, '약에 기대지 않고도' 약 대체로 읽히는 말 수정"
+  },
+  "parents-moving-less-because-of-pain": {
+   "date": "2026-11-29",
+   "fix": "'걱정이 줄어드는 분들이 많거든요' 체험담식 표현 순화(도움이 될 수 있 3회 이내 유지), '한 걸음 더 나가시거든요' 완화"
   }
  }
 }

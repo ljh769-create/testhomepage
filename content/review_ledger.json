@@ -5716,6 +5716,54 @@
   "chuna-senior-gentle-approach": {
    "date": "2026-11-29",
    "fix": "'편해지는 분들이 많은데'·'불편 없이 지내시는 분들이 많아요' 체험담 순화"
+  },
+  "accident-child-passenger-check": {
+   "date": "2026-11-29",
+   "fix": "반복된 \"당연해요\" 표현 다듬음"
+  },
+  "accident-heavy-fatigue-after": {
+   "date": "2026-11-29",
+   "fix": "체험담처럼 읽히는 효과 표현 2곳 \"도움이 될 수 있어요\"로 순화"
+  },
+  "accident-minor-collision-delayed-symptoms": {
+   "date": "2026-11-29",
+   "fix": "\"도움이 되는 분이 많아요\" 체험담 표현 순화"
+  },
+  "bad-breath-and-stomach": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인' 목록을 실제 병원 신호(토혈·검은 변, 삼킴 곤란·체중 감소)로 교체, 진료 설명 진맥 먼저로 순서 정리"
+  },
+  "bring-snoring-recording-to-visit": {
+   "date": "2026-11-29",
+   "fix": "진료 흐름 진맥 먼저로 정리, 효과 표현 1곳 순화"
+  },
+  "child-motion-sickness": {
+   "date": "2026-11-29",
+   "fix": "진료 흐름 진맥 먼저로 정리, \"편해지는 아이가 많습니다\" 순화"
+  },
+  "child-night-terrors": {
+   "date": "2026-11-29",
+   "fix": "\"횟수가 줄어드는 아이도\" 체험담 표현 2곳 순화, 진료 흐름 진맥 먼저"
+  },
+  "child-winter-vacation-routine": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인' 목록 생활 문제→실제 병원 신호(처짐·발열, 못 먹고 소변 감소)로 교체, 진맥 먼저, 효과 표현 순화"
+  },
+  "chuna-gait-check-posture": {
+   "date": "2026-11-29",
+   "fix": "효과 단정 3곳 순화, clinic 문단 진맥 먼저, 200자 넘는 문단 나눔"
+  },
+  "chuna-leg-crossing-habit": {
+   "date": "2026-11-29",
+   "fix": "'줄었다는 분이 많아요' 체험담 순화, 기록 목록 합침, '먼저 확인'에 근력 저하·대소변 장애 신호로 교체"
+  },
+  "chuna-pillow-height-neck": {
+   "date": "2026-11-29",
+   "fix": "진료 설명 진맥 먼저, 긴 문단 나눔, 효과 표현 순화"
+  },
+  "chuna-shoulder-height-difference": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인' 목록을 실제 병원 신호로 교체(청소년 측만 확인은 본문에 이미 있음), 기록 목록 합침, 효과 표현 순화"
   }
  }
 }

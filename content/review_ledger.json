@@ -4948,6 +4948,54 @@
   "parents-moving-less-because-of-pain": {
    "date": "2026-11-29",
    "fix": "'걱정이 줄어드는 분들이 많거든요' 체험담식 표현 순화(도움이 될 수 있 3회 이내 유지), '한 걸음 더 나가시거든요' 완화"
+  },
+  "pas-heat-ice-home-use": {
+   "date": "2026-11-29",
+   "fix": "'한결 덜하다는 분들' 체험담 말투 순화, 긴 문단 나눔, '그러니까 사실은' 반복·'제일 안전' 표현 다듬음"
+  },
+  "phone-inquiry-what-to-prepare": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "premenstrual-chills-achy-feeling-winter": {
+   "date": "2026-11-29",
+   "fix": "효과 체험담('줄어드는 분이 많습니다' 등) 순화, 첫 문단 응급 문구 중복 줄임, 진료 설명 진맥 먼저로 순서 바꿈, 긴 문단 나눔"
+  },
+  "pulse-athletes-manual-workers": {
+   "date": "2026-11-29",
+   "fix": "진료 흐름 문단을 진맥 먼저로 고치고 긴 문장 나눔"
+  },
+  "pulse-before-after-acupuncture": {
+   "date": "2026-11-29",
+   "fix": "진료 흐름 문단을 진맥 먼저로 고치고 긴 문장 나눔"
+  },
+  "pulse-changes-season-time-meal": {
+   "date": "2026-11-29",
+   "fix": "진료 흐름 진맥 먼저로, '수월하게 지나가는 경우가 많아요' 효과 말투 순화, 어색한 '그런데 그러니까' 다듬음"
+  },
+  "pulse-fast-weak-meaning": {
+   "date": "2026-11-29",
+   "fix": "진료 흐름 진맥 먼저로, '그러니까 사실은' 반복·맺음말 중복 다듬음"
+  },
+  "pulse-left-right-wrist-difference": {
+   "date": "2026-11-29",
+   "fix": "4줄 응급 목록+긴 안내를 '먼저 확인' 구역 2줄+한 문장으로 줄임, 첫 방문 설명 진맥 먼저로, 200자 넘는 문단 8곳 나눔"
+  },
+  "pulse-other-sites-besides-wrist": {
+   "date": "2026-11-29",
+   "fix": "진료 흐름 진맥 먼저로, '말씀하시는 분들이 많아요' 표현 다듬음"
+  },
+  "rice-in-hot-soup-quick-eating-bloating": {
+   "date": "2026-11-29",
+   "fix": "첫 문단 나누고 응급성 문구 중복 줄임, 진료 설명 진맥 먼저로 순서 바꾸고 나눔"
+  },
+  "same-illness-different-herbal-prescriptions": {
+   "date": "2026-11-29",
+   "fix": "확인 전인 혈액 검사 항목('간 기능')을 '방문 전 전화로 확인'으로, '그러니까 사실은' 반복 줄임"
+  },
+  "same-pain-different-body-signals": {
+   "date": "2026-11-29",
+   "fix": "'한결 편하다는 분이 많아요' 체험담 말투 순화, '그런데 그러니까' 다듬음"
   }
  }
 }

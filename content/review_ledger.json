@@ -4756,6 +4756,54 @@
   "uterine-fibroid-adenomyosis": {
    "date": "2026-11-29",
    "fix": "중복 소제목 '지금 받는 치료와 함께 지내기' 정리(사실·안전 문구 이상 없음)"
+  },
+  "senior-first-visit-what-to-bring": {
+   "date": "2026-11-29",
+   "fix": "첫머리에 반복된 응급 안내 문장 삭제(먼저 확인 구역만 남김), 200자 넘는 단락 나눔"
+  },
+  "herbal-pouch-warming-how": {
+   "date": "2026-11-29",
+   "fix": "'체온·소화·수면·배설 네 가지'를 대표원장 다섯 가지 원칙(잘 먹고·잘 싸고·잘 자고·마음 편하고·몸 따뜻하게)으로 맞춤"
+  },
+  "acupuncture-after-shower-bath": {
+   "date": "2026-11-29",
+   "fix": "부항 설명을 한의원이 하는 것처럼 읽히지 않게 순화, '진료 때 파스를 붙여 드린 날'(확인 안 된 사실)을 '파스를 붙인 날'로"
+  },
+  "visit-interval-how-decided": {
+   "date": "2026-11-29",
+   "fix": "교통사고 초기 '처음 3주 남짓' 숫자 표현을 '처음 몇 주'로 순화(4곳)"
+  },
+  "acupuncture-and-shockwave-how-they-differ": {
+   "date": "2026-11-29",
+   "fix": "첫머리 안내 문장을 원장님 말투로 조금 다듬음"
+  },
+  "acute-back-visit-often-then-spread": {
+   "date": "2026-11-29",
+   "fix": "1인칭 글 속 '대표원장이' 3인칭 표현을 '제가'로, 200자 넘는 단락 2곳 나눔"
+  },
+  "are-more-acupuncture-needles-better": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "back-pain-acupuncture-on-hands-and-feet": {
+   "date": "2026-11-29",
+   "fix": "'허리 묵직함이 덜하다고 느끼는 분이 있습니다'(체험담 꼴)를 '보탬이 될 수 있습니다'로"
+  },
+  "body-stays-tense-while-resting": {
+   "date": "2026-11-29",
+   "fix": "체험담 꼴 문장('덜하다고 느끼는 분') 순화, '쉬는 일도 편해집니다' 단정 순화, 109 줄을 목록 밖 한 문장으로(먼저 확인 목록 2줄 유지)"
+  },
+  "care-continuity-when-doctor-changes": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "cold-morning-fasted-exercise-before-check": {
+   "date": "2026-11-29",
+   "fix": "'IS400 온열 치료'를 'IS400 극초단파 치료'로 바로잡음, 본문에 반복된 응급 안내를 '먼저 확인' 구역 참조로 줄임, 200자 넘는 단락 나눔, '도움이 된다고 느끼는 분' 순화"
+  },
+  "daily-habits-for-brain-health": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
   }
  }
 }

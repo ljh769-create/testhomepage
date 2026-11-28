@@ -6340,6 +6340,54 @@
   "older-adult-winter-constipation": {
    "date": "2026-11-29",
    "fix": "진료 설명 진맥 먼저로 순서 바꿈, '풀어 드리고'를 '살피고'로 순화"
+  },
+  "shift-work-sleep": {
+   "date": "2026-11-29",
+   "fix": "생활 팁 효과를 '~는 분이 많아요'로 돌려 말한 2곳 순화"
+  },
+  "sitting-right-after-meal-study-bloating": {
+   "date": "2026-11-29",
+   "fix": "점검표·지켜보기 구역에 반복된 응급 안내 줄임, '~다는 분이 많습니다' 체험담 3곳과 '편이 좋습니다/편합니다' 순화"
+  },
+  "stomach-after-party-food": {
+   "date": "2026-11-29",
+   "fix": "'속이 한결 가벼운 분이 많아요' 체험담 1곳 순화"
+  },
+  "teen-growth-spurt-fatigue": {
+   "date": "2026-11-29",
+   "fix": "'전문 상담·학교 상담 선생님' 권유 2곳을 '진료실에서 편하게 말씀해 주세요'로, 체험담·효과 단정 3곳 순화"
+  },
+  "ultrasound-child-teen-guardian-notes": {
+   "date": "2026-11-29",
+   "fix": "clinic 문단을 진맥 먼저로 고치고 '그런데 그러니까 사실은' 어색한 연결어 정리"
+  },
+  "waiting-exam-results-anxiety": {
+   "date": "2026-11-29",
+   "fix": "상담 권유 4곳을 '진료실에서 편하게 말씀해 주세요'로, 위기 줄을 '109로 바로 연락하세요'로, 체험담 6곳 순화"
+  },
+  "winter-heating-sleep": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인'의 피부 가려움(병원 급하지 않음)을 전기장판 화상으로 바꿈, 체험담·'마무리해야 덜 깬다' 효과 단정 순화"
+  },
+  "women-cycle-diary-what-to-write": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "women-pre-period-bloating": {
+   "date": "2026-11-29",
+   "fix": "체험담 5곳과 '훨씬 가볍게' 단정 순화, 본문에 반복된 응급 안내를 '먼저 확인' 참조로 줄임"
+  },
+  "women-winter-cold-belly-feet-cycle": {
+   "date": "2026-11-29",
+   "fix": "'~는 분이 많아요' 체험담 4곳과 '큰 차이를 만들어요/꽤 줄어요/훨씬 좋아요' 단정 순화"
+  },
+  "women-winter-tired-dizzy-check": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "after-holiday-return-to-work-adjust": {
+   "date": "2026-11-29",
+   "fix": "상담 권유 3곳을 '진료실에서 편하게 말씀해 주세요'로, 위기 줄을 '109로 바로 연락하세요' 한 줄로(우울감 항목 뺌), 체험담 2곳 순화"
   }
  }
 }

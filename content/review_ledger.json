@@ -4084,6 +4084,54 @@
   "breathless-feeling-normal-tests-air-hunger": {
    "date": "2026-11-29",
    "fix": "읽음 — 고칠 것 없음"
+  },
+  "side-flank-ache-where-from-guide": {
+   "date": "2026-11-29",
+   "fix": "한약 문장의 겹친 조건('있다면 필요하다고 판단되면') 다듬음"
+  },
+  "cold-lower-abdomen-habok-naeng-guide": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "interstitial-cystitis-bladder-pain-syndrome": {
+   "date": "2026-11-29",
+   "fix": "확인 안 된 장비 용도(초음파로 잔뇨량 측정) 문장 빼고 일반 문장으로, 한약 문장 겹친 조건 다듬음"
+  },
+  "heavy-discharge-not-infection-daehari": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "air-conditioning-sickness-headache-body-ache": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "summer-heat-fatigue-dizziness-guide": {
+   "date": "2026-11-29",
+   "fix": "clinic 상자 200자 넘는 문단 나눔"
+  },
+  "summer-cold-food-diarrhea-stomach-upset": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "monsoon-joint-ache-heavy-body": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "tropical-night-summer-insomnia": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "autumn-dry-cough-dry-throat-guide": {
+   "date": "2026-11-29",
+   "fix": "clinic 상자 200자 넘는 문단 나눔, '낫다는' → '편하다는' 순화"
+  },
+  "fine-dust-throat-irritation-cough-guide": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "holiday-syndrome-body-ache-wrist-back": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
   }
  }
 }

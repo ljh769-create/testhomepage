@@ -3652,6 +3652,54 @@
   "heel-fat-pad-pain-guide": {
    "date": "2026-11-29",
    "fix": "진료 흐름 문단 진맥 먼저로 순서 수정, '그거 하나면 돼요' 단정 삭제"
+  },
+  "meralgia-paresthetica-outer-thigh-numbness": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "hallux-rigidus-big-toe-stiff-joint": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "bow-legs-knock-knees-alignment-worry": {
+   "date": "2026-11-29",
+   "fix": "진료실 상자의 사실 목록에 없는 체형·족저 검사를 빼고 손가락 간격·사진 기록으로 바꿈"
+  },
+  "knee-mcl-medial-collateral-ligament-injury": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "degenerative-disc-worn-down-guide": {
+   "date": "2026-11-29",
+   "fix": "진료 흐름 문단을 진맥이 먼저 오도록 순서 고침"
+  },
+  "lumbar-facet-joint-extension-pain": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "spondylolysis-pars-defect-low-back": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "neck-hump-rounded-upper-back-guide": {
+   "date": "2026-11-29",
+   "fix": "진료 흐름 문단을 진맥이 먼저 오도록 순서 고침, 200자 넘는 문단 나눔"
+  },
+  "clavicle-sternoclavicular-joint-pain": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "shoulder-instability-after-dislocation": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "rib-bruise-crack-recovery-pain": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "snapping-scapula-shoulder-blade-clicking": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
   }
  }
 }

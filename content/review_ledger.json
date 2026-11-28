@@ -5332,6 +5332,54 @@
   "shockwave-session-feel": {
    "date": "2026-11-29",
    "fix": "'지난번보다 덜 아프네요 하시는 분이 많아요' 체험담 투 삭제·순화"
+  },
+  "shockwave-shoulder-calcific": {
+   "date": "2026-11-29",
+   "fix": "찜질·자세 문장의 체험담식 표현(~하는 분이 많아요)을 권유형으로 순화"
+  },
+  "shoulder-blade-tightness": {
+   "date": "2026-11-29",
+   "fix": "clinic 상자에서 진맥을 맨 앞으로 옮김"
+  },
+  "sugary-drinks-coffee-mix": {
+   "date": "2026-11-29",
+   "fix": "clinic 진맥 순서 정리, 체험담식 효과 표현 2곳 순화, 200자 넘는 문단 3곳 나눔"
+  },
+  "throat-lump-sensation": {
+   "date": "2026-11-29",
+   "fix": "체험담식 효과 표현 5곳(물·씹기·헛기침·호흡·코) 순화, 진료 설명 진맥 먼저로"
+  },
+  "ultrasound-ankle-sprain": {
+   "date": "2026-11-29",
+   "fix": "술·스틱 체험담식 표현 순화, 200자 넘는 진료 문단 나눔"
+  },
+  "ultrasound-elbow-tendon": {
+   "date": "2026-11-29",
+   "fix": "진료 설명 문단에 진맥 먼저 넣음"
+  },
+  "ultrasound-muscle-strain": {
+   "date": "2026-11-29",
+   "fix": "찜질 체험담식 표현 순화, 단정적 문장 1곳 완화"
+  },
+  "ultrasound-what-it-shows": {
+   "date": "2026-11-29",
+   "fix": "FAQ '대개 아프지 않습니다'(안 아픈 표현) 고침, 확인 안 된 '판독지 따로 안 드림' 문장 뺌, 진료 설명 진맥 먼저"
+  },
+  "ultrasound-wrist-tendon": {
+   "date": "2026-11-29",
+   "fix": "체험담식 효과 표현 3곳(동작 바꾸기·찜질·습관) 순화"
+  },
+  "weekend-catch-up-sleep": {
+   "date": "2026-11-29",
+   "fix": "clinic 진맥 순서 정리, '먼저 확인'의 109를 '109로 바로 연락하세요' 한 줄로, 체험담식 표현 순화, 긴 문단 나눔"
+  },
+  "winter-dry-itchy-skin": {
+   "date": "2026-11-29",
+   "fix": "체험담식 표현 순화, 바르는 것과 비교하는 문장 고침, 진료 설명 진맥 먼저"
+  },
+  "accident-first-week-care": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
   }
  }
 }

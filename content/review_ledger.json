@@ -4228,6 +4228,54 @@
   "groin-strain-adductor-pain": {
    "date": "2026-11-29",
    "fix": "사실 목록에 없는 체형 검사 빼고 직접 보기로, 진료 흐름에 맥 먼저, 준비운동 효과 단정 순화"
+  },
+  "snapping-hip-clicking-guide": {
+   "date": "2026-11-29",
+   "fix": "체형 검사(장비 미확인) 문장을 '서 있는 자세를 눈으로 살핌'으로 순화"
+  },
+  "golf-low-back-flank-pain-guide": {
+   "date": "2026-11-29",
+   "fix": "체형 검사 문장 순화, '가장 정확합니다·가장 많이 줄어듭니다' 최상급 단정 순화"
+  },
+  "anterior-ankle-impingement-guide": {
+   "date": "2026-11-29",
+   "fix": "족저 검사(장비 미확인) 문장을 발 모양·신발 밑창 관찰로 순화"
+  },
+  "infant-colic-evening-crying-guide": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "infant-heat-rash-baby-eczema-guide": {
+   "date": "2026-11-29",
+   "fix": "'한의원에서 처방받은 연고' 오해 문장 바로잡음, 맺음말 중복 표현 정리"
+  },
+  "child-cold-hands-feet-guide": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "child-nail-biting-habit-guide": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인' 구역 위기 신호에 109 한 줄 추가, '가장 든든한' 순화"
+  },
+  "child-low-stamina-tires-easily-guide": {
+   "date": "2026-11-29",
+   "fix": "'가장 좋은 운동'·'힘을 내서 해냅니다' 단정 순화"
+  },
+  "child-night-terrors-sleepwalking-guide": {
+   "date": "2026-11-29",
+   "fix": "'가장 정확하게'·'훨씬 차분하게 지나갑니다' 단정 순화"
+  },
+  "child-teeth-grinding-sleep-guide": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "child-bad-breath-guide": {
+   "date": "2026-11-29",
+   "fix": "맺음말 중복 표현(대부분…많아요) 정리"
+  },
+  "period-diarrhea-loose-stool-guide": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
   }
  }
 }

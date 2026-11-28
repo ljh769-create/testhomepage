@@ -35,4 +35,4 @@ A: 답
 
 ## 도메인이 정해지면
 - `site.json` 의 `base_url` 에 주소를 넣고 `python build.py` 를 다시 실행하면 `canonical`, `sitemap.xml` 이 만들어집니다.
-- `site.json` 의 `reviewer.license` 에 한의사 면허번호를 넣으면 글마다 표시됩니다. (지금은 비어 있어 표시하지 않음)
+- 면허번호는 싣지 않습니다(원장님 2026-11-29, 도용 우려). 이름·"한의사"·직함만 씁니다.

@@ -848,8 +848,6 @@ def reviewer_person():
               "hasOccupation": {"@type": "Occupation", "name": "한의사"},
               "alumniOf": {"@type": "CollegeOrUniversity", "name": "원광대학교 한의과대학"},
               "worksFor": {"@type": "MedicalClinic", "name": CFG["clinic_name"]}}
-    if REV.get("license"):
-        person["identifier"] = f"한의사 면허번호 {REV['license']}"
     return person
 
 
@@ -1070,7 +1068,7 @@ def build_post(p, posts):
     older = posts[idx + 1] if idx + 1 < len(posts) else None
     hero = hero_html(2, p["category"], p["title"], f"{cat} · 좋은꿈참사랑한의원 한방가이드", img=(post_img(p) if (post_img(p) or "").endswith((".jpg", ".webp")) else None))
     lic = f" (한의사 면허번호 {E(REV['license'])})" if REV.get("license") else ""
-    todo = "" if REV.get("license") else "<!-- 입력 필요: site.json 의 reviewer.license (면허번호) -->"
+    todo = ""  # 면허번호는 싣지 않음(원장님 11/29, 도용 우려)
     crumbs = (f"<nav class='crumbs' aria-label='현재 위치'><a href='../../index.html'>홈</a> › "
               f"<a href='../index.html'>한방가이드</a> › <a href='index.html'>{E(cat)}</a></nav>")
     faq_block = ""
@@ -1535,7 +1533,7 @@ def build_herbroom():
             "저울에 달아 확인하고, 녹용처럼 따로 살펴야 하는 약재는 한 번 더 들여다봅니다. 그다음 대표원장인 제가 검수한 뒤에 달입니다.</p>"
             "<p>저는 식품의약품안전처장이 위촉한 한약 관능검사 전문가로도 활동하고 있습니다. 약재의 품질을 살피는 일을 가볍게 여기지 않으려 합니다. "
             "아래 사진은 2026년 7월부터 11월까지 실제 조제 과정에서 찍은 기록입니다.</p>"
-            "<p class='byline'>— 대표원장 이종호(한의사 면허 19769)</p></div>"
+            "<p class='byline'>— 대표원장 이종호(한의사)</p></div>"
             "<figure><img src='images/real/r4-herb-cabinet.webp' alt='지실·감초·소목·우슬·황금 등 한약재를 담아 둔 원내 약재 진열장' " + img_wh('images/real/r4-herb-cabinet.webp') + " loading='lazy'>"
             "<figcaption>원내 약재 진열장</figcaption></figure></div>"
             "<figure class='hubinfo'><img src='images/info/herbal-room-flow.svg' alt='진단·상담, 처방, 약재 계량·검수, 원내 탕전 4단계 안내 그림' width='1200' height='675' loading='lazy'></figure>"
@@ -1562,7 +1560,7 @@ def build_herbroom():
             "<li><a data-link-location='herbroom_more' href='guide/herbal/index.html'>한약·공진단 한방가이드 글 모두 보기</a></li></ul>"
             "<section class='faqblock'><h2>자주 묻는 질문</h2>"
             + "".join(f"<details class='qa'><summary>{E(q)}</summary><p>{E(a)}</p></details>" for q, a in HERB_FAQ) + "</section>"
-            f"<p class='note'>감수: {E(CFG['clinic_name'])} 대표원장 이종호(한의사 면허 19769) · 마지막 확인 {TODAY} · 일반적인 건강 정보이며 진단·치료를 대신하지 않습니다.</p>")
+            f"<p class='note'>감수: {E(CFG['clinic_name'])} 대표원장 이종호(한의사) · 마지막 확인 {TODAY} · 일반적인 건강 정보이며 진단·치료를 대신하지 않습니다.</p>")
     ld = {"@context": "https://schema.org", "@type": "ImageGallery", "name": "좋은꿈참사랑한의원 원내 탕전 기록",
           "about": "한약 조제 과정(약재 확인·계량·검수)", "image": [f"{BASE}/images/{x['file']}" for x in items[:20]]}
     desc = ("상도역 좋은꿈참사랑한의원 원내 탕전 기록입니다. 진맥·상담 뒤 처방한 약재를 한 첩씩 저울로 확인하고 대표원장이 검수해 달이는 과정을 "
@@ -1605,7 +1603,7 @@ def build_pulse():
     body = ("<nav class='crumbs'><a href='index.html'>홈</a> › <a href='about.html'>한의원 소개</a> › 진맥 이야기</nav>"
             "<section class='pulsepage'>"
             + render_doc((ROOT / "content" / "director" / "pulse-guide.md").read_text(encoding="utf-8")) +
-            "<p class='note'>— 좋은꿈참사랑한의원 대표원장 이종호(한의사 면허 19769)</p>"
+            "<p class='note'>— 좋은꿈참사랑한의원 대표원장 이종호(한의사)</p>"
             "<figure class='hubinfo'><img src='images/real/pulse-hands-1.webp' alt='대표원장이 손목 받침대 위에서 맥을 짚는 모습' width='1600' height='788' loading='lazy'><figcaption>모든 진료는 진맥에서 시작합니다.</figcaption></figure><figure class='hubinfo'><img src='images/info/pulse-flow.svg' alt='쉬고 앉기, 양손 맥 짚기, 함께 보기, 치료와 다음 진료로 이어지는 진맥 4단계 안내 그림' width='1200' height='675' loading='lazy'></figure>"
             "<p class='morecol'><a href='column-pulse.html'>원장 이야기 더 보기 — 제가 환자분께 두 손목을 내어 달라고 하는 이유 →</a></p>"
             "<h2>진맥 전에 이렇게 해 주세요</h2>"
@@ -1622,7 +1620,7 @@ def build_pulse():
             "<h2>진맥에 대해 더 읽어 보기</h2>"
             f"<ul>{more_html}<li><a href='guide/diagnosis/index.html'>진찰 방법 안내 전체 보기</a></li></ul>"
             f"<section class='faqblock'><h2>자주 묻는 질문</h2>{faq}</section>"
-            f"<p class='note'>감수: {E(CFG['clinic_name'])} 대표원장 이종호(한의사 면허 19769) · 마지막 확인 {TODAY} · 일반적인 건강 정보이며 진단·치료를 대신하지 않습니다. 문의 02-815-7510</p>"
+            f"<p class='note'>감수: {E(CFG['clinic_name'])} 대표원장 이종호(한의사) · 마지막 확인 {TODAY} · 일반적인 건강 정보이며 진단·치료를 대신하지 않습니다. 문의 02-815-7510</p>"
             "</section>")
     title = "진맥 이야기"
     desc = "좋은꿈참사랑한의원은 모든 분께 진맥을 합니다. 왜 맥을 보는지, 손끝으로 무엇을 살피는지, 치료·재진과 어떻게 이어지는지, 진맥 전 준비와 한계를 쉬운 말로 안내합니다."
@@ -1683,7 +1681,7 @@ def build_lecture_columns():
         body = ("<nav class='crumbs'><a href='index.html'>홈</a> › <a href='about.html'>한의원 소개</a> › 원장 칼럼</nav>"
                 "<article class='pulsepage column'><p class='byline'>좋은꿈참사랑한의원 대표원장 이종호</p>" + toc + doc +
                 f"<h3>이어서 읽기</h3><ul>{others}<li><a href='column-pulse.html'>제가 환자분께 두 손목을 내어 달라고 하는 이유</a></li></ul>"
-                f"<p class='note'>글: {E(CFG['clinic_name'])} 대표원장 이종호(한의사 면허 19769) · 동네 어르신 대상 강연 기록(2022년)을 바탕으로 정리하며 건강 정보는 보완했습니다. 일반적인 건강 정보이며 진단·치료를 대신하지 않습니다. 문의 02-815-7510</p></article>")
+                f"<p class='note'>글: {E(CFG['clinic_name'])} 대표원장 이종호(한의사) · 동네 어르신 대상 강연 기록(2022년)을 바탕으로 정리하며 건강 정보는 보완했습니다. 일반적인 건강 정보이며 진단·치료를 대신하지 않습니다. 문의 02-815-7510</p></article>")
         ld = clinic_ld(fn, f"{title} | {CFG['clinic_name']}", desc, "WebPage",
                        {"@type": "Article", "headline": title, "datePublished": "2026-11-25", "author": {"@type": "Person", "name": "이종호", "jobTitle": "대표원장 한의사"}})
         write(ROOT / fn, shell(f"{title} | {CFG['clinic_name']}", desc, 0, body, ld, fn, "article",
@@ -1698,7 +1696,7 @@ def build_column_pulse():
             "<p class='byline'>좋은꿈참사랑한의원 대표원장 이종호</p>"
             + "".join(with_toc(render_doc((ROOT / "content" / "director" / "column-pulse-two-wrists.md").read_text(encoding="utf-8")))) +
             "<p class='morecol'><a href='pulse.html'>← 진맥 이야기: 어디를, 어떻게 짚고 무엇을 보는지</a></p>"
-            f"<p class='note'>글: {E(CFG['clinic_name'])} 대표원장 이종호(한의사 면허 19769) · 2026-11-25 · 진료실 이야기는 특정 환자를 알아볼 수 없게 일반적인 내용으로 썼습니다. 일반적인 건강 정보이며 진단·치료를 대신하지 않습니다. 문의 02-815-7510</p>"
+            f"<p class='note'>글: {E(CFG['clinic_name'])} 대표원장 이종호(한의사) · 2026-11-25 · 진료실 이야기는 특정 환자를 알아볼 수 없게 일반적인 내용으로 썼습니다. 일반적인 건강 정보이며 진단·치료를 대신하지 않습니다. 문의 02-815-7510</p>"
             "</article>")
     desc = "좋은꿈참사랑한의원 이종호 대표원장의 칼럼. 추나를 하던 손으로 진맥을 배운 이야기, 손목 위에서 살피는 것, 어깨가 아파 오신 분께 잠을 묻는 까닭, 다시 오실 때마다 맥을 짚는 이유."
     ld = clinic_ld("column-pulse.html", f"{title} | {CFG['clinic_name']}", desc, "WebPage",
@@ -1715,7 +1713,7 @@ def build_gongjindan():
             "<p class='byline'>좋은꿈참사랑한의원 대표원장 이종호</p>"
             + render_doc((ROOT / "content" / "director" / "gongjindan.md").read_text(encoding="utf-8")) +
             "<p class='morecol'><a href='guide/herbal/index.html'>한약·공진단 글 모두 보기 →</a></p>"
-            f"<p class='note'>글: {E(CFG['clinic_name'])} 대표원장 이종호(한의사 면허 19769) · 2026-11-25 · 일반적인 건강 정보이며 진단·치료를 대신하지 않습니다. 공진단은 진찰과 상담 뒤 체질과 상태에 맞을 때 처방합니다. 문의 02-815-7510</p>"
+            f"<p class='note'>글: {E(CFG['clinic_name'])} 대표원장 이종호(한의사) · 2026-11-25 · 일반적인 건강 정보이며 진단·치료를 대신하지 않습니다. 공진단은 진찰과 상담 뒤 체질과 상태에 맞을 때 처방합니다. 문의 02-815-7510</p>"
             "</article>")
     desc = "공진단이 무엇인지, 원방 구성과 사향 이야기, 한의원 처방·일반의약품·식품의 차이, 연구가 어디까지 왔는지, 복용·보관과 먼저 상담이 필요한 경우를 대표원장이 설명합니다."
     ld = clinic_ld("gongjindan.html", f"{title} | {CFG['clinic_name']}", desc, "WebPage",
@@ -1733,7 +1731,7 @@ def build_inbody():
             "<figure class='hubinfo'><img src='images/info/inbody-example.svg' alt='인바디 결과지를 읽는 순서를 보여 주는 예시 그림(실제 환자 자료 아님)' width='1200' height='675' loading='lazy'></figure>"
             + render_doc((ROOT / "content" / "director" / "inbody.md").read_text(encoding="utf-8")) +
             "<p class='morecol'><a href='guide/metabolic/index.html'>대사·식욕 글 모두 보기 →</a></p>"
-            f"<p class='note'>글: {E(CFG['clinic_name'])} 대표원장 이종호(한의사 면허 19769) · 2026-11-25 · 그림의 숫자는 설명을 위한 예시이며 실제 환자 자료가 아닙니다. 일반적인 건강 정보이며 진단·치료를 대신하지 않습니다. 문의 02-815-7510</p>"
+            f"<p class='note'>글: {E(CFG['clinic_name'])} 대표원장 이종호(한의사) · 2026-11-25 · 그림의 숫자는 설명을 위한 예시이며 실제 환자 자료가 아닙니다. 일반적인 건강 정보이며 진단·치료를 대신하지 않습니다. 문의 02-815-7510</p>"
             "</article>")
     desc = "인바디 결과지를 위에서부터 읽는 법, 측정 전에 지킬 것, 두 장을 비교할 때 보는 것, 진료실에서 진맥과 함께 참고하는 방식을 대표원장이 설명합니다(예시 그림, 실제 환자 자료 없음)."
     ld = clinic_ld("inbody.html", f"{title} | {CFG['clinic_name']}", desc, "WebPage",
@@ -1817,7 +1815,7 @@ def build_acupuncture():
             "<h2>침 치료에 대해 더 읽어 보기</h2>"
             f"<ul>{more_html}<li><a href='guide/pain/index.html'>통증 글 전체 보기</a></li></ul>"
             f"<section class='faqblock'><h2>자주 묻는 질문</h2>{faq}</section>"
-            f"<p class='note'>감수: {E(CFG['clinic_name'])} 대표원장 이종호(한의사 면허 19769) · 마지막 확인 {TODAY} · 일반적인 건강 정보이며 진단·치료를 대신하지 않습니다. 문의 02-815-7510</p>"
+            f"<p class='note'>감수: {E(CFG['clinic_name'])} 대표원장 이종호(한의사) · 마지막 확인 {TODAY} · 일반적인 건강 정보이며 진단·치료를 대신하지 않습니다. 문의 02-815-7510</p>"
             "</section>")
     title = "침 치료·사암침"
     desc = "좋은꿈참사랑한의원의 침 치료 안내: 아픈 부위와 손발처럼 떨어진 자리, 사암침, 복부 중심의 장부경락침, 지금 몸에 맞는 자리와 자극량을 고르는 방법과 침 맞은 뒤 주의할 점."
@@ -1902,7 +1900,7 @@ def build_treatments(posts):
             f"<section class='faqblock treatpage' id='faq'><h2>진료안내 자주 묻는 질문</h2>{faq}"
             "<p><a class='btn' href='faq.html'>전체 자주 묻는 질문 보기</a></p></section>"
             + cta_box("", "list", "")
-            + f"<p class='note'>감수: {E(CFG['clinic_name'])} 대표원장 이종호(한의사 면허 19769) · 마지막 확인 {TODAY} · "
+            + f"<p class='note'>감수: {E(CFG['clinic_name'])} 대표원장 이종호(한의사) · 마지막 확인 {TODAY} · "
               "치료 효과와 횟수는 사람마다 다르며, 이 페이지는 일반적인 안내로 진단·치료를 대신하지 않습니다.</p>")
     title = "진료안내"
     desc = ("좋은꿈참사랑한의원(상도역) 진료안내: 체외충격파, 추나요법, 초음파 진단·약침, 불면·수면, 통증, 교통사고, 소화, 대사, "
@@ -1921,7 +1919,7 @@ DOCTORS = [  # (파일, 이름, 직함, 사진, 사진 설명, 주요 진료 분
      ["뇌기능 재활·공진단", "당뇨·대사증후군·다이어트", "불면증·만성 소화불량·치료 한약"],
      "몸의 증상을 그 사람의 생활과 마음까지 함께 이어서 살핍니다.",
      ["식품의약품안전처장 위촉 한약 관능검사 전문가 (「식품·의약품분야 시험·검사 등에 관한 법률」, 대한한의사회 소속, 2026.08.11~2028.08.10)",
-      "원광대학교 한의과대학 졸업, 한의사 면허번호 19769", "2013년 상도동 개원", "중국 중의학대학 해부학·침도학 연수", "동작구 노인 치매관리사업 주치의",
+      "원광대학교 한의과대학 졸업", "2013년 상도동 개원", "중국 중의학대학 해부학·침도학 연수", "동작구 노인 치매관리사업 주치의",
       "동작구 어르신 치매예방사업·찾아가는 실버한방케어·한의약 난임치료 지원사업 지정 한의사",
       "은로초등학교·중대부중학교·숭의여자중학교 교의", "상도은빛복지관 후원 진료",
       "강감찬관악종합사회복지관 건강 특강·업무협약 (2026)",
@@ -1966,7 +1964,6 @@ def build_doctors(posts):
             person["knowsAbout"] = fields
         if fn == "doctor-lee.html":
             person["alumniOf"] = {"@type": "CollegeOrUniversity", "name": "원광대학교 한의과대학"}
-            person["identifier"] = "한의사 면허번호 19769"
             person["description"] = philo
         if fn == "doctor-jo.html":
             person["alumniOf"] = {"@type": "CollegeOrUniversity", "name": "원광대학교 한의과대학원"}

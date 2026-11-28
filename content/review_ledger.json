@@ -3508,6 +3508,54 @@
   "winter-couple-different-bedroom-temperature-blanket-sleep": {
    "date": "2026-11-29",
    "fix": "마음 건강 글이 아닌데 '먼저 확인'에 들어간 109 줄을 빼서 2줄로 맞춤, 진료 흐름 긴 문단을 200자 안으로 나눔"
+  },
+  "shockwave-above-kneecap-tendon-downhill-stairs": {
+   "date": "2026-11-29",
+   "fix": "첫머리·상황별 예시의 응급 안내 반복 삭제, '편이 좋습니다' 순화 2곳, 진료 흐름 긴 문단 나눔"
+  },
+  "ultrasound-back-of-elbow-soft-swelling-desk-leaning": {
+   "date": "2026-11-29",
+   "fix": "감염 응급 안내 반복 3곳(예시·지켜보기·FAQ) 삭제, 단정 말투 순화, 진료 흐름 문단 나눔"
+  },
+  "chuna-winter-hands-in-pockets-hunched-neck-upper-back": {
+   "date": "2026-11-29",
+   "fix": "첫머리 신경 증상 안내 반복 삭제, '편이 좋습니다' 순화 2곳, 진료 흐름 문단 나눔"
+  },
+  "thick-padded-coat-back-pocket-wallet-sitting-deep-buttock": {
+   "date": "2026-11-29",
+   "fix": "'벗고 앉는 편이 좋습니다' 순화, 진료 흐름 긴 문단 나눔"
+  },
+  "cold-gym-badminton-calf-sudden-pop-pain": {
+   "date": "2026-11-29",
+   "fix": "아킬레스건 응급 안내 반복(첫머리·구분·예시·FAQ) 줄임, 진료 흐름 문단 나눔"
+  },
+  "year-end-digestive-aid-almost-daily": {
+   "date": "2026-11-29",
+   "fix": "검사 경고 신호 반복 예시 삭제, '편이 좋습니다' 순화 3곳, 진료 흐름 문단 나눔"
+  },
+  "high-uric-acid-year-end-meat-beer-seafood": {
+   "date": "2026-11-29",
+   "fix": "통풍 발작 응급 안내 반복(첫머리·예시·지켜보기) 삭제, 진료 흐름 문단 나눔"
+  },
+  "year-end-herbal-for-parents-child-consults-first": {
+   "date": "2026-11-29",
+   "fix": "체중 감소·숨참 경고 반복(첫머리·예시) 줄임, 진료 흐름 문단 나눔"
+  },
+  "heavy-period-iron-supplement-nausea-constipation": {
+   "date": "2026-11-29",
+   "fix": "검은 변 응급 안내 반복(첫머리·예시) 삭제, '편이 좋습니다' 순화 3곳, 진료 흐름 문단 나눔"
+  },
+  "winter-antibiotics-loose-stool-gurgling-belly": {
+   "date": "2026-11-29",
+   "fix": "설사 응급 안내 반복 4곳(첫머리·예시·지켜보기·FAQ) 삭제, 단정 말투 순화, 진료 흐름 문단 나눔"
+  },
+  "decongestant-nasal-spray-overuse-rebound-stuffy-nose": {
+   "date": "2026-11-29",
+   "fix": "'편이 좋습니다/안전합니다' 순화 2곳, 진료 흐름 문단 나눔"
+  },
+  "year-end-fatigue-lip-edge-cluster-blisters-cold-sore": {
+   "date": "2026-11-29",
+   "fix": "눈·아토피 응급 안내 반복(첫머리·예시) 삭제, 단정 말투 순화 2곳, 진료 흐름 문단 나눔"
   }
  }
 }

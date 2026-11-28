@@ -3220,6 +3220,54 @@
   "sofa-doze-after-work-wide-awake-in-bed": {
    "date": "2026-11-29",
    "fix": "진맥을 첫 순서로, 109 줄을 목록 밖으로, 긴 문단 나눔"
+  },
+  "hangover-morning-spicy-hot-soup-heartburn": {
+   "date": "2026-11-29",
+   "fix": "첫 문단·점검 목록·상담 시기의 응급 반복 삭제, 진맥 먼저로 순서 정리, 긴 문단 나눔, 첫 문단 말투 다듬음"
+  },
+  "hba1c-fasting-glucose-mismatch": {
+   "date": "2026-11-29",
+   "fix": "상담 시기의 응급 반복 1줄 삭제, 진료 문단 진맥 먼저·나눔, 첫 문단 나눔"
+  },
+  "hba1c-recheck-interval-what-to-record": {
+   "date": "2026-11-29",
+   "fix": "오타 '적혀구'→'적혈구', 응급 반복 1줄 삭제, 진맥 먼저로 순서 정리, 첫 문단 나눔·말투 다듬음"
+  },
+  "heartbeat-sound-in-ear-whooshing": {
+   "date": "2026-11-29",
+   "fix": "첫 문단·점검 목록·상담 시기의 응급 반복 삭제, 진맥 먼저로 순서 정리, 긴 문단 나눔"
+  },
+  "heated-room-dry-mouth-night-waking": {
+   "date": "2026-11-29",
+   "fix": "마음 글이 아닌데 들어간 109 줄 삭제, 먼저 확인 목록 2줄로 줄임, 반복 1줄 삭제, 진맥 먼저·문단 나눔"
+  },
+  "held-in-anger-chest-heat-rising": {
+   "date": "2026-11-29",
+   "fix": "첫 문단·점검 목록·상담 시기의 응급 반복 삭제, 막연한 '도움을 받으세요'→'상담', 진맥 먼저·문단 나눔"
+  },
+  "herbal-medicine-before-endoscopy-surgery-dental": {
+   "date": "2026-11-29",
+   "fix": "응급 반복 1줄 삭제, 진맥 먼저로 순서 정리, 첫 문단 나눔"
+  },
+  "hiccups-frequent-or-lasting": {
+   "date": "2026-11-29",
+   "fix": "뇌졸중 신호를 상담 시기에서 먼저 확인 구역(2줄)으로 옮김, 첫 문단·진료 문단 나눔"
+  },
+  "inbody-low-basal-metabolic-rate": {
+   "date": "2026-11-29",
+   "fix": "혈액 검사 반복 1줄 삭제, 진맥 먼저로 순서 정리, 첫 문단 나눔"
+  },
+  "inner-knee-below-joint-pain-shockwave": {
+   "date": "2026-11-29",
+   "fix": "사실 목록에 없는 '온열 치료' 뺌, 응급 반복 삭제(첫 문단·지켜볼 기준 2줄), 진맥 먼저·문단 나눔"
+  },
+  "leftover-herbal-pouches-share-or-take-later": {
+   "date": "2026-11-29",
+   "fix": "응급 반복 1줄 삭제, 진맥 먼저로 순서 정리, 첫 문단 나눔"
+  },
+  "meal-time-runny-nose-hot-spicy-food": {
+   "date": "2026-11-29",
+   "fix": "첫 문단 끝 알레르기 경고 반복 줄임(이비인후과 안내만), 진맥 먼저로 순서 정리, 문단 나눔"
   }
  }
 }

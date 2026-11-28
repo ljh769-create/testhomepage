@@ -3364,6 +3364,54 @@
   "winter-accident-cold-morning-commute-neck-back-stiff": {
    "date": "2026-11-29",
    "fix": "사실 목록에 없는 '온열 치료' 삭제, 응급 안내 반복(지켜보기·FAQ) 정리, 긴 문단 나눔"
+  },
+  "winter-car-heater-commute-stuffy-nose-dry-throat": {
+   "date": "2026-11-29",
+   "fix": "긴 문단 나눔, 첫 문단 원장님 말투 한 문장, FAQ 응급 안내 반복 줄임"
+  },
+  "icy-hill-short-steps-outer-hip-thigh-ache": {
+   "date": "2026-11-29",
+   "fix": "긴 문단(첫 문단·진료 흐름·clinic) 나눔, 첫 문단 말투 다듬음('대부분은…경우가 많아' 겹말 정리)"
+  },
+  "cold-morning-stretch-mid-back-catch-breath-chuna": {
+   "date": "2026-11-29",
+   "fix": "가슴 통증 응급 안내 반복(구분 목록·지켜보기·FAQ) 줄여 먼저 확인 구역으로 모음, 긴 문단 나눔"
+  },
+  "herbal-refill-color-taste-smell-difference-why": {
+   "date": "2026-11-29",
+   "fix": "긴 문단 나눔, 첫 문단 원장님 말투 한 문장 추가"
+  },
+  "winter-postpartum-home-recovery-heating-sweat-cold-air": {
+   "date": "2026-11-29",
+   "fix": "긴 문단 나눔, 첫 문단 원장님 말투 한 문장 추가"
+  },
+  "cold-day-uphill-arrival-cold-hands-inbody-770": {
+   "date": "2026-11-29",
+   "fix": "긴 문단 나눔, 첫 문단 원장님 말투 한 문장 추가"
+  },
+  "guksabong-sangdo-park-winter-walk-icy-steps": {
+   "date": "2026-11-29",
+   "fix": "상황 예시·FAQ의 가슴 증상 응급 안내 반복 줄임, 긴 문단 나눔, 말투 한 문장"
+  },
+  "year-end-leave-day-first-visit-day-plan": {
+   "date": "2026-11-29",
+   "fix": "첫 문단 응급 증상 나열을 먼저 확인 구역 안내로 줄임, '다만' 겹침 정리, 긴 문단 나눔"
+  },
+  "year-end-checkup-several-values-crept-up": {
+   "date": "2026-11-29",
+   "fix": "진료 흐름에 '필요한 분은 진료실에서 혈압을 잰다' 사실 넣음, 긴 문단 나눔, 말투 한 문장"
+  },
+  "winter-pulse-tongue-cold-dryness-overeating": {
+   "date": "2026-11-29",
+   "fix": "긴 문단 나눔, 첫 문단 원장님 말투 한 문장 추가"
+  },
+  "snowy-road-chain-collision-hit-twice-neck-back-chest": {
+   "date": "2026-11-29",
+   "fix": "응급 안내 4곳 반복(첫 문단·숨쉬기 목록·FAQ) 줄임, 긴 문단 나눔, 말투 한 문장"
+  },
+  "december-predawn-wake-home-lighting-curtain-plan": {
+   "date": "2026-11-29",
+   "fix": "먼저 확인 구역 목록 2줄로 맞추고 109 안내를 한 문장으로, 긴 문단 나눔, 말투 한 문장"
   }
  }
 }

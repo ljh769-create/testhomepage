@@ -6004,6 +6004,54 @@
   "accident-jaw-ear-symptoms": {
    "date": "2026-11-29",
    "fix": "체험담식 문장 2곳 순화"
+  },
+  "accident-months-later-flareup": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "accident-pelvis-hip-pain": {
+   "date": "2026-11-29",
+   "fix": "어르신 뼈 확인 안내가 두 곳에 겹쳐 앞쪽 문장 하나를 뺌"
+  },
+  "accompany-parent-visit-what-to-record": {
+   "date": "2026-11-29",
+   "fix": "번호 목록을 '- ' 목록으로, 첫머리 한 문단을 원장님 말투로"
+  },
+  "behind-ear-dry-flaking": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "calf-tightness-running-start": {
+   "date": "2026-11-29",
+   "fix": "진료 흐름 문단에 진맥 먼저 넣음, FAQ의 응급 안내 반복을 줄임"
+  },
+  "child-dry-cough-winter": {
+   "date": "2026-11-29",
+   "fix": "'차이를 느끼는 가정이 많다'·'덜하다는 보호자가 많다' 체험담식 표현 순화, 원장님 말투 도입 문단 추가"
+  },
+  "child-frequent-nosebleeds": {
+   "date": "2026-11-29",
+   "fix": "원장님 말투 도입 문단 추가, '습관이 줄어듭니다' 단정 순화"
+  },
+  "child-new-school-stomachache": {
+   "date": "2026-11-29",
+   "fix": "원장님 말투 도입 문단 추가, 긴장·대변 관련 단정 표현 순화"
+  },
+  "chuna-day-of-treatment-shower-exercise": {
+   "date": "2026-11-29",
+   "fix": "'가볍고 개운하다는 분이 많다' 체험담식 표현 순화, 첫 진료·진료 흐름 문단에 진맥 먼저"
+  },
+  "chuna-flat-feet-posture-link": {
+   "date": "2026-11-29",
+   "fix": "진료 흐름 문단에 진맥 먼저, '먼저 확인'의 비응급 항목(아이 발 모양 차이)을 신경 증상으로 교체"
+  },
+  "chuna-relax-breathing-during-session": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인'의 '받는 중 어지럼'(원내 대처 사항)을 실제 응급 신호로 교체, '잠에 도움이 되었다는 분이 많다' 순화, 진맥 먼저"
+  },
+  "cold-weather-finger-color-change": {
+   "date": "2026-11-29",
+   "fix": "'손발 온기가 달라졌다는 분이 꽤 계세요' 체험담식 표현 순화"
   }
  }
 }

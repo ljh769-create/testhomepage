@@ -49,6 +49,19 @@ def drip_dates():
     return out
 
 
+# 검수 뒤 공개(원장님 지시 2026-11-28 "검수 뒤 공개"): review_gate_from(site.json) 날짜부터 새로 공개될 글은
+# content/review_ledger.json 의 reviewed 에 있어야 공개된다. 이미 공개된 글(그 전 날짜)은 그대로 둔다. 검수가 끝나면 다음 빌드에 자동 공개.
+def _reviewed_slugs():
+    f = ROOT / "content" / "review_ledger.json"
+    try:
+        return set(json.loads(f.read_text(encoding="utf-8")).get("reviewed", {}))
+    except Exception:
+        return set()
+
+
+REVIEWED = _reviewed_slugs()
+HELD = []   # 검수 전이라 공개를 미룬 글(예정 목록에 '검수 대기'로 표시)
+
 DRIP_SLOT = {}  # slug → (그날 몇 번째, 그날 총 편수)
 DRIP = drip_dates()
 NOW_HOUR = int(os.environ.get("BUILD_HOUR") or (datetime.now(timezone.utc) + timedelta(hours=9)).hour)
@@ -245,6 +258,11 @@ def load_posts():
         meta.setdefault("updated", meta["date"])
         meta["reviewed"] = CFG.get("reviewed_default", False) or meta.get("reviewed", "").lower() in ("yes", "true", "1")
         if meta["date"] > TODAY or (meta["date"] == TODAY and meta["slug"] in DRIP and not drip_due_today(meta["slug"])):  # 아직 발행 전
+            UPCOMING.append(meta)
+            continue
+        gate = CFG.get("review_gate_from")
+        if gate and meta["date"] >= gate and meta["slug"] not in REVIEWED:   # 공개할 때가 됐지만 검수 전 → 검수 끝날 때까지 대기
+            HELD.append(meta["slug"])
             UPCOMING.append(meta)
             continue
         meta["body"], meta["faq"] = render_body(m.group(2).strip())
@@ -2137,6 +2155,8 @@ def main():
     import subprocess, sys as _sys
     subprocess.run([_sys.executable, str(ROOT / 'tools' / 'post_html.py')], check=False)
     strip_internal_utm()
+    if HELD:
+        print(f"검수 대기로 공개 미룬 글 {len(HELD)}편 (content/review_ledger.json 에 검수 기록이 생기면 다음 빌드에 공개)")
     print(f"완료({TODAY}): 발행 {len(posts)}편, 예정 {len(UPCOMING)}편 → guide/, today.html, data/posts.json, llms.txt" + (", sitemap.xml, feed.xml, CNAME" if BASE else ""))
     return 0
 

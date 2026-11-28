@@ -2932,6 +2932,54 @@
   "knee-pain-weight-loss-eating-first": {
    "date": "2026-11-27",
    "fix": "교차 검수: 식사 조언 주의를 넓힘(근육 줄어든 어르신·임신·수유·식사 장애는 끼니를 챙기고 진료에서 식사 구성을 함께, 요약·목록은 '습관처럼 먹는 것 줄이기·배고파질 때까지 조금 미루기'로), 재벌 농담을 운동 권유 비난이 아닌 듣는 분의 막막함 공감으로, '수술 안 하고 뺄지…' 인용을 간접 화법으로 순화하고 수술한 병원 재활 일정을 먼저로, 결과처럼 읽히던 문장('그만 다녀도 되겠다'·'덜 아파 진료를 쉬셨다가')과 '몇 달'·'식구들 끼니' 같은 특정 표현을 일반화, 인대 종류별 차이·원고 10번 한약 신중 문장 추가, 먼저 확인 2줄을 신호 하나만 있어도 가게(…거나) 정리, 원천 대조·링크 3개 확인, ad_check 0/0, 본문 6,242자(공백 제외)"
+  },
+  "herbal-director-herb-inspection-questions": {
+   "date": "2026-11-29",
+   "fix": "상황별 예시에 지어낸 예시 표시 추가·나이 삭제, 긴 문단(첫 문단·진료 흐름) 나눔"
+  },
+  "hypnic-jerk-startle-falling-asleep": {
+   "date": "2026-11-29",
+   "fix": "불면 글의 109 줄 삭제(정신건강 글 아님), 첫 문단·상담 구역의 응급 안내 반복을 먼저 확인 구역 안내로 줄임, 긴 문단 나눔"
+  },
+  "icy-fall-hand-landing-wrist-ultrasound": {
+   "date": "2026-11-29",
+   "fix": "상황별 예시에 지어낸 예시 표시·나이(70대) 삭제, 긴 문단 나눔"
+  },
+  "shockwave-schedule-year-end-holidays-gap": {
+   "date": "2026-11-29",
+   "fix": "예시 표시 추가, 긴 문단(첫 문단·진료 흐름) 나눔 — 사실(진료시간·예약·장비) 일치 확인"
+  },
+  "ivf-preparation-winter-rhythm-clinic-together": {
+   "date": "2026-11-29",
+   "fix": "'병원이나 상담 기관' 권유 2곳을 진료 때 말씀·미리 연락으로 바꿈, 예시 표시 추가, 긴 문단 나눔"
+  },
+  "lease-renewal-housing-worry-night-mind": {
+   "date": "2026-11-29",
+   "fix": "109 반복(머리말·첫 문단·FAQ·먼저 확인 3줄) 정리해 먼저 확인 구역 한 줄만, 응급 FAQ 삭제, 예시 표시, 긴 문단 나눔"
+  },
+  "menstrual-headache-winter-cycle-log": {
+   "date": "2026-11-29",
+   "fix": "첫 문단·FAQ의 응급 신호 반복 삭제(먼저 확인 구역만), summary 160자 안으로, 예시 표시, 긴 문단 나눔"
+  },
+  "noryangjin-fish-market-year-end-shopping-cold-back": {
+   "date": "2026-11-29",
+   "fix": "첫 문단·지켜보기·FAQ의 응급 반복 줄임, 예시 표시, 긴 문단 나눔"
+  },
+  "pulse-reading-posture-breathing-talking": {
+   "date": "2026-11-29",
+   "fix": "집에서 맥 재기 항목의 응급 반복을 먼저 확인 안내로, 예시 나이(20대) 삭제·표시, 긴 문단 나눔"
+  },
+  "return-after-long-gap-different-complaint": {
+   "date": "2026-11-29",
+   "fix": "첫 문단의 응급 안내 반복 삭제, 예시 표시·연도 흐림, 긴 문단 나눔"
+  },
+  "quiet-winter-night-tinnitus-louder-at-bedtime": {
+   "date": "2026-11-29",
+   "fix": "귀울림 글 FAQ의 109·응급실 문답을 진료 때 상담으로 바꿈, 첫 문단 반복 줄임, summary 160자 안으로, 예시 표시, 긴 문단 나눔"
+  },
+  "shockwave-shoulder-blade-inner-knot-months": {
+   "date": "2026-11-29",
+   "fix": "첫 문단·지켜보기·FAQ의 가슴 통증 응급 반복 줄임, 예시 나이 흐림·표시, 긴 문단 나눔"
   }
  }
 }

@@ -3892,6 +3892,54 @@
   "child-recurrent-fever-guide": {
    "date": "2026-11-29",
    "fix": "읽음 — 고칠 것 없음"
+  },
+  "child-recovery-after-enteritis-hfmd": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "child-dark-circles-guide": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "child-eye-rubbing-guide": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "child-hives-urticaria-guide": {
+   "date": "2026-11-29",
+   "fix": "clinic 상자 200자 넘는 문단 나눔"
+  },
+  "child-alopecia-areata-guide": {
+   "date": "2026-11-29",
+   "fix": "clinic 상자 200자 넘는 문단 나눔"
+  },
+  "child-sinusitis-yellow-nasal-discharge": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "child-molluscum-contagiosum-guide": {
+   "date": "2026-11-29",
+   "fix": "200자 넘는 문단 2곳(clinic 상자·떼어 내는 치료) 나눔"
+  },
+  "shingles-recurrence-prevention-worry": {
+   "date": "2026-11-29",
+   "fix": "'쉬어 가는 것만으로도 방어를 세울 여유를 얻습니다' 단정 → '도움이 될 수 있습니다'로 순화"
+  },
+  "keloid-hypertrophic-scar-itching": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "prurigo-nodularis-itchy-hard-bumps": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "premature-gray-hair-young-adults": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "body-odor-underarm-osmidrosis": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
   }
  }
 }

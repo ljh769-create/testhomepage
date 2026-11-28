@@ -4564,6 +4564,54 @@
   "knee-cracking-popping-sound": {
    "date": "2026-11-29",
    "fix": "한의원 진료 문단에 진맥 먼저 추가, 차이를 느낀다 단정 순화"
+  },
+  "soccer-futsal-ankle-thigh-pain-after-game": {
+   "date": "2026-11-29",
+   "fix": "clinic 문단 띄어쓰기(그다음 아픈), FAQ '한 경기 쉬는 편이…도움이 됩니다' 단정 순화"
+  },
+  "swimmers-shoulder-pain-after-swimming": {
+   "date": "2026-11-29",
+   "fix": "진료 흐름 문단 띄어쓰기(그다음 어깨)만 고침"
+  },
+  "deadlift-squat-weight-training-low-back-stiff": {
+   "date": "2026-11-29",
+   "fix": "띄어쓰기(그다음 허리), '알게 되는 분도 많습니다' 체험담형 문장 순화"
+  },
+  "badminton-table-tennis-shoulder-pain": {
+   "date": "2026-11-29",
+   "fix": "띄어쓰기(그다음 어깨), '오래도록 라켓을 쥘 수 있는 분이 많습니다' → '도움이 될 수 있습니다'"
+  },
+  "climbing-finger-elbow-pain": {
+   "date": "2026-11-29",
+   "fix": "띄어쓰기(그다음 손가락), 진료실 사연형 문장 일반화, '더 오래, 더 높이 오르는 거예요' 단정 순화"
+  },
+  "jump-rope-start-calf-ankle-pain": {
+   "date": "2026-11-29",
+   "fix": "맺음말 '가볍게 뛰시는 분들이 많아요'(체험담형)·'훨씬 덜 놀라요' 단정 → '도움이 될 수 있어요'"
+  },
+  "pilates-start-neck-low-back-discomfort": {
+   "date": "2026-11-29",
+   "fix": "'대부분은…불편이 줄어듭니다' 단정, '발견하시는 분들이 많아요' 체험담형 → '도움이 될 수 있어요'"
+  },
+  "forties-restart-exercise-body-check-before": {
+   "date": "2026-11-29",
+   "fix": "'가장 흔한 이유' 근거 없는 단정 → '흔한 이유 가운데 하나', '훨씬 덜 다칩니다' 순화"
+  },
+  "polymenorrhea-short-cycle-twice-month": {
+   "date": "2026-11-29",
+   "fix": "'경우가 많아서…경우가 많습니다' 같은 말 반복 다듬음(사실·안전 문제 없음)"
+  },
+  "menstrual-blood-clots-guide": {
+   "date": "2026-11-29",
+   "fix": "clinic 상자 229자 문단 나눔, '자세가 편하다는 분이 많습니다' 체험담형 순화"
+  },
+  "post-period-fatigue-dizziness": {
+   "date": "2026-11-29",
+   "fix": "clinic 상자 '필요하다고 판단되면' 한 문단 두 번 반복 다듬음(사실·안전 문제 없음)"
+  },
+  "child-frequent-loose-stool": {
+   "date": "2026-11-29",
+   "fix": "'회복에 도움이 됩니다' 단정 두 곳(본문·FAQ) → '도움이 될 수 있습니다'"
   }
  }
 }

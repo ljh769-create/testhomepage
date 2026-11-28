@@ -6388,6 +6388,54 @@
   "after-holiday-return-to-work-adjust": {
    "date": "2026-11-29",
    "fix": "상담 권유 3곳을 '진료실에서 편하게 말씀해 주세요'로, 위기 줄을 '109로 바로 연락하세요' 한 줄로(우울감 항목 뺌), 체험담 2곳 순화"
+  },
+  "after-lunch-sitting-bloating-desk": {
+   "date": "2026-11-29",
+   "fix": "효과를 '~라는 분이 많다'로 돌려 말한 문장 3곳을 순화"
+  },
+  "arm-numb-after-sleeping-position": {
+   "date": "2026-11-29",
+   "fix": "진맥 먼저로 순서 정리, 단정·체험담식 문장 4곳 순화"
+  },
+  "breastfeeding-posture-shoulder-wrist": {
+   "date": "2026-11-29",
+   "fix": "'덜하다는 분이 많다' 등 체험담식 효과 문장 4곳 순화"
+  },
+  "child-desk-posture-study-check": {
+   "date": "2026-11-29",
+   "fix": "효과 단정 문장 2곳 순화"
+  },
+  "child-monday-after-weekend-late-sleep": {
+   "date": "2026-11-29",
+   "fix": "먼저 확인 목록의 마음 관련 항목을 병원 신호(복통+열·혈변)로 교체, 단정 3곳 순화, 긴 문단 나눔"
+  },
+  "child-morning-hard-to-wake-school": {
+   "date": "2026-11-29",
+   "fix": "'달라지는 아이가 많다' 체험담식 문장 2곳 순화, 긴 문단 나눔"
+  },
+  "child-winter-evening-bedtime-routine": {
+   "date": "2026-11-29",
+   "fix": "'표정이 달라지는 걸 느끼는 보호자가 많다' 체험담 문장 삭제·순화"
+  },
+  "chuna-different-from-previous-experience": {
+   "date": "2026-11-29",
+   "fix": "먼저 확인 목록을 실제 병원 신호로 정리, 체험담식 문장 순화, 긴 문단 나눔"
+  },
+  "chuna-long-drive-travel-after": {
+   "date": "2026-11-29",
+   "fix": "'부드럽게 느끼는 분이 많다' 등 효과 단정 4곳 순화"
+  },
+  "chuna-record-changes-after-session": {
+   "date": "2026-11-29",
+   "fix": "'분명 달라지고 있다'·사진 체험담 순화, 긴 문단 나눔"
+  },
+  "chuna-touching-other-areas-why": {
+   "date": "2026-11-29",
+   "fix": "'허리가 가볍다고 말씀하시는 분' 체험담 문단 순화, 긴 문단 나눔"
+  },
+  "cold-appetite-loss-meals": {
+   "date": "2026-11-29",
+   "fix": "진맥 먼저로 진료 순서 정리, 기계적 도입 문단을 원장님 말투로 다듬음, 체험담식 문장 순화"
   }
  }
 }

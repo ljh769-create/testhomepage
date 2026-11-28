@@ -3028,6 +3028,54 @@
   "year-end-visit-parents-home-winter-health-look": {
    "date": "2026-11-29",
    "fix": "응급 안내 반복 FAQ 삭제, 긴 문단 나눔"
+  },
+  "accident-steering-wheel-grip-wrist-elbow": {
+   "date": "2026-11-29",
+   "fix": "응급 안내 반복(지켜볼 기준 구역) 빼고 먼저 확인 2줄로 합침, 진료 흐름 진맥 먼저·문단 나눔, 단정 순화"
+  },
+  "after-kimjang-fresh-kimchi-boiled-pork-stomach-loose-stool": {
+   "date": "2026-11-29",
+   "fix": "첫 문단·지켜볼 기준의 응급 반복 빼고 먼저 확인에 합침, 진맥 먼저·문단 나눔, 문법 오류(굴이 익혀서) 고침"
+  },
+  "after-year-end-dinner-next-morning-fasting-glucose-high": {
+   "date": "2026-11-29",
+   "fix": "첫 문단·상담 시기 구역의 응급 반복 정리, 진맥 먼저·문단 나눔, 진료실 혈압계 사실 한 문장 넣음"
+  },
+  "angular-cheilitis-mouth-corner-cracks": {
+   "date": "2026-11-29",
+   "fix": "첫 문단 경고 목록 줄임, 점검 목록 이중부정 문장 쉽게, 오타(헌는→허는), 반복 응급 한 줄 뺌, 진맥 먼저·문단 나눔"
+  },
+  "back-of-head-electric-zap-pain": {
+   "date": "2026-11-29",
+   "fix": "응급 안내 4곳 반복을 먼저 확인 구역 하나로(말 어눌·팔다리 힘 빠짐 합침), 반드시·체험담투 순화, 진맥 먼저·문단 나눔"
+  },
+  "bedtime-work-messenger-check-habit-sleep": {
+   "date": "2026-11-29",
+   "fix": "109 줄을 목록에서 문장으로 정리, FAQ 체험담투(수월해졌다는 분이 많습니다) 순화, 첫 문단·진료 흐름 진맥 먼저·문단 나눔"
+  },
+  "child-holding-food-in-mouth": {
+   "date": "2026-11-29",
+   "fix": "목에 걸림·사레 응급 신호를 먼저 확인 구역으로 옮기고 반복 줄 뺌, 진료 흐름 순서 정리·문단 나눔"
+  },
+  "chuna-winter-sofa-side-lying-pelvis": {
+   "date": "2026-11-29",
+   "fix": "첫 문단 나눔·단정(흐름을 보입니다) 순화, 진맥 먼저 하는 순서로 진료 흐름 정리·문단 나눔"
+  },
+  "december-early-evening-drowsy-dawn-waking": {
+   "date": "2026-11-29",
+   "fix": "109 줄 문장으로 정리, 반복된 졸음 경고 줄 뺌, 첫 문단·진료 흐름 진맥 먼저·문단 나눔"
+  },
+  "dermatographism-scratch-raised-lines": {
+   "date": "2026-11-29",
+   "fix": "첫 문단·상담 시기의 응급 반복 빼고 먼저 확인에 숨 답답함 합침, 가능성이 높습니다 순화, 진맥 먼저·문단 나눔"
+  },
+  "diagnosis-complexion-voice-breath-observation": {
+   "date": "2026-11-29",
+   "fix": "지켜볼 기준의 뇌졸중 신호 반복을 먼저 확인 구역에 합침, 진맥 먼저·문단 나눔"
+  },
+  "feeling-unwell-on-appointment-day": {
+   "date": "2026-11-29",
+   "fix": "반복 응급 줄을 먼저 확인 구역에 합침, 첫 문단 응급실 표현 정리, 가라앉습니다 단정 순화, 문단 나눔"
   }
  }
 }

@@ -6292,6 +6292,54 @@
   "friday-afternoon-headache-week-end": {
    "date": "2026-11-29",
    "fix": "'~분이 많아요' 체험담식 효과 문장 4곳 순화"
+  },
+  "gimjang-low-back-pain": {
+   "date": "2026-11-29",
+   "fix": "'한결 가볍다는 분들이 많아요' 등 체험담식 효과 표현 3곳 순화"
+  },
+  "hat-mask-static-scalp-winter-itch": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인'에서 생활 문제(탈모) 빼고 두피 감염 신호로 교체, 정전기 체험담 순화"
+  },
+  "housework-cleaning-back-pain": {
+   "date": "2026-11-29",
+   "fix": "체험담 순화, '먼저 확인'의 삐끗한 통증을 대소변 장애·발열 신호로 교체"
+  },
+  "joint-pain-weather-change": {
+   "date": "2026-11-29",
+   "fix": "찜질 체험담 2곳 순화, 진료 설명에 진맥 먼저 넣음"
+  },
+  "knee-pain-rising-from-floor": {
+   "date": "2026-11-29",
+   "fix": "'덜 뻣뻣하다는 분', '아침이 편해졌다는 분' 체험담 2곳 순화"
+  },
+  "long-exam-prep-isolation": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인'의 우울 신호(정신과 권유 소지) 빼고 신체 신호+109 한 줄로 정리, 체험담 3곳 순화, 진맥 먼저, '진료실에서 편하게 말씀해 주세요' 반영"
+  },
+  "menopause-weight-gain": {
+   "date": "2026-11-29",
+   "fix": "혈압 문장에 진료실 측정 반영(집 기록만→진료실+집), 체험담 2곳 순화, 진맥 먼저, 긴 문단 나눔"
+  },
+  "mock-exam-morning-stomach-upset": {
+   "date": "2026-11-29",
+   "fix": "응급 안내 중복(점검표·지켜보기 구역) 삭제, 체험담·'편이 나은' 순화, 첫 방문 진맥 먼저로 순서 바꿈"
+  },
+  "morning-headache-on-waking": {
+   "date": "2026-11-29",
+   "fix": "체험담 2곳 순화, 첫 방문·진료 설명 진맥 먼저로 순서 바꿈"
+  },
+  "night-dry-mouth-wake": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인'의 낮 졸음을 갈증·다뇨(혈당) 신호로 교체, 체험담 3곳 순화, 첫 방문 진맥 먼저"
+  },
+  "night-skin-itch-sleep": {
+   "date": "2026-11-29",
+   "fix": "'깨는 횟수가 줄었다는 분' 등 체험담 3곳 순화"
+  },
+  "older-adult-winter-constipation": {
+   "date": "2026-11-29",
+   "fix": "진료 설명 진맥 먼저로 순서 바꿈, '풀어 드리고'를 '살피고'로 순화"
   }
  }
 }

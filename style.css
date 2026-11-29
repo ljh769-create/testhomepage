@@ -899,3 +899,17 @@ html.night .menu .mi-cta{background:var(--moon);color:#1F3552}
 /* 짙은 버튼은 '예약·오시는 길' 하나만: 휴대폰에서도 밤 모드 버튼은 테두리만 */
 .menubar .nightbtn{min-height:36px;padding:2px 14px;font-size:14px;font-weight:500;background:transparent;color:var(--night);border:1px solid var(--line)}
 html.night .menubar .nightbtn{background:transparent;color:var(--moon);border-color:rgba(251,231,138,.4)}
+
+/* 예약·오시는 길: 원장님을 골라 예약하기 (2026-11-29 원장님 지시) */
+.docbook{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin:14px 0 26px}
+.docbook-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.docbook-card:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(31,53,82,.14)}
+.docbook-ph{display:block;aspect-ratio:4/3;overflow:hidden;background:var(--bg2)}
+.docbook-ph img{width:100%;height:100%;object-fit:cover;object-position:center 22%;display:block;transition:transform .6s}
+.docbook-card:hover .docbook-ph img{transform:scale(1.04)}
+.docbook-bd{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.docbook-bd b{font-size:20px;color:var(--night)}
+.docbook-bd span{color:var(--sub);font-size:15px;line-height:1.6}
+.docbook-btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.docbook-btns .btn{flex:1 1 auto;text-align:center;margin:0}
+@media (prefers-reduced-motion:reduce){.docbook-card,.docbook-ph img{transition:none}.docbook-card:hover,.docbook-card:hover .docbook-ph img{transform:none}}

@@ -6,6 +6,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
+- 대화 세션(클라우드, myapp1) · 원장님별 예약 메뉴(예약·오시는 길 구역에 원장님 3분 카드) + 남은 옛 예약 주소 1043468 → 311933 · index.html #visit 구역·style.css 맨 끝 추가·content/posts/bulk-clinic-1.md 한 줄 · 11/29~ (브랜치 claude/booking-menu, 원장님 확인 뒤 main)
 - 대화 세션(맥) · 짧은 공개 글 5,000자 보강 · content/posts/bulk-r9-b.md·bulk-r5-b.md·bulk-r6-b.md 의 앞 10편씩 · 본문 그림(images/body, body-images*.json) · 11/26 18:50~
 
 ## 최근 끝낸 일

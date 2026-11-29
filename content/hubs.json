@@ -2443,7 +2443,165 @@
     "a": "네. 증상이 심할 때와 가라앉았을 때의 사진은 진료실에서 보이지 않는 변화를 이해하는 데 참고가 됩니다."
    }
   ],
-  "local": "상도동과 노량진 일대에는 아파트와 원룸, 학원과 사무실이 모여 있어 겨울철 난방이 강한 실내에서 오래 지내는 분이 많습니다. 좋은꿈참사랑한의원은 상도역 3번 출구에서 약 200m 거리(서울 동작구 만양로2길 2 신성빌딩 3층·5층 (상도동))에 있고, 평일 오후 8시까지, 토·일·공휴일 오후 3시까지 진료합니다."
+  "local": "상도동과 노량진 일대에는 아파트와 원룸, 학원과 사무실이 모여 있어 겨울철 난방이 강한 실내에서 오래 지내는 분이 많습니다. 좋은꿈참사랑한의원은 상도역 3번 출구에서 약 200m 거리(서울 동작구 만양로2길 2 신성빌딩 3층·5층 (상도동))에 있고, 평일 오후 8시까지, 토·일·공휴일 오후 3시까지 진료합니다.",
+  "groups": [
+   {
+    "h2": "가려움·아토피·건조",
+    "slugs": [
+     "atopic-itching-daily-care",
+     "senile-pruritus-dry-itchy-skin-older-adults",
+     "itchy-skin-older-adult-night",
+     "itchy-shins-night-elderly",
+     "winter-shin-dry-itch-night",
+     "winter-dry-itchy-skin",
+     "night-skin-itch-sleep",
+     "ondol-floor-heating-sleep-back-itch-dry",
+     "heating-pad-skin-itch",
+     "post-shower-skin-tightness",
+     "pool-sauna-skin-dry-itch-after",
+     "wool-synthetic-clothes-skin-itch",
+     "itch-day-or-night-timing-notes",
+     "prurigo-nodularis-itchy-hard-bumps",
+     "dry-facial-skin-tight-flaky-guide",
+     "eyelid-skin-dry-itch",
+     "behind-ear-dry-flaking",
+     "winter-upper-arm-thigh-goosebump-bumps",
+     "face-washing-order-water-temperature",
+     "rash-photo-record-when-where",
+     "adult-onset-atopic-dermatitis-flare",
+     "steroid-ointment-rebound-worry-guide",
+     "child-atopic-bath-moisturizer-routine",
+     "yellow-skin-whole-body-itch-check-first"
+    ]
+   },
+   {
+    "h2": "두드러기·알레르기·접촉",
+    "slugs": [
+     "sudden-hives",
+     "hives-evening-recurring",
+     "hives-cold-exposure-winter",
+     "cold-urticaria-chill-wheals-guide",
+     "cholinergic-urticaria-sweat-prickly-hives",
+     "dermatographism-scratch-raised-lines",
+     "food-allergy-worry-guide",
+     "contact-dermatitis-metal-rubber-hair-dye",
+     "new-product-skin-stinging-redness",
+     "spring-pollen-face-itch-redness",
+     "easy-bruising-frequent-bruises-guide",
+     "chronic-urticaria-six-weeks-diary",
+     "insect-bite-big-swelling-long-itch-care",
+     "sun-allergy-photosensitivity-red-itchy-skin"
+    ]
+   },
+   {
+    "h2": "손발·습진·무좀·손발톱",
+    "slugs": [
+     "hand-eczema-housework-dermatitis",
+     "hand-eczema-washing",
+     "hand-eczema-frequent-washing",
+     "dyshidrotic-eczema",
+     "hands-feet-peeling-recurring",
+     "nummular-eczema-coin-patches-winter",
+     "winter-fingertip-split-cracks-sting-water",
+     "winter-chilblains-red-swollen-toes-fingers",
+     "cracked-heels-winter",
+     "cracked-heels-calluses-hands-feet-guide",
+     "athlete-foot-toe-web-itch-peeling",
+     "monsoon-wet-shoes-toe-itch",
+     "sole-callus-corn-pain",
+     "warts-hands-feet-spreading",
+     "brittle-nails-dry-hands",
+     "brittle-weak-nails-splitting-guide",
+     "nail-ridges-vertical-horizontal-lines-guide",
+     "paronychia-nail-fold-swelling",
+     "ingrown-toenail-big-toe-swelling",
+     "dyshidrotic-eczema-summer-monsoon-recurrence-notes",
+     "nummular-eczema-same-spot-returns",
+     "postpartum-rough-cracked-hands-feet",
+     "cold-hands-feet-rough-skin-winter-circulation"
+    ]
+   },
+   {
+    "h2": "얼굴·여드름·홍조·색소",
+    "slugs": [
+     "recurrent-acne",
+     "adult-acne-jaw-cheek-recurring",
+     "adult-acne-jawline-stress",
+     "teen-puberty-acne-guide",
+     "back-chest-body-acne",
+     "winter-thermal-underwear-padding-back-chest-breakouts",
+     "mask-area-breakout",
+     "acne-marks-linger",
+     "face-redness-flushing",
+     "facial-flushing-rosacea",
+     "winter-wind-cheeks-red-sting",
+     "melasma-cheek-pigmentation",
+     "adult-dark-circles-under-eyes",
+     "vitiligo-white-patches",
+     "sleep-loss-skin-trouble",
+     "shaving-skin-irritation",
+     "keloid-hypertrophic-scar-itching",
+     "acne-pitted-scars-red-marks-guide",
+     "menopause-flushed-face-itch-dry-skin",
+     "pregnancy-melasma-stretch-marks-care",
+     "perioral-dermatitis-red-bumps-around-mouth"
+    ]
+   },
+   {
+    "h2": "두피·비듬·탈모·머리카락",
+    "slugs": [
+     "seborrheic-scalp-flakes-itch",
+     "scalp-itching-dandruff",
+     "scalp-oily-washing-habit",
+     "hat-mask-static-scalp-winter-itch",
+     "scalp-acne-pimples-folliculitis",
+     "facial-seborrheic-dermatitis",
+     "winter-nose-side-eyebrow-redness-flaky-seborrheic-face",
+     "pattern-hair-loss",
+     "alopecia-areata-round-patches",
+     "hair-shedding-after-stress",
+     "seasonal-hair-shedding",
+     "premature-gray-hair-young-adults",
+     "child-alopecia-areata-guide",
+     "severe-seborrheic-scalp-crust-oozing",
+     "daily-hair-shedding-count-normal-range",
+     "eyebrow-eyelash-thinning-loss-guide"
+    ]
+   },
+   {
+    "h2": "땀·냄새·접히는 곳·모낭",
+    "slugs": [
+     "heat-rash-summer-sweat-folds",
+     "miliaria-heat-rash-sweat-guide",
+     "rash-after-sweat",
+     "sweaty-skin-folds-chafing-care",
+     "hyperhidrosis-palms-soles-underarms",
+     "head-face-sweating-duhan-guide",
+     "body-odor-underarm-osmidrosis",
+     "recurrent-folliculitis-hair-follicle-bumps",
+     "hidradenitis-suppurativa-recurring-boils"
+    ]
+   },
+   {
+    "h2": "건선·대상포진·입술·입 주변·기타",
+    "slugs": [
+     "psoriasis",
+     "shingles-band-rash-care",
+     "shingles-recurrence-prevention-worry",
+     "year-end-fatigue-lip-edge-cluster-blisters-cold-sore",
+     "lip-chapped-peeling",
+     "cheilitis-lip-peeling-recurring",
+     "angular-cheilitis-mouth-corner-cracks",
+     "behcet-worry-mouth-ulcers-eye-skin",
+     "tight-flat-scar-new-flesh-needle-guide",
+     "stretch-marks-red-itchy-striae-care",
+     "milia-skin-tags-small-bumps-scope",
+     "burn-scald-low-temp-burn-red-marks-after",
+     "varicose-veins-stasis-dermatitis-leg-itch",
+     "acanthosis-nigricans-dark-thick-skin-folds"
+    ]
+   }
+  ]
  },
  "mental": {
   "title": "상도동·노량진 스트레스·불안 안내",

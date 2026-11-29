@@ -8144,6 +8144,102 @@
   "shockwave-poor-sleep-and-pain-after-session": {
    "date": "2026-11-29",
    "fix": "원장님이 커피 농담을 한 것처럼 쓴 문장 삭제, 직후 침 문장 교체, 마무리 틀 변경, 잠 기록·생활 요령·FAQ 추가"
+  },
+  "adult-onset-atopic-dermatitis-flare": {
+   "date": "2026-11-29",
+   "fix": "보습이 가려움을 줄인다는 체험담식 문장을 도움이 될 수 있다로 순화, 진료 흐름 장면·FAQ 보강"
+  },
+  "steroid-ointment-rebound-worry-guide": {
+   "date": "2026-11-29",
+   "fix": "약 이름·바른 날 알려 달라는 안내와 걱정 클 때 요령 보강, FAQ 추가"
+  },
+  "chronic-urticaria-six-weeks-diary": {
+   "date": "2026-11-29",
+   "fix": "큰 병 아니라는 단정 순화, 응급 안내 반복 삭제, 달아오른 피부 온열은 상태 보고 결정으로 낮춤, 일기 보는 법·집에서 할 것 보강"
+  },
+  "child-atopic-bath-moisturizer-routine": {
+   "date": "2026-11-29",
+   "fix": "효과 표현 순화, 씻기 요령·보호자 돌봄 장면 보강, FAQ 추가"
+  },
+  "severe-seborrheic-scalp-crust-oozing": {
+   "date": "2026-11-29",
+   "fix": "두피 사진 찍는 법·진료실에서 두피 보는 순서 보강, FAQ 추가"
+  },
+  "dyshidrotic-eczema-summer-monsoon-recurrence-notes": {
+   "date": "2026-11-29",
+   "fix": "장마 전 달력 기록·미리 정리할 것 보강, FAQ 추가"
+  },
+  "nummular-eczema-same-spot-returns": {
+   "date": "2026-11-29",
+   "fix": "재발 간격 효과 문장 순화, 온열·부항·전자뜸은 진물·부기 보고 결정으로 낮춤"
+  },
+  "acne-pitted-scars-red-marks-guide": {
+   "date": "2026-11-29",
+   "fix": "패인 흉터 새살침 단정을 진찰 후 결정으로 낮춤, 흉터 시술 표현 제거, 거울 습관·FAQ 보강"
+  },
+  "tight-flat-scar-new-flesh-needle-guide": {
+   "date": "2026-11-29",
+   "fix": "제목·요약·본문의 굳은 흉터 새살침 단정과 시기를 진찰 후 결정으로 낮춤, 지어낸 새살침 원칙 삭제, 추운 날 당김 보강"
+  },
+  "menopause-flushed-face-itch-dry-skin": {
+   "date": "2026-11-29",
+   "fix": "달아오른 얼굴 온열을 상태 보고 결정으로 낮춤, 열 오를 때 대처 보강, FAQ 추가"
+  },
+  "postpartum-rough-cracked-hands-feet": {
+   "date": "2026-11-29",
+   "fix": "수유 중 방법을 진찰 후 결정으로 낮춤, 어색한 비유 삭제, 보습제 놓는 자리 보강"
+  },
+  "pregnancy-melasma-stretch-marks-care": {
+   "date": "2026-11-29",
+   "fix": "시술 언급·가장 확실한 표현 제거, 임신 중 한약은 진찰 후 산부인과와 상의로, 배 보습 보강"
+  },
+  "stretch-marks-red-itchy-striae-care": {
+   "date": "2026-11-29",
+   "fix": "붉은 시기 온열 대신 냉각치료 상황 판단 문구, 새살침은 진찰 후 결정으로 처리, 단정 표현 순화, 사진 확인 요령 소제목·FAQ 보강"
+  },
+  "milia-skin-tags-small-bumps-scope": {
+   "date": "2026-11-29",
+   "fix": "한의원은 제거 안 한다는 문장을 모두 진찰 후 상의·전화 확인으로 고침, 새살침 시기는 회복 상태 기준, 진료 흐름 소제목·FAQ 보강"
+  },
+  "cold-hands-feet-rough-skin-winter-circulation": {
+   "date": "2026-11-29",
+   "fix": "나이 든 분께 겁낼 일 아니라는 단정 순화, 붉은 손등은 냉각치료 상황 판단 문구, 겨울 아침 손 돌봄 소제목·FAQ 보강"
+  },
+  "insect-bite-big-swelling-long-itch-care": {
+   "date": "2026-11-29",
+   "fix": "새살침 시기 문구를 회복 상태 기준으로 고침, 열감 있는 자리 온열 대신 냉각치료 판단 문구, 효과 표현 순화, 병원·한의원 가를 때 소제목·FAQ 보강"
+  },
+  "sun-allergy-photosensitivity-red-itchy-skin": {
+   "date": "2026-11-29",
+   "fix": "열이 오른 자리 온열 대신 냉각치료 상황 판단 문구로 정리, 진료 흐름 소제목·FAQ 보강"
+  },
+  "burn-scald-low-temp-burn-red-marks-after": {
+   "date": "2026-11-29",
+   "fix": "새살침 시기를 아문 뒤에서 회복 상태 기준(회복과 함께 진행)으로 고침, 온열은 냉각치료 상황 판단 문구, 겁낼 일 아니라는 단정 순화, 병원 치료 뒤 오실 때 소제목·FAQ 보강"
+  },
+  "varicose-veins-stasis-dermatitis-leg-itch": {
+   "date": "2026-11-29",
+   "fix": "근거 없는 한의사들 사이 표현 삭제, 단정 순화, 붉게 달아오른 다리는 냉각치료 상황 판단 문구 추가"
+  },
+  "daily-hair-shedding-count-normal-range": {
+   "date": "2026-11-29",
+   "fix": "두피가 일을 잘한다는 단정 표현 순화, 나머지는 고칠 것 없음"
+  },
+  "eyebrow-eyelash-thinning-loss-guide": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "perioral-dermatitis-red-bumps-around-mouth": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음(연고 임의 중단 권유 없음, 처방 의사와 상의 문구 확인)"
+  },
+  "acanthosis-nigricans-dark-thick-skin-folds": {
+   "date": "2026-11-29",
+   "fix": "건강검진 결과지 가져오는 법 소제목, 원내 검사는 진찰 후 결정·전화 확인 FAQ 보강"
+  },
+  "yellow-skin-whole-body-itch-check-first": {
+   "date": "2026-11-29",
+   "fix": "담도를 초음파로 보는 문장을 사실 목록에 맞게 병원 안내로 고침"
   }
  }
 }

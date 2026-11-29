@@ -7732,6 +7732,54 @@
   "after-meal-belly-rubbing-gentle": {
    "date": "2026-11-29",
    "fix": "'~다는 분이 많다' 체험담 표현 9곳 순화"
+  },
+  "after-retirement-long-naps-short-nights": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인'의 생활 졸음 항목을 실제 응급 신호(말 어눌함·한쪽 팔다리 힘 빠짐)로 교체"
+  },
+  "approaching-retirement-daily-rhythm": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인'의 우울감 2주 항목을 가슴 통증으로 교체, '~다는 분이 많습니다' 체험담식 효과 표현 7곳 순화, 마음 부담은 진료실에서 말씀하도록"
+  },
+  "bedtime-gentle-stretch-routine": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인'을 실제 병원 신호(편측 마비·대소변 장애)로 교체, 체험담식 효과 표현 5곳 순화, 200자 넘는 문단 나눔"
+  },
+  "body-composition-inbody-how-to-read": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "caregiver-lifting-parent-low-back": {
+   "date": "2026-11-29",
+   "fix": "번호 목록을 '- ' 목록으로, FAQ '하는 분이 많습니다' 순화"
+  },
+  "checkup-eve-meal-fasting-prep": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인'의 비응급 항목(약 복용법 모름) 교체, 진맥 먼저로 진료 순서 정리, 체험담식 표현 순화"
+  },
+  "checkup-h-l-mark-single-item": {
+   "date": "2026-11-29",
+   "fix": "임신 중 안내를 사실(침·추나·온열 상황 맞춰, 전기 치료 피함)대로, '먼저 확인'의 재검 미룸 항목을 응급 신호로 교체"
+  },
+  "checkup-three-month-life-log": {
+   "date": "2026-11-29",
+   "fix": "임신 중 안내를 사실대로 고침, 체험담식 문장 순화"
+  },
+  "cold-snap-spring-thin-clothes-neck-shoulder": {
+   "date": "2026-11-29",
+   "fix": "'덜 굳었다는 분이 많습니다' 체험담 순화, 중복 FAQ 답 바꿈"
+  },
+  "doctor-explanation-questions-after-results": {
+   "date": "2026-11-29",
+   "fix": "'상담 창구' 표현 교체, 임신 중 안내를 사실대로, '먼저 확인'의 검사 미룸 항목을 응급 신호로 교체"
+  },
+  "drinking-snack-choices-gathering": {
+   "date": "2026-11-29",
+   "fix": "체험담식 효과 표현 2곳 순화, '먼저 확인'의 의존 증상 항목을 토혈·흑변·심한 복통으로 교체"
+  },
+  "family-notices-parent-eating-less": {
+   "date": "2026-11-29",
+   "fix": "응급 안내 중복(본문 응급실 문장)을 '먼저 확인'으로 모음, 진맥 먼저로 진료 순서 정리"
   }
  }
 }

@@ -125,7 +125,17 @@ def inline(s):
     # [글 제목](slug) 처럼 slug 만 적은 링크: 발행된 글이면 그 글로, 아니면 글자만 남긴다
     s = re.sub(r"\[([^\]]+)\]\(([a-z0-9][a-z0-9-]*)\)",
                lambda m: (f'<a href="/{SLUG_URL[m.group(2)]}">{m.group(1)}</a>' if m.group(2) in SLUG_URL else m.group(1)), s)
+    # 주소로 적은 링크라도 아직 공개 전 글을 가리키면 글자만 남긴다(공개되면 다음 빌드에 링크가 살아남)
+    s = re.sub(r'<a href="([^"]+)">(.*?)</a>', lambda m: m.group(2) if unpub_link(m.group(1)) else m.group(0), s)
     return s
+
+
+def unpub_link(href):
+    """우리 사이트의 아직 공개 전 글(UNPUB)을 가리키는 주소인가. ../분류/글.html, /guide/분류/글.html 모두 본다."""
+    if href.startswith("http") and "gooddreamclinic.com" not in href:
+        return False
+    m = re.search(r"([a-z0-9-]+)/([a-z0-9-]+)\.html(?:[#?].*)?$", href)
+    return bool(m) and f"guide/{m.group(1)}/{m.group(2)}.html" in UNPUB
 
 
 def render_doc(text):
@@ -163,6 +173,7 @@ def render_doc(text):
 
 
 SLUG_URL = {}
+UNPUB = set()  # 아직 공개 전인 글 주소(main 에서 채움)
 
 
 def render_body(text):
@@ -2165,9 +2176,12 @@ def main():
     SLUG_URL.update({p["slug"]: post_url(p) for p in posts})
     # 본문은 load_posts 에서 SLUG_URL 이 비어 있을 때 렌더돼 [제목](slug) 링크가 모두 글자로만 남았다(11/26 확인: 약 3,200곳).
     # SLUG_URL 을 채운 뒤 그런 링크가 있는 글만 다시 렌더한다(공개 전 글을 가리키는 링크는 지금처럼 글자로).
+    UNPUB.update(post_url(p) for p in UPCOMING)
+    UNPUB.difference_update(PUB)
     for p in posts:
-        if re.search(r"\]\([a-z0-9][a-z0-9-]*\)", p.get("_md", "")):
-            p["body"], p["faq"] = render_body(p["_md"])
+        md = p.get("_md", "")
+        if re.search(r"\]\([a-z0-9][a-z0-9-]*\)", md) or any(unpub_link(h) for h in re.findall(r"\]\(([^)\s]+)\)", md)):
+            p["body"], p["faq"] = render_body(md)
     PUB.add("guide/index.html")
     PUB.update(f"guide/{c}/index.html" for c in {p["category"] for p in posts})
     # 발행 전(예약) 글의 페이지가 남아 있지 않도록 guide/ 는 매번 새로 만듭니다.

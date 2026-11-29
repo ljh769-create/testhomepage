@@ -7540,6 +7540,54 @@
   "academy-instructor-late-first-meal": {
    "date": "2026-11-29",
    "fix": "체험담식 효과 문장 5곳(본문·FAQ) 순화, 진료 흐름 진맥 먼저로"
+  },
+  "after-helicobacter-eradication-record": {
+   "date": "2026-11-29",
+   "fix": "효과를 '~라는 분이 많다'로 돌려 말한 문장 4곳을 '도움이 될 수 있다·해 볼 만하다'로 순화"
+  },
+  "after-lunch-belt-tight-bloated-afternoon": {
+   "date": "2026-11-29",
+   "fix": "체험담식 효과 문장 7곳 순화, '도움이 됩니다' 단정 완화, 진료 흐름을 진맥 먼저로 정리"
+  },
+  "after-work-snack-habit-check": {
+   "date": "2026-11-29",
+   "fix": "체험담식 효과 문장 4곳 순화, '먼저 확인'의 폭식·구토 행동을 피 토함·검은 변(병원 먼저 신호)으로 교체"
+  },
+  "afternoon-sleepiness-2-3pm": {
+   "date": "2026-11-29",
+   "fix": "체험담식 효과 문장 3곳 순화, 진맥 먼저로 정리, '먼저 확인'의 코골이·운전 졸음을 의식 저하·한쪽 마비 신호로 교체"
+  },
+  "appetite-loss-then-binge-pattern-log": {
+   "date": "2026-11-29",
+   "fix": "번호 목록을 '- ' 목록으로, 체험담식 문장 4곳 순화, '먼저 확인'의 배출 행동·월경 중단을 피 토함·쓰러질 듯한 어지럼으로 교체"
+  },
+  "atrophic-gastritis-follow-up-checkups": {
+   "date": "2026-11-29",
+   "fix": "체험담식 문장 2곳 순화, 금연·절주 기관 권유를 '진료실에서 편하게 말씀해 주세요'로"
+  },
+  "blanket-weight-warmth-sleep": {
+   "date": "2026-11-29",
+   "fix": "체험담식 효과 문장 5곳 순화('훨씬 편해요' 단정 포함), 진맥 문장 반복 정리"
+  },
+  "caregiver-guilt-about-resting": {
+   "date": "2026-11-29",
+   "fix": "정신건강 전문 상담 권유 2곳·돌봄 가족 상담·상담 전화 삭제→진료실에서 말씀, '먼저 확인'의 우울 2주 제거→가슴 통증·한쪽 마비+109 한 줄, 진맥 먼저, 체험담식 문장 순화"
+  },
+  "child-headache-own-words-describe": {
+   "date": "2026-11-29",
+   "fix": "체험담식 효과 문장 1곳 순화"
+  },
+  "child-skipping-breakfast-before-school": {
+   "date": "2026-11-29",
+   "fix": "첫 진료 진맥 먼저로 정리, 체험담식 문장 순화, '먼저 확인'의 체중·마름을 심한 복통·피 토함으로 교체"
+  },
+  "day-after-drinking-heavy-body-check": {
+   "date": "2026-11-29",
+   "fix": "체험담식 효과 문장 3곳 순화, '도움이 됩니다' 완화, 진료 흐름 진맥 먼저로 정리"
+  },
+  "drowsy-driving-what-to-check": {
+   "date": "2026-11-29",
+   "fix": "체험담식 문장 순화, 진맥 먼저, '먼저 확인'의 코골이(수면 검사)를 의식 저하·한쪽 마비 신호로 교체(수면 검사 안내는 본문에 유지)"
   }
  }
 }

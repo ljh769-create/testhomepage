@@ -7108,6 +7108,54 @@
   "phlegm-color-what-to-note-winter": {
    "date": "2026-11-29",
    "fix": "'도움이 돼요' 반복 줄이고 '모든 분 맥 먼저' 반복 정리"
+  },
+  "postpartum-low-mood-check": {
+   "date": "2026-11-29",
+   "fix": "먼저 확인에서 '기분 2주' 빼고 출혈·고열로, 효과 단정·체험담 말투 순화, 상담 권유를 진료실 이야기로"
+  },
+  "postpartum-meal-rhythm-busy-weeks": {
+   "date": "2026-11-29",
+   "fix": "먼저 확인에서 '기분 2주' 빼고 어지럼·숨참으로, '생리 주기'→'출산 시기', 체험담 말투 2곳 순화"
+  },
+  "pregnancy-constipation-heartburn-daily": {
+   "date": "2026-11-29",
+   "fix": "'~라는 분이 많다' 체험담 말투 5곳 순화, 임신 중 전기 치료는 피한다는 사실 추가"
+  },
+  "reading-lying-down-arm-neck-numb": {
+   "date": "2026-11-29",
+   "fix": "체험담 말투 순화, 진료 설명에 진맥 먼저 추가"
+  },
+  "remote-work-days-blur-motivation": {
+   "date": "2026-11-29",
+   "fix": "먼저 확인에서 '흥미 2주'·정신건강복지센터 빼고 109 한 줄·가슴통증으로, 체험담·효과 단정 5곳 순화"
+  },
+  "simple-home-plate": {
+   "date": "2026-11-29",
+   "fix": "먼저 확인의 식단 지침 항목을 피 토함·검은 변으로 바꾸고 지침 문장은 맺음말로 옮김, 효과 단정 순화"
+  },
+  "study-between-shoulder-blades-ache": {
+   "date": "2026-11-29",
+   "fix": "보험 문장을 표준 추나 문구로 교체, 체험담 말투 6곳 순화"
+  },
+  "weaning-period-breast-fullness-fatigue": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "winter-bowel-slowdown-water-fiber-walk": {
+   "date": "2026-11-29",
+   "fix": "체험담 말투 3곳 순화"
+  },
+  "winter-morning-period-cramp-wake-routine": {
+   "date": "2026-11-29",
+   "fix": "효과 단정·체험담 말투 2곳 순화"
+  },
+  "year-end-gathering-smoky-room-throat": {
+   "date": "2026-11-29",
+   "fix": "체험담 말투 2곳 순화, 맥 짚는 문장 중복 정리"
+  },
+  "buffet-overeating-stomach-heavy": {
+   "date": "2026-11-29",
+   "fix": "체험담 말투 3곳 순화"
   }
  }
 }

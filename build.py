@@ -37,12 +37,21 @@ def drip_dates():
     # 이미 발행된 글의 날짜가 뒤로 밀려 사라지지 않게 하기 위함.
     cf = d.get("change_from")
     per2 = max(1, int(d.get("per_day_after", per)))
+    # 속도를 또 바꿀 때는 changes 에 {"from": 날짜, "per_day": 편수} 를 더한다(앞 날짜 글은 그대로). 원장님 11/29: 11/30부터 하루 5편.
+    steps = sorted((date.fromisoformat(c["from"]), max(1, int(c["per_day"]))) for c in d.get("changes", []))
+
+    def rate(day):
+        r = per2 if (cf and day >= date.fromisoformat(cf)) else per
+        for f, n in steps:
+            if day >= f:
+                r = n
+        return r
     out, day, used = {}, start, 0
     for slug in order:
-        cur = per2 if (cf and day >= date.fromisoformat(cf)) else per
+        cur = rate(day)
         if used >= cur:
             day += timedelta(days=1); used = 0
-            cur = per2 if (cf and day >= date.fromisoformat(cf)) else per
+            cur = rate(day)
         out[slug] = day.isoformat()
         DRIP_SLOT[slug] = (used, cur)
         used += 1

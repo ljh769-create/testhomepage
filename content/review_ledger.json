@@ -7636,6 +7636,54 @@
   "long-term-acid-medication-tell-clinic": {
    "date": "2026-11-29",
    "fix": "첫 문단 '출발점' 중복 정리, 체험담 표현 2곳 순화, 진맥 문장 중복 정리"
+  },
+  "long-trip-leg-heavy-swelling": {
+   "date": "2026-11-29",
+   "fix": "번호 목록→'- ' 목록, 체험담식 문장 2곳 순화, 부모님 단락의 응급 안내 반복 줄임, 진료 흐름 진맥 먼저로"
+  },
+  "lunar-new-year-rice-cake-jeon-constipation": {
+   "date": "2026-11-29",
+   "fix": "겹친 목록 줄 합침, '불편이 줄었다는 분이 많습니다' 등 체험담식 문장 순화, '편이 안전합니다' 단정 순화"
+  },
+  "midwinter-fewer-steps-body-stiff": {
+   "date": "2026-11-29",
+   "fix": "진료 흐름을 진맥 먼저로 정리, '덜 뻣뻣하다는 분이 많습니다' 등 체험담식 문장 3곳 순화"
+  },
+  "morning-face-puffiness": {
+   "date": "2026-11-29",
+   "fix": "번호 목록→'- ' 목록, 체험담식 문장 4곳 순화, 진료 흐름 진맥 먼저로"
+  },
+  "musician-practice-shoulder-wrist-ache": {
+   "date": "2026-11-29",
+   "fix": "진료 흐름 문단에 진맥 먼저 넣음, 첫 문단 '경험을 하는 분' 표현 다듬음"
+  },
+  "neck-warmth-for-tension-headache": {
+   "date": "2026-11-29",
+   "fix": "소제목 바로 뒤 같은 말 반복('다른 얘기입니다') 삭제, 체험담식 문장 4곳 순화"
+  },
+  "new-class-assignment-child-irritable": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인'에서 등교 거부 빼고 실제 병원 신호(심한 복통·구토·열)로 교체, 위기는 109 한 줄, '열에 아홉' 지어낸 비율 삭제, 소제목 뒤 반복 문장 삭제, 체험담식 문장 순화"
+  },
+  "pain-words-sharp-dull-burning-describe": {
+   "date": "2026-11-29",
+   "fix": "답 문단을 맨 앞으로 옮김, 겹치는 FAQ(점수 정확도) 합침"
+  },
+  "pajama-fabric-night-sweat-itch": {
+   "date": "2026-11-29",
+   "fix": "첫 문단 체험담식 표현 순화, 진맥 문단 3번 반복을 하나로 정리, '잠이 달라지는 분들' 순화"
+  },
+  "pillow-height-neck-stiff-morning": {
+   "date": "2026-11-29",
+   "fix": "진맥 문단 2번 반복 합침, '먼저 확인' 뒤에 붙은 맺음말을 앞으로 옮김, 체험담식 문장 순화"
+  },
+  "shower-timing-before-bed": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인'의 가려움 항목을 실신·가슴 통증 신호로 교체, 진맥 문단 반복 합침, 혈액 검사 표현을 빈혈 검사로 구체화, 체험담식 문장 3곳 순화"
+  },
+  "sleeping-position-back-side-stomach": {
+   "date": "2026-11-29",
+   "fix": "진맥 문단 반복 합침·진료 흐름 진맥 먼저로, '먼저 확인' 저림 항목을 한쪽 팔다리 힘 빠짐으로 교체, 체험담식 문장 2곳 순화"
   }
  }
 }

@@ -7780,6 +7780,54 @@
   "family-notices-parent-eating-less": {
    "date": "2026-11-29",
    "fix": "응급 안내 중복(본문 응급실 문장)을 '먼저 확인'으로 모음, 진맥 먼저로 진료 순서 정리"
+  },
+  "floor-sitting-home-posture": {
+   "date": "2026-11-29",
+   "fix": "'편해졌다고 하세요'류 체험담 문장 2곳을 생활 방법 설명으로 바꿈, 소제목 순화"
+  },
+  "foot-bath-before-sleep-caution": {
+   "date": "2026-11-29",
+   "fix": "'~라는 분이 많습니다' 체험담식 효과 표현 5곳을 순화"
+  },
+  "home-glucose-log-what-to-add": {
+   "date": "2026-11-29",
+   "fix": "'많은 분이 확인해 보십니다' 체험담식 문장 1곳 순화"
+  },
+  "insomnia-three-types-how-to-tell": {
+   "date": "2026-11-29",
+   "fix": "'줄어드는 분들이 있어요/도움이 된다는 분이 많아요' 체험담식 표현 4곳 순화"
+  },
+  "ipchun-longer-days-bedtime-shift": {
+   "date": "2026-11-29",
+   "fix": "정신과성 신호(들뜬 상태)를 '먼저 확인'과 본문에서 빼고 코골이·낮 졸음으로 교체, 109 한 줄 유지, 체험담식 표현 2곳 순화"
+  },
+  "low-blood-pressure-dizzy-meals-water": {
+   "date": "2026-11-29",
+   "fix": "첫머리 응급 안내 반복 삭제, 진료 문단을 진료실 혈압 측정·원내 혈액 검사(빈혈)로 사실에 맞게 고침, 체험담식 표현 3곳 순화"
+  },
+  "low-salt-home-cooking-seasoning": {
+   "date": "2026-11-29",
+   "fix": "진료 문단에 진료실 혈압 측정·원내 혈액 검사 반영, 체험담식 표현 1곳 순화"
+  },
+  "march-new-job-lunch-irregular-stomach": {
+   "date": "2026-11-29",
+   "fix": "'편하다는 분이 많아요' 체험담식 표현 4곳 순화"
+  },
+  "massage-chair-daily-use-check": {
+   "date": "2026-11-29",
+   "fix": "체험담식 효과 표현 6곳 순화, 안마 효과 단정 완화, 진료 문단에 진맥 먼저 추가"
+  },
+  "massage-gun-use-caution": {
+   "date": "2026-11-29",
+   "fix": "'가볍다는/줄었다는 분이 많습니다' 체험담식 표현 4곳 순화"
+  },
+  "midwinter-indoor-days-low-daylight-sleep": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인'의 우울감 몇 주 항목을 코골이·낮 졸음 신호로 교체, 109 한 줄 유지"
+  },
+  "morning-blood-pressure-higher-readings": {
+   "date": "2026-11-29",
+   "fix": "진료 문단에 진료실 혈압계 측정·원내 혈액 검사 사실 반영"
   }
  }
 }

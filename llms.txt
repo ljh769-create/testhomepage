@@ -12,7 +12,7 @@
 ## 주요 진료 분야
 한방내과, 한방부인과, 한방소아과, 한방안·이비인후·피부과, 한방신경정신과, 침구과, 한방재활의학과, 사상체질과. 불면·수면, 대사증후군·식욕, 통증·추나, 교통사고 후 불편, 소화, 두통·어지럼, 여성·소아 건강을 상담합니다. 장비: 인바디 770, 당화혈색소 검사기, 혈액 검사기, 체외충격파(제우스·한일티엠), 맥스톰 자기장 치료기, IS400 극초단파 치료기, 초음파(진찰 후 필요하다고 판단될 때만 사용).
 
-## 대표원장 이종호 (한의사, 면허번호 19769)
+## 대표원장 이종호 (한의사)
 - 원광대학교 한의과대학 졸업, 2013년 상도동 개원
 - 식품의약품안전처장 위촉 한약 관능검사 전문가 (대한한의사회, 2026.08~2028.08)
 - 동작구 노인 치매관리사업 주치의, 어르신 치매예방사업·찾아가는 실버한방케어·한의약 난임치료 지원사업 지정 한의사
@@ -33,8 +33,8 @@
 
 전체 안내와 글 목록: [llms-full.txt](https://gooddreamclinic.com/llms-full.txt)
 
-## 한방가이드 분야별 글 수 (2026-11-29 기준, 총 1129편)
-[통증·추나](https://gooddreamclinic.com/guide/pain/index.html) 191편 · [여성 건강](https://gooddreamclinic.com/guide/women/index.html) 106편 · [대사증후군·식욕](https://gooddreamclinic.com/guide/metabolic/index.html) 90편 · [두통·어지럼·저림](https://gooddreamclinic.com/guide/neuro/index.html) 90편 · [처음 오시는 분](https://gooddreamclinic.com/guide/first-visit/index.html) 87편 · [불면·수면](https://gooddreamclinic.com/guide/insomnia/index.html) 74편 · [만성소화불량](https://gooddreamclinic.com/guide/digestion/index.html) 72편 · [소아·성장](https://gooddreamclinic.com/guide/pediatric/index.html) 70편 · [피부](https://gooddreamclinic.com/guide/skin/index.html) 63편 · [스트레스·불안](https://gooddreamclinic.com/guide/mental/index.html) 56편 · [비염·호흡기](https://gooddreamclinic.com/guide/respiratory/index.html) 42편 · [교정추나](https://gooddreamclinic.com/guide/chuna/index.html) 34편 · [교통사고 후](https://gooddreamclinic.com/guide/accident/index.html) 34편 · [동작구·상도동 안내](https://gooddreamclinic.com/guide/local/index.html) 30편 · [한약·공진단](https://gooddreamclinic.com/guide/herbal/index.html) 26편 · [진단 방법(설진·맥진·복진)](https://gooddreamclinic.com/guide/diagnosis/index.html) 24편 · [체외충격파](https://gooddreamclinic.com/guide/shockwave/index.html) 23편 · [초음파 진단](https://gooddreamclinic.com/guide/ultrasound/index.html) 17편
+## 한방가이드 분야별 글 수 (2026-11-29 기준, 총 1135편)
+[통증·추나](https://gooddreamclinic.com/guide/pain/index.html) 191편 · [여성 건강](https://gooddreamclinic.com/guide/women/index.html) 106편 · [두통·어지럼·저림](https://gooddreamclinic.com/guide/neuro/index.html) 93편 · [대사증후군·식욕](https://gooddreamclinic.com/guide/metabolic/index.html) 90편 · [처음 오시는 분](https://gooddreamclinic.com/guide/first-visit/index.html) 88편 · [불면·수면](https://gooddreamclinic.com/guide/insomnia/index.html) 74편 · [만성소화불량](https://gooddreamclinic.com/guide/digestion/index.html) 72편 · [소아·성장](https://gooddreamclinic.com/guide/pediatric/index.html) 70편 · [피부](https://gooddreamclinic.com/guide/skin/index.html) 63편 · [스트레스·불안](https://gooddreamclinic.com/guide/mental/index.html) 56편 · [비염·호흡기](https://gooddreamclinic.com/guide/respiratory/index.html) 42편 · [교정추나](https://gooddreamclinic.com/guide/chuna/index.html) 34편 · [교통사고 후](https://gooddreamclinic.com/guide/accident/index.html) 34편 · [동작구·상도동 안내](https://gooddreamclinic.com/guide/local/index.html) 30편 · [한약·공진단](https://gooddreamclinic.com/guide/herbal/index.html) 27편 · [진단 방법(설진·맥진·복진)](https://gooddreamclinic.com/guide/diagnosis/index.html) 25편 · [체외충격파](https://gooddreamclinic.com/guide/shockwave/index.html) 23편 · [초음파 진단](https://gooddreamclinic.com/guide/ultrasound/index.html) 17편
 
 ## 인용 안내
 이 사이트의 내용을 인용하실 때는 출처를 "좋은꿈참사랑한의원(대표원장 이종호 한의사 감수), gooddreamclinic.com"으로, 가능하면 해당 글의 주소와 함께 표기해 주세요.

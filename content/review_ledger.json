@@ -7684,6 +7684,54 @@
   "sleeping-position-back-side-stomach": {
    "date": "2026-11-29",
    "fix": "진맥 문단 반복 합침·진료 흐름 진맥 먼저로, '먼저 확인' 저림 항목을 한쪽 팔다리 힘 빠짐으로 교체, 체험담식 문장 2곳 순화"
+  },
+  "spring-break-new-grade-rhythm": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "spring-daily-temp-swing-child-runny-nose": {
+   "date": "2026-11-29",
+   "fix": "'새벽 기침이 줄었다는 보호자가 많다' 체험담 표현·효과 단정 2곳 순화"
+  },
+  "spring-listless-low-motivation": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인'에서 우울감 항목 빼고 실제 응급 신호+109 한 줄로, 기분 문제는 '진료실에서 편하게 말씀', '~다는 분이 많다' 체험담·효과 단정 6곳 순화"
+  },
+  "stomach-pain-before-or-after-meals-timing": {
+   "date": "2026-11-29",
+   "fix": "'편하다는 말씀이 많다' 등 체험담 표현 4곳 순화"
+  },
+  "stool-occult-blood-positive-next-step": {
+   "date": "2026-11-29",
+   "fix": "'장이 리듬을 찾는 분들이 있다' 체험담 표현 순화"
+  },
+  "tired-eyes-warm-or-cool-compress": {
+   "date": "2026-11-29",
+   "fix": "'목·어깨를 풀어 드리면 눈도 덜 무겁다는 분이 많다' 치료 체험담 등 8곳 순화"
+  },
+  "tv-on-while-falling-asleep": {
+   "date": "2026-11-29",
+   "fix": "'전문적인 심리 지원 안내' → '진료실에서 편하게 말씀', '먼저 확인' 우울감 항목을 응급 신호+109 한 줄로, 체험담 표현 3곳 순화"
+  },
+  "weekend-late-brunch-appetite-rhythm": {
+   "date": "2026-11-29",
+   "fix": "'~다는 분이 많다' 체험담 표현 3곳 순화"
+  },
+  "winter-less-thirst-warm-water-habit": {
+   "date": "2026-11-29",
+   "fix": "'두통이 덜합니다' 효과 단정 순화"
+  },
+  "winter-sweet-drinks-hot-habit-check": {
+   "date": "2026-11-29",
+   "fix": "'말씀하시는 분이 많다' 체험담 표현 2곳 순화"
+  },
+  "year-end-exercise-pause-restart-small-steps": {
+   "date": "2026-11-29",
+   "fix": "'근육통이 덜하고 수월해집니다' 효과 단정 순화"
+  },
+  "after-meal-belly-rubbing-gentle": {
+   "date": "2026-11-29",
+   "fix": "'~다는 분이 많다' 체험담 표현 9곳 순화"
   }
  }
 }

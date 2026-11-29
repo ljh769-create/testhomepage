@@ -20,7 +20,10 @@ fi
 if ! git symbolic-ref -q HEAD >/dev/null; then
   git_alert "브랜치가 아닌 분리된 상태(detached HEAD)"; exit 1
 fi
-if ! git pull -q --rebase --autostash >/dev/null 2>&1; then
+# 2026-11-29: 배포(worktree 푸시)와 같은 순간에 받으면 같은 .git 을 동시에 써서 한 번 실패하고 다음 회차엔 된다(06:13·09:05·12:08·15:06 알림).
+# 그래서 실패하면 30초 뒤 한 번 더 받아 보고, 그래도 안 될 때만 알린다.
+pull_ok() { git pull -q --rebase --autostash >/dev/null 2>&1; }
+if ! pull_ok && { { [ -d "$GITDIR/rebase-merge" ] || [ -d "$GITDIR/rebase-apply" ]; } && git rebase --abort >/dev/null 2>&1; sleep 30; ! pull_ok; }; then
   # 충돌로 멈췄으면 받기 전 상태로 되돌려 둔다(멈춘 채로 커밋이 쌓이지 않게)
   { [ -d "$GITDIR/rebase-merge" ] || [ -d "$GITDIR/rebase-apply" ]; } && git rebase --abort >/dev/null 2>&1
   git_alert "GitHub 최신본 받기 실패(충돌 또는 네트워크)"; exit 1

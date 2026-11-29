@@ -6724,6 +6724,54 @@
   "adult-motion-sickness-nausea-commute": {
    "date": "2026-11-29",
    "fix": "체험담 6곳 순화(지압 효과 포함, FAQ 포함), 진료 흐름·첫 방문 진맥 먼저로 순서 정리"
+  },
+  "after-cleaning-dust-nose-throat-sting": {
+   "date": "2026-11-29",
+   "fix": "'차이를 느끼는 분이 많다' 등 체험담식 효과 문장 4곳 순화"
+  },
+  "after-cold-night-cough-lying-down": {
+   "date": "2026-11-29",
+   "fix": "체험담식 문장 2곳 순화, 맥 짚기 반복 문단 정리·근거 없는 '장비로 확인' 삭제, 먼저 확인에서 '기침 3주' 빼고 고열·흉통 신호로"
+  },
+  "after-resignation-empty-days": {
+   "date": "2026-11-29",
+   "fix": "먼저 확인에서 '두 주 흥미 상실'(생활 문제)·정신건강복지센터 삭제, 109 한 줄로; 상담 권유를 '진료실에서 편하게 말씀해 주세요'로; 체험담식 문장 3곳 순화"
+  },
+  "alternating-nostril-blockage-pillow-position": {
+   "date": "2026-11-29",
+   "fix": "'~다는 분이 많아요' 체험담식 효과 문장 4곳 순화, 맥 짚기 반복 문단 정리·'장비로 확인' 삭제"
+  },
+  "appetite-return-after-illness-meals": {
+   "date": "2026-11-29",
+   "fix": "체험담식 효과 문장 4곳 순화(물·잠·입맛 회복)"
+  },
+  "chewing-habit-and-digestion-link": {
+   "date": "2026-11-29",
+   "fix": "체험담식 효과 문장 2곳 순화, 먼저 확인을 치과 문제에서 삼킴 곤란·체중 감소/토혈·흑변으로 교체"
+  },
+  "child-cold-hands-feet-winter": {
+   "date": "2026-11-29",
+   "fix": "'금방 풀리는 아이가 많아요' 등 체험담식 문장 4곳 순화"
+  },
+  "child-homework-restless-focus": {
+   "date": "2026-11-29",
+   "fix": "먼저 확인에서 '집중·행동 문제로 학교생활 어려움'(생활 문제) 빼고 두통·구토·시야 신호로, 체험담식 문장 2곳 순화"
+  },
+  "child-nap-transition-night-sleep": {
+   "date": "2026-11-29",
+   "fix": "체험담식 문장 3곳 순화, 200자 넘는 문단 2개 나눔"
+  },
+  "child-padded-coat-school-bag-shoulder-load": {
+   "date": "2026-11-29",
+   "fix": "200자 넘는 문단 1개 나눔(내용은 고칠 것 없음)"
+  },
+  "cold-day-morning-headache-pressure-check": {
+   "date": "2026-11-29",
+   "fix": "'두통을 막는/줄이는' 효과 단정 2곳 순화"
+  },
+  "cold-wind-face-jaw-tight-after-outdoors": {
+   "date": "2026-11-29",
+   "fix": "얼굴 처짐 응급 안내 반복(본문 3곳) 줄여 '먼저 확인' 구역으로 모음, 체험담식 문장 1곳 순화"
   }
  }
 }

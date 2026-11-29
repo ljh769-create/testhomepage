@@ -7972,6 +7972,54 @@
   "team-dinner-waist-size-middle-age": {
    "date": "2026-11-29",
    "fix": "먼저 확인에서 재검 권유(응급 아님) 빼고 출혈 신호로 교체, 체험담·환자 사연식 문장 5곳 순화, updated 갱신"
+  },
+  "weekday-alcohol-free-days-start": {
+   "date": "2026-11-29",
+   "fix": "반복된 응급(금단) 안내 줄여 '먼저 확인'으로 모음, '전문 상담' 권유→진료실에서 편하게 말씀, 체험담식 문장 순화"
+  },
+  "weight-goal-process-not-number": {
+   "date": "2026-11-29",
+   "fix": "'~하는 분들이 있어요' 체험담식 효과 문장 2곳 순화"
+  },
+  "winter-end-weight-check-gentle": {
+   "date": "2026-11-29",
+   "fix": "'속이 가볍다는 분이 많아요' 등 체험담식 효과 문장 순화"
+  },
+  "spring-pollen-face-itch-redness": {
+   "date": "2026-11-29",
+   "fix": "'붉어지는 날이 덜해요' 효과 단정 순화"
+  },
+  "summer-office-aircon-dry-nose-throat": {
+   "date": "2026-11-29",
+   "fix": "'덜하다는 분도 있습니다' 등 체험담식 문장 2곳 순화"
+  },
+  "monsoon-wet-shoes-toe-itch": {
+   "date": "2026-11-29",
+   "fix": "효과 단정·체험담식 문장 3곳 순화"
+  },
+  "monsoon-damp-home-stuffy-nose": {
+   "date": "2026-11-29",
+   "fix": "'편해지는 분이 많습니다' 등 체험담식 문장 3곳 순화"
+  },
+  "monsoon-heavy-body-sluggish-digestion": {
+   "date": "2026-11-29",
+   "fix": "체험담식 효과 문장 5곳 순화, 진맥을 기본으로(복진·설진은 필요 시) 순서 고침"
+  },
+  "monsoon-premenstrual-swelling": {
+   "date": "2026-11-29",
+   "fix": "'~하다는 분이 많아요' 체험담식 문장 5곳 순화"
+  },
+  "dongjak-heatwave-elder-day-plan": {
+   "date": "2026-11-29",
+   "fix": "요약의 '응급실을 불러야' 어색한 표현→'가까운 응급실로'"
+  },
+  "summer-stomach-bug-recovery-meals": {
+   "date": "2026-11-29",
+   "fix": "'대개 제자리를 찾아가요' 단정 순화"
+  },
+  "child-summer-vacation-aircon-appetite-sleep": {
+   "date": "2026-11-29",
+   "fix": "진맥은 돌(12개월) 지난 아이로 명시, 체험담식 문장 2곳 순화"
   }
  }
 }

@@ -6868,6 +6868,54 @@
   "hunger-wakes-me-at-night": {
    "date": "2026-11-29",
    "fix": "'먼저 확인'을 체중 감소·갈증에서 저혈당 의식 저하·검은 변/토혈로 교체(체중·갈증은 본문 혈당 확인 안내로 이동)"
+  },
+  "indigestion-day-meal-adjustment-porridge": {
+   "date": "2026-11-29",
+   "fix": "진맥 안내 중복 한 곳 정리, 상투 문장 틀·효과 단정 순화"
+  },
+  "lunch-walk-afternoon-back-stiff": {
+   "date": "2026-11-29",
+   "fix": "'~편하다는 분이 많습니다' 체험담식 효과 표현 4곳(본문·FAQ) 순화"
+  },
+  "morning-urgent-stool-before-commute": {
+   "date": "2026-11-29",
+   "fix": "'~줄었다는 분이 많습니다' 체험담식 효과 표현 8곳(본문·FAQ) 순화"
+  },
+  "new-place-loneliness-mood": {
+   "date": "2026-11-29",
+   "fix": "먼저 확인에서 '두 주 흥미 없음'·정신건강복지센터 삭제하고 109 한 줄로, FAQ 상담기관 권유를 진료실 안내로, 체험담식 표현 순화"
+  },
+  "night-hand-numbness-shake-relief": {
+   "date": "2026-11-29",
+   "fix": "번호 목록 2곳을 '- ' 목록으로, 체험담식 효과 표현 순화"
+  },
+  "older-adult-back-leg-pull-walking": {
+   "date": "2026-11-29",
+   "fix": "'~수월하게 걸으시는 분들이 많아요' 등 체험담식 표현 3곳 순화"
+  },
+  "older-adult-night-leg-cramps": {
+   "date": "2026-11-29",
+   "fix": "체험담식 효과 표현 2곳 순화, 반복 문장 틀 하나 바꿈"
+  },
+  "sitting-all-day": {
+   "date": "2026-11-29",
+   "fix": "'운동만큼, 어쩌면 그 이상' 비교 단정 순화, 체험담식 표현 2곳·반복 문장 틀 정리"
+  },
+  "sleep-after-upsetting-day": {
+   "date": "2026-11-29",
+   "fix": "먼저 확인을 실제 응급 신호(가슴 통증)+109 한 줄로 교체, '상담 창구·상담 받기' 권유를 진료실 안내로, 체험담식 표현·반복 틀 정리"
+  },
+  "study-calf-heaviness-long-sitting": {
+   "date": "2026-11-29",
+   "fix": "체험담식 효과 표현 3곳(본문·FAQ) 순화"
+  },
+  "sunday-night-dread-sleep": {
+   "date": "2026-11-29",
+   "fix": "먼저 확인의 생활 문제(매일 밤 걱정·등교 두려움)를 실제 응급 신호+109로 교체, 체험담식 효과 표현 3곳 순화"
+  },
+  "team-dinner-survival": {
+   "date": "2026-11-29",
+   "fix": "체험담식 효과 표현 2곳 순화"
   }
  }
 }

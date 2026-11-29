@@ -6283,5 +6283,225 @@
       "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a calm kitchen counter with a bowl of vegetables, a glass of water and a wooden spoon in morning light, ivory and soft peach palette",
       "still": true
     }
+  ],
+  "child-holding-food-in-mouth": [
+    {
+      "before": "먼저 이렇게 여쭙",
+      "scene": "a small plain ceramic rice bowl and a small wooden spoon on a light oak dining table in soft morning light, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "먼저 이렇게 여쭙",
+      "scene": "a plain white plate with a few small portions of soft steamed vegetables and rice beside a small spoon, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "일상에서 먼저",
+      "scene": "a simple dining table set for a family meal with two large bowls and one small bowl, warm window light, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "한의원에서 함께",
+      "scene": "a bowl of soft porridge with gentle steam on a linen placemat, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "이렇게 기록해",
+      "scene": "a blank open notebook and a wooden pencil next to a small empty bowl on a table, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "feeling-unwell-on-appointment-day": [
+    {
+      "before": "먼저 이렇게 여쭙",
+      "scene": "a mug of warm tea and a folded knit blanket on a windowsill in winter light, nothing else, still life, absolutely no people, no hands, no text, no letters, no numbers, no clocks, no gauges, plain unbranded objects"
+    },
+    {
+      "before": "먼저 이렇게 여쭙",
+      "scene": "a plain smartphone lying face down on a wooden table beside a steaming cup, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "일상에서 먼저",
+      "scene": "a folded blanket and a cup of warm barley tea on a sofa arm in soft light, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "한의원에서 함께",
+      "scene": "a quiet bright clinic waiting corner with an empty wooden chair and a small plant, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "이렇게 기록해",
+      "scene": "a blank open notebook with a pen and a cup of tea on a desk by the window, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "held-in-anger-chest-heat-rising": [
+    {
+      "before": "먼저 이렇게 여쭙",
+      "scene": "an empty chair by a half open window with a sheer curtain moving in cool air, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "먼저 이렇게 여쭙",
+      "scene": "a glass of cool water with condensation on a kitchen table in evening light, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "일상에서 먼저",
+      "scene": "a pair of plain sneakers by an open front door leading to a quiet autumn path, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "한의원에서 함께",
+      "scene": "a wooden tray with a small teapot and one cup in a calm room, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "이렇게 기록해",
+      "scene": "a blank journal and a fountain pen on a dark wooden desk under a warm lamp, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "small-symptom-big-illness-worry-searching": [
+    {
+      "before": "먼저 이렇게 여쭙",
+      "scene": "a smartphone lying face down on a rumpled white bed sheet under a dim warm bedside lamp, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "먼저 이렇게 여쭙",
+      "scene": "a closed laptop and a cold cup of coffee on a desk late at night, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "일상에서 먼저",
+      "scene": "an open light wood drawer containing only one black smartphone lying face down, nothing else on the cabinet, still life, absolutely no people, no hands, no text, no letters, no numbers, no clocks, no gauges, plain unbranded objects"
+    },
+    {
+      "before": "한의원에서 함께",
+      "scene": "a calm wooden table with a warm cup of herbal tea and a small green plant, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "이렇게 기록해",
+      "scene": "a blank notepad with a pencil beside a small analog hourglass, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "small-decisions-hard-hesitation-tired": [
+    {
+      "before": "먼저 이렇게 여쭙",
+      "scene": "two different plain lunch bowls side by side on a table, seen from above, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "먼저 이렇게 여쭙",
+      "scene": "several plain folded sweaters in neutral colors laid on a bed in morning light, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "일상에서 먼저",
+      "scene": "a simple breakfast tray with rice, soup and one side dish near a window, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "한의원에서 함께",
+      "scene": "a quiet room with a wooden bench, a cushion and soft daylight, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "이렇게 기록해",
+      "scene": "one completely blank sheet of cream paper with a single wooden pencil on a plain desk, seen from above, still life, absolutely no people, no hands, no text, no letters, no numbers, no clocks, no gauges, plain unbranded objects"
+    }
+  ],
+  "meal-time-runny-nose-hot-spicy-food": [
+    {
+      "before": "먼저 이렇게 여쭙",
+      "scene": "a steaming earthenware pot of red spicy stew on a restaurant table with a stack of plain white napkins, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "먼저 이렇게 여쭙",
+      "scene": "a bowl of clear hot soup with rising steam and a spoon on a wooden table, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "일상에서 먼저",
+      "scene": "a bowl of mild soup cooling beside a glass of room temperature water, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "한의원에서 함께",
+      "scene": "a calm table with a cup of warm tea and a folded plain handkerchief, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "이렇게 기록해",
+      "scene": "a blank notebook and pen next to an empty soup bowl, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "swallowing-sore-throat-early-days": [
+    {
+      "before": "먼저 이렇게 여쭙",
+      "scene": "a mug of warm water and a folded soft knit scarf on a wooden nightstand, frosty window behind, still life, absolutely no people, no hands, no text, no letters, no numbers, no clocks, no gauges, plain unbranded objects"
+    },
+    {
+      "before": "먼저 이렇게 여쭙",
+      "scene": "a plain round ceramic bowl of water on a windowsill beside drying white cotton towel, soft winter light, still life, absolutely no people, no hands, no text, no letters, no numbers, no clocks, no gauges, plain unbranded objects"
+    },
+    {
+      "before": "일상에서 먼저",
+      "scene": "a bowl of warm porridge and a spoon on a light wooden table, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "한의원에서 함께",
+      "scene": "a quiet desk with a ceramic cup of tea and a small plant in soft light, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "이렇게 기록해",
+      "scene": "a blank notebook with a pencil and a glass of water on a bedside table, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "dermatographism-scratch-raised-lines": [
+    {
+      "before": "먼저 이렇게 여쭙",
+      "scene": "folded soft plain cotton clothes in cream color on a bed in natural light, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "먼저 이렇게 여쭙",
+      "scene": "a plain unlabeled white cream jar and a soft cotton towel on a bathroom shelf, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "일상에서 먼저",
+      "scene": "two folded white cotton towels and a small green plant on a bright bathroom shelf, still life, absolutely no people, no hands, no text, no letters, no numbers, no clocks, no gauges, plain unbranded objects"
+    },
+    {
+      "before": "한의원에서 함께",
+      "scene": "a calm wooden table with a cup of tea and a folded linen cloth, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "이렇게 기록해",
+      "scene": "a blank open notebook with one wooden pencil and a pair of reading glasses on a linen cloth, still life, absolutely no people, no hands, no text, no letters, no numbers, no clocks, no gauges, plain unbranded objects"
+    }
+  ],
+  "nummular-eczema-coin-patches-winter": [
+    {
+      "before": "먼저 이렇게 여쭙",
+      "scene": "a soft wool blanket and plain cotton pajamas folded on a chair beside a radiator in winter light, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "먼저 이렇게 여쭙",
+      "scene": "a plain unlabeled white moisturizer jar with a smooth swirl of cream on a stone tray, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "일상에서 먼저",
+      "scene": "a small humidifier with gentle mist in a cozy bedroom in winter, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "한의원에서 함께",
+      "scene": "a quiet corner with a wooden stool, folded white towel and a small plant, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "이렇게 기록해",
+      "scene": "a completely blank cream notebook with a single wooden pencil and a small plant on a desk, seen from above, still life, absolutely no people, no hands, no text, no letters, no numbers, no clocks, no gauges, plain unbranded objects"
+    }
+  ],
+  "angular-cheilitis-mouth-corner-cracks": [
+    {
+      "before": "먼저 이렇게 여쭙",
+      "scene": "a plain unlabeled lip balm tin open on a folded linen cloth, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "먼저 이렇게 여쭙",
+      "scene": "a glass of water beside a stack of folded white towels on a bright bathroom counter, still life, absolutely no people, no hands, no text, no letters, no numbers, no clocks, no gauges, plain unbranded objects"
+    },
+    {
+      "before": "일상에서 먼저",
+      "scene": "a colorful plain bowl of steamed vegetables, egg and rice on a wooden table, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "한의원에서 함께",
+      "scene": "a calm tea setting with a ceramic cup and teapot in soft light, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "이렇게 기록해",
+      "scene": "a blank notebook and pencil beside a small glass of water, objects only, no people, no hands, plain unbranded items, no text"
+    }
   ]
 }

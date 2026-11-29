@@ -6987,5 +6987,819 @@
       "before": "마치며",
       "scene": "a steaming cup of tea on a windowsill with snow outside, objects only, no people, no hands, plain unbranded items, no text"
     }
+  ],
+  "shockwave-biceps-tendon-front-shoulder": [
+    {
+      "before": "왜 어깨 앞쪽",
+      "scene": "a canvas tote bag with its strap hanging from a wooden coat hook in a bright hallway, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "먼저 이렇게",
+      "scene": "a high open wooden shelf holding folded blankets and a woven basket, morning light, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "일상에서 먼저",
+      "scene": "two folded towels and a small cushion on a wooden bench beside a window, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "상황별 예시",
+      "scene": "a tennis racket and a canvas sports bag resting on a wooden floor, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "이렇게 기록해",
+      "scene": "a closed linen notebook and a wooden pencil on a pale oak desk with a sprig of eucalyptus, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "shockwave-trigger-finger-clicking": [
+    {
+      "before": "왜 손가락이",
+      "scene": "a pair of garden pruning shears resting on a folded linen apron on a potting table, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "충격파를 쓸 수",
+      "scene": "a soft folded white towel and a small round smooth wooden ball on a pale clinic side table, still life, objects only, absolutely no people, no hands, no body parts, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "일상에서 먼저",
+      "scene": "a thick soft sponge and a ceramic bowl of warm water on a kitchen counter, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "상황별 예시",
+      "scene": "knitting needles with a half finished cream scarf and a ball of wool in a basket, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "이렇게 기록해",
+      "scene": "a blank open notebook with a thick rounded pencil beside a ceramic mug, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "shockwave-carpal-tunnel-research-so-far": [
+    {
+      "before": "왜 손이 저릴",
+      "scene": "a smooth wooden desk with a soft grey fabric wrist cushion and a small green plant by a window, still life, objects only, absolutely no people, no hands, no body parts, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "연구는 어디까지",
+      "scene": "a magnifying glass resting on a single completely blank white sheet of paper on an empty wooden table, still life, objects only, absolutely no people, no hands, no body parts, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "일상에서 먼저",
+      "scene": "a soft rolled hand towel on a desk next to a plain computer mouse, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "상황별 예시",
+      "scene": "a mixing bowl with a wooden whisk and a rolling pin on a flour dusted counter, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "이렇게 기록해",
+      "scene": "a small blank spiral notepad on a bedside table in soft dawn light, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "shockwave-low-back-muscle-knot-myofascial": [
+    {
+      "before": "왜 허리 근육이",
+      "scene": "a pair of plain cardboard moving boxes stacked in an empty bright room, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "근막통과",
+      "scene": "a smooth grey river stone and a coil of soft cotton rope on a linen cloth, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "일상에서 먼저",
+      "scene": "a foam exercise roller and a rolled mat on a wooden floor by a curtain, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "하루 일과",
+      "scene": "an office chair pushed back from a tidy desk with a window view of winter trees, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "오시기 전에",
+      "scene": "a folded pair of loose comfortable grey trousers and a plain top on a wooden stool, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "shockwave-tailbone-pain-hard-to-sit": [
+    {
+      "before": "왜 꼬리뼈가",
+      "scene": "a hard wooden chair standing alone beside a bright window, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "일상에서 먼저",
+      "scene": "a ring shaped soft seat cushion on a wooden office chair, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "앉는 하루를",
+      "scene": "a tall wooden standing desk with a plain ceramic mug and a vase of dried grass, no electronics, still life, objects only, absolutely no people, no hands, no body parts, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "주변에서 도와줄",
+      "scene": "a tray with two cups of warm tea on a low living room table with floor cushions, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "오시기 전에",
+      "scene": "a canvas bag with a folded cardigan and a plain paper envelope on an entryway bench, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "shockwave-piriformis-deep-buttock-leg-tingling": [
+    {
+      "before": "왜 엉덩이 깊은",
+      "scene": "a long park bench under bare winter trees with soft afternoon sun, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "이상근 통증과",
+      "scene": "a worn plain brown leather wallet placed on a wooden table beside a set of keys, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "일상에서 먼저",
+      "scene": "a blue exercise mat and a small round cushion on a sunlit floor, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "운전하거나",
+      "scene": "an empty beige car seat with a small rolled cushion at the lower back, viewed from the open door, still life, objects only, absolutely no people, no hands, no body parts, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "이렇게 기록해",
+      "scene": "a blank open journal and fountain pen next to a glass of water on a windowsill, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "shockwave-back-of-knee-popliteal-pain": [
+    {
+      "before": "왜 무릎 뒤가",
+      "scene": "a flight of gentle wooden indoor stairs with a handrail in soft light, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "일상에서 먼저",
+      "scene": "a long soft cylindrical pillow on a neatly made bed, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "오금이 불룩",
+      "scene": "an ultrasound machine probe on its holder in a calm dim examination room, screen not visible, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "4주 동안",
+      "scene": "a blank open notebook with ruled pages and a pencil on a breakfast table, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "허벅지 뒤와",
+      "scene": "a plain fabric stretching strap coiled on a yoga mat, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "shockwave-shin-front-pain-new-runner": [
+    {
+      "before": "왜 달리기를",
+      "scene": "a pair of new plain running shoes on a doorstep in early morning light, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "근육과 막",
+      "scene": "an empty red running track curving in morning mist, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "달리기를 다시",
+      "scene": "a winding flat dirt walking trail through a quiet Korean park, empty, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "신발과 달리는",
+      "scene": "two pairs of plain athletic shoes side by side with worn soles showing, wooden floor, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "이렇게 기록해",
+      "scene": "a plain water bottle, a folded sports towel and a blank notepad on a bench, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "shockwave-calf-muscle-knot-night-cramp": [
+    {
+      "before": "왜 종아리가",
+      "scene": "a dim bedroom at night with a rumpled white duvet at the foot of the bed, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "쥐가 나는 것과",
+      "scene": "a pair of thick warm knitted socks folded on a bed, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "일상에서 먼저",
+      "scene": "a shallow wooden foot basin with warm water and a white towel, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "밤에 쥐가",
+      "scene": "a warm bedside lamp beside a neatly turned down bed and soft slippers, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "복용 중인 약",
+      "scene": "a clear glass pitcher of water and a glass on a bedside table with warm lamp, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "shockwave-heel-spur-calcaneal-bone-growth": [
+    {
+      "before": "왜 뼈가 자랐",
+      "scene": "a closed plain brown paper envelope lying on an empty pale oak desk beside a potted plant, still life, objects only, absolutely no people, no hands, no body parts, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "체외충격파는 이런",
+      "scene": "a quiet treatment room with a treatment bed, a rolled towel at its foot end, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "왜 충격파 전에",
+      "scene": "a clear unlabeled gel bottle and a folded white towel on a clinic tray, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "일상에서 먼저",
+      "scene": "a pair of soft cushioned indoor slippers beside a bed on a wooden floor, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "이렇게 기록해",
+      "scene": "a blank notebook with a pen next to a pair of leather shoes by a door, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "shockwave-between-toes-numb-morton-neuroma": [
+    {
+      "before": "왜 발가락 사이",
+      "scene": "a pair of narrow pointed dress shoes standing on a wooden floor, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "왜 발만 보지",
+      "scene": "a small glass jar of whole grains and a bowl of greens on a wooden table, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "왜 충격파보다",
+      "scene": "a pair of wide rounded comfortable walking shoes on an entryway bench, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "신발을 고르거나",
+      "scene": "a quiet shoe fitting stool with plain unbranded shoes arranged on a low shelf, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "이렇게 기록해",
+      "scene": "a blank open notebook on a low table with a soft rug and warm evening light, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "shockwave-old-ankle-sprain-lingering-pain": [
+    {
+      "before": "왜 한참 지났",
+      "scene": "an uneven old stone path with fallen leaves in a quiet garden, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "왜 어떤 날은",
+      "scene": "rain drops on a window with a view of a wet empty sidewalk, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "왜 발목만이",
+      "scene": "a pair of ankle high walking boots with loosened laces on a wooden floor, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "걸음을 이렇게",
+      "scene": "a flat empty wooden boardwalk through golden reeds at sunset, still life, objects only, absolutely no people, no hands, no body parts, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "이렇게 기록해 오시면",
+      "scene": "a blank pocket notebook and pencil on a wooden bench in a park, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "shockwave-why-ask-where-it-hurts-during-session": [
+    {
+      "before": "왜 가장 아픈",
+      "scene": "a quiet treatment bed with a neatly folded white sheet and a round bolster pillow, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "왜 반응을 들으며",
+      "scene": "two empty wooden chairs facing each other beside a small table with tea, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "왜 처음에는",
+      "scene": "a single soft candle-like warm lamp on a clinic side table with a folded towel, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "받은 직후에도",
+      "scene": "a ceramic cup of warm water on a tray beside a folded blanket in a calm room, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "이렇게 기록해",
+      "scene": "a blank clipboard with white paper and a wooden pencil on a consultation desk, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "shockwave-why-gentle-needling-right-after": [
+    {
+      "before": "왜 충격파 직후",
+      "scene": "a calm treatment room with soft curtains and a neatly prepared bed, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "왜 침 뒤에",
+      "scene": "a folded warm blanket on a treatment bed in warm light, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "왜 멍과 뻐근함",
+      "scene": "a white cotton towel and a small ceramic bowl on a pale wooden shelf, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "치료받는 날의",
+      "scene": "a bright clinic corridor with wooden doors and a green plant, empty, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "이렇게 기록해",
+      "scene": "an open blank notebook and a pen on a waiting area table with a cup of tea, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "shockwave-vs-magnetic-field-therapy-difference": [
+    {
+      "before": "왜 두 가지가",
+      "scene": "two different smooth stones placed side by side on a linen cloth in soft light, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "두 가지는 우리",
+      "scene": "two neatly arranged treatment beds separated by a light curtain in a bright room, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "왜 자기장은",
+      "scene": "a small shallow ceramic tray holding plain metal keys and a few smooth coins on a wooden table, still life, objects only, absolutely no people, no hands, no body parts, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "치료실에서는",
+      "scene": "a quiet treatment room corner with a wooden stool and stacked white towels, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "이렇게 기록해",
+      "scene": "two blank notebooks side by side with one pencil on an oak desk, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "shockwave-focused-vs-radial-how-we-choose": [
+    {
+      "before": "왜 충격파 방식이",
+      "scene": "ripples spreading on still water in a ceramic bowl, top view, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "일상에서 먼저",
+      "scene": "a rolled towel and a soft ball on a wooden floor in morning light, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "진료실에서 기계",
+      "scene": "a consultation desk with two empty chairs and a small potted plant, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "왜 기계를 정하기",
+      "scene": "two empty ceramic cups of different sizes on a folded linen cloth in calm window light, still life, objects only, absolutely no people, no hands, no body parts, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "이렇게 기록해",
+      "scene": "a blank open notebook and a wooden ruler on a desk, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "shockwave-no-response-what-next": [
+    {
+      "before": "왜 반응이 뚜렷",
+      "scene": "a misty window with a quiet view of a winter courtyard, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "일상에서 먼저",
+      "scene": "a small potted plant being given light on a sunny windowsill with a watering can, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "반응을 어떻게",
+      "scene": "a small stack of smooth flat stones balanced on a wooden shelf in soft light, still life, objects only, absolutely no people, no hands, no body parts, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "다른 곳에서 받은",
+      "scene": "a plain manila folder with blank white sheets on a wooden table, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "이렇게 기록해",
+      "scene": "a row of blank index cards and a pencil laid out on a table, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "shockwave-with-diabetes-what-to-check": [
+    {
+      "before": "왜 당뇨가 있으면",
+      "scene": "a balanced home meal with brown rice, vegetables and soup in plain bowls, top view, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "먼저 이렇게",
+      "scene": "a glass of water and a small bowl of nuts on a bright kitchen table, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "받기로 했다면",
+      "scene": "a folded white towel and a pair of clean cotton socks on a treatment bed, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "검사 결과를",
+      "scene": "a plain envelope and folded blank papers beside reading glasses on a desk, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "이렇게 기록해",
+      "scene": "a blank notebook, a pencil and a green apple on a wooden table, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "shockwave-poor-sleep-and-pain-after-session": [
+    {
+      "before": "왜 잠을 못 자면",
+      "scene": "a dark bedroom with moonlight falling on an unmade bed, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "일상에서 먼저",
+      "scene": "a cup of warm caffeine free tea beside a soft lamp in the evening, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "잠 이야기를",
+      "scene": "a quiet consultation corner with a soft armchair and a small table, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "잠 기록은",
+      "scene": "a blank open notebook and pencil on a bedside table beside a small lamp, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "이렇게 기록해",
+      "scene": "morning sunlight through white curtains onto a neatly made bed, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "child-atopic-bath-moisturizer-routine": [
+    {
+      "before": "왜 목욕과 보습",
+      "scene": "a small white bathtub with gentle steam and a folded soft towel in a bright bathroom, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "목욕은 이렇게",
+      "scene": "a wooden bath stool with a plain ceramic cup and a folded cotton cloth, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "물기를 닦는",
+      "scene": "a stack of very soft cream colored cotton towels on a shelf, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "손톱·옷·이불",
+      "scene": "folded tiny plain cotton clothes in neutral colors in a woven basket, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "잠과 소화",
+      "scene": "a bowl of warm porridge and a small wooden spoon on a light table, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "dyshidrotic-eczema-summer-monsoon-recurrence-notes": [
+    {
+      "before": "왜 장마와 여름",
+      "scene": "heavy summer rain on a window with green leaves outside, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "한 해",
+      "scene": "four small ceramic pots with different seasonal leaves lined up on a windowsill, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "땀과 습도",
+      "scene": "a plain small dehumidifier without logo beside a folded towel on a wooden floor, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "닿는 것도",
+      "scene": "a pair of cotton gloves and plain rubber gloves drying near a sink, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "장마 전에",
+      "scene": "a wet folded umbrella in a ceramic stand at a bright doorway, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "nummular-eczema-same-spot-returns": [
+    {
+      "before": "왜 하필 같은",
+      "scene": "round water drop rings on a pale wooden table in soft light, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "왜 진물 단계",
+      "scene": "two small white ceramic dishes, one with water and one empty, on a linen cloth, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "왜 겨울 말고",
+      "scene": "a window half open to a spring garden with a sheer curtain moving, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "일상에서 먼저",
+      "scene": "a plain unlabeled white moisturizer jar with lid off and a cotton towel, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "이렇게 기록해",
+      "scene": "a blank open notebook with colored pencils on a wooden desk, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "tight-flat-scar-new-flesh-needle-guide": [
+    {
+      "before": "왜 흉터가",
+      "scene": "a neatly stitched seam on folded beige linen fabric, macro view, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "왜 상처 회복",
+      "scene": "a neatly folded stack of soft white cotton cloth and a small empty ceramic bowl on a stone shelf, still life, objects only, absolutely no people, no hands, no body parts, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "추운 날",
+      "scene": "a frosty window with a wool scarf draped on a chair, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "진료 때 가져",
+      "scene": "a small stack of printed photographs face down and a blank paper on a desk, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "일상에서 먼저",
+      "scene": "a plain unlabeled body oil bottle and a soft towel on a wooden tray, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "menopause-flushed-face-itch-dry-skin": [
+    {
+      "before": "왜 갱년기 즈음",
+      "scene": "a plain folding paper fan resting on a wooden table in soft evening light, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "왜 열이 오르는",
+      "scene": "a dry cracked clay dish beside a small glass of water on linen, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "열이 확 오르는",
+      "scene": "a glass of cool water with condensation beside an open window with a breeze in the curtain, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "일상에서 먼저",
+      "scene": "layered thin cotton cardigans folded on a chair, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "이렇게 기록해",
+      "scene": "a blank diary with a ribbon bookmark and a cup of barley tea, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "postpartum-rough-cracked-hands-feet": [
+    {
+      "before": "왜 출산 뒤에",
+      "scene": "freshly washed tiny white cloths hanging on a small indoor drying rack, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "왜 찬물 때문",
+      "scene": "a kitchen tap with a gentle stream of water into a clean sink, steam rising, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "왜 손이 거칠어도",
+      "scene": "plain unbranded baby bottles drying on a wooden rack in morning light, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "보습제를 놓아",
+      "scene": "a plain unlabeled hand cream tube on a small tray beside a rocking chair, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "일상에서 먼저",
+      "scene": "cotton gloves and soft socks folded on a bed, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "pregnancy-melasma-stretch-marks-care": [
+    {
+      "before": "왜 임신 중에 기미",
+      "scene": "bright sunlight through linen curtains onto a dressing table, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "왜 햇빛 가리기",
+      "scene": "a wide brimmed straw hat and a folded light scarf on a wooden chair, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "왜 임신 중에는 약",
+      "scene": "a high white shelf with one closed plain wooden box and a trailing green plant, still life, objects only, absolutely no people, no hands, no body parts, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "배와 허벅지",
+      "scene": "a plain unlabeled cream jar and a soft towel on a bedroom side table, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "이렇게 기록해",
+      "scene": "a blank notebook beside a small vase with a white flower, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "stretch-marks-red-itchy-striae-care": [
+    {
+      "before": "왜 튼살은 붉게",
+      "scene": "soft folds of pale peach silk fabric in window light, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "임신선, 성장선",
+      "scene": "a coil of soft cream cotton ribbon on a linen cloth by a window, still life, objects only, absolutely no people, no hands, no body parts, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "붉은 시기와",
+      "scene": "two folded towels, one soft pink and one white, on a bathroom shelf, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "사춘기 아이",
+      "scene": "a plain school style backpack and sneakers by a bedroom door, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "거울 앞에서",
+      "scene": "a standing mirror covered with a linen cloth in a bright room, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "milia-skin-tags-small-bumps-scope": [
+    {
+      "before": "왜 하얀 알갱이",
+      "scene": "a few small white pearls and smooth beige pebbles on a ceramic plate, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "비립종은 이런",
+      "scene": "a plain soft face towel and unlabeled cleansing bowl by a bathroom window, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "쥐젖은 마찰",
+      "scene": "a thin gold chain necklace and a soft collar shirt folded on a table, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "손으로 뜯거나",
+      "scene": "a closed small wooden box on a clean bathroom counter, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "한의원에서는",
+      "scene": "a calm consultation desk with a teapot and two cups, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "insect-bite-big-swelling-long-itch-care": [
+    {
+      "before": "왜 어떤 사람은",
+      "scene": "a mosquito net draped softly over a neatly made bed in evening light, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "모기, 진드기",
+      "scene": "a grassy hiking trail with tall grass in summer, empty, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "처음 하루",
+      "scene": "a cloth wrapped cold pack on a ceramic plate with a glass of ice water, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "밤에 가려워",
+      "scene": "a dim bedroom with a closed window screen and a small lamp, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "겨울에도",
+      "scene": "folded thick winter blankets airing on a balcony rail in sunlight, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "sun-allergy-photosensitivity-red-itchy-skin": [
+    {
+      "before": "왜 햇볕을 쬐면",
+      "scene": "strong summer sunlight casting sharp leaf shadows on a white wall, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "햇볕 반응은",
+      "scene": "a window blind half closed with striped sunlight on a wooden floor, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "약과 화장품",
+      "scene": "two plain unlabeled cosmetic bottles on a sunlit windowsill, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "햇볕을 피하되",
+      "scene": "a plain beige parasol leaning beside a doorway with bright street light, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "아이와 야외",
+      "scene": "a woven straw hat and a plain white water flask on an empty wooden garden bench in dappled summer shade, still life, objects only, plain unbranded items, no text"
+    }
+  ],
+  "burn-scald-low-temp-burn-red-marks-after": [
+    {
+      "before": "왜 데인 자국",
+      "scene": "a steaming plain kettle on a kitchen counter away from the edge, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "전기장판",
+      "scene": "a folded electric heating pad without logo on a bed with its cord neatly coiled, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "막 데인 직후",
+      "scene": "cool running water from a tap into a white basin, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "상처가 아문 뒤",
+      "scene": "a plain unlabeled ointment tube and soft gauze on a ceramic tray, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "아이와 어르신",
+      "scene": "a cloth covered hot water bottle resting on a chair beside a folded blanket, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "varicose-veins-stasis-dermatitis-leg-itch": [
+    {
+      "before": "왜 다리 정맥이",
+      "scene": "a tall kitchen counter with a cushioned standing mat on the floor, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "하지정맥과",
+      "scene": "a blue glazed vase with branching twigs on a pale table, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "종아리 근육은",
+      "scene": "a wide empty walking path with soft morning shadows beside a stream, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "몸이 붓는 것과",
+      "scene": "a low ottoman with a firm cushion in front of an armchair, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "이렇게 기록해",
+      "scene": "a blank notebook and pencil next to a pair of long cotton socks, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "daily-hair-shedding-count-normal-range": [
+    {
+      "before": "왜 머리카락은",
+      "scene": "a natural bristle wooden hairbrush on a white bathroom counter, clean, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "개수보다",
+      "scene": "a shallow ceramic dish and a wide tooth wooden comb on linen, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "머리 감는 습관",
+      "scene": "a plain unlabeled shampoo bottle and a basin in a bright bathroom, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "몸이 지쳐서",
+      "scene": "a slightly drooping houseplant on a sunny table with a watering can, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "계절과 나이",
+      "scene": "fallen autumn leaves on a wooden porch, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "eyebrow-eyelash-thinning-loss-guide": [
+    {
+      "before": "왜 눈썹과",
+      "scene": "a soft small brush with natural bristles on a ceramic tray, macro view, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "눈썹이 비는",
+      "scene": "fine feathers laid in a gentle arc on white linen, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "눈 주변 습관",
+      "scene": "round cotton pads and a plain unlabeled glass bottle on a vanity, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "몸 전체의 피로",
+      "scene": "reading glasses resting on a closed book without title beside a warm lamp, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "이렇게 기록해",
+      "scene": "a blank notebook and a pencil by a window with soft light, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "perioral-dermatitis-red-bumps-around-mouth": [
+    {
+      "before": "왜 입 주변에만",
+      "scene": "a plain white ceramic cup and a folded napkin on a breakfast table, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "바르던 연고",
+      "scene": "several plain unlabeled white tubes gathered in a small basket, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "치약과 마스크",
+      "scene": "a bamboo toothbrush in a ceramic cup and a plain fabric mask folded on a counter, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "속이 불편하고",
+      "scene": "a bowl of warm mild rice porridge with a wooden spoon, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "세안과 보습",
+      "scene": "a single plain unlabeled moisturizer bottle and one towel on a nearly empty shelf, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "acanthosis-nigricans-dark-thick-skin-folds": [
+    {
+      "before": "왜 접히는 곳이",
+      "scene": "soft folds of thick beige knit fabric, macro view, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "때·색소",
+      "scene": "a rough bath cloth hanging unused on a hook beside a soft towel, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "피부만이 아니라",
+      "scene": "a plate of colorful vegetables and mixed grain rice, top view, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "식사 간격",
+      "scene": "a simple table setting with one bowl, spoon and chopsticks in morning light, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "건강검진 결과지",
+      "scene": "a plain envelope with folded blank sheets and a pen on a consultation desk, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "yellow-skin-whole-body-itch-check-first": [
+    {
+      "before": "왜 피부에 아무것도",
+      "scene": "a quiet bedroom at night with twisted white sheets under a small lamp, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "노랗게 보이는",
+      "scene": "a basket of tangerines and a carrot beside a window in natural white light, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "가려움이 피부",
+      "scene": "a magnifying glass resting on a blank notebook on a desk, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "원내 혈액 검사",
+      "scene": "empty unlabeled clear test tubes in a small rack on a clean white lab counter, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "이렇게 기록해",
+      "scene": "a blank open notebook, pencil and a glass of water on a table, objects only, no people, no hands, plain unbranded items, no text"
+    }
   ]
 }

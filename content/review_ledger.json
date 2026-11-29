@@ -7204,6 +7204,54 @@
   "forties-eye-blur-headache-near-work": {
    "date": "2026-11-29",
    "fix": "'마지막 질문이 중요' 지시 대상 오류(실제는 쉬는 날 질문) 바로잡음, '편하다는 분이 많다'·'아무리 풀어도 굳는다' 단정 순화"
+  },
+  "hiking-summit-headache-dizzy": {
+   "date": "2026-11-29",
+   "fix": "본문 두 곳에 반복된 응급 안내(가슴 통증·두근거림) 삭제, 필요할 때 진료실 혈압 측정 문장 추가"
+  },
+  "late-lunch-dinner-gap-stomach": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인'을 실제 병원 신호(토혈·흑변, 퍼지는 명치 통증)로 교체, 침 설명 중복 정리, 체험담형 효과 문장 순화"
+  },
+  "leaving-work-mind-switch-off": {
+   "date": "2026-11-29",
+   "fix": "109 한 줄로 정리, summary 단정 순화, '~하는 분이 많다' 체험담형 효과 문장 5곳 순화"
+  },
+  "meditation-not-calming-what-else": {
+   "date": "2026-11-29",
+   "fix": "정신건강복지센터 권유 삭제·109 한 줄, 공황 항목을 가슴 통증 신호로 교체, 체험담형 효과 문장 8곳 순화"
+  },
+  "menopause-flush-layers-room-temperature": {
+   "date": "2026-11-29",
+   "fix": "체험담형 효과 문장 순화, FAQ 주말 진료시간에 점심시간 없음 추가"
+  },
+  "monday-morning-body-heavy-start": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인' 109 한 줄·실신/가슴 통증으로 정리, 체험담형 문장 순화, '도움이 될 수 있' 반복 줄임"
+  },
+  "neighbor-noise-irritation-mood": {
+   "date": "2026-11-29",
+   "fix": "정신건강복지센터·경찰 항목 삭제하고 가슴 통증+109 한 줄, '상담 창구'를 층간소음 공공 창구로 명확히, 효과 단정 3곳 순화"
+  },
+  "new-year-diet-resolution": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인'을 저혈당·가슴 통증 신호로 교체(지병 상의는 본문에 이미 있음), 진료실 관찰형 체험담·단정 순화"
+  },
+  "night-shift-meal-timing": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인'을 토혈·흑변·가슴 통증으로 교체, 진료실 혈압 측정 문장 추가, 체험담형 문장 순화"
+  },
+  "notification-overload-mind-rest": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인'을 뇌졸중 신호+109 한 줄로 교체, 체험담형·단정 효과 문장 5곳 순화"
+  },
+  "office-worker-lunch-choices": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인'을 토혈·흑변·고혈당 위급 신호로 교체, '~했다는 분이 많다' 효과 문장 5곳 순화"
+  },
+  "older-adult-appetite-muscle": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인' 모호한 항목 정리, 체험담형 효과 문장 3곳 순화"
   }
  }
 }

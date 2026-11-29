@@ -7060,6 +7060,54 @@
   "menopause-joint-stiffness-fingers-knees": {
    "date": "2026-11-29",
    "fix": "체험담식 표현 4곳 순화, 겹치던 FAQ 2개 중 하나를 찜질 시간 질문으로, '먼저 확인' 류마티스 항목→넘어진 뒤 붓고 못 디딤, 200자 넘는 문단 4개 나눔"
+  },
+  "morning-glass-of-water": {
+   "date": "2026-11-29",
+   "fix": "효과 체험담 말투 4곳 순화(밤에 깨는 횟수·아침이 편해짐 등), 맺음말 단정 순화"
+  },
+  "new-start-adaptation-fatigue": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인'에서 등교·출근 관련 생활 신호 빼고 가슴 통증·숨참+109 한 줄로, 첫 문단 원장님 말투, 체험담('잠드는 시간이 짧아지는 분이 많다' 등) 순화"
+  },
+  "night-after-evening-visit-routine": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인'의 '잠 못 잔 지 일주일' 빼고 가슴 통증·한쪽 팔다리 힘 빠짐으로, 첫 문단 원장님 말투 추가, 체험담 말투 순화"
+  },
+  "night-heating-bedroom-air-circulation": {
+   "date": "2026-11-29",
+   "fix": "체험담('아침 칼칼함이 덜하다는 분이 많아요' 3곳) 순화, '모든 분 맥 먼저' 반복 줄임"
+  },
+  "night-shift-end-headache-dizzy": {
+   "date": "2026-11-29",
+   "fix": "체험담·효과 단정(새벽 졸음을 덜어 줍니다, 온열로 긴장을 풀고) 순화"
+  },
+  "older-adult-early-waking-naps": {
+   "date": "2026-11-29",
+   "fix": "체험담 말투 3곳(제자리를 찾아가는 분들이 많아요 등)·침 효과 단정 순화"
+  },
+  "older-adult-shoulder-raise-night-pain": {
+   "date": "2026-11-29",
+   "fix": "체험담 말투(도움이 되는 분이 많아요, FAQ 편하다는 분이 많습니다)·침 효과 단정 순화"
+  },
+  "outdoor-cold-lunch-stomach-clench": {
+   "date": "2026-11-29",
+   "fix": "'끝을 내놔야 다음 겨울이 편해지는 경우가 많다' 등 효과 단정 2곳 순화"
+  },
+  "pain-child-school-bag-posture": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인'을 실제 병원 먼저 신호(외상 뒤 못 움직임, 허리 통증+열·다리 힘 빠짐)로 교체, 진료 문단 진맥 먼저, 효과 단정 순화"
+  },
+  "pain-driving-seat-setup-posture": {
+   "date": "2026-11-29",
+   "fix": "체험담·효과 단정 순화(몸 상태가 꽤 달라짐 등), 진료 문단 진맥 먼저·반복 정리"
+  },
+  "pain-wall-posture-self-check": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인'의 '저림이 퍼짐'을 '한쪽 팔다리 갑자기 힘 빠짐'으로, 진료 문단 진맥 먼저·반복 정리"
+  },
+  "phlegm-color-what-to-note-winter": {
+   "date": "2026-11-29",
+   "fix": "'도움이 돼요' 반복 줄이고 '모든 분 맥 먼저' 반복 정리"
   }
  }
 }

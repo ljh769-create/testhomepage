@@ -7588,6 +7588,54 @@
   "drowsy-driving-what-to-check": {
    "date": "2026-11-29",
    "fix": "체험담식 문장 순화, 진맥 먼저, '먼저 확인'의 코골이(수면 검사)를 의식 저하·한쪽 마비 신호로 교체(수면 검사 안내는 본문에 유지)"
+  },
+  "electric-mat-sleeping-low-back-stiff-morning": {
+   "date": "2026-11-29",
+   "fix": "'가장 확실한 자료' 표현 순화, 진료 설명을 진맥 먼저로 정리"
+  },
+  "elevated-liver-enzymes-checkup-lifestyle": {
+   "date": "2026-11-29",
+   "fix": "원내 혈액 검사(간 수치·중성지방) 사실 반영, 진단은 내과 안내 문장 보강"
+  },
+  "father-hides-fatigue-family-notice": {
+   "date": "2026-11-29",
+   "fix": "정신건강 전문 상담 권유·가족 상담 권유를 '진료실에서 편하게 말씀'으로 교체, 먼저 확인 목록에 응급 신호(한쪽 팔다리 힘 빠짐) 넣고 109는 한 줄로 분리"
+  },
+  "fifties-sitting-work-evening-legs-heavy": {
+   "date": "2026-11-29",
+   "fix": "'덜하다는/가볍다는 분이 많습니다' 체험담식 표현 4곳 순화"
+  },
+  "hangry-irritable-when-hungry": {
+   "date": "2026-11-29",
+   "fix": "번호 목록을 '- ' 목록으로, 체험담·효과 단정 표현 10곳 순화"
+  },
+  "hard-to-express-feelings-body-tension": {
+   "date": "2026-11-29",
+   "fix": "정신건강 전문 상담 권유 3곳 삭제·교체, 먼저 확인에서 '우울감 2주' 빼고 가슴 통증·마비 신호로, 109 한 줄 분리, 체험담 표현 순화"
+  },
+  "heat-pack-low-temp-burn-caution": {
+   "date": "2026-11-29",
+   "fix": "체험담 표현 3곳 순화, 진료 설명에 진맥 기본 추가"
+  },
+  "holiday-multiple-visits-meal-timing": {
+   "date": "2026-11-29",
+   "fix": "'한결 편해집니다' 등 효과 단정·체험담 4곳 순화"
+  },
+  "hot-vs-cold-pack-which-when": {
+   "date": "2026-11-29",
+   "fix": "'편하다는 분이 많습니다' 반복 9곳 순화(표현 다양화)"
+  },
+  "knitting-sewing-neck-shoulder-thumb": {
+   "date": "2026-11-29",
+   "fix": "체험담 표현 2곳 순화"
+  },
+  "late-dinner-time-and-sleep-gap": {
+   "date": "2026-11-29",
+   "fix": "체험담 표현 3곳 순화, 진맥 문장 중복 정리, 먼저 확인의 반복 신물(생활 문제) 대신 가슴 통증 신호로"
+  },
+  "long-term-acid-medication-tell-clinic": {
+   "date": "2026-11-29",
+   "fix": "첫 문단 '출발점' 중복 정리, 체험담 표현 2곳 순화, 진맥 문장 중복 정리"
   }
  }
 }

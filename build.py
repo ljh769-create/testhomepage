@@ -1758,7 +1758,7 @@ def build_gongjindan():
     ld = clinic_ld("gongjindan.html", f"{title} | {CFG['clinic_name']}", desc, "WebPage",
                    {"@type": "Article", "headline": "공진단 이야기: 대표원장이 설명하는 공진단", "datePublished": "2026-11-25", "author": {"@type": "Person", "name": "이종호", "jobTitle": "대표원장 한의사"}})
     write(ROOT / "gongjindan.html", shell(f"{title} — 대표원장이 설명하는 공진단 | {CFG['clinic_name']}", desc, 0, body, ld, "gongjindan.html", "article",
-                                          hero=hero_html(0, "herbal", title, "진맥 먼저, 맞는 분께만 · 대표원장 이종호", False, img="real/r4-herb-cabinet.jpg")))
+                                          hero=hero_html(0, "herbal", title, "진맥 먼저, 맞는 분께만 · 대표원장 이종호", False, img="herbpub/antler-072.jpg")))
 
 
 def build_inbody():

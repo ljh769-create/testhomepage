@@ -22,6 +22,9 @@ if ! git symbolic-ref -q HEAD >/dev/null; then
 fi
 # 2026-11-29: 배포(worktree 푸시)와 같은 순간에 받으면 같은 .git 을 동시에 써서 한 번 실패하고 다음 회차엔 된다(06:13·09:05·12:08·15:06 알림).
 # 그래서 실패하면 30초 뒤 한 번 더 받아 보고, 그래도 안 될 때만 알린다.
+# 2026-11-29: 빌드가 바꿔 놓고 커밋 안 하는 맨 위 html(doctor-lee·explain 등)이 pull 때마다 autostash 로 묶이던 것 —
+# 빌드가 만든 그대로인 것만 받기 전에 비운다(손댄 흔적 있으면 그대로 둠, 복사본은 .git/gooddream_buildout/). 자세한 건 tools/build_output_guard.py
+python3 tools/build_output_guard.py clean >/dev/null 2>&1
 pull_ok() { git pull -q --rebase --autostash >/dev/null 2>&1; }
 if ! pull_ok && { { [ -d "$GITDIR/rebase-merge" ] || [ -d "$GITDIR/rebase-apply" ]; } && git rebase --abort >/dev/null 2>&1; sleep 30; ! pull_ok; }; then
   # 충돌로 멈췄으면 받기 전 상태로 되돌려 둔다(멈춘 채로 커밋이 쌓이지 않게)
@@ -37,7 +40,9 @@ if [ "${AUTOSTASH_N:-0}" -gt 0 ] && [ -z "$(find "$GITDIR/gooddream_stash_alert"
   python3 tools/notify.py "좋은꿈 홈페이지: 자동 작업 보관분(stash)이 ${AUTOSTASH_N}개 남았습니다. 급하진 않아요 — 미니맥에서 Claude 에게 'hanui stash 정리해줘' 라고 해 주세요." >/dev/null 2>&1
 fi
 
+python3 tools/build_output_guard.py snap >/dev/null 2>&1
 python3 build.py >/dev/null 2>&1 || exit 1
+python3 tools/build_output_guard.py record >/dev/null 2>&1
 python3 tools/check_links.py | grep -q "끊긴 링크 0개" || exit 1
 python3 tools/final_check.py | python3 -c "import json,sys;d=json.load(sys.stdin);sys.exit(0 if d['노량진점']==0 and not d['JSON-LD 오류'] and not d['H1 1개 아닌 페이지'] else 1)" || exit 1
 git add -A guide today.html data llms.txt llms-full.txt sitemap.xml feed.xml index.html queue.html 2>/dev/null

@@ -24,6 +24,7 @@
 사용법:
   python3 tools/pace.py gate      # 지금 돌려도 되면 종료코드 0, 쉬어야 하면 1
   python3 tools/pace.py record <시작epoch> <끝epoch> <출력파일>
+  python3 tools/pace.py plan      # 이번 실행의 모델·생각깊이·서브에이전트 수(주간 99% 맞추기)
   python3 tools/pace.py effort    # 이번 실행에 쓸 생각 깊이
   python3 tools/pace.py status    # 현재 상태 + 최근 점수
 """
@@ -253,6 +254,46 @@ def record(start, end, outfile):
     save(s)
 
 
+# 원장님 11/29 "오푸스 자제, 금요일 충전까지 99% 맞춰 쓰고 멈추지는 말 것":
+# 쉬지 않는 대신 최근 몇 시간의 실측 소모 속도를 '99%까지 남은 속도'와 비교해 단계를 한 칸씩 올리고 내린다. Opus 는 쓰지 않는다.
+TIERS = [("haiku", "medium", 1), ("sonnet", "medium", 2), ("sonnet", "high", 3), ("sonnet", "high", 6)]
+PLAN_SPAN = 3 * 3600       # 사용률이 1% 단위라 3시간은 봐야 속도가 보인다(단계 변경도 3시간에 한 번까지)
+PLAN_LOOKBACK = 6 * 3600
+
+
+def next_plan(s, w, w_reset, now):
+    """상태 s 를 갱신하고 (단계, 설명) 반환. 실측값만 받는 순수 계산."""
+    p = s.get("plan") or {}
+    if abs(p.get("reset", 0) - w_reset) > 3600:      # 새 주
+        p = {"reset": w_reset, "tier": 1, "tier_t": now, "samples": []}
+    p["samples"] = [x for x in p["samples"] if now - x[0] <= PLAN_LOOKBACK] + [[now, w]]
+    hours = max(0.5, (w_reset - now) / 3600)
+    need = max(0.0, TARGET * 100 - w) / hours
+    since = [x for x in p["samples"] if x[0] >= p["tier_t"]]
+    rate = None
+    if since and now - since[0][0] >= PLAN_SPAN:
+        rate = (w - since[0][1]) / ((now - since[0][0]) / 3600)
+        step = -1 if rate > need * 1.25 else 1 if rate < need * 0.75 else 0
+        new = min(len(TIERS) - 1, max(0, p["tier"] + step))
+        if new != p["tier"]:
+            p["tier"], p["tier_t"] = new, now
+    s["plan"] = p
+    tier = 0 if w >= 97 and hours > 3 else p["tier"]   # 너무 일찍 100% 에 닿아 멈추지 않게
+    msg = f"이번 주 {w}%, 99%까지 시간당 {need:.2f}% 필요" + (f", 최근 {rate:.2f}%" if rate is not None else "") + f", 단계 {tier}"
+    return tier, msg
+
+
+def plan():
+    s, now = load(), time.time()
+    u = read_usage(now)
+    if u and u.get("w_reset"):
+        tier, msg = next_plan(s, u["w"], u["w_reset"], now)
+        save(s)
+    else:
+        tier, msg = (s.get("plan") or {}).get("tier", 1), "실측 실패, 직전 단계 유지"
+    return (*TIERS[tier], msg)
+
+
 def status():
     s = load()
     u = s.get("last_usage") or {}
@@ -280,10 +321,10 @@ if __name__ == "__main__":
         print(max(0, int(load().get("hit_until", 0) - time.time())))
     elif cmd == "clearhit":   # 리셋 시각이 지나 한도 표시를 지움
         s = load(); s["hit_until"] = 0; save(s)
-    elif cmd == "model":   # 원장님 11/29 "소넷으로 쉬지 말고, 아니면 하이쿠로": 이번 주 85% 넘으면 haiku
-        u = read_usage(time.time()) or {}
-        w = u.get("w")
-        print("haiku" if isinstance(w, (int, float)) and w >= 85 else "sonnet")
+    elif cmd == "plan":   # 출력: 모델 생각깊이 서브에이전트수 (주간 99% 맞추기)
+        m, e, n, msg = plan()
+        print(m, e, n)
+        print(msg, file=sys.stderr)
     elif cmd == "effort":
         e = load().get("effort")
         print(e if e in EFFORTS else "xhigh")

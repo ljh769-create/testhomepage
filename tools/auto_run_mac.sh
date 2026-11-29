@@ -76,8 +76,6 @@ bash tools/sync_memory.sh >/dev/null 2>&1 || true   # 두 컴퓨터 장기기억
 python3 tools/ga4_views.py >/dev/null 2>&1 || true   # 최상위 원칙 ①(11/28): GA4 조회·클릭 → content/_views.json (보강 순서·문의 개선에 씀)
 date > "$LOCK"
 log "자동 작업 시작"
-EFFORT="$(python3 tools/pace.py effort 2>/dev/null || echo xhigh)"
-log "지능: $EFFORT"
 # 원장님 지시(2026-11-26 "리필되면 바로 시작하고 알람주고"): 한도 중이면 짧게 확인만 하고, 풀렸으면 바로 알림 뒤 시작
 if [ -f "$FLAG" ]; then
   PROBE="$(claude -p "ok" --model sonnet 2>&1 | tail -2 | tr '\n' ' ')"
@@ -87,9 +85,16 @@ if [ -f "$FLAG" ]; then
   rm -f "$FLAG"; notify "토큰이 리필되어 작업을 바로 시작합니다 ($(date '+%m-%d %H:%M'))"
   ( bash "$PROJ/tools/wake_all.sh" & )   # 다른 Claude 창도 모두 깨우기(원장님 11/27)
 fi
-MODEL="$(python3 tools/pace.py model 2>/dev/null || echo sonnet)"; [ "$MODEL" = haiku ] || MODEL=sonnet
-log "모델: $MODEL"
-if [ "$MODEL" = haiku ]; then OUT="$(claude -p "$PROMPT" --model haiku 2>&1)"; else OUT="$(claude -p "$PROMPT" --model sonnet --effort high 2>&1)"; fi
+# 원장님 11/29 "오푸스 자제, 금요일 충전까지 99% 맞춰 쓰고 멈추지는 말 것": 모델·생각 깊이·서브에이전트 수를 pace.py plan 이 정함
+PLAN_ERR="$(mktemp)"
+read -r MODEL EFF AGENTS <<< "$(python3 tools/pace.py plan 2>"$PLAN_ERR")"
+[ "$MODEL" = haiku ] || MODEL=sonnet
+case "$EFF" in medium|high) ;; *) EFF=medium ;; esac
+case "$AGENTS" in [1-6]) ;; *) AGENTS=2 ;; esac
+log "모델: $MODEL (생각 $EFF, 서브에이전트 ${AGENTS}개까지) · $(tail -1 "$PLAN_ERR")"; rm -f "$PLAN_ERR"
+PROMPT="$PROMPT 이번 실행의 사용량 조절(auto_prompt.md 의 서브에이전트 개수보다 우선): 동시에 띄우는 서브에이전트는 최대 ${AGENTS}개이고, Opus 모델은 쓰지 않는다."
+export CLAUDE_CODE_SUBAGENT_MODEL="$MODEL"
+if [ "$MODEL" = haiku ]; then OUT="$(claude -p "$PROMPT" --model haiku 2>&1)"; else OUT="$(claude -p "$PROMPT" --model sonnet --effort "$EFF" 2>&1)"; fi
 ALL="$OUT"
 LAST="$(echo "$OUT" | grep -v '^[[:space:]]*$' | tail -3 | tr '\n' ' ' | cut -c1-400)"
 log "끝: $LAST"

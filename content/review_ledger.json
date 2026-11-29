@@ -7492,6 +7492,54 @@
   "seventies-balance-unsteady-daily-check": {
    "date": "2026-11-29",
    "fix": "'덜 짚게 되는 분들이 많아요' 순화"
+  },
+  "short-sleep-next-day-hunger": {
+   "date": "2026-11-29",
+   "fix": "'~다는 분들이 많아요' 식 체험담 6곳을 '도움이 될 수 있어요/해 볼 만해요'로 순화"
+  },
+  "sixties-night-bathroom-dizzy-fall-prevention": {
+   "date": "2026-11-29",
+   "fix": "체험담식 효과 문장 5곳 순화, 진료 흐름을 진맥 먼저로, '필요할 때 진료실에서도 혈압을 잽니다' 추가"
+  },
+  "skipped-dinner-night-appetite": {
+   "date": "2026-11-29",
+   "fix": "체험담식 효과 문장 5곳 순화, '먼저 확인'을 피 토함·검은 변·급격한 체중 감소로 정리(폭식·구토 줄 교체)"
+  },
+  "slip-near-miss-thigh-back-strain-after": {
+   "date": "2026-11-29",
+   "fix": "'대부분 나아진다' 단정 순화, 회복 단정 순화, 진료 흐름 진맥 먼저로"
+  },
+  "study-period-weight-change": {
+   "date": "2026-11-29",
+   "fix": "진료 흐름 문단 중복(진맥·인바디 두 번)을 정리하고 진맥 먼저로"
+  },
+  "thick-padding-coat-arm-raise-shoulder": {
+   "date": "2026-11-29",
+   "fix": "체험담식 문장·단정 2곳 순화, 진료 흐름 진맥 먼저로"
+  },
+  "wake-time-record-2am-to-5am-differences": {
+   "date": "2026-11-29",
+   "fix": "'효과가 꽤 커요' 단정 순화, 체험담식 문장 1곳 순화"
+  },
+  "waking-before-alarm-rings": {
+   "date": "2026-11-29",
+   "fix": "체험담식 문장 4곳 순화, '먼저 확인'에서 기분 저하(생활 문제) 줄 빼고 가슴 통증·숨멎음으로"
+  },
+  "weekday-lunchbox-vs-eating-out": {
+   "date": "2026-11-29",
+   "fix": "'저녁 과식이 덜해지는 분이 많아요' 체험담 순화"
+  },
+  "worry-notebook-by-the-bed": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인'에서 생활 문제 줄 빼고 가슴 통증·숨참으로, 위기 안내를 109 한 줄로 정리, 체험담식 문장 1곳 순화"
+  },
+  "year-end-leave-days-sleep-schedule-drift": {
+   "date": "2026-11-29",
+   "fix": "회복 기간·효과 단정 4곳 순화, 진료 흐름 진맥 먼저로"
+  },
+  "academy-instructor-late-first-meal": {
+   "date": "2026-11-29",
+   "fix": "체험담식 효과 문장 5곳(본문·FAQ) 순화, 진료 흐름 진맥 먼저로"
   }
  }
 }

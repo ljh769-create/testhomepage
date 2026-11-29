@@ -7924,6 +7924,54 @@
   "before-gym-after-checkup-questions": {
    "date": "2026-11-29",
    "fix": "체험담식 문장 1곳 순화, 반복되는 '그러니까 사실은' 1곳 정리"
+  },
+  "caregiver-postponed-own-checkup": {
+   "date": "2026-11-29",
+   "fix": "전문 상담 권유를 진료실에서 편하게 말씀해 달라는 문장으로 교체, clinic 상자 진맥 먼저, 첫 부분 원장님 말투로 다듬음, updated 갱신"
+  },
+  "field-worker-dawn-start-breakfast": {
+   "date": "2026-11-29",
+   "fix": "체험담식 효과 문장 6곳(말씀하시는 분이 많아요 등)을 도움 표현으로 순화, updated 갱신"
+  },
+  "food-diary-photo-vs-writing": {
+   "date": "2026-11-29",
+   "fix": "먼저 확인 목록에서 생활 문제(기록 스트레스) 빼고 실제 병원 신호로 교체, clinic 상자 진맥 먼저, updated 갱신"
+  },
+  "food-diary-week-what-to-look": {
+   "date": "2026-11-29",
+   "fix": "효과를 돌려 말한 문장 2곳 순화, updated 갱신"
+  },
+  "home-workout-video-caution": {
+   "date": "2026-11-29",
+   "fix": "체험담식 문장 3곳(빨리 가라앉는다는 분이 많아요 등) 순화, updated 갱신"
+  },
+  "homemaker-family-meals-own-meal-skipped": {
+   "date": "2026-11-29",
+   "fix": "체험담식 효과 문장 4곳 순화, updated 갱신"
+  },
+  "indoor-walking-rainy-day": {
+   "date": "2026-11-29",
+   "fix": "체험담식 문장 2곳 순화, updated 갱신"
+  },
+  "medication-numbers-better-dont-stop": {
+   "date": "2026-11-29",
+   "fix": "clinic 상자 진맥 먼저로 고침(약 임의 중단 금지 원칙은 이미 충실), updated 갱신"
+  },
+  "nurse-roster-change-week-appetite-swing": {
+   "date": "2026-11-29",
+   "fix": "체험담식 효과 문장 6곳 순화, updated 갱신"
+  },
+  "shift-worker-checkup-timing-meals": {
+   "date": "2026-11-29",
+   "fix": "먼저 확인의 '우울감·정신건강 109' 줄을 109 한 줄로, clinic 상자 진맥 먼저, 체험담 1곳 순화, updated 갱신"
+  },
+  "spring-greens-season-appetite-up": {
+   "date": "2026-11-29",
+   "fix": "체험담식 효과 문장 2곳 순화, updated 갱신"
+  },
+  "team-dinner-waist-size-middle-age": {
+   "date": "2026-11-29",
+   "fix": "먼저 확인에서 재검 권유(응급 아님) 빼고 출혈 신호로 교체, 체험담·환자 사연식 문장 5곳 순화, updated 갱신"
   }
  }
 }

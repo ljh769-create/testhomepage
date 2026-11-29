@@ -1242,7 +1242,6 @@ summary: 따뜻한 곳이나 술·매운 음식 뒤 얼굴이 쉽게 붉어지�
 - [얼굴이 달아오르고 땀이 갑자기 날 때는 어떤 점을 살펴보나요?](../women/women-hot-flashes-daytime.html)
 - [잠이 부족하면 피부가 푸석하고 트러블이 나는 이유는 무엇인가요?](../skin/sleep-loss-skin-trouble.html)
 - [찬 바람을 쐬거나 찬물에 닿으면 피부가 부풀어 오를 때는 어떻게 살피나요?](../skin/hives-cold-exposure-winter.html)
-- [얼굴이 쉽게 붉어지고 화끈거릴 때는 어떻게 살피나요?](../skin/face-redness-flushing.html)
 - [겨울 찬바람을 맞고 들어오면 볼이 빨갛게 달아오르고 따가울 때는 어떻게 살피나요?](../skin/winter-wind-cheeks-red-sting.html)
 
 ::: faq

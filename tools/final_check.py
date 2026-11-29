@@ -6,7 +6,11 @@ os.chdir(ROOT)
 pages = glob.glob("*.html") + glob.glob("guide/**/*.html", recursive=True)
 txt = pages + ["llms.txt", "llms-full.txt"]
 # 구조화 데이터의 정식 이름(legalName)만 허용, 화면 글자는 여전히 0건이어야 함
-c1 = sum(re.sub(r'"legalName": ?"좋은꿈참사랑한의원 노량진점"', "", open(f, encoding="utf-8").read()).count("노량진점") for f in txt)
+# llms 의 '정식 명칭(개설신고)' 안내 한 줄도 허용(11/29 원장님: 플레이스·심평원 이름과 같은 곳임을 AI가 잇도록)
+def _strip_ok(s):
+    s = re.sub(r'"legalName": ?"좋은꿈참사랑한의원 노량진점"', "", s)
+    return re.sub(r"^- 정식 명칭\(개설신고\):.*$", "", s, flags=re.M)
+c1 = sum(_strip_ok(open(f, encoding="utf-8").read()).count("노량진점") for f in txt)
 c2 = sum(len(re.findall(r"전문 분야", open(f, encoding="utf-8").read())) for f in txt)
 bad_ld, n_ld = [], 0
 h1_bad = []

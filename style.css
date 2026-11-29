@@ -913,3 +913,8 @@ html.night .menubar .nightbtn{background:transparent;color:var(--moon);border-co
 .docbook-btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
 .docbook-btns .btn{flex:1 1 auto;text-align:center;margin:0}
 @media (prefers-reduced-motion:reduce){.docbook-card,.docbook-ph img{transition:none}.docbook-card:hover,.docbook-card:hover .docbook-ph img{transform:none}}
+/* 허브 부위·증상별 묶음(11/29) */
+.hubgroups{margin:2rem 0}.hubgroups>h2{margin-bottom:.6rem}
+.hubgroups{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}.hubgroups>h2{grid-column:1/-1}
+.hubgroup{border:1px solid rgba(0,0,0,.08);border-radius:14px;padding:1rem 1.1rem;background:rgba(255,255,255,.6)}
+.hubgroup h3{font-size:1.05rem;margin:0 0 .5rem}.hubgroup-list{margin:0;padding-left:1.1rem}.hubgroup-list li{margin:.35rem 0;line-height:1.5}

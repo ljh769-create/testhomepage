@@ -1187,6 +1187,21 @@ _hf = ROOT / "content" / "hubs.json"
 HUBS = json.loads(_hf.read_text(encoding="utf-8")) if _hf.exists() else {}
 
 
+def hub_groups_html(hub, items):
+    """허브를 부위·증상별로 나눠 보여 준다(hubs.json 의 "groups": [{"h2": "어깨", "slugs": [...]}]). 공개된 글만, 2편 이상인 묶음만."""
+    if not hub or not hub.get("groups"):
+        return ""
+    by = {x["slug"]: x for x in items}
+    out = ""
+    for g in hub["groups"]:
+        xs = [by[s] for s in g.get("slugs", []) if s in by]
+        if len(xs) < 2:
+            continue
+        out += (f"<section class='hubgroup'><h3>{E(g['h2'])} ({len(xs)}편)</h3><ul class='hubgroup-list'>"
+                + "".join(f"<li><a href='{E(x['slug'])}.html'>{E(x['title'])}</a></li>" for x in xs) + "</ul></section>")
+    return (f"<nav class='hubgroups' aria-label='부위별로 보기'><h2>부위·증상별로 보기</h2>{out}</nav>" if out else "")
+
+
 def build_lists(posts):
     up = "../"
     sections = ""
@@ -1219,7 +1234,7 @@ def build_lists(posts):
             title = f"{hub.get('title', name)} | {CFG['clinic_name']}"
             desc = re.sub(r"\s+", " ", hub["lead"])[:150]
         cbody = (f"<nav class='crumbs'><a href='../../index.html'>홈</a> › <a href='../../treatments.html'>진료안내</a> › <a href='../index.html'>한방가이드</a></nav>"
-                 + (hub_html or cta_box(name, "hub")) + "<div class='cardgrid'>" + "".join(card(x, "../../", j) for j, x in enumerate(items)) + "</div>")
+                 + (hub_html or cta_box(name, "hub")) + hub_groups_html(hub, items) + "<div class='cardgrid'>" + "".join(card(x, "../../", j) for j, x in enumerate(items)) + "</div>")
         write(ROOT / "guide" / slug / "index.html",
               shell(title, desc, 2, cbody,
                     hub_ld, f"guide/{slug}/index.html", "website", hero=hero_html(2, slug, hub.get("title", name) if hub else name, f"{name}에 대한 한방가이드 {len(items)}편")))

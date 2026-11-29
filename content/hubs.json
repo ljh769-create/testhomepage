@@ -1028,7 +1028,103 @@
     "a": "운동하지 말라는 게 아니에요. 받은 날은 무리한 운동을 줄이시고, 평소에는 통증을 부르는 그 동작의 횟수부터 줄여 보세요. 다시 늘리는 시기는 반응을 보며 함께 정해요."
    }
   ],
-  "local": "노량진 학원가의 수험생은 펜을 쥐는 손목과 팔꿈치를, 직장인은 마우스를 쓰는 어깨를, 상도동 어르신은 계단을 오르내리는 무릎과 발뒤꿈치를 이야기하곤 합니다. 주차 가능 여부와 위치는 방문 전 02-815-7510으로 전화하시면 안내해 드립니다. 노량진역 3번 출구에서는 마을버스 동작01번을 타고 신동아리버파크 정류장에서 내리면 됩니다."
+  "local": "노량진 학원가의 수험생은 펜을 쥐는 손목과 팔꿈치를, 직장인은 마우스를 쓰는 어깨를, 상도동 어르신은 계단을 오르내리는 무릎과 발뒤꿈치를 이야기하곤 합니다. 주차 가능 여부와 위치는 방문 전 02-815-7510으로 전화하시면 안내해 드립니다. 노량진역 3번 출구에서는 마을버스 동작01번을 타고 신동아리버파크 정류장에서 내리면 됩니다.",
+  "groups": [
+   {
+    "h2": "어깨·날개뼈",
+    "slugs": [
+     "shockwave-rotator-cuff-long-shoulder-pain",
+     "shockwave-shoulder-calcific",
+     "shockwave-shoulder-calcific-tendinitis",
+     "shockwave-shoulder-blade-inner-knot-months",
+     "shockwave-frozen-shoulder-by-stage",
+     "shockwave-biceps-tendon-front-shoulder",
+     "shockwave-shoulder-calcium-must-break"
+    ]
+   },
+   {
+    "h2": "팔꿈치·손목·손",
+    "slugs": [
+     "shockwave-elbow",
+     "shockwave-elbow-outer-inner-grip-pain",
+     "shockwave-thumb-wrist-side-pain-phone",
+     "shockwave-golfers-elbow-inner-vs-outer",
+     "shockwave-trigger-finger-clicking",
+     "shockwave-carpal-tunnel-research-so-far"
+    ]
+   },
+   {
+    "h2": "허리·엉덩이",
+    "slugs": [
+     "shockwave-hip-side-pain-lying-on-side",
+     "shockwave-sitting-bone-buttock-pain",
+     "shockwave-sitting-bone-hamstring-pain",
+     "shockwave-low-back-muscle-knot-myofascial",
+     "shockwave-tailbone-pain-hard-to-sit",
+     "shockwave-piriformis-deep-buttock-leg-tingling",
+     "shockwave-lumbar-disc-nerve-area-avoid"
+    ]
+   },
+   {
+    "h2": "무릎·다리",
+    "slugs": [
+     "inner-knee-below-joint-pain-shockwave",
+     "shockwave-above-kneecap-tendon-downhill-stairs",
+     "shockwave-inner-knee-below-pes-anserine",
+     "shockwave-knee-below-kneecap-jumping",
+     "shockwave-knee-arthritis-what-to-expect",
+     "shockwave-back-of-knee-popliteal-pain",
+     "shockwave-shin-front-pain-new-runner",
+     "shockwave-calf-muscle-knot-night-cramp"
+    ]
+   },
+   {
+    "h2": "발·발목",
+    "slugs": [
+     "shockwave-plantar-fascia",
+     "shockwave-achilles-calf",
+     "shockwave-achilles-tendon-morning-stiff",
+     "winter-boots-back-of-heel-bump-pain-shockwave",
+     "shockwave-heel-spur-calcaneal-bone-growth",
+     "shockwave-between-toes-numb-morton-neuroma",
+     "shockwave-old-ankle-sprain-lingering-pain"
+    ]
+   },
+   {
+    "h2": "처음 받기 전·안전",
+    "slugs": [
+     "shockwave-guide",
+     "shockwave-before-first-session-know",
+     "shockwave-before-you-start",
+     "shockwave-who-should-check-first",
+     "shockwave-who-should-tell-first",
+     "shockwave-blood-thinner-tell-first",
+     "shockwave-fresh-injury-first-days-timing",
+     "shockwave-day-what-to-wear",
+     "shockwave-with-diabetes-what-to-check",
+     "shockwave-focused-vs-radial-how-we-choose"
+    ]
+   },
+   {
+    "h2": "받는 동안·받은 뒤",
+    "slugs": [
+     "shockwave-session-feel",
+     "shockwave-stronger-is-not-better",
+     "shockwave-after-session-daily-care",
+     "shockwave-aftercare",
+     "shockwave-session-record-between-visits",
+     "shockwave-schedule-year-end-holidays-gap",
+     "shockwave-choosing-device-by-area",
+     "acupuncture-and-shockwave-how-they-differ",
+     "shockwave-why-ask-where-it-hurts-during-session",
+     "shockwave-why-gentle-needling-right-after",
+     "shockwave-vs-magnetic-field-therapy-difference",
+     "shockwave-exercise-stretching-after-session",
+     "shockwave-no-response-what-next",
+     "shockwave-poor-sleep-and-pain-after-session"
+    ]
+   }
+  ]
  },
  "ultrasound": {
   "title": "상도동·노량진 초음파 진단 안내",

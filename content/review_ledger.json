@@ -8044,6 +8044,106 @@
   "hwapyeongdan-herbs": {
    "date": "2026-11-29",
    "fix": "응급 안내 3곳 반복을 '먼저 확인'으로 모음, '매번 혈압·맥박 확인'을 '필요하면 진료실에서 혈압'으로"
+  },
+  "shockwave-frozen-shoulder-by-stage": {
+   "date": "2026-11-29",
+   "fix": "한 달 반응 기간 문장 삭제, 아픈 시기 약한 세기 단정을 일반 표현으로, 긴 문단 나눔, 생활·기록·FAQ·진료 장면 보강"
+  },
+  "shockwave-biceps-tendon-front-shoulder": {
+   "date": "2026-11-29",
+   "fix": "한 달 기간 문장 삭제, 힘줄 파열 병원 안내를 일반 표현으로(먼저 확인 신호 교체), 생활·FAQ·진료실 이야기 보강"
+  },
+  "shockwave-shoulder-calcium-must-break": {
+   "date": "2026-11-29",
+   "fix": "한 달 기간 문장·약하게 접근·큰 석회 병원 안내를 일반 표현으로, 생활·FAQ·진료실 이야기 보강"
+  },
+  "shockwave-golfers-elbow-inner-vs-outer": {
+   "date": "2026-11-29",
+   "fix": "신경 부위를 피한다는 단정을 일반 표현으로, 한 달 기간 문장 삭제, 생활·FAQ·진료실 이야기 보강"
+  },
+  "shockwave-trigger-finger-clicking": {
+   "date": "2026-11-29",
+   "fix": "방아쇠수지 병원 안내 단정(잠김 시)을 진찰 후 상의로, 먼저 확인 신호 교체, 한 달 기간 삭제, 오시기 전 안내·진료실 이야기 보강"
+  },
+  "shockwave-carpal-tunnel-research-so-far": {
+   "date": "2026-11-29",
+   "fix": "신경 피해 쓴다는 원칙을 일반 표현으로, 한 달 기간 삭제, 생활·FAQ·진료실 이야기·오시기 전 안내 보강"
+  },
+  "shockwave-low-back-muscle-knot-myofascial": {
+   "date": "2026-11-29",
+   "fix": "받은 날 안내·글별 생활 설명·상담 준비 문단·FAQ 추가로 5,000자 안팎 보강, 확인 전 표현(신경 피함·'그러니까 사실은' 반복 등) 순화"
+  },
+  "shockwave-tailbone-pain-hard-to-sit": {
+   "date": "2026-11-29",
+   "fix": "받은 날 안내·글별 생활 설명·상담 준비 문단·FAQ 추가로 5,000자 안팎 보강, 확인 전 표현(신경 피함·'그러니까 사실은' 반복 등) 순화"
+  },
+  "shockwave-piriformis-deep-buttock-leg-tingling": {
+   "date": "2026-11-29",
+   "fix": "받은 날 안내·글별 생활 설명·상담 준비 문단·FAQ 추가로 5,000자 안팎 보강, 확인 전 표현(신경 피함·'그러니까 사실은' 반복 등) 순화"
+  },
+  "shockwave-lumbar-disc-nerve-area-avoid": {
+   "date": "2026-11-29",
+   "fix": "받은 날 안내·글별 생활 설명·상담 준비 문단·FAQ 추가로 5,000자 안팎 보강, 확인 전 표현(신경 피함·'그러니까 사실은' 반복 등) 순화"
+  },
+  "shockwave-knee-arthritis-what-to-expect": {
+   "date": "2026-11-29",
+   "fix": "받은 날 안내·글별 생활 설명·상담 준비 문단·FAQ 추가로 5,000자 안팎 보강, 확인 전 표현(신경 피함·'그러니까 사실은' 반복 등) 순화"
+  },
+  "shockwave-back-of-knee-popliteal-pain": {
+   "date": "2026-11-29",
+   "fix": "받은 날 안내·글별 생활 설명·상담 준비 문단·FAQ 추가로 5,000자 안팎 보강, 확인 전 표현(신경 피함·'그러니까 사실은' 반복 등) 순화"
+  },
+  "shockwave-shin-front-pain-new-runner": {
+   "date": "2026-11-29",
+   "fix": "받은 날 안내·글별 생활 설명·상담 준비 문단·FAQ 추가로 5,000자 안팎 보강, 확인 전 표현(신경 피함·'그러니까 사실은' 반복 등) 순화"
+  },
+  "shockwave-calf-muscle-knot-night-cramp": {
+   "date": "2026-11-29",
+   "fix": "받은 날 안내·글별 생활 설명·상담 준비 문단·FAQ 추가로 5,000자 안팎 보강, 확인 전 표현(신경 피함·'그러니까 사실은' 반복 등) 순화"
+  },
+  "shockwave-heel-spur-calcaneal-bone-growth": {
+   "date": "2026-11-29",
+   "fix": "맨 위 응급 문장 삭제, 힘줄 크게 손상 시 종합병원 병행 안내로 일반화, 충격파 직후 침 문장을 원장님 11/29 답으로 교체, 병원 FAQ를 신발 FAQ로 교체"
+  },
+  "shockwave-between-toes-numb-morton-neuroma": {
+   "date": "2026-11-29",
+   "fix": "지간신경종은 진찰·초음파 뒤 신경이 눌린 자리에 제한적으로 조절해 쓴다고 고침(신경 자리는 기본 회피, 연구 적음 문장 유지), 맨 위 응급 문장·병원 FAQ 정리, 신발 확인·진료 장면 추가"
+  },
+  "shockwave-old-ankle-sprain-lingering-pain": {
+   "date": "2026-11-29",
+   "fix": "맨 위 응급 문장 삭제, 불안정 시 충격파와 훈련을 함께 본다로 순화, 병원 FAQ를 보호대 FAQ로 교체, 걸음 기록 단락 추가, 충격파 직후 침 문장 교체"
+  },
+  "shockwave-why-ask-where-it-hurts-during-session": {
+   "date": "2026-11-29",
+   "fix": "신경 자리는 피해서 쓴다로 정리, 낮은 세기 시작 단정 순화, 충격파 직후 바로 반응을 평가하는 단락 추가, 걱정·말로 설명하기 단락 추가"
+  },
+  "shockwave-why-gentle-needling-right-after": {
+   "date": "2026-11-29",
+   "fix": "원장님 11/29 답에 맞게 제목·요약·본문·FAQ 전면 수정(충격파 맞은 자리와 이어지도록 침 자리를 정함, 효과 단정 안 함, 약하게·목욕·술 등 근거 없는 구체 방법 삭제)"
+  },
+  "shockwave-vs-magnetic-field-therapy-difference": {
+   "date": "2026-11-29",
+   "fix": "장비 고르는 기준·'앞쪽/뒤쪽' 표현·패드형 물리치료 등 확인 안 된 말 순화, 치료실 연결·확인 3가지 단락 추가, 충격파 직후 침 문장 교체"
+  },
+  "shockwave-focused-vs-radial-how-we-choose": {
+   "date": "2026-11-29",
+   "fix": "장비 사실 정정(집중형은 제우스에만, 방사형은 두 장비 모두), 제목의 '기계 둘' 표현 수정, 부위별 장비 매칭 예시를 진찰·초음파 뒤 정한다로 순화, 신경 자리 회피 문장, 진료실 장면·FAQ 추가"
+  },
+  "shockwave-exercise-stretching-after-session": {
+   "date": "2026-11-29",
+   "fix": "운동·재활 시작 시점은 담당 한의사와 상의해서 정한다로 고치고 일수·절반 등 단정 삭제, 술·목욕 문장 삭제, 직후 침 문장 교체, 마무리 틀 변경, 운동별 단락·FAQ 추가"
+  },
+  "shockwave-no-response-what-next": {
+   "date": "2026-11-29",
+   "fix": "반응 없을 때 다음 진료는 직후 평가와 기록을 바탕으로 진찰 뒤 정한다로 일반화, 힘줄 크게 손상 시 종합병원 병행 안내, 마무리 틀 변경, 말씀 예시·FAQ 추가"
+  },
+  "shockwave-with-diabetes-what-to-check": {
+   "date": "2026-11-29",
+   "fix": "세기·온도 규칙 삭제하고 '상황에 맞게'로, 반드시·절대 순화, 마무리 틀 변경, 검사 결과 지참·FAQ 추가"
+  },
+  "shockwave-poor-sleep-and-pain-after-session": {
+   "date": "2026-11-29",
+   "fix": "원장님이 커피 농담을 한 것처럼 쓴 문장 삭제, 직후 침 문장 교체, 마무리 틀 변경, 잠 기록·생활 요령·FAQ 추가"
   }
  }
 }

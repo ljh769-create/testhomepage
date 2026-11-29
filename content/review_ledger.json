@@ -7876,6 +7876,54 @@
   "self-employed-revenue-worry-night-waking": {
    "date": "2026-11-29",
    "fix": "'먼저 확인'의 우울감 항목을 가슴 통증·수면 중 숨막힘으로 교체, 109 한 줄, '상담 창구' 권유 삭제, 번호 목록을 '- '로, 체험담 말투 순화"
+  },
+  "shaky-sweaty-when-hungry-low-sugar-feeling": {
+   "date": "2026-11-29",
+   "fix": "체험담식 효과 문장 2곳 순화, 진료 흐름을 진맥→설진→필요시 검사 순으로 정리"
+  },
+  "snoring-sleeping-apart-family": {
+   "date": "2026-11-29",
+   "fix": "'~라는 분이 많습니다' 체험담식 효과 문장 4곳 순화"
+  },
+  "spring-walk-start-shin-ankle": {
+   "date": "2026-11-29",
+   "fix": "보험 문장을 표준 문구(건강보험 적용 추나·진료 때 안내)로 교체, 체험담식 효과 문장 5곳 순화(FAQ 포함)"
+  },
+  "stair-climbing-exercise-start-caution": {
+   "date": "2026-11-29",
+   "fix": "'~라는 분이 많아요' 체험담식 문장 4곳 순화, 반복되는 '그러니까 사실은' 1곳 정리"
+  },
+  "stretching-tingling-stop-signs": {
+   "date": "2026-11-29",
+   "fix": "체험담식 효과 문장 3곳 순화, 진료 상자 중복 문장 정리·진맥 먼저 명시"
+  },
+  "teacher-vacation-start-rhythm-collapse": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인'에서 생활 문제(기분 가라앉음) 빼고 실제 병원 신호로 교체, 체험담식 문장 2곳 순화"
+  },
+  "waist-smaller-weight-same": {
+   "date": "2026-11-29",
+   "fix": "진료 흐름에 진맥 먼저 명시"
+  },
+  "warm-tea-caffeine-label-check": {
+   "date": "2026-11-29",
+   "fix": "체험담식·효과 단정 문장 3곳 순화, 어색한 '그러니까 사실은' 정리"
+  },
+  "week-before-checkup-sudden-diet-change": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인'에서 응급 아닌 항목(금식 지침 모름) 빼고 실제 신호로 교체, 진맥 먼저 명시, 효과 단정 1곳 순화"
+  },
+  "when-to-skip-pressing-massage": {
+   "date": "2026-11-29",
+   "fix": "체험담식 문장 5곳 순화, 진료 상자 중복 정리·진맥 먼저 명시"
+  },
+  "zero-sugar-drinks-habit-questions": {
+   "date": "2026-11-29",
+   "fix": "진료 흐름 순서(진맥→설진→필요시 검사) 정리, 단정 1곳 순화"
+  },
+  "before-gym-after-checkup-questions": {
+   "date": "2026-11-29",
+   "fix": "체험담식 문장 1곳 순화, 반복되는 '그러니까 사실은' 1곳 정리"
   }
  }
 }

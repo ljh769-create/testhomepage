@@ -28,6 +28,14 @@ if ! pull_ok && { { [ -d "$GITDIR/rebase-merge" ] || [ -d "$GITDIR/rebase-apply"
   { [ -d "$GITDIR/rebase-merge" ] || [ -d "$GITDIR/rebase-apply" ]; } && git rebase --abort >/dev/null 2>&1
   git_alert "GitHub 최신본 받기 실패(충돌 또는 네트워크)"; exit 1
 fi
+# 2026-11-29: 받기는 성공했는데 작업 중이던 파일을 되돌리다 충돌하면 autostash 가 stash 에 조용히 남는다(11/26~28 사이 22개 쌓임).
+# 공개는 계속하고, 알림만 6시간에 한 번.
+AUTOSTASH_N="$(git stash list --format=%gs 2>/dev/null | grep -c '^autostash$')"
+if [ "${AUTOSTASH_N:-0}" -gt 0 ] && [ -z "$(find "$GITDIR/gooddream_stash_alert" -mmin -360 2>/dev/null)" ]; then
+  date > "$GITDIR/gooddream_stash_alert"
+  echo "[$(date '+%Y-%m-%d %H:%M')] git 보관분(autostash) ${AUTOSTASH_N}개 남음 — 작업 중이던 수정이 묶여 있을 수 있음" >> "$HOME/Desktop/자동작업_기록.txt"
+  python3 tools/notify.py "좋은꿈 홈페이지: 자동 작업 보관분(stash)이 ${AUTOSTASH_N}개 남았습니다. 급하진 않아요 — 미니맥에서 Claude 에게 'hanui stash 정리해줘' 라고 해 주세요." >/dev/null 2>&1
+fi
 
 python3 build.py >/dev/null 2>&1 || exit 1
 python3 tools/check_links.py | grep -q "끊긴 링크 0개" || exit 1

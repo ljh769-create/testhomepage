@@ -7156,6 +7156,54 @@
   "buffet-overeating-stomach-heavy": {
    "date": "2026-11-29",
    "fix": "체험담 말투 3곳 순화"
+  },
+  "child-bedwetting-camp-sleepover-worry": {
+   "date": "2026-11-29",
+   "fix": "일상 목록의 어색한 물 마시기 문장 정리, '큰 힘이 돼요' 순화"
+  },
+  "child-room-humidity-dust-nose-cough": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인'의 '기침 2주'(생활 문제)를 쌕쌕거림·입술 파래짐으로 교체, 200자 넘는 문단 나눔"
+  },
+  "child-start-sports-growing-body-check": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "child-vegetable-refusal-mealtime-atmosphere": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "class-break-short-stretch-routine": {
+   "date": "2026-11-29",
+   "fix": "보험 문장을 표준 추나 문구로 교체(자동차보험·전화확인 문장 삭제), '먼저 확인'의 '스트레칭 중 날카로운 통증'을 한쪽 팔다리 힘 빠짐·대소변 조절 이상으로 교체, 첫 문단 나눔·단정 순화"
+  },
+  "coffee-after-meal-heartburn": {
+   "date": "2026-11-29",
+   "fix": "'~덜하다는 분들이 많습니다' 체험담식 효과 문장 4곳 순화, 첫 문단 나눔"
+  },
+  "commute-subway-nap-night-sleep": {
+   "date": "2026-11-29",
+   "fix": "'앞당겨졌다/달라졌다/덜하다는 분이 많다' 체험담식 효과 문장 3곳 순화, '훨씬 적습니다' 단정 순화"
+  },
+  "eating-while-watching-screen-digestion": {
+   "date": "2026-11-29",
+   "fix": "'식후 속도 한결 편하다는 이야기를 자주 듣습니다' 등 체험담식 문장 3곳 순화, 첫 문단 나눔"
+  },
+  "energy-drink-dependence-night-study": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인'의 손떨림·식은땀을 가슴 조임·쓰러질 듯한 어지럼으로 교체, '일주일 안팎이면 덜해지는 분이 많다' 순화"
+  },
+  "equinox-chilly-feeling-day-night-gap": {
+   "date": "2026-11-29",
+   "fix": "'칼칼함이 덜하다는 분이 많다'·FAQ 마스크/가글/병행 진료의 체험담식 문장 순화"
+  },
+  "exam-period-night-snack-choices-simple": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인'에서 생활성 속쓰림 항목을 빼고 피를 토함·검은 변으로 정리"
+  },
+  "forties-eye-blur-headache-near-work": {
+   "date": "2026-11-29",
+   "fix": "'마지막 질문이 중요' 지시 대상 오류(실제는 쉬는 날 질문) 바로잡음, '편하다는 분이 많다'·'아무리 풀어도 굳는다' 단정 순화"
   }
  }
 }

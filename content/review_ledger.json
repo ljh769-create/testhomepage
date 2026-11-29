@@ -7300,6 +7300,54 @@
   "after-colonoscopy-prep-restart-meals": {
    "date": "2026-11-29",
    "fix": "체험담 1곳 순화, 맥 짚기 중복 문장 정리"
+  },
+  "pain-first-stand-from-chair-low-back": {
+   "date": "2026-11-29",
+   "fix": "보험 문장 표준 문구로, 효과 체험담식 '~라는 분이 많습니다' 3곳 순화, 첫 진료 설명을 진맥 먼저로 순서 정리"
+  },
+  "pain-lifting-heavy-things-back": {
+   "date": "2026-11-29",
+   "fix": "진료 설명 진맥 먼저로 정리, '꽤 많이 막아 줘요' 순화, 200자 넘는 문단 3곳 나눔"
+  },
+  "pain-reaching-behind-back-shoulder": {
+   "date": "2026-11-29",
+   "fix": "보험 문장 표준 문구로, 체험담식 효과 표현 2곳 순화, 첫 진료 진맥 먼저로 순서 정리"
+  },
+  "pain-turning-head-to-reverse-neck": {
+   "date": "2026-11-29",
+   "fix": "보험 문장 표준 문구로(자동차보험 원내 접수), 체험담식 표현 2곳 순화, 첫 진료 진맥 먼저로"
+  },
+  "period-bath-shower-temperature-winter": {
+   "date": "2026-11-29",
+   "fix": "'~라는 분이 많아요' 체험담식 효과 표현 5곳을 '도움이 될 수 있어요/부담이 덜해요' 등으로 순화"
+  },
+  "period-pain-timing-onset-peak-notes": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인' 목록을 실제 병원 먼저 신호(급격한 하복부 통증·대량 출혈)로 교체, 진료 흐름 진맥 먼저로, 체험담식 표현 3곳 순화, 빈 줄 정리"
+  },
+  "postpartum-months-later-lifting-baby-pelvis-back": {
+   "date": "2026-11-29",
+   "fix": "보험 문장 표준 추나 문구로, 생리 글에서 섞인 '주기와 생활'을 '출산 뒤 경과'로 고침, 체험담식 표현 순화"
+  },
+  "ramen-flour-food-stomach-discomfort": {
+   "date": "2026-11-29",
+   "fix": "체험담식 효과 표현 2곳 순화, 진료 설명 진맥 먼저로"
+  },
+  "running-aftermath-headache": {
+   "date": "2026-11-29",
+   "fix": "첫 진료·한의원 설명 진맥 먼저로 순서 정리, FAQ 체험담식 표현 순화, '긴장을 풀고' 단정 순화"
+  },
+  "salad-raw-veg-stomach-ache": {
+   "date": "2026-11-29",
+   "fix": "체험담식 효과 표현 순화, '충분히 편해질 여지' 순화, 진료 설명 진맥 먼저로"
+  },
+  "soup-and-stew-sodium": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인' 목록을 응급 신호(고혈압+심한 두통·가슴 답답, 소변 급감·숨참·심한 부종)로 교체, 진맥 먼저·필요할 때 혈압 잰다 반영, 체험담식 표현 순화"
+  },
+  "spring-cleaning-dust-sneezing-throat": {
+   "date": "2026-11-29",
+   "fix": "체험담식 표현 2곳·FAQ '~하는 분이 많습니다' 답 2개를 권유형으로, 진맥 먼저로, 머리말 뒤 빈 줄 정리"
   }
  }
 }

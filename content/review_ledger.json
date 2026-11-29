@@ -7012,6 +7012,54 @@
   "dog-walking-leash-pull-arm-shoulder-tingle": {
    "date": "2026-11-29",
    "fix": "진료 흐름에 진맥 추가, 효과 단정 2곳 순화, 긴 문단 나눔"
+  },
+  "evening-tea-drinks-sleep": {
+   "date": "2026-11-29",
+   "fix": "'차를 덜 찾게 되었다는 분' 등 체험담식 표현 2곳 순화"
+  },
+  "friday-night-late-saturday-morning-plan": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인'의 생활 문제(낮 졸음·술 의존)를 실제 응급 신호(가슴 통증·숨참, 토혈·검은 변)로 교체, 첫머리에 원장님 말투 한 문단"
+  },
+  "grief-after-loss-daily-care": {
+   "date": "2026-11-29",
+   "fix": "정신건강복지센터 권유 삭제·109 한 줄로, '먼저 확인'에서 생활 문제 빼고 가슴 통증 신호로, FAQ '상담 받아 보세요'→'진료실에서 편하게 말씀해 주세요', 첫머리 원장님 말투"
+  },
+  "handwriting-wrist-thumb-ache": {
+   "date": "2026-11-29",
+   "fix": "'덜 피곤하다는 분이 많아요' 등 체험담식 표현 5곳 순화, '먼저 확인' 저림 항목→넘어진 뒤 붓고 못 움직임"
+  },
+  "holiday-eve-sleep-rhythm": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인'의 수면 부족·낮 졸음을 가슴 통증·한쪽 팔다리 힘 빠짐으로 교체, 체험담식 1곳 순화, 첫머리 원장님 말투"
+  },
+  "indigestion-back-shoulder-ache": {
+   "date": "2026-11-29",
+   "fix": "응급 안내 반복(첫 문단·FAQ) 줄임, 체험담식 2곳 순화, 번호 목록→'- ' 목록"
+  },
+  "intermittent-fasting-questions": {
+   "date": "2026-11-29",
+   "fix": "'몸이 달라지는 걸 느끼는 분이 많아요' 체험담식 표현 순화"
+  },
+  "kimchi-season-salt-intake": {
+   "date": "2026-11-29",
+   "fix": "진료실에서 필요할 때 혈압 잼 사실 반영, '먼저 확인' 혈압 항목을 심한 두통·가슴 통증 동반으로 좁힘"
+  },
+  "late-study-night-sleep-onset": {
+   "date": "2026-11-29",
+   "fix": "체험담식 표현 4곳 순화(FAQ 포함), '먼저 확인' 불면 항목→두근거림·숨참"
+  },
+  "long-drive-eye-strain-heavy-head": {
+   "date": "2026-11-29",
+   "fix": "FAQ 응급 안내 반복 삭제, '상담 권합니다'→'진료실에서 편하게 말씀해 주세요'"
+  },
+  "long-gaming-eye-wrist-headache": {
+   "date": "2026-11-29",
+   "fix": "'몸이 덜 굳는다는 분도 많습니다' 등 효과 단정·체험담식 3곳 순화"
+  },
+  "menopause-joint-stiffness-fingers-knees": {
+   "date": "2026-11-29",
+   "fix": "체험담식 표현 4곳 순화, 겹치던 FAQ 2개 중 하나를 찜질 시간 질문으로, '먼저 확인' 류마티스 항목→넘어진 뒤 붓고 못 디딤, 200자 넘는 문단 4개 나눔"
   }
  }
 }

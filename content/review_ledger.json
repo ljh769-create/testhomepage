@@ -6916,6 +6916,54 @@
   "team-dinner-survival": {
    "date": "2026-11-29",
    "fix": "체험담식 효과 표현 2곳 순화"
+  },
+  "trapped-gas-pain-location-notes": {
+   "date": "2026-11-29",
+   "fix": "충수염 의심 통증 목록을 '진료 때 말씀'에서 '병원에서 먼저 확인'으로, 체험담식 문장 순화"
+  },
+  "unintended-weight-loss": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "weekend-morning-body-reset": {
+   "date": "2026-11-29",
+   "fix": "첫 문단에 답 추가, 첫 방문·clinic 문단을 진맥 먼저 순서로"
+  },
+  "winter-appetite-increase": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인'에서 우울감 항목 빼고 몸 신호로 교체, 효과 체험담식 문장 5곳 순화, 첫 방문 진맥 먼저"
+  },
+  "winter-break-end-return-school-rhythm-week": {
+   "date": "2026-11-29",
+   "fix": "반복 말틀 '그러니까 사실은' 1곳 정리, 효과 단정 문장 순화"
+  },
+  "winter-hot-pack-cramps-skin-care": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인'의 비응급 항목을 급한 복통 신호로 교체, 체험담식 문장 2곳 순화"
+  },
+  "winter-ventilation-timing-throat-comfort": {
+   "date": "2026-11-29",
+   "fix": "clinic·첫 방문 문단 진맥 먼저 순서로, 빈 줄 정리"
+  },
+  "women-late-forties-sleep-body-shape": {
+   "date": "2026-11-29",
+   "fix": "'~라는 분이 많습니다' 체험담식 효과 문장 4곳 순화, clinic 진맥 먼저"
+  },
+  "women-thirties-work-childcare-fatigue": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인'에서 우울감 2주 빼고 몸 신호로 교체·위기는 109 한 줄, 체험담 문장 순화, clinic 진맥 먼저"
+  },
+  "year-end-body-signals-checklist-review": {
+   "date": "2026-11-29",
+   "fix": "환자 사연처럼 읽히는 예시를 가정으로, '먼저 확인' 목록 정리(109는 목록 밖 한 줄)"
+  },
+  "year-end-gathering-introvert-recovery-time": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인'에서 우울감 2주 빼고 몸 신호로 교체·109 한 줄, 상담 권유를 '진료실에서 편하게 말씀', 효과 문장 순화"
+  },
+  "afternoon-snack-cravings": {
+   "date": "2026-11-29",
+   "fix": "반복 말틀 1곳 정리, 효과 체험담식 문장 6곳 순화, 첫 방문 진맥 먼저"
   }
  }
 }

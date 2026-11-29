@@ -6628,6 +6628,54 @@
   "cold-air-breathing-chest-tight-walk": {
    "date": "2026-11-29",
    "fix": "'운동 그만두라는 게/운동하지 말라는 게' 반복 문장과 어색한 연결어 정리"
+  },
+  "cold-feet-flushed-face-together": {
+   "date": "2026-11-29",
+   "fix": "번호 목록을 - 목록으로, 체험담식 효과 문장 2곳 순화"
+  },
+  "daily-weight-fluctuation": {
+   "date": "2026-11-29",
+   "fix": "읽음 — 고칠 것 없음"
+  },
+  "drinking-water-during-meals-digestion": {
+   "date": "2026-11-29",
+   "fix": "\"며칠 안에 차이를 느끼는 경우가 많다\" 효과 암시 문장 순화"
+  },
+  "elderly-winter-walking-joint-care": {
+   "date": "2026-11-29",
+   "fix": "말 반복(최대한 천천히·뭐라도) 정리, \"훨씬 좋다\" 단정 순화"
+  },
+  "emotionally-numb-flat-feeling": {
+   "date": "2026-11-29",
+   "fix": "먼저 확인에서 생활 문제(몇 주 가라앉음) 빼고 109 한 줄로, 체험담 문장·\"잠만 한 게 없다\" 순화, 기록 항목의 연락처 항목 교체"
+  },
+  "end-of-workday-neck-shoulder-stiff": {
+   "date": "2026-11-29",
+   "fix": "체험담식 효과 문장 4곳(FAQ 포함) 순화, clinic 상자에 진맥 먼저 넣음"
+  },
+  "evening-leg-swelling-women-standing": {
+   "date": "2026-11-29",
+   "fix": "체험담식 효과 문장 4곳(FAQ 포함) 순화"
+  },
+  "exam-teen-irritability-parents": {
+   "date": "2026-11-29",
+   "fix": "먼저 확인에서 생활 문제(며칠 못 먹고 못 잠) 빼고 실제 응급 신호로 교체, 109 한 줄"
+  },
+  "exercise-intensity-by-cycle-phase": {
+   "date": "2026-11-29",
+   "fix": "먼저 확인에서 생리 불규칙(생활 문제) 빼고 응급 신호로 교체(불규칙은 본문으로 옮겨 산부인과 안내), 체험담 문장 순화"
+  },
+  "face-flush-when-nervous": {
+   "date": "2026-11-29",
+   "fix": "번호 목록을 - 목록으로, 체험담식 효과 문장 6곳 순화, 상담 권유를 진료실 말씀으로, 주제와 무관한 109 줄 삭제"
+  },
+  "fixed-wake-time": {
+   "date": "2026-11-29",
+   "fix": "답부터 쓰는 첫 문단으로 순서 바꿈, \"도움이 될 수 있다\" 4회→2회, 체험담 문장 순화"
+  },
+  "home-blood-pressure-measuring": {
+   "date": "2026-11-29",
+   "fix": "먼저 확인 중복 \"(즉시 응급실)\" 정리, 필요할 때 진료실 혈압 측정 사실 한 줄 추가"
   }
  }
 }

@@ -41,6 +41,7 @@ jobs:
           cp *.html *.css *.js *.txt *.xml CNAME _site/
           cp favicon.ico favicon.svg apple-touch-icon.png icon-192.png icon-512.png manifest.webmanifest _site/
           rm -f _site/admin.html
+          python tools/prune_site_images.py _site   # 쓰지 않는 그림은 배포하지 않음(공개 사이트 1GB 한도)
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:

@@ -615,6 +615,8 @@ def shell(title, desc, depth, body, head_extra="", canonical_path=None, og_type=
     og_img = (BASE + "/images/clinic-room1.jpg") if BASE else up + "images/hero.jpg"
     if og_image and BASE and not og_image.endswith(".svg"):  # 글 대표 사진(SVG는 SNS 미리보기가 안 되므로 기본 사진)
         og_img = f"{BASE}/images/{og_image}"
+        if og_image.startswith("body/") and og_image.endswith(".webp") and (ROOT / "images" / (og_image[:-5] + "-sm.jpg")).exists():
+            og_img = f"{BASE}/images/{og_image[:-5]}-sm.jpg"  # 카톡·SNS 미리보기는 JPG가 안전
     canon = f'<link rel="canonical" href="{E(BASE + "/" + canonical_path)}">' if BASE and canonical_path else ""
     og_url = f'<meta property="og:url" content="{E(BASE + "/" + canonical_path)}">' if BASE and canonical_path else ""
     desc = meta_desc(desc, body)
@@ -806,13 +808,22 @@ def herb_photos():
     return json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
 
 
+def body_file(slug, n, sm=False):
+    """글 전용 그림 파일(WebP 우선, 없으면 예전 JPG). 저장소 용량 줄이려 본문 그림은 WebP(2026-11-29). 대표 그림(-1-sm.jpg)만 SNS 미리보기용 JPG로 남긴다."""
+    for ext in (".webp", ".jpg"):
+        f = f"body/{slug}-{n}{'-sm' if sm else ''}{ext}"
+        if (ROOT / "images" / f).exists():
+            return f
+    return None
+
+
 def post_img(p):
     """글 대표 그림(원장님 지시 2026-11-25: AI 사람 그림은 쓰지 않는다).
     ① 실제 사진(한약 글은 원장님이 찍은 한약 사진, 그 밖에는 분류에 맞는 한의원 사진) ② 글 안내 그림 ③ 분류 안내 그림."""
     # 원장님 지시(2026-11-25 밤): "주제랑 안 맞는 실사로 도배하지 말고 매그니픽으로 글마다 그려라"
     # ① 그 글 전용 그림(images/body/<slug>-1.jpg) ② 한약 글은 원장님이 찍은 한약 사진 ③ 한의원 진료 자체가 주제인 분류만 실제 한의원 사진 ④ 안내 그림
-    if not p["slug"].startswith("dr-") and (ROOT / "images" / "body" / f"{p['slug']}-1.jpg").exists():  # 의료진 소개 글은 AI 그림 금지
-        return f"body/{p['slug']}-1.jpg"
+    if not p["slug"].startswith("dr-") and body_file(p["slug"], 1):  # 의료진 소개 글은 AI 그림 금지
+        return body_file(p["slug"], 1)
     if p["slug"] in HERB_ASSIGN:
         return HERB_ASSIGN[p["slug"]]
     if p["slug"] in REAL_ASSIGN and p["category"] in CLINIC_PHOTO_CATS:
@@ -828,6 +839,10 @@ def _card_img(p, i):
     if own:
         if own.startswith("real/") and (ROOT / "images" / (own[:-4] + "-sm.jpg")).exists():
             return own[:-4] + "-sm.jpg"
+        if own.startswith("body/"):
+            sm = own.rsplit(".", 1)[0] + "-sm." + own.rsplit(".", 1)[1]
+            if (ROOT / "images" / sm).exists():
+                return sm
         return thumb_of(own)
     pool = cat_pool(p["category"])
     k = (_h(p["slug"]) if i is None else i) % len(pool)
@@ -961,7 +976,7 @@ def own_body_images(body, slug):
     """content/body-images.json 에 이 글 전용 그림이 있고 파일이 만들어져 있으면, 지정한 소제목 앞에 넣는다.
     하나라도 넣었으면 True — 이때는 분류 공용 그림을 쓰지 않는다."""
     items = [(n, it) for n, it in enumerate(BODY_PLAN.get(slug, []), 1)
-             if (ROOT / "images" / "body" / f"{slug}-{n}.jpg").exists()]
+             if body_file(slug, n)]
     if len(items) > 1 and items[0][0] == 1:
         items = items[1:]  # 1번 그림은 글 맨 위 대표 그림으로 쓰이므로 본문에서는 겹치지 않게 뺀다
     if not items:
@@ -972,8 +987,8 @@ def own_body_images(body, slug):
         for i, part in enumerate(parts):
             head = re.sub(r"<[^>]+>", "", part.split("</h2>")[0]) if part.startswith("<h2>") else ""
             if i not in used and it.get("before") and it["before"] in head:
-                f = f"body/{slug}-{n}.jpg"
-                parts[i] = (f"<figure class='bodyimg'><img src='../../images/{f}' srcset='../../images/{f[:-4]}-sm.jpg 1024w, ../../images/{f} 1600w' "
+                f = body_file(slug, n); fsm = body_file(slug, n, sm=True) or f
+                parts[i] = (f"<figure class='bodyimg'><img src='../../images/{f}' srcset='../../images/{fsm} 1024w, ../../images/{f} 1600w' "
                             f"sizes='(min-width:900px) 860px, 100vw' alt='{E(it.get('alt') or head)} 관련 그림' width='1600' height='900' loading='lazy'>"
                             f"<figcaption>AI로 만든 이미지입니다</figcaption></figure>") + part
                 used.add(i)

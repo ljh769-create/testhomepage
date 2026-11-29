@@ -71,7 +71,7 @@ def main():
             continue
         for n, it in enumerate(items, 1):
             dest = OUT / f"{slug}-{n}.jpg"
-            if dest.exists() or it.get("skip") or (ROOT / "images" / "body" / f"{slug}-{n}.jpg").exists():  # skip: 여러 번 검수 탈락해 다시 만들지 않기로 한 자리
+            if dest.exists() or it.get("skip") or any((ROOT / "images" / "body" / f"{slug}-{n}{x}").exists() for x in (".jpg", ".webp")):  # 본문 그림은 WebP로 바꿔 둠(11/29) — 둘 다 봐야 다시 만들지 않는다  # skip: 여러 번 검수 탈락해 다시 만들지 않기로 한 자리
                 continue
             tasks[dest] = create(f"{faceless(it['scene'])}, {STYLE}")
             print("주문", dest.name, flush=True)

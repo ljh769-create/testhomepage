@@ -6676,6 +6676,54 @@
   "home-blood-pressure-measuring": {
    "date": "2026-11-29",
    "fix": "먼저 확인 중복 \"(즉시 응급실)\" 정리, 필요할 때 진료실 혈압 측정 사실 한 줄 추가"
+  },
+  "perimenopause-mood-swings-irritable": {
+   "date": "2026-11-29",
+   "fix": "'~하는 분이 많아요' 체험담 7곳 순화(FAQ 포함), '꼭' 단정 순화"
+  },
+  "pet-hair-sneezing-runny-nose-home": {
+   "date": "2026-11-29",
+   "fix": "진료 흐름 문단 진맥 먼저로 순서 정리"
+  },
+  "pet-in-bedroom-sleep": {
+   "date": "2026-11-29",
+   "fix": "체험담 3곳 순화, 진맥 먼저로 순서 정리, '먼저 확인'의 가려움 항목을 얼굴·입술 부음+두드러기로 교체"
+  },
+  "pool-sauna-skin-dry-itch-after": {
+   "date": "2026-11-29",
+   "fix": "체험담·효과 단정 4곳 순화, 진맥 먼저로 순서 정리"
+  },
+  "post-lunch-drowsiness-routine": {
+   "date": "2026-11-29",
+   "fix": "체험담·효과 단정 5곳 순화(FAQ 포함), 진맥 먼저로 순서 정리"
+  },
+  "rash-photo-record-when-where": {
+   "date": "2026-11-29",
+   "fix": "'~라는 말씀이 많아요' 체험담 2곳 순화"
+  },
+  "reading-hba1c": {
+   "date": "2026-11-29",
+   "fix": "숫자가 따라 움직인다는 효과 암시 문장과 체험담 1곳 순화"
+  },
+  "scalp-tender-tight-headache": {
+   "date": "2026-11-29",
+   "fix": "진맥 먼저로 순서 정리, 효과 암시 2곳 순화(FAQ 포함)"
+  },
+  "stool-shape-diary-what-to-note": {
+   "date": "2026-11-29",
+   "fix": "진맥 먼저로 순서 정리, 본문 응급 안내 반복 줄임, '먼저 확인'의 배변 습관 변화를 심한 복통+열·구토로 교체"
+  },
+  "student-long-study-neck-back": {
+   "date": "2026-11-29",
+   "fix": "요약의 '깊은 우울감·상담' 권유 삭제(팔다리 힘 빠짐으로), 단정 1곳 순화"
+  },
+  "throat-lump-feeling-after-meals": {
+   "date": "2026-11-29",
+   "fix": "체험담 4곳 순화(FAQ 포함), 진료 흐름·첫 방문 진맥 먼저로 순서 정리"
+  },
+  "adult-motion-sickness-nausea-commute": {
+   "date": "2026-11-29",
+   "fix": "체험담 6곳 순화(지압 효과 포함, FAQ 포함), 진료 흐름·첫 방문 진맥 먼저로 순서 정리"
   }
  }
 }

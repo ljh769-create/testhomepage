@@ -6767,5 +6767,225 @@
       "before": "겨울 아침",
       "scene": "a shallow ceramic basin of warm water with gentle steam and a folded towel at sunrise, objects only, no people, no hands, plain unbranded items, no text"
     }
+  ],
+  "herbal-medicine-before-endoscopy-surgery-dental": [
+    {
+      "before": "왜 미리 알려야",
+      "scene": "a small stack of plain sealed matte pouches and a glass of water on a bright kitchen counter, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "먼저 이렇게 여쭙",
+      "scene": "a closed linen notebook and a wooden pencil beside a cup of water on a desk, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "일상에서 먼저",
+      "scene": "a plain canvas tote bag on a wooden chair by an entryway in morning light, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "한의원에서 함께",
+      "scene": "a quiet bright consultation desk with an empty wooden chair and a ceramic cup, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "이렇게 기록해",
+      "scene": "a blank open notebook with a pencil next to a small green plant, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "leftover-herbal-pouches-share-or-take-later": [
+    {
+      "before": "왜 나눠 먹거나",
+      "scene": "several plain sealed matte pouches arranged neatly in a clean refrigerator drawer, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "먼저 이렇게 여쭙",
+      "scene": "a plain white storage box with plain sealed pouches on a kitchen shelf, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "일상에서 먼저",
+      "scene": "an open clean refrigerator shelf with a few glass containers in soft light, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "한의원에서 함께",
+      "scene": "a wooden tray with a ceramic teapot and one cup in a calm room, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "이렇게 기록해",
+      "scene": "a blank notepad with a pencil on a clean kitchen table, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "diagnosis-complexion-voice-breath-observation": [
+    {
+      "before": "왜 얼굴빛과",
+      "scene": "a quiet bright consultation room with two empty wooden chairs facing each other near a window, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "먼저 이렇게 여쭙",
+      "scene": "a small linen wrist cushion on a clean wooden consultation desk in soft light, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "진료 전에 일상",
+      "scene": "a glass of water and a folded soft towel on a bright bathroom counter in morning light, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "집에서 스스로",
+      "scene": "a bedroom window with sheer curtain and morning sunlight over a neat bed, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "이렇게 기록해",
+      "scene": "a blank open journal and pencil beside a cup of barley tea, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "hba1c-recheck-interval-what-to-record": [
+    {
+      "before": "왜 간격을 두고",
+      "scene": "a calm wooden table with a bowl of mixed grain rice and simple vegetable side dishes, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "먼저 이렇게 여쭙",
+      "scene": "a closed plain notebook and reading glasses on a bright desk, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "일상에서 먼저",
+      "scene": "a pair of walking shoes by an open front door with a quiet autumn path outside, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "수치를 읽을 때",
+      "scene": "a plain plate arranged with vegetables, tofu and a small portion of brown rice seen from above, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "이렇게 기록해",
+      "scene": "a blank open notebook with a wooden pencil and a glass of water, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "several-clinic-tests-same-day-order-prep": [
+    {
+      "before": "왜 순서와 준비",
+      "scene": "comfortable plain loose cotton clothes folded on a wooden chair in morning light, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "먼저 이렇게 여쭙",
+      "scene": "a glass of water on a bright windowsill in early morning, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "일상에서 먼저",
+      "scene": "a plain canvas bag packed with a folded paper envelope and a water bottle without label on a bench, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "한의원에서 함께",
+      "scene": "a quiet bright clinic waiting corner with a wooden bench and a green plant, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "이렇게 기록해",
+      "scene": "a blank paper sheet and pencil on a light oak desk, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "after-kimjang-fresh-kimchi-boiled-pork-stomach-loose-stool": [
+    {
+      "before": "왜 김장 뒤",
+      "scene": "whole salted napa cabbage halves in a large stainless basin beside a bowl of red pepper flakes, garlic and green onions on a Korean kitchen floor table, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "먼저 이렇게 여쭙",
+      "scene": "large earthenware crocks on a quiet veranda in cold winter light, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "일상에서 먼저",
+      "scene": "a bowl of plain warm white rice porridge with a spoon on a light table, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "음식 자극인지",
+      "scene": "a ceramic cup of warm barley tea and a small bowl of porridge on a linen cloth, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "남은 김장 음식",
+      "scene": "neatly stacked closed white ceramic lidded storage containers inside a clean refrigerator, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "noryangjin-student-desk-grazing-snacks-no-hunger-at-meals": [
+    {
+      "before": "왜 간식을 계속",
+      "scene": "a study desk with closed books, a plain mug and a small dish of crackers under a desk lamp, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "먼저 이렇게 여쭙",
+      "scene": "a plain bowl of nuts and an apple on a tidy study desk by a window, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "일상에서 먼저",
+      "scene": "a simple lunch tray with rice, soup and vegetable side dishes on a wooden table, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "오래 앉아 있는",
+      "scene": "an empty chair pushed back from a study desk with a window showing a bright day, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "이렇게 기록해",
+      "scene": "a blank notebook and pencil beside a glass of water on a desk, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "winter-baby-carrier-padded-coat-shoulder-upper-back": [
+    {
+      "before": "왜 겨울에",
+      "scene": "a thick padded winter coat and a folded soft fabric carrier with straps on a wooden bench by a door, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "먼저 이렇게 여쭙",
+      "scene": "a quiet sloping neighborhood alley with stone walls in clear winter light, empty, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "일상에서 먼저",
+      "scene": "a rolled towel and a thick exercise mat on a warm wooden floor, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "아기띠 종류",
+      "scene": "folded fabric straps and soft padded cloth arranged neatly on a bed, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "아기를 재운",
+      "scene": "a dim calm room with a warm night lamp and a cushion on a rug, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "bedtime-work-messenger-check-habit-sleep": [
+    {
+      "before": "왜 자기 전",
+      "scene": "a smartphone lying face down on a nightstand beside a warm bedside lamp at night, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "확인을 멈추기",
+      "scene": "a closed laptop on a desk in a dim room with city window light, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "일상에서 먼저",
+      "scene": "a smartphone charging face down on a shelf in a hallway far from a bedroom door, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "한의원에서 함께",
+      "scene": "a calm wooden table with a cup of warm tea and a folded linen cloth, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "이렇게 기록해",
+      "scene": "a blank open notebook with a pencil on a bedside table under soft lamp light, objects only, no people, no hands, plain unbranded items, no text"
+    }
+  ],
+  "snow-day-visit-route-sangdo-station-careful-walk": [
+    {
+      "before": "왜 눈 오는",
+      "scene": "close view of fresh footprints in thin snow on gray paving stones in soft morning light, no buildings, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "눈길에서 넘어지기",
+      "scene": "a sturdy metal handrail covered with a little snow beside outdoor stone steps lightly dusted with snow, nobody present, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "집을 나서기 전",
+      "scene": "winter boots with rugged soles, wool gloves and a scarf by a front door, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "눈 때문에 못",
+      "scene": "a sturdy wooden chair on a rug beside a window showing falling snow, objects only, no people, no hands, plain unbranded items, no text"
+    },
+    {
+      "before": "마치며",
+      "scene": "a steaming cup of tea on a windowsill with snow outside, objects only, no people, no hands, plain unbranded items, no text"
+    }
   ]
 }

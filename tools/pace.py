@@ -280,6 +280,10 @@ if __name__ == "__main__":
         print(max(0, int(load().get("hit_until", 0) - time.time())))
     elif cmd == "clearhit":   # 리셋 시각이 지나 한도 표시를 지움
         s = load(); s["hit_until"] = 0; save(s)
+    elif cmd == "model":   # 원장님 11/29 "소넷으로 쉬지 말고, 아니면 하이쿠로": 이번 주 85% 넘으면 haiku
+        u = read_usage(time.time()) or {}
+        w = u.get("w")
+        print("haiku" if isinstance(w, (int, float)) and w >= 85 else "sonnet")
     elif cmd == "effort":
         e = load().get("effort")
         print(e if e in EFFORTS else "xhigh")

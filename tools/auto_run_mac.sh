@@ -29,7 +29,8 @@ if [ "${UNTIL:-0}" -gt 0 ] && [ "$UNTIL" -le 900 ]; then
 fi
 # 속도 조절(원장님 지시 2026-11-25): 5시간 한도 리셋 시각에 맞춰 고르게 다 쓰기. 쉬는 시간이면 Claude 를 띄우지 않고 끝냄.
 # 한도에 걸려 있던 중(FLAG)이면 속도 조절보다 '리필 확인'이 먼저 — 풀렸으면 바로 시작한다.
-if [ "$REFILL" = 0 ] && [ ! -f "$FLAG" ] && ! PACE_MSG="$(python3 tools/pace.py gate)"; then
+# 원장님 11/29 "쉬지 말고 해": 속도 조절로 쉬지 않는다(tools/.pace_rest 파일이 있을 때만 예전처럼 쉼). 한도에 걸리면 위 FLAG 로 리필 대기.
+if [ "$REFILL" = 0 ] && [ ! -f "$FLAG" ] && [ -f "$PROJ/tools/.pace_rest" ] && ! PACE_MSG="$(python3 tools/pace.py gate)"; then
   [ ! -f "$LOCK" ] && [ -f "$PROJ/tools/publish_tick.sh" ] && bash "$PROJ/tools/publish_tick.sh"   # 쉬는 동안에도 예약 글은 시간 맞춰 공개
   [ "$(date +%M)" -lt 15 ] && log "$PACE_MSG"   # 기록이 너무 많아지지 않게 한 시간에 한 번만
   exit 0
@@ -79,14 +80,16 @@ EFFORT="$(python3 tools/pace.py effort 2>/dev/null || echo xhigh)"
 log "지능: $EFFORT"
 # 원장님 지시(2026-11-26 "리필되면 바로 시작하고 알람주고"): 한도 중이면 짧게 확인만 하고, 풀렸으면 바로 알림 뒤 시작
 if [ -f "$FLAG" ]; then
-  PROBE="$(claude -p "ok" --model opus 2>&1 | tail -2 | tr '\n' ' ')"
+  PROBE="$(claude -p "ok" --model sonnet 2>&1 | tail -2 | tr '\n' ' ')"
   if echo "$PROBE" | grep -qiE 'hit your .*limit|usage limit|rate limit|429'; then
     log "아직 한도 중: $PROBE"; exit 0
   fi
   rm -f "$FLAG"; notify "토큰이 리필되어 작업을 바로 시작합니다 ($(date '+%m-%d %H:%M'))"
   ( bash "$PROJ/tools/wake_all.sh" & )   # 다른 Claude 창도 모두 깨우기(원장님 11/27)
 fi
-OUT="$(claude -p "$PROMPT" --model opus --effort "$EFFORT" 2>&1)"
+MODEL="$(python3 tools/pace.py model 2>/dev/null || echo sonnet)"; [ "$MODEL" = haiku ] || MODEL=sonnet
+log "모델: $MODEL"
+if [ "$MODEL" = haiku ]; then OUT="$(claude -p "$PROMPT" --model haiku 2>&1)"; else OUT="$(claude -p "$PROMPT" --model sonnet --effort high 2>&1)"; fi
 ALL="$OUT"
 LAST="$(echo "$OUT" | grep -v '^[[:space:]]*$' | tail -3 | tr '\n' ' ' | cut -c1-400)"
 log "끝: $LAST"

@@ -483,7 +483,7 @@ def jsonld(obj):
 
 
 GA_HEAD = (f'<meta name="google-site-verification" content="{CFG.get("google_site_verification", "")}">\n' if CFG.get("google_site_verification") else "") + '''
-<script>window.addEventListener("load",function(){var id="G-EL426GZ3ED";if(id.indexOf("XXXX")>-1)return;setTimeout(function(){var s=document.createElement("script");s.async=1;s.src="https://www.googletagmanager.com/gtag/js?id="+id;document.head.appendChild(s)},1500)});</script>
+<script>window.addEventListener("load",function(){var id="G-EL426GZ3ED";if(id.indexOf("XXXX")>-1)return;setTimeout(function(){var s=document.createElement("script");s.async=1;s.src="https://www.googletagmanager.com/gtag/js?id="+id;document.head.appendChild(s)},0)});</script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EL426GZ3ED');</script>'''
 
 

@@ -7348,6 +7348,54 @@
   "spring-cleaning-dust-sneezing-throat": {
    "date": "2026-11-29",
    "fix": "체험담식 표현 2곳·FAQ '~하는 분이 많습니다' 답 2개를 권유형으로, 진맥 먼저로, 머리말 뒤 빈 줄 정리"
+  },
+  "after-sedation-endoscopy-restart-meals": {
+   "date": "2026-11-29",
+   "fix": "효과를 남의 말로 돌린 체험담 문장 3곳 순화(전체 검수)"
+  },
+  "bedroom-humidity-ventilation-sleep": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인' 목록을 실제 응급 신호(숨참·고열 호흡곤란)로 교체"
+  },
+  "biopsy-waiting-period-daily-life": {
+   "date": "2026-11-29",
+   "fix": "'~라는 분들이 있어요' 체험담식 효과 문장 6곳 순화"
+  },
+  "call-center-emotional-labor-after-shift": {
+   "date": "2026-11-29",
+   "fix": "직장 상담 지원 프로그램 권유 3곳(본문·FAQ·기록)을 '진료실에서 편하게 말씀' 으로 교체, 먼저 확인 109 한 줄+가슴 통증으로 정리, 체험담식 문장 3곳 순화"
+  },
+  "child-flu-recovery-before-returning-to-school": {
+   "date": "2026-11-29",
+   "fix": "'먼저 확인' 열 재발 → 의식 저하·경련으로 교체, 중복 FAQ(등교 시점) 한약 상담 문답으로 교체"
+  },
+  "child-layering-sweat-chill-winter": {
+   "date": "2026-11-29",
+   "fix": "영유아 언급 글이라 진맥은 돌 이후로 명시, FAQ '어른보다 한 겹 더' 본문과 어긋나 수정, 먼저 확인 응급 신호로 정리"
+  },
+  "child-lunchbox-cold-winter-stomach": {
+   "date": "2026-11-29",
+   "fix": "'배앓이가 줄었다는 아이가 많다' 등 체험담식 문장 2곳 순화"
+  },
+  "child-pe-class-next-day-muscle-ache": {
+   "date": "2026-11-29",
+   "fix": "체험담식 문장 2곳 순화, 겹치는 FAQ(체육 쉬기) 근육통·성장통 구분 문답으로 교체"
+  },
+  "class-break-quick-meals-balance": {
+   "date": "2026-11-29",
+   "fix": "효과를 '덜하다는 분이 많다'로 돌린 문장 2곳 순화"
+  },
+  "commute-home-five-minute-reset": {
+   "date": "2026-11-29",
+   "fix": "'해 보신 분들이 자주 하시는 말' 후기성 문단 순화 등 체험담 4곳, 먼저 확인 109 한 줄로 정리"
+  },
+  "cutting-down-smoking-irritable-snacking": {
+   "date": "2026-11-29",
+   "fix": "체험담식 효과 문장 5곳 순화, 먼저 확인을 피 섞인 가래·가슴 통증+109 한 줄로 정리"
+  },
+  "ear-ringing-constant-or-intermittent-describe": {
+   "date": "2026-11-29",
+   "fix": "'코가 편해지면 귀도 가벼워졌다는 말씀' 등 체험담식 효과 문장 4곳 순화"
   }
  }
 }

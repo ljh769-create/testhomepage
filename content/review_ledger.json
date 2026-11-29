@@ -7444,6 +7444,54 @@
   "meal-timing-before-evening-visit": {
    "date": "2026-11-29",
    "fix": "먼저 확인의 비응급 항목을 실제 응급 신호(저혈당 뒤 의식 흐림·말 어눌, 가슴 통증)로 교체, 체험담 표현 순화"
+  },
+  "midnight-wide-awake-lying-down": {
+   "date": "2026-11-29",
+   "fix": "체험담처럼 읽히는 '차이를 느끼는 분이 있어요' 순화"
+  },
+  "mistake-replay-at-night": {
+   "date": "2026-11-29",
+   "fix": "상담 권유 2곳·FAQ '정신건강 상담'을 '진료실에서 편하게 말씀해 주세요'로, 먼저 확인을 109 한 줄+가슴 통증으로 정리, 체험담식 문장 2곳 순화, 목록 사이 빈 줄 정리"
+  },
+  "new-term-first-week-afternoon-fatigue": {
+   "date": "2026-11-29",
+   "fix": "보호자·아이 체험담식 효과 문장 4곳 순화"
+  },
+  "pain-bending-forward-washing-face-back": {
+   "date": "2026-11-29",
+   "fix": "첫 문단 응급 안내 반복 삭제, 체험담식 문장 2곳 순화, 보험 문장을 표준 문구(추나 건강보험·자동차보험 원내 접수)로"
+  },
+  "pain-climbing-stairs-up-thigh-hip": {
+   "date": "2026-11-29",
+   "fix": "첫 문단·요약·FAQ의 가슴 조임 안내 반복 삭제(먼저 확인 구역만 유지), 보험 문장 표준 문구로"
+  },
+  "pain-hanging-laundry-overhead-shoulder": {
+   "date": "2026-11-29",
+   "fix": "첫 문단 응급 안내 반복 삭제하고 가슴 답답함 신호를 먼저 확인 구역으로 옮김, 체험담식 문장 순화, 보험 문장 표준 문구로"
+  },
+  "pain-squatting-knee-ankle-pressure": {
+   "date": "2026-11-29",
+   "fix": "첫 문단 응급 안내 반복 삭제, '충분히 줄여 볼 수' 순화, 보험 문장 표준 문구로"
+  },
+  "pain-start-walking-stiff-then-eases": {
+   "date": "2026-11-29",
+   "fix": "'뻣뻣함이 덜해졌다고 말씀', '덜 무겁다는 분이 많습니다' 체험담식 문장 순화"
+  },
+  "period-belly-warmth-caution": {
+   "date": "2026-11-29",
+   "fix": "겹치는 첫 문단 정리, '편하다는 분이 많아요' 류 체험담식 문장 10곳 순화"
+  },
+  "probiotics-still-uncomfortable-belly": {
+   "date": "2026-11-29",
+   "fix": "체험담식 문장 2곳 순화, 첫 진료 구역의 온열·한약 중복 문장 정리"
+  },
+  "self-employed-no-day-off-heavy-fatigue": {
+   "date": "2026-11-29",
+   "fix": "원내 혈액 검사 사실(빈혈·간·신장 수치·당화혈색소) 반영, 체험담식 문장 순화"
+  },
+  "seventies-balance-unsteady-daily-check": {
+   "date": "2026-11-29",
+   "fix": "'덜 짚게 되는 분들이 많아요' 순화"
   }
  }
 }

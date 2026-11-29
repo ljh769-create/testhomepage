@@ -6772,6 +6772,54 @@
   "cold-wind-face-jaw-tight-after-outdoors": {
    "date": "2026-11-29",
    "fix": "얼굴 처짐 응급 안내 반복(본문 3곳) 줄여 '먼저 확인' 구역으로 모음, 체험담식 문장 1곳 순화"
+  },
+  "icy-road-fall-hip-pain": {
+   "date": "2026-11-29",
+   "fix": "부모님 걷기 문단 '큰 도움이 돼요' 단정 순화"
+  },
+  "indoor-mold-smell-cough-stuffy-nose": {
+   "date": "2026-11-29",
+   "fix": "진료 흐름을 진맥 먼저로 정리, 첫머리 원장님 말투로 다듬음, 중복 빈 줄·'쪽이 낫다' 순화"
+  },
+  "irregular-appetite-swings-meals": {
+   "date": "2026-11-29",
+   "fix": "'전문적인 상담이 먼저'·마음 상태 항목을 '진료실에서 편하게 말씀해 주세요'로, 체험담형 효과 문장 5곳 순화, 진맥 먼저로 정리"
+  },
+  "ldl-hdl-difference": {
+   "date": "2026-11-29",
+   "fix": "사실 목록대로 진료실 혈압 측정·원내 혈액 검사(콜레스테롤·중성지방·당화혈색소) 문장 추가, 긴 문단 나눔"
+  },
+  "light-sensitive-eyes-headache": {
+   "date": "2026-11-29",
+   "fix": "첫머리 응급 안내 반복 삭제, 체험담형 효과 문장·FAQ 순화, 진맥 먼저로 정리, 원장님 말투 한 문단"
+  },
+  "meeting-day-shoulder-raise-habit": {
+   "date": "2026-11-29",
+   "fix": "체험담형 효과 문장 5곳 순화, 진료 흐름 문단에 진맥 먼저 추가, 첫머리 원장님 장면 문단 추가"
+  },
+  "morning-stiff-fingers-swollen-feeling": {
+   "date": "2026-11-29",
+   "fix": "'개운하다는/달라졌다는 분' 등 체험담형 문장 5곳 순화, 진맥 먼저로 정리"
+  },
+  "new-year-plan-and-sleep": {
+   "date": "2026-11-29",
+   "fix": "첫머리 같은 내용 반복 문단 정리, '먼저 확인'에서 들뜬 기분 항목을 수면 중 숨 멎음 신호로 교체, 진맥 먼저로 정리"
+  },
+  "office-aircon-cold-shoulders-feet": {
+   "date": "2026-11-29",
+   "fix": "'덜 춥다는/덜하다는 분이 많아요' 등 체험담형 문장 7곳(FAQ 포함) 순화"
+  },
+  "overtime-wind-down-sleep": {
+   "date": "2026-11-29",
+   "fix": "첫머리 반복 문단과 '수월해졌다는 분' 체험담 정리, 진료 흐름 진맥 먼저로"
+  },
+  "overwhelmed-too-many-tasks": {
+   "date": "2026-11-29",
+   "fix": "효과 단정 2곳 순화"
+  },
+  "palm-sweat-when-nervous": {
+   "date": "2026-11-29",
+   "fix": "번호 목록을 '- ' 목록으로, '상담을 받아 보세요' 2곳을 '진료실에서 편하게 말씀해 주세요'로, 체험담형 문장 5곳 순화, 진맥 먼저로 정리"
   }
  }
 }

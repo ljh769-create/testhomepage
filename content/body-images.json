@@ -10244,5 +10244,115 @@
       "before": "시험이 끝나면",
       "scene": "an empty cozy sofa with a folded soft blanket and a cushion in warm quiet afternoon light, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
     }
+  ],
+  "chuna-postpartum": [
+    {
+      "before": "왜 이런 불편",
+      "scene": "a folded soft cream baby blanket and a nursing pillow on a calm beige sofa beside a window in soft morning light, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    },
+    {
+      "before": "아픈 자리에",
+      "scene": "a plain supportive cushion placed against the back of a wooden armchair with a knitted throw, warm afternoon light, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    },
+    {
+      "before": "손목과 엄지",
+      "scene": "a soft rolled towel and a plain fabric wrist band on a light wooden table beside a ceramic cup, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    },
+    {
+      "before": "새벽 수유 자리",
+      "scene": "a quiet dim bedroom corner with a comfortable armchair, a small warm lamp, a glass of water and a folded blanket at night, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    },
+    {
+      "before": "추나는 언제",
+      "scene": "a clean empty padded treatment bed with a fresh white folded sheet and a small pillow in a bright calm clinic room, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    }
+  ],
+  "disc-vs-muscle-back-pain": [
+    {
+      "before": "왜 이런 불편",
+      "scene": "an empty office chair with a small lumbar cushion pushed back from a tidy wooden desk near a bright window, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    },
+    {
+      "before": "단서가 되는",
+      "scene": "a pair of plain slippers standing flat on a light wooden floor next to the leg of a neatly made bed, low angle, early morning light, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    },
+    {
+      "before": "아픈 첫 며칠",
+      "scene": "a firm pillow placed in the middle of a made bed where knees would rest, soft evening light, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    },
+    {
+      "before": "일하는 자리",
+      "scene": "a tidy standing height wooden desk with a closed plain laptop, a glass of water and a green plant, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    },
+    {
+      "before": "통증은 이렇게",
+      "scene": "a blank open notebook and a wooden pencil on a linen cloth beside a cup of tea, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    }
+  ],
+  "first-visit-clothes-and-bring": [
+    {
+      "before": "왜 이렇게 준비",
+      "scene": "comfortable loose cotton top and soft trousers neatly folded on a light wooden bench by a window, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    },
+    {
+      "before": "불편한 곳에 따라",
+      "scene": "wide leg soft pants and a loose short sleeve shirt hanging on plain wooden hangers against a white wall, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    },
+    {
+      "before": "놓치는 준비물",
+      "scene": "a plain canvas tote bag with a few unlabeled medicine pouches and a folded blank paper on a wooden table, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    },
+    {
+      "before": "계절에 따라",
+      "scene": "a folded knit cardigan, a plain scarf and a pair of warm socks on a beige sofa in winter light, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    },
+    {
+      "before": "도착하시면",
+      "scene": "a calm empty clinic waiting area with a wooden bench, a cup of warm tea on a small table and a plant, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    }
+  ],
+  "shockwave-aftercare": [
+    {
+      "before": "왜 이런 반응",
+      "scene": "a clean folded soft cotton exercise towel and a plain unmarked water bottle on a wooden bench in soft evening light, still life, objects only, no people, no hands, no body parts, plain unbranded items, no text, no numbers, no logos, no signs"
+    },
+    {
+      "before": "알려 주셔야 할 반응",
+      "scene": "a blank open notebook, a pencil and a glass of water on a bedside table in warm lamp light, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    },
+    {
+      "before": "찜질과 목욕",
+      "scene": "a folded white bath towel and a plain cloth cold pack on a wooden stool in a bright tidy bathroom, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    },
+    {
+      "before": "부위별로",
+      "scene": "two soft cushions stacked at one end of an empty beige sofa with a rolled white towel on top, calm daylight, still life, objects only, no people, no hands, no body parts, plain unbranded items, no text, no numbers, no logos, no signs"
+    },
+    {
+      "before": "치료받은 날 밤",
+      "scene": "a quiet bedroom with a small warm bedside lamp, a blank memo pad and a pencil on the nightstand, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    }
+  ],
+  "ultrasound-wrist-tendon": [
+    {
+      "before": "왜 이런 불편",
+      "scene": "a plain computer mouse and keyboard with a soft wrist rest on a tidy wooden desk, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    },
+    {
+      "before": "네 갈래",
+      "scene": "a rolled white hand towel and a small smooth wooden ball resting on a linen cloth, top view, soft window light, still life, objects only, no people, no hands, no body parts, plain unbranded items, no text, no numbers, no logos, no signs"
+    },
+    {
+      "before": "왜 아침에",
+      "scene": "a bowl of warm water with a folded towel beside a sunny window in early morning, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    },
+    {
+      "before": "보호대는",
+      "scene": "an empty flat beige fabric support strap with velcro neatly laid out on a light wooden table next to a ceramic mug, still life, objects only, no people, no hands, no body parts, plain unbranded items, no text, no numbers, no logos, no signs"
+    },
+    {
+      "before": "휴대폰 누르는",
+      "scene": "a plain smartphone with a completely black screen resting on a small wooden phone stand on a desk, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    }
   ]
 }

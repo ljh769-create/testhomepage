@@ -1,7 +1,7 @@
 {
-  "last_run": "12/01 03:50",
-  "last_task": "점검만(Haiku 5.5)",
-  "last_note": "완료(점검만, Haiku 5.5, auto_prompt 전체 읽음, 서브에이전트 0·Opus 0): 12/1 03:50 git pull --rebase --autostash(새 변경 없음)→build.py 종료 0(발행 1,224·예정 835)→check_links 끊긴 링크 0(1,277쪽)→final_check 종료 0→ad_check 종료 0·차단 0→site_audit --local --compare 점수 하락 없음(네이버·구글·AEO·GEO 100)→홈·sitemap 200. 푸시 관문 닫힘(약 55분 남음), 푸시 안 함. 예정 글 검수 기록은 직전 실행에서 확인된 1,092편 전부(미검수 0). 글·그림·보강 없음(Haiku 실행은 점검만).",
+  "last_run": "12/01 04:40",
+  "last_task": "교차 검수 140편·본문 그림 100장",
+  "last_note": "완료(Sonnet 5.5, auto_prompt 전체 읽음, 서브에이전트 동시 2개·Opus 0): 12/1 03:57~04:40 예약 글 140편(1/7~2/3) 교차 검수(검수자가 모두 고침, 공개 전), 안전 문장 4곳 추가, 1/18~1/21 본문 그림 100장(눈 검수). 빌드·링크 0·final·ad_check·400점 통과. 로컬 main 에 합침, 푸시 관문(06:51 무렵) 뒤 배포. 로컬 AI 는 그림 장면 초안 2편 시험(주제가 흐리고 글자 생길 물건이 섞여 쓰지 않음). 텔레그램 질문 13·14. 티로 확인 안 함. 다음: 교차 검수 2/4부터, 그림 1/22부터, 18시 이후 F.",
   "days": {
     "2026-11-24": {
       "A": "완료 - 홈 200, 오늘 발행 10편 모두 200 (11/25부터 하루 2편)",
@@ -1877,5 +1877,6 @@
   "run_0332": "완료(점검만, Haiku 5.5, auto_prompt 전체 읽음, 서브에이전트 0·Opus 0): 12/1 03:32 git fetch(origin 뒤처짐 0, 로컬 미푸시 15커밋)→build.py 종료 0(발행 1,224·예정 835)→check_links 끊긴 링크 0(1,277쪽)→final_check 0→ad_check 0(차단 0)→site_audit --local --compare 점수 하락 없음(네이버·구글·AEO·GEO 100)→홈·today·sitemap 200. 예정 앞 25편(drip 0~24) 검수 기록 있음. 푸시 관문 닫힘(1시간 14분 남음)이라 푸시 안 함. 빌드로 바뀐 추적 파일 없음. 추적 변경 style.css·.heartbeat_date 는 다른 세션 것이라 커밋 안 함. Haiku 실행이라 글 대량 수정·새 그림 안 함.",
   "run_0338": "완료(점검만, Haiku 5.5, auto_prompt 전체 읽음, 서브에이전트 0·Opus 0): 12/1 03:38 git pull --rebase --autostash(새 변경 없음)→build.py 종료 0(발행 1,224·예정 835)→check_links 끊긴 링크 0(1,277쪽)→final_check 종료 0→ad_check 종료 0·차단 0→site_audit --local --compare 점수 하락 없음(네이버·구글·AEO·GEO 100)→홈·today 200. 푸시 관문 닫힘(1시간 7분 남음), 미푸시 커밋 16개 대기. 글·그림·보강·배포 없음(Haiku 실행은 점검만, 대량 수정은 재검수 원칙). F(저녁 자체평가)는 18시 이후 실행에서.",
   "run_0346": "완료(점검만, Haiku 5.5, auto_prompt 전체 읽음, 서브에이전트 0·Opus 0): 12/1 03:46 git pull --rebase --autostash(새 변경 없음)→build.py 종료 0(발행 1,224·예정 835, 추적 파일 변경 없음)→check_links 끊긴 링크 0(1,277쪽)→final_check 종료 0→ad_check 종료 0·차단 0→site_audit --local --compare 점수 하락 없음(네이버·구글·AEO·GEO 100)→홈·today 200. 푸시 관문 닫힘(약 1시간 남음), 미푸시 커밋 대기. 글·그림·보강·배포 없음(Haiku 실행은 점검만, 대량 수정은 재검수 원칙).",
-  "run_0350": "완료(점검만, Haiku 5.5, auto_prompt 전체 읽음, 서브에이전트 0·Opus 0): 12/1 03:50 git pull --rebase --autostash(새 변경 없음)→build.py 종료 0(발행 1,224·예정 835)→check_links 끊긴 링크 0(1,277쪽)→final_check 종료 0→ad_check 종료 0·차단 0→site_audit --local --compare 점수 하락 없음(네이버·구글·AEO·GEO 100)→홈·sitemap 200. 푸시 관문 닫힘(약 55분 남음), 푸시 안 함. 예정 글 검수 기록은 직전 실행에서 확인된 1,092편 전부(미검수 0). 글·그림·보강 없음(Haiku 실행은 점검만)."
+  "run_0350": "완료(점검만, Haiku 5.5, auto_prompt 전체 읽음, 서브에이전트 0·Opus 0): 12/1 03:50 git pull --rebase --autostash(새 변경 없음)→build.py 종료 0(발행 1,224·예정 835)→check_links 끊긴 링크 0(1,277쪽)→final_check 종료 0→ad_check 종료 0·차단 0→site_audit --local --compare 점수 하락 없음(네이버·구글·AEO·GEO 100)→홈·sitemap 200. 푸시 관문 닫힘(약 55분 남음), 푸시 안 함. 예정 글 검수 기록은 직전 실행에서 확인된 1,092편 전부(미검수 0). 글·그림·보강 없음(Haiku 실행은 점검만).",
+  "run_0358": "완료(Sonnet 5.5, auto_prompt 전체 읽음, 서브에이전트 동시 2개·Opus 0): 12/1 03:57~04:40 예약 글 140편(1/7~2/3) 교차 검수(검수자가 모두 고침, 공개 전), 안전 문장 4곳 추가, 1/18~1/21 본문 그림 100장(눈 검수). 빌드·링크 0·final·ad_check·400점 통과. 로컬 main 에 합침, 푸시 관문(06:51 무렵) 뒤 배포. 로컬 AI 는 그림 장면 초안 2편 시험(주제가 흐리고 글자 생길 물건이 섞여 쓰지 않음). 텔레그램 질문 13·14. 티로 확인 안 함. 다음: 교차 검수 2/4부터, 그림 1/22부터, 18시 이후 F."
 }

@@ -9,6 +9,8 @@ txt = pages + ["llms.txt", "llms-full.txt"]
 # llms 의 '정식 명칭(개설신고)' 안내 한 줄도 허용(11/29 원장님: 플레이스·심평원 이름과 같은 곳임을 AI가 잇도록)
 def _strip_ok(s):
     s = re.sub(r'"legalName": ?"좋은꿈참사랑한의원 노량진점"', "", s)
+    # 바닥글 '의료기관명 …' 한 곳도 허용(11/30 네이버 검색광고 비즈채널 검수: 사이트 표기가 심평원 신고 명칭과 달라 노출제한)
+    s = s.replace("의료기관명 좋은꿈참사랑한의원 노량진점", "")
     return re.sub(r"^- 정식 명칭\(개설신고\):.*$", "", s, flags=re.M)
 c1 = sum(_strip_ok(open(f, encoding="utf-8").read()).count("노량진점") for f in txt)
 c2 = sum(len(re.findall(r"전문 분야", open(f, encoding="utf-8").read())) for f in txt)

@@ -676,7 +676,7 @@ def shell(title, desc, depth, body, head_extra="", canonical_path=None, og_type=
 <main id="main" class="wrap article">
 {body}
 </main>
-<footer class="wrap foot"><p class="note">{E(CFG['clinic_name'])} · {E(CFG['address'])} · {E(CFG['phone'])}</p>{FOOT_LINKS}</footer>
+<footer class="wrap foot"><p class="note">의료기관명 {E(LEGAL_NAME)} · 대표 이종호 · {E(CFG['address'])} · {E(CFG['phone'])} · 사업자등록번호 108-92-09713</p>{FOOT_LINKS}</footer>
 {sticky_bar(up)}
 <script src="{up}app-lite.js"></script>
 <script src="{up}comfort.js"></script>

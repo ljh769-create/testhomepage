@@ -6,9 +6,9 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
-- 맥미니 자동 실행(Sonnet, 에이전트 동시 2개) · 12/1 04:40~ · 2/4 이후 예약 글 교차 검수(content/posts, review_ledger.json), 1/22~ 본문 그림(body-images.json, images/body). 로컬 main 커밋만, 06:51 관문 전에는 배포 안 함. style.css 는 건드리지 않음.
 
 ## 최근 끝낸 일
+- 맥미니 자동 실행 · 12/1 04:39~05:25(Sonnet, 에이전트 동시 2개) · **2/4~3/6 예약 글 136편 교차 검수**, **1/22~1/29 본문 그림 200장**. 점검 통과(링크 0·final·ad_check·400점). **미배포: 맥미니 로컬 main(c8ff0d1e4, 앞 실행 03:57분 포함) — 06:51 무렵 관문이 열리면 pull --rebase → 빌드·점검 → push → push_gate done → IndexNow → 12/1 새 글 200 확인. 대화 세션께: content/posts·review_ledger·body-images.json 을 고치기 전에 로컬 main 기준으로.** 다음: 교차 검수 3/7부터, 그림 1/30부터, 18시 이후 F. style.css 미커밋 변경은 그대로 둠. 텔레그램 질문 15 보냄.
 - 맥미니 자동 실행 · 12/1 03:57~04:33(Sonnet, 에이전트 동시 2개) · **1/7~2/3 예약 글 140편 교차 검수** + 안전 문장 4곳, **1/18~1/21 본문 그림 100장**(커밋 제목의 1/22는 오기). 점검 통과(링크 0·final·ad_check·400점). **미배포: 맥미니 로컬 main(1a6270b1a) — 06:51 무렵 관문이 열리면 pull --rebase → 빌드·점검 → push → push_gate done → IndexNow. 대화 세션께: content/posts·review_ledger·body-images.json 을 고치기 전에 로컬 main 기준으로.** 다음: 교차 검수 2/4부터, 그림 1/22부터, 18시 이후 F. style.css 미커밋 변경은 그대로 둠. 텔레그램 질문 13·14 보냄.
 - 맥미니 자동 실행 · 12/1 03:50(Haiku 5.5, 서브에이전트 0) · 점검만: build·링크·final·ad_check 통과, 400점 하락 없음. 푸시 관문 닫힘(약 55분 뒤)이라 배포 안 함, 커밋 0f78dad3b 대기.
 - 맥미니 자동 실행 · 11/30 23:55~12/1 00:42(Sonnet, 에이전트 동시 2개) · **12/20~1/6 예약 글 70편 교차 검수**(bulk-tiro-a·b, devices, others3, insomnia2·3, metabolic*, respiratory…, r2-*, r3-d 등), **1/14~1/17 본문 그림 100장**, 12월 AI 노출 점검(네이버). 점검 통과. **미배포: 로컬 main(11/30 22:30·23:10 실행분 포함) — 01:45 이후 관문에서 pull --rebase → 빌드·점검 → push → push_gate done → IndexNow → 12/1 새 글 200 확인.** 다음: 교차 검수 1/7부터, 그림 1/18부터, 저녁 F. style.css 미커밋 변경은 그대로 둠.

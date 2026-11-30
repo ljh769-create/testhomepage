@@ -1405,6 +1405,156 @@
    "dates": [
     "2026-11-30"
    ]
+  },
+  "shockwave-frozen-shoulder-by-stage": {
+   "count": 1,
+   "dates": [
+    "2026-11-30"
+   ]
+  },
+  "shockwave-low-back-muscle-knot-myofascial": {
+   "count": 1,
+   "dates": [
+    "2026-11-30"
+   ]
+  },
+  "shockwave-tailbone-pain-hard-to-sit": {
+   "count": 1,
+   "dates": [
+    "2026-11-30"
+   ]
+  },
+  "shockwave-piriformis-deep-buttock-leg-tingling": {
+   "count": 1,
+   "dates": [
+    "2026-11-30"
+   ]
+  },
+  "shockwave-lumbar-disc-nerve-area-avoid": {
+   "count": 1,
+   "dates": [
+    "2026-11-30"
+   ]
+  },
+  "shockwave-knee-arthritis-what-to-expect": {
+   "count": 1,
+   "dates": [
+    "2026-11-30"
+   ]
+  },
+  "shockwave-back-of-knee-popliteal-pain": {
+   "count": 1,
+   "dates": [
+    "2026-11-30"
+   ]
+  },
+  "shockwave-shin-front-pain-new-runner": {
+   "count": 1,
+   "dates": [
+    "2026-11-30"
+   ]
+  },
+  "shockwave-calf-muscle-knot-night-cramp": {
+   "count": 1,
+   "dates": [
+    "2026-11-30"
+   ]
+  },
+  "shockwave-heel-spur-calcaneal-bone-growth": {
+   "count": 1,
+   "dates": [
+    "2026-11-30"
+   ]
+  },
+  "shockwave-between-toes-numb-morton-neuroma": {
+   "count": 1,
+   "dates": [
+    "2026-11-30"
+   ]
+  },
+  "shockwave-why-ask-where-it-hurts-during-session": {
+   "count": 1,
+   "dates": [
+    "2026-11-30"
+   ]
+  },
+  "shockwave-focused-vs-radial-how-we-choose": {
+   "count": 1,
+   "dates": [
+    "2026-11-30"
+   ]
+  },
+  "nummular-eczema-same-spot-returns": {
+   "count": 1,
+   "dates": [
+    "2026-11-30"
+   ]
+  },
+  "acne-pitted-scars-red-marks-guide": {
+   "count": 1,
+   "dates": [
+    "2026-11-30"
+   ]
+  },
+  "menopause-flushed-face-itch-dry-skin": {
+   "count": 1,
+   "dates": [
+    "2026-11-30"
+   ]
+  },
+  "stretch-marks-red-itchy-striae-care": {
+   "count": 1,
+   "dates": [
+    "2026-11-30"
+   ]
+  },
+  "cold-hands-feet-rough-skin-winter-circulation": {
+   "count": 1,
+   "dates": [
+    "2026-11-30"
+   ]
+  },
+  "insect-bite-big-swelling-long-itch-care": {
+   "count": 1,
+   "dates": [
+    "2026-11-30"
+   ]
+  },
+  "sun-allergy-photosensitivity-red-itchy-skin": {
+   "count": 1,
+   "dates": [
+    "2026-11-30"
+   ]
+  },
+  "burn-scald-low-temp-burn-red-marks-after": {
+   "count": 1,
+   "dates": [
+    "2026-11-30"
+   ]
+  },
+  "varicose-veins-stasis-dermatitis-leg-itch": {
+   "count": 1,
+   "dates": [
+    "2026-11-30"
+   ]
+  },
+  "daily-hair-shedding-count-normal-range": {
+   "count": 1,
+   "dates": [
+    "2026-11-30"
+   ]
+  },
+  "perioral-dermatitis-red-bumps-around-mouth": {
+   "count": 1,
+   "dates": [
+    "2026-11-30"
+   ]
+  },
+  "acanthosis-nigricans-dark-thick-skin-folds": {
+   "count": 1,
+   "dates": [
+    "2026-11-30"
+   ]
   }
  },
  "director_confirm_pending": [
@@ -1531,6 +1681,9 @@
   "원장님 확인(11/30): 교통사고 안내 FAQ(hubs.json)·accident-neck-back-pain·bulk-r12-d 의 '필요하면 전문적인 심리 지원도 안내해 드립니다' — 원고에 있는 문장이지만 실제 안내하는지, 정신과 언급 금지와 맞는지",
   "원장님 확인(11/30): 임신 중이거나 가능성이 있으면 체외충격파는 하지 않거나 미룸, 자기장(맥스톰)은 사용 여부를 먼저 확인 — 손목터널·자기장 비교 글",
   "원장님 확인(11/30): 맥스톰 자기장 전에 확인하는 항목(심장 박동기·인슐린 펌프·부착형 혈당 측정기·보청기·금속 판·나사·인공관절)이 실제 운영 기준과 맞는지",
-  "원장님 확인(11/30): 비립종·쥐젖 제거를 원내에서 하는지(milia-skin-tags 글은 '진찰 뒤 상의·전화 확인'으로 둠)"
+  "원장님 확인(11/30): 비립종·쥐젖 제거를 원내에서 하는지(milia-skin-tags 글은 '진찰 뒤 상의·전화 확인'으로 둠)",
+  "원장님 확인(11/30): 충격파 허리 디스크 글의 '다리 쪽에서 신경이 근육에 눌리는 경우처럼 필요할 때만 제한적으로' 예시가 맞는지",
+  "원장님 확인(11/30): 다리 혈관 초음파를 원내에서 하는지(하지정맥 글은 '해당 진료과에서 확인'으로 둠)",
+  "원장님 확인(11/30): 튼살에 새살침을 쓰는지(튼살 글은 '진찰 뒤 결정, 전화 확인')"
  ]
 }

@@ -6,6 +6,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
+- 맥미니 자동 실행(Sonnet, 에이전트 동시 2개) · **1/7~1/22 예약 글 교차 검수**(bulk-r2-a·c·e, r2-d, r3-b·c·d, r5-b·c, r9-e, metabolic3, insomnia3, pain, women-pediatric, sleep-digestion, respiratory… 의 해당 글) + **1/18~ 본문 그림**(content/body-images.json) · 작업은 worktree /tmp/hanui-auto-0358/wt(브랜치 auto-0358) · 시작 12/1 04:00
 
 ## 최근 끝낸 일
 - 맥미니 자동 실행 · 12/1 03:50(Haiku 5.5, 서브에이전트 0) · 점검만: build·링크·final·ad_check 통과, 400점 하락 없음. 푸시 관문 닫힘(약 55분 뒤)이라 배포 안 함, 커밋 0f78dad3b 대기.

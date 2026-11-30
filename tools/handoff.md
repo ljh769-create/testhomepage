@@ -6,9 +6,9 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
-- 맥미니 자동 실행(Haiku 5.5) · 11/30 11:42~ · 점검만(서브에이전트 없음, 대량 수정 없음): 홈·오늘 예약 5편 200 재확인, 파일 수정 없음. 건드리는 파일 handoff.md·auto_state.json
 
 ## 최근 끝낸 일
+- 맥미니 자동 실행(Haiku 5.5) · 11/30 11:42 · 점검만: 홈 200, 오늘 예약 5편 페이지 200·검수 기록 있음. 배포 없음.
 - 맥미니 자동 실행(Haiku 5.5) · 11/30 11:32~11:40 · 점검만: 홈 200, 오늘 예약 5편(worry-keeps-me-awake·weight-plateau·neck-arm-numbness·teen-late-sleep·high-triglycerides) 공개 200. 아침 A·B 점검은 11:19~11:35 실행에서 이미 끝나 중복 생략, 배포 없음(push_gate 2시간 36분 남음).
 - 맥미니 자동 실행(Haiku 5.5) · 11/30 11:26~11:35 · 점검만: 홈 200, 오늘 예약 5편(worry-keeps-me-awake·weight-plateau·neck-arm-numbness·teen-late-sleep·high-triglycerides) 페이지 200, 검수 기록 있음, ad_check 차단 0, 400점 로컬 비교 하락 없음. 배포 없음(push_gate 2시간 42분 남음).
 - 맥미니 자동 실행(Haiku 5.5) · 11/30 11:19~11:40 · 점검만: 오늘 예약 5편(worry-keeps-me-awake 외 4편) 공개 200, 공개 차례 1,092편 모두 검수 기록 있음, 공개 글 검수 전 0, site_audit --local --compare 400점(100·100·100·100) 하락 없음, 본문 그림 누락 없음(안내 그림 1개 inbody-remeasure-records 는 원장님 결정 대기 글이라 보류). 배포 없음(push_gate 2시간 49분 남음).

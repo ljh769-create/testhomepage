@@ -911,9 +911,12 @@
    "chars": 5503
   },
   "menopause-transition": {
-   "count": 1,
+   "count": 2,
    "date": "2026-11-26",
-   "chars": 5149
+   "chars": 5149,
+   "dates": [
+    "2026-11-30"
+   ]
   },
   "menstrual-pain": {
    "count": 1,
@@ -1001,9 +1004,12 @@
    "chars": 6122
   },
   "accident-shoulder-arm": {
-   "count": 1,
+   "count": 2,
    "date": "2026-11-26",
-   "chars": 6039
+   "chars": 6039,
+   "dates": [
+    "2026-11-30"
+   ]
   },
   "accident-neck-sprain": {
    "count": 1,
@@ -1026,9 +1032,12 @@
    "chars": 5668
   },
   "heel-pain-first-steps": {
-   "count": 1,
+   "count": 2,
    "date": "2026-11-26",
-   "chars": 5530
+   "chars": 5530,
+   "dates": [
+    "2026-11-30"
+   ]
   },
   "sleep-and-metabolism": {
    "count": 1,
@@ -1036,9 +1045,12 @@
    "chars": 6218
   },
   "cholesterol-start-walking": {
-   "count": 1,
+   "count": 2,
    "date": "2026-11-26",
-   "chars": 6001
+   "chars": 6001,
+   "dates": [
+    "2026-11-30"
+   ]
   },
   "before-taking-herbal-medicine": {
    "count": 1,
@@ -1551,6 +1563,42 @@
    ]
   },
   "acanthosis-nigricans-dark-thick-skin-folds": {
+   "count": 1,
+   "dates": [
+    "2026-11-30"
+   ]
+  },
+  "bloating-after-meals": {
+   "count": 1,
+   "dates": [
+    "2026-11-30"
+   ]
+  },
+  "before-sleep-reading": {
+   "count": 1,
+   "dates": [
+    "2026-11-30"
+   ]
+  },
+  "how-to-keep-sleep-diary": {
+   "count": 1,
+   "dates": [
+    "2026-11-30"
+   ]
+  },
+  "prepare-medication-list": {
+   "count": 1,
+   "dates": [
+    "2026-11-30"
+   ]
+  },
+  "shockwave-guide": {
+   "count": 1,
+   "dates": [
+    "2026-11-30"
+   ]
+  },
+  "ultrasound-guide": {
    "count": 1,
    "dates": [
     "2026-11-30"

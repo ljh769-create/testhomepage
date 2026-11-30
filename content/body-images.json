@@ -8923,5 +8923,115 @@
       "before": "잠과 식사도",
       "scene": "a simple warm home meal on a table beside a window with evening light, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
     }
+  ],
+  "drink-water-before-muscle-check": [
+    {
+      "before": "'힘이 약한",
+      "scene": "a tall clear glass of water on a pale oak table in morning window light, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    },
+    {
+      "before": "왜 수분을",
+      "scene": "a clear glass pitcher of water beside two empty glasses on a linen runner, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    },
+    {
+      "before": "물과 변비",
+      "scene": "a bowl of fresh vegetables and a glass of water on a kitchen table, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    },
+    {
+      "before": "운동을 꾸준히",
+      "scene": "a plain clear water bottle without label beside a folded towel on a gym bench, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    },
+    {
+      "before": "커피를 줄이기",
+      "scene": "a small coffee cup next to a larger glass of water on a wooden tray, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    }
+  ],
+  "body-life-mind-asked-together": [
+    {
+      "before": "'마음 탓'",
+      "scene": "two smooth river stones touching each other on a folded beige linen cloth, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    },
+    {
+      "before": "잠과 통증",
+      "scene": "an empty softly rumpled white bed with two pillows at dawn in pale blue window light, still life, objects only, no people, no hands, no feet, plain unbranded items, no text, no numbers, no logos, no signs"
+    },
+    {
+      "before": "긴장이 몸에",
+      "scene": "a loosely knotted soft cotton rope on a pale wooden table, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    },
+    {
+      "before": "쉬는 법을",
+      "scene": "a cushioned armchair with a knitted blanket beside a sunlit window, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    },
+    {
+      "before": "첫 진료는",
+      "scene": "a silk wrist cushion on a quiet wooden consultation desk with a small leafy plant, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    }
+  ],
+  "meal-time-walk-warm-bath-routine": [
+    {
+      "before": "늦은 저녁은",
+      "scene": "a light simple supper of porridge and side dishes on a wooden table at dusk, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    },
+    {
+      "before": "왜 하필 걷기",
+      "scene": "an empty neighborhood walking path with trees in soft evening light, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    },
+    {
+      "before": "낮잠과 커피",
+      "scene": "a single coffee cup on a window sill in bright afternoon light, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    },
+    {
+      "before": "잠자리에서 휴대폰",
+      "scene": "a smartphone with a black screen lying face down on a hallway shelf far from a bed, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    },
+    {
+      "before": "리듬이 몸에",
+      "scene": "a white bathtub with warm steaming water and a folded towel on a wooden stool, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    }
+  ],
+  "when-clinic-suggests-other-department": [
+    {
+      "before": "왜 다른 과를",
+      "scene": "a quiet forest walking trail dividing into two separate trails in soft morning mist, empty landscape, still life, objects only, no people, no hands, no feet, plain unbranded items, no text, no numbers, no logos, no signs"
+    },
+    {
+      "before": "검사는 괜찮다는데",
+      "scene": "a stack of blank white papers and reading glasses on a wooden desk, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    },
+    {
+      "before": "다른 과에서",
+      "scene": "a blank open notebook with a pencil beside a cup of warm water on a kitchen table, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    },
+    {
+      "before": "같이 다녀도",
+      "scene": "two plain white paper pharmacy bags without writing side by side on a table, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    },
+    {
+      "before": "다녀오신 뒤에는",
+      "scene": "a plain paper folder resting on a bright consultation desk beside a chair, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    }
+  ],
+  "pain-moves-to-other-side-during-care": [
+    {
+      "before": "옮겨 간 통증",
+      "scene": "two identical small cushions placed on opposite ends of a wooden bench, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    },
+    {
+      "before": "어떤 모습으로",
+      "scene": "a wooden artist mannequin bending gently to one side on a pale table, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    },
+    {
+      "before": "오래 앉거나",
+      "scene": "an office chair with a small back cushion at a tidy desk by a window, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    },
+    {
+      "before": "운동은 계속",
+      "scene": "a rolled exercise mat and a folded towel on a living room floor in daylight, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    },
+    {
+      "before": "잠과 피로도",
+      "scene": "a calm bedroom side table with a small lamp and a glass of water at night, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+    }
   ]
 }

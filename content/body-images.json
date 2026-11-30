@@ -6972,7 +6972,7 @@
       "scene": "close view of fresh footprints in thin snow on gray paving stones in soft morning light, no buildings, objects only, no people, no hands, plain unbranded items, no text"
     },
     {
-      "before": "눈길에서 넘어지기",
+      "before": "오시는 분의 형편",
       "scene": "a sturdy metal handrail covered with a little snow beside outdoor stone steps lightly dusted with snow, nobody present, objects only, no people, no hands, plain unbranded items, no text"
     },
     {
@@ -11611,6 +11611,226 @@
     {
       "before": "잠들기 전 시간",
       "scene": "a dim bedroom with a warm lamp, folded pajamas and a cup of herbal tea on the bedside table, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    }
+  ],
+  "pain-scale-0-to-10-how-to-say": [
+    {
+      "before": "왜 숫자로",
+      "scene": "a row of smooth river stones arranged from small to large on a light wooden consultation desk, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "왜 같은 통증도",
+      "scene": "a window with a grey rainy morning outside and a warm cup of tea on the sill, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "숫자만으로 부족할",
+      "scene": "a blank open notebook with empty pages and a wooden pencil on a tidy desk beside a folded linen cloth, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "아이와 어르신은",
+      "scene": "a set of plain colored wooden blocks in a gentle gradient from pale to deep color on a low table, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "아파서 못 하게",
+      "scene": "a woven shopping basket resting on a wooden kitchen chair near an open doorway in daylight, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    }
+  ],
+  "growing-pains": [
+    {
+      "before": "성장통과 다른",
+      "scene": "a small neatly made bed with a soft night lamp glowing and a folded blanket at night, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "아이가 밤에",
+      "scene": "a warm folded towel and a small bowl of warm water on a wooden bedside table under amber light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "신발과 발",
+      "scene": "a pair of small plain canvas sneakers placed side by side by a front door in morning light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "계절과 날씨",
+      "scene": "a window with autumn light, a knitted small blanket folded on a wooden bench, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "잠과 식사도",
+      "scene": "a simple warm family dinner table with a bowl of rice, soup and steamed vegetables in soft evening light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    }
+  ],
+  "brain-fog-concentration": [
+    {
+      "before": "왜 이런 불편",
+      "scene": "a misty window with soft fog outside and a cup of coffee on a wooden desk in the morning, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "왜 점심 뒤만",
+      "scene": "a cleared lunch tray with an empty bowl and a glass of water on an office desk in afternoon light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "화면을 오래",
+      "scene": "a pair of eyeglasses resting on a closed plain linen covered notebook on a wooden desk by a window with a green plant, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "끼니 사이",
+      "scene": "a small plate with a handful of nuts and apple slices on a wooden desk beside a glass of water, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "조금만 움직여도",
+      "scene": "a quiet tree lined walking path in a neighborhood park in clear daylight, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    }
+  ],
+  "dry-nose-winter": [
+    {
+      "before": "왜 이런 불편",
+      "scene": "frost on a window pane with a warm radiator below and a glass of water on the sill, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "습도는",
+      "scene": "a plain white room humidifier releasing soft mist on a wooden floor beside a green houseplant, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "몸 안쪽의",
+      "scene": "a clear glass teapot of warm barley tea and an empty cup on a pale wooden table, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "겨울 외출",
+      "scene": "a soft beige knitted scarf and a pair of wool gloves folded on a wooden hallway bench, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "난방 방식",
+      "scene": "a ceramic bowl filled with water on a wooden bedside table next to a neatly made bed in soft winter morning light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    }
+  ],
+  "cracked-heels-winter": [
+    {
+      "before": "왜 이런 불편",
+      "scene": "a pair of thick soft wool socks folded on a wooden floor in winter window light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "왜 뜨거운 물",
+      "scene": "a shallow wooden foot basin with lukewarm water and a folded white towel on a bathroom floor, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "보습제는",
+      "scene": "a plain unlabeled white cream jar with the lid open beside a folded towel on a pale shelf, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "신발과 양말",
+      "scene": "a pair of plain brown leather loafers side by side and a pair of folded grey cotton socks on a wooden entrance bench in daylight, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "서서 일하는",
+      "scene": "a pair of soft cushioned plain house slippers on a warm wooden floor beside a sofa in winter window light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    }
+  ],
+  "accident-seatbelt-chest-pain": [
+    {
+      "before": "왜 이런 불편",
+      "scene": "an empty car interior with a plain seat belt hanging beside the seat in soft daylight, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "왜 기침할 때",
+      "scene": "a plump white pillow resting on a calm sofa with a folded throw blanket, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "잠잘 때는",
+      "scene": "two stacked pillows raising the head side of a neatly made bed under a warm bedside lamp, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "옷 입고",
+      "scene": "a soft beige knitted wool blanket and a loosely folded plain knit sweater on the seat of a wooden chair in morning light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "가족이 도와",
+      "scene": "two mugs of warm tea and a light grocery bag on a kitchen table in daylight, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    }
+  ],
+  "sleepy-day-awake-night": [
+    {
+      "before": "왜 이런 불편",
+      "scene": "a dim bedroom at night with moonlight through sheer curtains and rumpled bedding, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "왜 저녁이",
+      "scene": "a living room in the evening with a single warm floor lamp and a quiet empty sofa, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "주말에 몰아",
+      "scene": "bright late morning sunlight pushing through half open curtains onto an unmade bed, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "낮에 움직인",
+      "scene": "a sunny neighborhood walking path with long tree shadows in the afternoon, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "낮잠은",
+      "scene": "a small cushion and light blanket on a window side bench in early afternoon light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    }
+  ],
+  "lateral-elbow-pain": [
+    {
+      "before": "왜 이런 불편",
+      "scene": "a computer mouse and keyboard without lettering on a tidy wooden desk with a folded towel, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "왜 테니스를",
+      "scene": "a kitchen counter with a heavy plain iron pan and a wooden cutting board in daylight, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "골프엘보와는",
+      "scene": "a plain wrist towel rolled up on a pale table next to a small light dumbbell without markings, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "찜질은",
+      "scene": "a fabric warm pack and a cold gel pack wrapped in white cloths side by side on a wooden table, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "들어 올릴 때",
+      "scene": "a light canvas tote bag with leafy vegetables standing upright on a wooden kitchen chair in morning light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    }
+  ],
+  "late-night-snack-alternatives": [
+    {
+      "before": "왜 이런 불편",
+      "scene": "a dim quiet kitchen counter at night with a single warm under cabinet light, an empty white cup and a bare plain wall, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "진짜 배고픔",
+      "scene": "a single small empty bowl and a glass of water on a dark wooden table under a warm lamp, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "배가 고플 때",
+      "scene": "a small bowl of plain yogurt with a few apple slices and walnuts on a wooden tray, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "저녁은 어떻게",
+      "scene": "a balanced dinner of grilled fish, steamed greens, rice and soup on a table in evening light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "손이 덜 가게",
+      "scene": "a tidy kitchen shelf with glass jars of grains and a covered fruit bowl in soft daylight, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    }
+  ],
+  "epigastric-fullness": [
+    {
+      "before": "한 번 체한",
+      "scene": "a small ceramic bowl of plain rice porridge with a wooden spoon lying beside it on a linen cloth on a table in morning light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "왜 이런 불편",
+      "scene": "a hurried lunch setting with a half eaten bowl of noodles and chopsticks on an office desk, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "이런 날 더",
+      "scene": "a dinner table set with rich side dishes pushed aside and a cup of warm water in front, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "식사 자리에서",
+      "scene": "a wooden spoon and chopsticks resting on a rest beside a small portion meal on a calm table, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "체했을 때",
+      "scene": "a warm fabric pack and a folded blanket on a sofa with a cup of warm tea nearby, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
     }
   ]
 }

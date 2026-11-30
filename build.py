@@ -1101,7 +1101,7 @@ def shockwave_xlink(p, posts):
     """통증·교통사고·추나·초음파 글 끝에, 같은 부위 체외충격파 안내로 가는 짧은 연결(원장님 11/29 충격파 강화). 제목에 부위가 있을 때만."""
     if p["category"] not in ("pain", "accident", "chuna", "ultrasound"): return ""
     groups = (HUBS.get("shockwave") or {}).get("groups") or []
-    if re.search(r"골절|부러|찢어|파열|빠진|빠질|불안정|연골|수술|암|부종|저려|저림|저린|신경|터널|디스크|마비|넘어|부딪|타박|사고|깁스", p["title"]): return ""  # 신경·수술·골절 글엔 붙이지 않음
+    if re.search(r"골절|부러|찢어|파열|빠진|빠질|불안정|연골|수술|암|부종|저려|저림|저린|신경|터널|디스크|마비|넘어|부딪|타박|사고|깁스|저릿|저릴|접질|헛디|손상|다친|다쳤|붓|부어|부었|물이 찼|물이 찬|불룩|혹이|결절|TFCC", p["title"]): return ""  # 신경·수술·골절·급성 손상·붓기·혹 글엔 붙이지 않음
     keys = sorted(SW_KEYS, key=lambda kg: -1 if kg[1] == 4 else kg[1])  # 발 먼저(엄지발가락)
     gi = next((g for k, g in keys if re.search(k, p["title"])), None)
     if gi is None or gi >= len(groups): return ""

@@ -1230,6 +1230,36 @@
    "dates": [
     "2026-11-29"
    ]
+  },
+  "accident-dizziness-headache": {
+   "count": 1,
+   "dates": [
+    "2026-11-30"
+   ]
+  },
+  "palpitations-anxiety": {
+   "count": 1,
+   "dates": [
+    "2026-11-30"
+   ]
+  },
+  "late-night-eating": {
+   "count": 1,
+   "dates": [
+    "2026-11-30"
+   ]
+  },
+  "salty-food-blood-pressure": {
+   "count": 1,
+   "dates": [
+    "2026-11-30"
+   ]
+  },
+  "facial-muscle-twitching": {
+   "count": 1,
+   "dates": [
+    "2026-11-30"
+   ]
   }
  },
  "director_confirm_pending": [

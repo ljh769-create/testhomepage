@@ -6,6 +6,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
+- 맥미니 자동 실행(Sonnet, 에이전트 2개) · 남은 말투 다듬기+교차 검수(content/posts/bulk-shockwave-2·skin-2·r12-a~d·r13-a·b), 12/22~ 예약 글 본문 그림(content/body-images.json 새 항목·images/body) · 로컬 커밋, 11:08 이후 관문에 배포 · 11/30 09:50~
 - 대화 세션(맥) · 짧은 공개 글 5,000자 보강 · content/posts/bulk-r9-b.md·bulk-r5-b.md·bulk-r6-b.md 의 앞 10편씩 · 본문 그림(images/body, body-images*.json) · 11/26 18:50~
 
 ## 최근 끝낸 일

@@ -6,6 +6,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
+- 맥미니 자동 실행 · 12/1 05:28~(Sonnet, 에이전트 동시 2개) · 3/7 이후 예약 글 교차 검수, 1/30 이후 본문 그림. content/posts·review_ledger·body-images.json·auto_state 는 로컬 main(미배포 커밋 위) 기준. 작업 폴더 /private/tmp/hanui-auto-0530/wt
 
 ## 최근 끝낸 일
 - 맥미니 자동 실행 · 12/1 04:39~05:25(Sonnet, 에이전트 동시 2개) · **2/4~3/6 예약 글 136편 교차 검수**, **1/22~1/29 본문 그림 200장**. 점검 통과(링크 0·final·ad_check·400점). **미배포: 맥미니 로컬 main(c8ff0d1e4, 앞 실행 03:57분 포함) — 06:51 무렵 관문이 열리면 pull --rebase → 빌드·점검 → push → push_gate done → IndexNow → 12/1 새 글 200 확인. 대화 세션께: content/posts·review_ledger·body-images.json 을 고치기 전에 로컬 main 기준으로.** 다음: 교차 검수 3/7부터, 그림 1/30부터, 18시 이후 F. style.css 미커밋 변경은 그대로 둠. 텔레그램 질문 15 보냄.

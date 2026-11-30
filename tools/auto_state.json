@@ -1,7 +1,7 @@
 {
-  "last_run": "12/01 07:49",
-  "last_task": "점검만(Haiku): 빌드·링크·final·ad_check·400점 통과, 글·그림 변경 없음, 푸시 관문 닫힘(09:51 이후)",
-  "last_note": "완료(점검만, Haiku 5.5, auto_prompt 전체 읽음, 서브에이전트 0·Opus 0): 12/1 07:49 git fetch(origin 대비 0, 로컬 9커밋 앞섬, 푸시 관문 닫힘 09:51 전)→build.py(발행 1,225·예정 834, 종료 0)→check_links 끊긴 링크 0(1,278쪽)→final_check 종료 0→ad_check 종료 0·차단 0→site_audit --local --compare 점수 하락 없음(네이버·구글·AEO·GEO 100). 홈·today·sitemap 200. 예정 앞 20편(drip 순서) 검수 기록 있음. 노량진점은 바닥글 신고명 한 줄·legalName 21곳(예외)뿐. 빌드 뒤 추적 파일 변경 없음(커밋할 것 없음). style.css·tools/.heartbeat_date 는 다른 세션 변경이라 건드리지 않음. 글·그림·보강·배포 없음(Haiku 실행은 점검만). 푸시 안 함.",
+  "last_run": "12/01 07:58",
+  "last_task": "교차 검수 시도(Sonnet 1개, 묶음 파일 10개) → 글 단위로 나눌 필요, 검수 0편 반영; 푸시 관문 닫힘(09:51 이후)",
+  "last_note": "12/01 07:58 Haiku 5.5 실행(서브에이전트 1, Sonnet, Opus 0). 07:56 git fetch: origin 대비 0, 로컬 10커밋 앞섬. 푸시 관문 check=1(1시간 55분 뒤). 교차 검수: bulk-* 묶음 파일 10개를 맡겼으나 한 파일에 글 6~20편이 묶여 있어(약 220만 자) 읽지 못해 검수 반영 0편·ledger 변경 없음. 점검: content/posts 글 2,060 slug 가 review_ledger 에 모두 있음(날짜 12/1 이전 기준 미검수 0) — handoff 의 \"교차 검수 없는 공개 글 924편\"과 기준이 달라 확인 필요. 다음 실행: 글 단위(post_chunks.py)로 조회 순 20편씩, 09:51 이후 관문에서 배포. 글·그림·배포 없음.",
   "days": {
     "2026-11-24": {
       "A": "완료 - 홈 200, 오늘 발행 10편 모두 200 (11/25부터 하루 2편)",

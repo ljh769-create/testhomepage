@@ -1095,6 +1095,24 @@ def condition_name(p):
     return COND_BY_CAT.get(p["category"])
 
 
+SW_KEYS = [(r"어깨|날개뼈|회전근|오십견|석회", 0), (r"팔꿈치|손목|엄지(?!발)|방아쇠|엘보", 1), (r"엉덩이|고관절|좌골|햄스트링|골반 옆", 2),
+           (r"무릎|정강이|허벅지|슬개", 3), (r"발바닥|발뒤꿈치|뒤꿈치|아킬레스|족저|발목|엄지발가락|무지외반", 4)]
+def shockwave_xlink(p, posts):
+    """통증·교통사고·추나·초음파 글 끝에, 같은 부위 체외충격파 안내로 가는 짧은 연결(원장님 11/29 충격파 강화). 제목에 부위가 있을 때만."""
+    if p["category"] not in ("pain", "accident", "chuna", "ultrasound"): return ""
+    groups = (HUBS.get("shockwave") or {}).get("groups") or []
+    if re.search(r"골절|부러|찢어|파열|빠진|빠질|불안정|연골|수술|암|부종|저려|저림|저린|신경|터널|디스크|마비|넘어|부딪|타박|사고|깁스", p["title"]): return ""  # 신경·수술·골절 글엔 붙이지 않음
+    keys = sorted(SW_KEYS, key=lambda kg: -1 if kg[1] == 4 else kg[1])  # 발 먼저(엄지발가락)
+    gi = next((g for k, g in keys if re.search(k, p["title"])), None)
+    if gi is None or gi >= len(groups): return ""
+    by = {x["slug"]: x for x in posts}
+    xs = [by[s] for s in groups[gi].get("slugs", []) if s in by and s != p["slug"]][:3]
+    if not xs: return ""
+    li = "".join(f"<li><a data-link-location='shockwave_xlink' href='../../{post_url(x)}'>{E(x['title'])}</a></li>" for x in xs)
+    return (f"<section class='relq'><h2>{E(groups[gi]['h2'])} 체외충격파 안내</h2>"
+            "<p>힘줄·근막이 오래 아픈 경우에는 진찰 뒤 필요하다고 판단될 때 체외충격파를 함께 상담합니다. 한의사가 직접 합니다.</p>"
+            f"<ul>{li}<li><a data-link-location='shockwave_xlink' href='../../guide/shockwave/index.html'>부위별 체외충격파 안내 전체 보기</a></li></ul></section>")
+
 def build_post(p, posts):
     cat = CATS[p["category"]]
     related = [x for x in posts if x["category"] == p["category"] and x["slug"] != p["slug"]][:4]
@@ -1151,6 +1169,7 @@ def build_post(p, posts):
 {info}
 <div class="recap">{summary_card(p['body'], '../../')}{summary_table(p['body'])}</div>
 {faq_block}
+{shockwave_xlink(p, posts)}
 {cta_box(cat, 'bottom')}
 <p class="closing">{E(CFG['clinic_name'])}은 재진 때 지난번 이야기부터 이어서 여쭙니다. 진료시간과 예약은 <a href="../../index.html#visit">오시는 길</a>에서 확인하세요.</p>
 {facts}

@@ -1862,5 +1862,5 @@
   "원장님 확인(12/1): 첫 진료 접수 때 문진표를 쓰고 재진 때는 다시 쓰지 않는지(first-visit-intake-form-guide)",
   "원장님 확인(12/1): bump-bruise-lingering-pain 의 '뼈가 부러지면 통증이 한 방향으로 지나간다' 비유가 원장님 말씀인지"
  ],
- "run_0144": "완료(점검→배포, Haiku 5.5, auto_prompt 전체 읽음, 서브에이전트 0·Opus 0): 12/1 01:44 git pull --rebase --autostash(새 변경 없음)→build.py(발행 1,224·예정 835, 추적 파일 변경 없음)→check_links 끊긴 링크 0(1,277쪽)→final_check 종료 0→ad_check 종료 0·차단 0→site_audit --local --compare 점수 하락 없음(100·100·100·100). 푸시 관문 열리면(01:45 이후) 밀린 커밋 29개를 push→push_gate done→IndexNow→홈·12/1 새 글 200 확인. 글·그림·보강은 이번 실행에 없음(Haiku 실행은 점검만, 대량 수정은 재검수 원칙)."
+ "run_0144": "완료(점검→배포, Haiku 5.5, auto_prompt 전체 읽음, 서브에이전트 0·Opus 0): 12/1 01:44 git pull --rebase --autostash(새 변경 없음)→build.py(발행 1,224·예정 835, 추적 파일 변경 없음)→check_links 끊긴 링크 0(1,277쪽)→final_check 종료 0→ad_check 종료 0·차단 0→site_audit --local --compare 점수 하락 없음(100·100·100·100). 푸시 관문 열리면(01:45 이후) 밀린 커밋 29개를 push→push_gate done→IndexNow→홈·12/1 새 글 200 확인. 글·그림·보강은 이번 실행에 없음(Haiku 실행은 점검만, 대량 수정은 재검수 원칙). [배포] 01:50 push 완료 db779cb28(origin 반영), push_gate done 기록, IndexNow 31개 주소 200, 홈·today 200."
 }

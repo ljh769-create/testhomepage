@@ -56,5 +56,69 @@
     "note": "이름 뒤에 지점명이 붙어 나옴(바깥 플랫폼 정보) 진료시간 틀림(평일 10:00 시작·화목금 19:00 마감, 일요일 진료 빠짐 — 출처 하이닥·메드노트·굿닥) 주소에 5층 빠짐"
    }
   }
+ },
+ "2026-12": {
+  "naver": {
+   "1": {
+    "mentioned": false,
+    "cited": false,
+    "url": "",
+    "note": "AI 답 있음(병원 정보 모음 사이트·블로그가 출처), 우리 이름 없음"
+   },
+   "2": {
+    "mentioned": false,
+    "cited": false,
+    "url": "",
+    "note": "네이버 AI 답 없음(지도 목록에는 나옴)"
+   },
+   "3": {
+    "mentioned": false,
+    "cited": false,
+    "url": "",
+    "note": "네이버 AI 답 없음(지도 목록에는 나옴)"
+   },
+   "4": {
+    "mentioned": false,
+    "cited": false,
+    "url": "",
+    "note": "네이버 AI 답 없음"
+   },
+   "5": {
+    "mentioned": false,
+    "cited": false,
+    "url": "",
+    "note": "네이버 AI 답 없음(지도 목록에는 나옴)"
+   },
+   "6": {
+    "mentioned": false,
+    "cited": false,
+    "url": "",
+    "note": "네이버 AI 답 없음"
+   },
+   "7": {
+    "mentioned": false,
+    "cited": false,
+    "url": "",
+    "note": "네이버 AI 답 없음"
+   },
+   "8": {
+    "mentioned": false,
+    "cited": false,
+    "url": "",
+    "note": "AI 답 있음(후기 모음 사이트가 출처), 답에는 우리 이름 없음. 일반 검색 결과에는 홈페이지가 나옴"
+   },
+   "9": {
+    "mentioned": false,
+    "cited": false,
+    "url": "",
+    "note": "네이버 AI 답 없음(지도 목록에는 나옴)"
+   },
+   "10": {
+    "mentioned": true,
+    "cited": true,
+    "url": "https://gooddreamclinic.com/",
+    "note": "홈페이지가 첫 번째 출처, 상도동 설명은 맞음. 다른 지역의 같은 이름 의료기관이 함께 섞여 나옴(우리 지점 아님)"
+   }
+  }
  }
 }

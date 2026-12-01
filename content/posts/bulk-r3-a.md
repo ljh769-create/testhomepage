@@ -2286,7 +2286,7 @@ title: 교대근무를 하면 식사 시간은 어떻게 잡나요?
 category: metabolic
 slug: night-shift-meal-timing
 date: 2026-11-22
-updated: 2026-12-01
+updated: 2026-12-02
 summary: 교대근무는 식사 시각이 불규칙해져 체중과 혈당, 소화에 부담이 되기 쉬워, 근무 형태에 맞춰 식사를 나누고 밤 근무 중에는 가볍게 먹는 방법을 안내합니다.
 ---
 
@@ -2636,7 +2636,7 @@ title: 어르신은 입맛이 줄 때 근육과 식사를 어떻게 챙기나요
 category: metabolic
 slug: older-adult-appetite-muscle
 date: 2026-11-22
-updated: 2026-12-01
+updated: 2026-12-02
 summary: 나이가 들며 입맛이 줄면 단백질이 부족해 근육이 줄기 쉬워, 조금씩 자주 먹고 가벼운 움직임을 이어 가는 방법을 안내합니다.
 ---
 
@@ -2810,7 +2810,7 @@ title: 잠을 못 자면 다음 날 왜 더 배가 고픈가요?
 category: metabolic
 slug: short-sleep-next-day-hunger
 date: 2026-11-22
-updated: 2026-12-01
+updated: 2026-12-02
 summary: 잠이 부족한 다음 날에는 식욕이 늘고 단 음식이 당기는 경우가 많다고 알려져 있어, 잠과 식사를 함께 기록하며 살피는 방법을 안내합니다.
 ---
 

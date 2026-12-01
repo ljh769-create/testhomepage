@@ -2813,7 +2813,7 @@ title: 20대가 침대에서 휴대전화를 보다가 팔꿈치와 새끼손가
 category: neuro
 slug: twenties-bed-phone-elbow-pinky-tingle
 date: 2026-11-23
-updated: 2026-12-01
+updated: 2026-12-02
 summary: 누워서 팔꿈치를 굽힌 채 휴대폰을 오래 보면 팔꿈치 안쪽 신경이 눌려 넷째·새끼손가락이 저릴 수 있어, 저린 손가락과 자세, 시간을 먼저 묻고 팔을 펴 주는 습관부터 점검하며 오래 가면 신경 검사를 안내합니다.
 ---
 

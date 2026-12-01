@@ -2983,7 +2983,7 @@ title: 연말이 되면 불안이 커질 때는 어떻게 하나요?
 category: mental
 slug: year-end-pressure-anxiety
 date: 2026-11-22
-updated: 2026-12-01
+updated: 2026-12-02
 summary: 한 해를 정리하는 시기에는 성과와 비교, 해야 할 일이 겹쳐 불안이 커질 수 있어, 마음의 부담을 말로 정리하고 할 일을 작게 나누는 방법을 안내합니다.
 ---
 
@@ -3164,7 +3164,7 @@ title: 겨울 저녁에 유난히 쓸쓸하고 외로울 때는 어떻게 하나
 category: mental
 slug: winter-evening-loneliness
 date: 2026-11-22
-updated: 2026-12-01
+updated: 2026-12-02
 summary: 해가 짧은 겨울 저녁에는 쓸쓸함이 커지기 쉬워, 저녁 시간에 작은 연결과 활동을 만들어 마음을 지키는 방법을 안내합니다.
 ---
 

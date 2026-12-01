@@ -153,6 +153,12 @@ def render_doc(text):
             out.append(f"<h2>{inline(ln[3:])}</h2>"); i += 1; continue
         if ln.startswith("> "):
             out.append(f"<blockquote class='dquote'><p>{inline(ln[2:])}</p></blockquote>"); i += 1; continue
+        m = re.match(r"!\[(.*?)\]\(images/(\S+?)\.webp (\d+)x(\d+)\)$", ln)
+        if m:  # 원고 속 실사진: ![설명](images/real/이름.webp 가로x세로)
+            alt, nm, w, h = m.groups()
+            out.append(f"<figure style='margin:28px 0'><img src='images/{nm}.webp' srcset='images/{nm}-sm.webp 1024w, images/{nm}.webp {w}w' sizes='(max-width:820px) 100vw, 780px' "
+                       f"alt='{E(alt)}' width='{w}' height='{h}' loading='lazy' decoding='async' style='display:block;width:100%;height:auto;border-radius:14px'>"
+                       f"<figcaption class='note'>{E(alt)}</figcaption></figure>"); i += 1; continue
         if ln.startswith("|"):
             rows = []
             while i < len(lines) and lines[i].startswith("|"):

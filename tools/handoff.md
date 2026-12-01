@@ -6,7 +6,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
-- 맥미니 자동 실행(Haiku 5.5, 서브에이전트 1·Opus 0) · 12/1 20:34 시작 · 점검만(pull·build·점검·점수 확인, 푸시 관문 닫힘 22:03 전). 건드리는 파일: tools/handoff.md, tools/auto_state.json 만.
+- 맥미니 자동 실행(Haiku 5.5, 서브에이전트 1·Sonnet·Opus 0) · 12/1 20:47 시작 · 안내 그림 10장 만들기(images/info/post-*.svg, 서브에이전트), 전날 점검·빌드·400점 확인, 푸시 관문 닫힘(22:03 전)이라 푸시 안 함. 건드리는 파일: tools/handoff.md, tools/auto_state.json, images/info/ 신규 파일만.
 
 ## 최근 끝낸 일
 - 맥미니 자동 실행 · 12/1 20:45(Haiku 5.5, 서브에이전트 0) · 점검만: pull·build(발행 1,228·예정 831)·끊긴 링크 0·final·ad_check 차단 0·400점 하락 없음·홈/sitemap/today 200. 푸시 관문 닫힘이라 배포 없음, 로컬 커밋만. style.css 미커밋 변경은 그대로 둠.

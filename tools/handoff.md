@@ -6,9 +6,10 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
-- 맥미니 자동 실행 12/2 03:19 시작(Haiku 5.5, 서브에이전트 0) · 점검만(build·링크·final·ad_check·site_audit --local --compare) · 푸시 관문 닫힘(약 46분 남음)이라 사이트 파일 푸시 없음 · 공유판만 push
+- 없음 (맥미니 자동 실행 12/2 03:19 점검 끝 · 푸시 관문 다음 열림 06:20 전후)
 
 ## 최근 끝낸 일
+- 맥미니 자동 실행 · 12/2 03:19(Haiku 5.5, 서브에이전트 0·Opus 0) · 점검만: build 0(발행 1,229·예정 830) → 끊긴 링크 0 → final 0 → ad_check 차단 0 → site_audit --local --compare 하락 없음. 실수: 공유판 push 를 `git push origin main` 으로 해서 미푸시 커밋 12개가 같이 나감(관문 46분 남음 상태, 점검은 통과). push_gate done 기록, 2분 뒤 indexnow.
 - 맥미니 자동 실행 · 12/2 03:12(Haiku 5.5, 서브에이전트 0·Opus 0) · pull(원격 변경 없음)·push_gate check 1(0시간 52분 남음)이라 푸시 안 함 → build.py 종료 0(발행 1,229·예정 830) → check_links 끊긴 링크 0(1,282쪽) → final_check 종료 0 → ad_check 종료 0·차단 0 → site_audit --local --compare 점수 하락 없음 → 홈·today 200. 글 새로 쓰기·보강·그림 없음(Haiku 실행은 점검만).
 - 맥미니 자동 실행 · 12/2 03:05(Haiku 5.5, 서브에이전트 0·Opus 0) · pull(원격 변경 없음)·push_gate check 1(0시간 59분 남음)이라 푸시 안 함 → build.py 종료 0(발행 1,229·예정 830) → check_links 끊긴 링크 0(1,282쪽) → final_check 종료 0 → ad_check 종료 0·차단 0 → site_audit --local --compare 100×4 하락 없음 → 홈·today 200 → '노량진점' 1,273쪽 모두 허용된 바닥글 문구(의료기관명). 글 새로 쓰기·보강·그림 없음(Haiku 실행은 점검만).
 - 맥미니 자동 실행 · 12/2 02:59(Haiku 5.5, 서브에이전트 0) · fetch(원격 변경 없음)·build(발행 1,229·예정 830)·끊긴 링크 0(1,282쪽)·final·ad_check 차단 0·site_audit --local --compare 100×4 하락 없음, 홈·today 200. 푸시 관문 닫힘(1시간 5분 남음)이라 배포·공유판 푸시 없음, 상태 기록만 로컬 커밋. 글·그림·보강 없음.

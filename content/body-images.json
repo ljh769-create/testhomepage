@@ -18173,5 +18173,181 @@
       "before": "## 서랍에 걸칠",
       "scene": "an open wooden desk drawer holding a neatly folded soft shawl and a pair of warm socks, plain unbranded items with blank surfaces, no people, no hands"
     }
+  ],
+  "emotionally-numb-flat-feeling": [
+    {
+      "before": "## 왜 감정이 무뎌질",
+      "scene": "a quiet window seat on an overcast morning with a folded grey blanket and an untouched cup of tea, muted soft light, plain unbranded items with blank surfaces, no people, no hands"
+    },
+    {
+      "before": "## 왜 오래 버틴",
+      "scene": "a worn armchair in a dim living room with a draped cardigan, soft late evening light through sheer curtains, plain unbranded items with blank surfaces, no people, no hands"
+    },
+    {
+      "before": "## 일상에서 먼저",
+      "scene": "a bowl of warm porridge and a ceramic spoon on a small wooden table in gentle morning sunlight, plain unbranded items with blank surfaces, no people, no hands"
+    },
+    {
+      "before": "## 작은 감각부터",
+      "scene": "a ceramic cup of steaming tea beside a small sprig of green leaves and a soft linen cloth on a sunlit wooden tray, plain unbranded items with blank surfaces, no people, no hands"
+    },
+    {
+      "before": "## 사람과의 연결",
+      "scene": "two empty wooden chairs facing each other across a small round table with two mugs on a bright balcony, plain unbranded items with blank surfaces, no people, no hands"
+    }
+  ],
+  "light-sensitive-eyes-headache": [
+    {
+      "before": "## 왜 이런 불편",
+      "scene": "a sunny window with a half drawn linen roller blind casting soft stripes of light across an empty white wall and a small potted plant, completely deserted untouched scene, plain unbranded items with blank surfaces, no people, no hands"
+    },
+    {
+      "before": "## 왜 눈이 마르면",
+      "scene": "a small white ceramic humidifier releasing soft mist on a wooden side table near a window, plain unbranded items with blank surfaces, no people, no hands"
+    },
+    {
+      "before": "## 일상에서 먼저",
+      "scene": "a softly dimmed room with drawn sheer curtains, a comfortable chair and a glass of water on a side table, plain unbranded items with blank surfaces, no people, no hands"
+    },
+    {
+      "before": "## 눈과 목의 긴장",
+      "scene": "a rolled warm towel with faint steam resting on a wooden tray in calm soft light, plain unbranded items with blank surfaces, no people, no hands"
+    },
+    {
+      "before": "## 식사와 잠은",
+      "scene": "a simple meal of rice, soup and seasonal greens in ceramic bowls on a calm wooden dining table, plain unbranded items with blank surfaces, no people, no hands"
+    }
+  ],
+  "irregular-appetite-swings-meals": [
+    {
+      "before": "## 왜 이런 불편",
+      "scene": "a neatly set table with one full bowl and one small nearly empty bowl side by side in soft window light, plain unbranded items with blank surfaces, no people, no hands"
+    },
+    {
+      "before": "## 일상에서 먼저",
+      "scene": "a tidy breakfast tray with a boiled egg, a small bowl of porridge and sliced apple by a sunny window, plain unbranded items with blank surfaces, no people, no hands"
+    },
+    {
+      "before": "## 식욕이 폭발하는",
+      "scene": "a wooden bowl of sliced cucumber and cherry tomatoes with a glass of warm water on a kitchen counter in evening light, plain unbranded items with blank surfaces, no people, no hands"
+    },
+    {
+      "before": "## 간식은 어떻게",
+      "scene": "a small plate holding a modest handful of nuts and a few apple slices on a linen napkin, plain unbranded items with blank surfaces, no people, no hands"
+    },
+    {
+      "before": "## 몸을 움직이면",
+      "scene": "an empty tree lined neighborhood walking path in soft evening light with fallen leaves, plain unbranded items with blank surfaces, no people, no hands"
+    }
+  ],
+  "reading-hba1c": [
+    {
+      "before": "## 왜 당화혈색소를",
+      "scene": "a small ceramic bowl of mixed whole grains and a glass of water on a sunlit wooden table seen from above, completely deserted untouched scene, plain unbranded items with blank surfaces, no people, no hands"
+    },
+    {
+      "before": "## 그날의 혈당과",
+      "scene": "a wide quiet riverside walking trail with reeds and calm water in soft morning mist, wide landscape view, completely deserted untouched scene, plain unbranded items with blank surfaces, no people, no hands"
+    },
+    {
+      "before": "## 일상에서 먼저",
+      "scene": "a bowl of mixed grain rice with plenty of fresh vegetables and tofu on a ceramic plate, bright natural light, plain unbranded items with blank surfaces, no people, no hands"
+    },
+    {
+      "before": "## 식사 뒤 걷기",
+      "scene": "a pair of plain white sneakers without any markings placed on a wooden entryway floor beside an open door with evening light, plain unbranded items with blank surfaces, no people, no hands"
+    },
+    {
+      "before": "## 기록은 이렇게",
+      "scene": "a closed plain linen notebook and a wooden pencil beside a cup of barley tea on a sunlit table, plain unbranded items with blank surfaces, no people, no hands"
+    }
+  ],
+  "overtime-wind-down-sleep": [
+    {
+      "before": "## 피곤한 것과",
+      "scene": "a dim apartment entryway at night with a plain work bag set down on a low bench and a warm lamp glowing, plain unbranded items with blank surfaces, no people, no hands"
+    },
+    {
+      "before": "## 늦게 먹는 저녁",
+      "scene": "a small light dinner of warm soup in a ceramic bowl on a table under a soft pendant lamp at night, plain unbranded items with blank surfaces, no people, no hands"
+    },
+    {
+      "before": "## 집에 와서 30분",
+      "scene": "a folded set of soft cotton pajamas and a towel on a bed in warm low lamp light, plain unbranded items with blank surfaces, no people, no hands"
+    },
+    {
+      "before": "## 잠이 안 오는데",
+      "scene": "a quiet corner armchair with a knitted throw beside a dim floor lamp at night, plain unbranded items with blank surfaces, no people, no hands"
+    },
+    {
+      "before": "## 야근 중 커피",
+      "scene": "a mug of warm herbal tea and a glass of water on an empty desk by a night window with blurred city lights, plain unbranded items with blank surfaces, no people, no hands"
+    }
+  ],
+  "student-long-study-neck-back": [
+    {
+      "before": "## 왜 이런 불편",
+      "scene": "a study desk with a warm lamp, a stack of closed plain notebooks and an empty chair pushed slightly back, plain unbranded items with blank surfaces, no people, no hands"
+    },
+    {
+      "before": "## 책상과 의자",
+      "scene": "an ergonomic wooden desk and chair seen from the side with a small cushion on the chair and a footrest underneath, plain unbranded items with blank surfaces, no people, no hands"
+    },
+    {
+      "before": "## 등하굣길과 가방",
+      "scene": "a plain canvas backpack without any markings resting on a wooden bench in a sunny entryway, plain unbranded items with blank surfaces, no people, no hands"
+    },
+    {
+      "before": "## 쉬는 5분",
+      "scene": "an open window with fresh air moving a sheer curtain beside a study desk with a glass of water, plain unbranded items with blank surfaces, no people, no hands"
+    },
+    {
+      "before": "## 잠은 줄이면",
+      "scene": "a tidy single bed with a plump pillow in a dim bedroom with a small warm lamp, plain unbranded items with blank surfaces, no people, no hands"
+    }
+  ],
+  "child-darkness-fear-bedtime": [
+    {
+      "before": "## 왜 아이가 어둠을",
+      "scene": "a cozy small bedroom at dusk with a softly glowing round night light on a low wooden shelf, plain unbranded items with blank surfaces, no people, no hands"
+    },
+    {
+      "before": "## 일상에서 먼저",
+      "scene": "a neatly turned down small bed with a soft quilt and a warm bedside lamp in the evening, plain unbranded items with blank surfaces, no people, no hands"
+    },
+    {
+      "before": "## 잠자리 루틴은",
+      "scene": "folded soft cotton pajamas, a towel and a cup of water arranged on a wooden stool in warm light, plain unbranded items with blank surfaces, no people, no hands"
+    },
+    {
+      "before": "## 방 환경은",
+      "scene": "a bedroom door left slightly open with warm hallway light spilling gently across the floor at night, plain unbranded items with blank surfaces, no people, no hands"
+    },
+    {
+      "before": "## 낮 생활이",
+      "scene": "a sunny empty park lawn with a wooden bench and tall trees on a bright afternoon, plain unbranded items with blank surfaces, no people, no hands"
+    }
+  ],
+  "breathless-stairs-earlier-than-before": [
+    {
+      "before": "## 왜 이런 불편",
+      "scene": "a bright quiet indoor staircase with wooden steps and a handrail seen from the bottom, soft daylight, plain unbranded items with blank surfaces, no people, no hands"
+    },
+    {
+      "before": "## 계단은 이렇게",
+      "scene": "close view of clean wooden stair steps with a sturdy handrail and gentle side light, plain unbranded items with blank surfaces, no people, no hands"
+    },
+    {
+      "before": "## 계절과 환경도",
+      "scene": "a wide outdoor stone stairway with a metal handrail in a quiet winter neighborhood, bare trees and pale morning sunlight, completely deserted untouched scene, plain unbranded items with blank surfaces, no people, no hands"
+    },
+    {
+      "before": "## 출퇴근길에 할 수",
+      "scene": "a gentle sloped neighborhood walking path with a railing in warm morning light, plain unbranded items with blank surfaces, no people, no hands"
+    },
+    {
+      "before": "## 받은 검사 결과",
+      "scene": "a plain closed paper folder and a pen on a wooden table beside a cup of warm water, plain unbranded items with blank surfaces, no people, no hands"
+    }
   ]
 }

@@ -22265,5 +22265,90 @@
    "before": "## 한의원에서 함께 살필 수 있는 경우",
    "scene": "a cup of steaming pear tea on a wooden tray, soft diffused light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
   }
+ ],
+ "year-end-visit-parents-home-winter-health-look": [
+  {
+   "before": "먼저 이렇게 여",
+   "scene": "a warm kitchen table with a steaming bowl of soup, a cup of green tea, and a bowl of fresh vegetables, no people's faces, no text, no letters, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "겨울철 집 안에",
+   "scene": "a cozy living room with a heater on, a stack of blankets, and a small electric kettle on a side table, no people's faces, no text, no letters, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "이렇게 기록해 ",
+   "scene": "a simple notebook with a pen on a wooden table, next to a cup of hot water and a bowl of steamed vegetables, no people's faces, no text, no letters, no numbers, no logos",
+   "still": true
+  }
+ ],
+ "first-visit-vague-unwell-no-single-symptom": [
+  {
+   "before": "먼저 이렇게 여",
+   "scene": "a dimly lit waiting room with a traditional Korean medicine cabinet and a low table with a steaming cup of herbal tea, no people's faces, no text, no letters, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "첫 진료 날 이",
+   "scene": "a plain wooden low table with a ceramic teapot and two cups on a tray, bare plain wall, soft window light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos, no calligraphy",
+   "still": true
+  },
+  {
+   "before": "이렇게 기록해 ",
+   "scene": "a wooden desk with a notebook, a pen, and a small jar of dried herbs on a sunny windowsill, no people's faces, no text, no letters, no numbers, no logos",
+   "still": true
+  }
+ ],
+ "diagnosis-pulse-fine-but-feel-unwell": [
+  {
+   "before": "먼저 이렇게 여",
+   "scene": "a traditional Korean medicine cabinet with dried herbs and a small wooden scale on a wooden table, no people's faces, no text, no letters, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "진맥에서 살피는",
+   "scene": "a close-up of a hand gently pressing on the wrist with soft morning light filtering through a paper screen, no people's faces, no text, no letters, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "한의원에서 함께",
+   "scene": "a traditional Korean medicine room with a small stone basin, a wooden stool, and a bundle of dried herbs on a low table, no people's faces, no text, no letters, no numbers, no logos",
+   "still": true
+  }
+ ],
+ "weekend-sleep-in-headache-holiday": [
+  {
+   "before": "먼저 이렇게 여",
+   "scene": "a made bed with plain white linen in soft late-morning light beside a window, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "상황별 예시",
+   "scene": "a closed plain linen-covered notebook and a pen on a wooden table beside a glass of water, soft light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos, no calligraphy",
+   "still": true
+  },
+  {
+   "before": "얼마나 지켜보고",
+   "scene": "a warm mug of tea on a windowsill in gentle morning light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos",
+   "still": true
+  }
+ ],
+ "dizziness-after-cold-constant-spinning-days": [
+  {
+   "before": "어떤 어지럼인지",
+   "scene": "a cozy armchair with a folded blanket beside a window in dim soft light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "상황별 예시",
+   "scene": "a plain blank notebook and a pen beside a glass of water on a kitchen counter, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "이렇게 기록해 ",
+   "scene": "a warm cup of tea on a wooden table in soft morning light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos",
+   "still": true
+  }
  ]
 }

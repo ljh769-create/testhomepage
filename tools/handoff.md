@@ -6,7 +6,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
-- (없음 — 12/1 09:58 자동 실행 점검·배포 끝)
+- 맥미니 자동 실행(Sonnet, 에이전트 동시 2개) · 12/1 10:10~ · 공개 글 교차 검수(bulk-auto-2026-11-25-*, bulk-disease-* 등 content/posts), review_ledger·source_ledger. 푸시 관문 13:00 무렵까지 닫혀 있어 로컬 main 에만 커밋 · worktree /tmp/hanui-auto-1010/wt
 
 ## 최근 끝낸 일
 - 맥미니 자동 실행 · 12/1 09:58(Haiku 5.5, 서브에이전트 0) · 점검 후 **배포 04f0a8c57**(관문 열림 09:51 이후, 커밋 2개 점검 기록 포함). build·링크 0·final·ad_check [차단] 0·400점 하락 없음 → push_gate done → IndexNow 109개 주소, 홈·today·sitemap 200. 글·그림 변경 없음(Haiku 실행은 점검만). 다음: 교차 검수 계속(Sonnet 실행), 18시 이후 F.

@@ -22067,5 +22067,115 @@
    "before": "## 스스로 점검해 보세요",
    "scene": "a shopping basket with fresh greens, tofu and fruit on a kitchen counter, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
   }
+ ],
+ "child-bedwetting": [
+  {
+   "before": "## 왜 밤에 소변을 가리기 어려울까요",
+   "scene": "a small night light glowing softly in a quiet empty bedroom with a folded blanket, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 야뇨를 나누어 보는 기준",
+   "scene": "a plain blank notebook and a pen on a clean wooden desk, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 수련회나 친구 집 외박을 앞두고",
+   "scene": "a small packed overnight bag with a folded blanket and a plain pillow by a door, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 일상에서 먼저 해 볼 수 있는 것",
+   "scene": "a cup of warm water and a bowl of soup on an early dinner table, soft light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 한의원에서 함께 살필 수 있는 경우",
+   "scene": "a tidy consultation desk with a small pulse cushion and a blank note pad, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  }
+ ],
+ "child-sleep-troubles": [
+  {
+   "before": "## 왜 아이는 졸릴수록 더 안 자려고 할까요",
+   "scene": "a quiet bedroom with a small lamp dimmed and a stack of picture books on a nightstand, no people, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 잠꼬대와 야경증, 무엇을 지켜볼까요",
+   "scene": "a plain blank notebook and a pen on a clean wooden desk, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 상황별로 이렇게 짚어 봅니다",
+   "scene": "a tidy bed with soft linen and a single plush blanket, calm evening light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 일상에서 먼저 해 볼 수 있는 것",
+   "scene": "a warm bath towel folded beside a small wooden stool in a bright bathroom, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 한의원에서 함께 살필 수 있는 경우",
+   "scene": "a tidy consultation desk with a small pulse cushion and a blank note pad, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  }
+ ],
+ "child-tummy-ache-where-when-notes": [
+  {
+   "before": "## 왜 아이들은 자주 배가 아프다고 할까요",
+   "scene": "a cozy kitchen table with a simple breakfast of porridge in a small bowl, morning light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 위치와 시간으로 나누어 봅니다",
+   "scene": "a plain blank notebook and a pen on a clean wooden desk, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 꾀병일까 싶을 때",
+   "scene": "a folded warm blanket on a sofa beside a cup of warm water, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 일상에서 먼저 해 볼 수 있는 것",
+   "scene": "a wooden tray with a small bowl of rice porridge and a spoon, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 한의원에서 함께 살필 수 있는 경우",
+   "scene": "a tidy consultation desk with a small pulse cushion and a blank note pad, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  }
+ ],
+ "recurrent-acne": [
+  {
+   "before": "## 왜 같은 자리에 여드름이 반복될까요",
+   "scene": "a clean white towel and a ceramic basin of water on a bathroom shelf, soft light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 잠·식사·주기·스트레스, 네 가지를 차례로 봅니다",
+   "scene": "a plain blank notebook and a pen on a clean wooden desk, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 화장품과 마스크, 얼굴에 닿는 것",
+   "scene": "plain unbranded cotton pads and a folded cotton cloth on a marble shelf, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 일상에서 먼저 해 볼 수 있는 것",
+   "scene": "a bowl of fresh vegetables and a glass of water on a bright kitchen counter, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 한의원에서 함께 살필 수 있는 경우",
+   "scene": "a tidy consultation desk with a small pulse cushion and a blank note pad, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  }
+ ],
+ "scalp-oily-washing-habit": [
+  {
+   "before": "## 왜 감아도 금방 기름질까요",
+   "scene": "a plain wooden comb and a folded towel on a bathroom shelf, soft morning light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 먹는 것과 속도 함께 봅니다",
+   "scene": "a light meal of steamed vegetables and rice on a wooden table, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 빗질과 두피 마사지는 이렇게",
+   "scene": "a wooden comb beside a small ceramic dish on a clean shelf, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 일상에서 먼저 해 볼 수 있는 것",
+   "scene": "a plain blank notebook and a pen on a clean wooden desk, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 샴푸를 바꾸고 싶을 때의 순서",
+   "scene": "plain unlabeled pump bottles in neutral colors on a marble shelf, no labels, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  }
  ]
 }

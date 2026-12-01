@@ -1434,7 +1434,7 @@ def build_videos():
         cards += (f"<figure class='vid'><video controls preload='none' playsinline poster='{E(v['poster'])}'>"
                   f"<source src='{E(v['file'])}' type='video/mp4'></video><figcaption>{E(v['title'])}</figcaption></figure>")
         ld.append({"@type": "VideoObject", "name": v["title"], "description": "좋은꿈참사랑한의원 영상. 일반적인 건강 정보이며 진단·치료를 대신하지 않습니다.",
-                   "thumbnailUrl": f"{BASE}/{v['poster']}", "contentUrl": f"{BASE}/{v['file']}", "uploadDate": TODAY, "inLanguage": "ko"})
+                   "thumbnailUrl": f"{BASE}/{v['poster']}", "contentUrl": f"{BASE}/{v['file']}", "uploadDate": v.get("date", "2026-11-23"), "inLanguage": "ko"})
     body = ("<nav class='crumbs'><a href='index.html'>홈</a> › 방송·영상 보기</nav>"
             "<p>방송 출연 영상과 한의원 소개 영상입니다. 일반적인 건강 정보이며 진단이나 치료를 대신하지 않습니다.</p>"
             f"<h2>영상 모아 보기</h2><div class='vidgrid'>{cards}</div>"

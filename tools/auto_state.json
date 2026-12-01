@@ -1,7 +1,7 @@
 {
- "last_run": "12/1 점검만(Haiku 5.5, 13:30)",
- "last_task": "공개 글 교차 검수 274편(공개 글 전부 완료)·본문 그림 200장·배포",
- "last_note": "완료(점검만, Haiku 5.5, auto_prompt 전체 읽음, 서브에이전트 0·Opus 0): 12/1 13:30 git pull --rebase --autostash(새 변경 없음)→build.py 종료 0(발행 1,226·예정 833)→check_links 끊긴 링크 0(1,279쪽)→final_check 종료 0→ad_check 종료 0·[차단] 0→site_audit --local --compare 점수 하락 없음(네이버·구글·AEO·GEO 100, 개선필요 0)→홈·today·sitemap 200. 푸시 관문 닫힘(2시간 28분 남음)이라 푸시 안 함, 로컬 미푸시 커밋 누적. 글·그림·보강·배포 없음(Haiku 실행은 점검만, 대량 수정은 재검수 원칙). 공유판 handoff.md 는 건드리지 않음. style.css·tools/.heartbeat_date(다른 세션)는 커밋 안 함. F(저녁 자체평가)는 18시 이후 실행에서.",
+ "last_run": "12/1 점검만(Haiku 5.5, 13:36)",
+ "last_task": "점검만(build·링크·final·ad_check·400점·라이브 200), 글·그림·배포 없음",
+ "last_note": "완료(점검만, Haiku 5.5, auto_prompt 전체 읽음, 서브에이전트 0·Opus 0): 12/1 13:36 git pull --rebase --autostash(새 변경 없음)→build.py 종료 0(발행 1,226·예정 833)→check_links 끊긴 링크 0(1,279쪽)→final_check 종료 0→ad_check 종료 0·[차단] 0→site_audit --local --compare 점수 하락 없음(네이버·구글·AEO·GEO 100, 개선필요 0)→홈·today·sitemap 200. 푸시 관문 닫힘(2시간 22분 남음)이라 푸시 안 함, 로컬 미푸시 커밋 누적(_audit.json·auto_state.json 만). 12월 AI 노출 점검은 이미 기록돼 건너뜀. 글·그림·보강 없음(Haiku 실행은 점검만, 대량 수정은 재검수 원칙). 공유판 handoff.md 최근 끝낸 일에 한 줄 추가(푸시는 관문 뒤). style.css·tools/.heartbeat_date(다른 세션)는 커밋 안 함. F(저녁 자체평가)는 18시 이후 실행에서.",
  "days": {
   "2026-11-24": {
    "A": "완료 - 홈 200, 오늘 발행 10편 모두 200 (11/25부터 하루 2편)",
@@ -115,8 +115,8 @@
   "run_2049": "완료(점검, Haiku 5.5, auto_prompt 전체 읽음, 서브에이전트 0, Opus 0): 11/30 20:49 git pull(최신 변경 없음), build.py 완료(발행 1,223편·예정 836편), check_links 끊긴 링크 0(1,276쪽), final_check 통과, ad_check 종료 코드 0, site_audit --local --compare 하락 없음(100·100·100·100), 실사이트 홈·사이트맵 200. 발행 글 전부 review_ledger 기록 있음, 예정 앞 12편 검수 기록 12/12. 저녁 자체평가는 20:10 완료라 건너뜀. 글·그림·보강·배포 없음(Haiku 점검 원칙), 푸시 관문 닫힘(약 44분 남음)이라 푸시 안 함.",
   "run_2110": "완료(점검, Haiku 5.5, auto_prompt 전체 읽음, 서브에이전트 0·Opus 0): 11/30 21:10 git fetch·pull(자동 스태시, 새 변경 없음)→빌드(발행 1,223·예정 836), 끊긴 링크 0(1,276쪽), final 통과(종료 0), ad_check 차단 0(종료 0), 400점 로컬 비교 하락 없음(100·100·100·100), 홈·사이트맵 200, 예정 앞 45편 검수 기록 있음, 노량진점은 JSON-LD legalName 21곳만. GA4 주간 표는 21:02 기록 그대로 둠. 푸시 관문 닫힘(약 24분 남음)이라 푸시 안 함, 미푸시 커밋 3개는 그대로(공유판도 보류). 글·그림·보강·배포 없음.",
   "2026-12-01": {
-   "A": "완료(점검, 12/1 02:30) - 홈·사이트맵 200, 예정 앞 10편 200·검수 기록 있음",
-   "B": "완료(점검, 12/1 02:30) - 로컬 400점 비교 하락 없음(네이버·구글·AEO·GEO 100), 개선필요 0",
+   "A": "완료 - 홈·today·sitemap 200, build 발행 1,226편",
+   "B": "완료 - 네이버 100 / 구글 100 / AEO 100 / GEO 100, 개선필요 0, 점수 하락 없음(점검만)",
    "F2": "완료(네이버만) - 이름 1/10, 홈페이지 출처 1/10 (11월 1/9·0/9). ChatGPT·Perplexity·Gemini 는 자동 실행에서 브라우저 도구를 못 써 미확인",
    "run_0101": "빌드·점검만: 끊긴 링크 0, final·ad_check 통과(차단 0), site_audit --local --compare 점수 하락 없음. 푸시 관문 대기.",
    "run_0112": "완료(점검, Haiku 5.5): 점검 실행(Haiku 5.5, auto_prompt 전체 읽음, 서브에이전트 0, Opus 0): git fetch 로 origin 과 같음(로컬 24커밋 앞섬, 푸시 대기분), 사이트 홈·sitemap 200, build.py 발행 1,224·예정 835, 끊긴 링크 0(1,277쪽), final_check 종료 0, ad_check 종료 0·차단 0, site_audit --local --compare 점수 하락 없음(100·100·100·100). 푸시 관문 닫힘이라 커밋만. 글·그림·보강·배포 없음.",
@@ -135,7 +135,8 @@
    "run_0715": "완료(점검만, Haiku 5.5, auto_prompt 전체 읽음, 서브에이전트 0·Opus 0): 12/1 07:1x git pull --rebase --autostash(새 변경 없음)→build.py(발행 1,225·예정 834, 종료 0)→check_links 끊긴 링크 0(1,278쪽)→final_check 종료 0→ad_check 종료 0·차단 0→site_audit --local --compare 점수 하락 없음(네이버·구글·AEO·GEO 100). 홈·sitemap 200. 추적 파일 변경은 기존 style.css·tools/.heartbeat_date 뿐(건드리지 않음). 푸시 관문 닫힘(약 2시간 39분 남음)이라 푸시 안 함. 글·그림·보강·배포 없음(Haiku 실행은 점검만).",
    "run_0816": "완료(점검만, Haiku 5.5, auto_prompt 전체 읽음, 서브에이전트 0·Opus 0): 12/1 08:15 git pull --rebase --autostash(새 변경 없음)→build.py 종료 0(발행 1,225·예정 834, 추적 파일 변경 없음)→check_links 끊긴 링크 0(1,278쪽)→final_check 종료 0→ad_check 종료 0·[차단] 0·[경고] 0→site_audit --local --compare 점수 하락 없음(네이버·구글·AEO·GEO 100)→홈·today 200→노량진점 전부 바닥글 허용 문구(1,246쪽)·legalName 2건. push_gate 종료 1(1시간 36분 남음, 09:50 무렵), 미푸시 커밋 11개 대기. 글·그림·보강 없음(Haiku 실행은 점검만). handoff.md 는 미푸시 커밋이 있어 건드리지 않음. style.css·.heartbeat_date(다른 세션)는 커밋 안 함.",
    "Haiku 10:03 점검": "완료 - build·링크·final·ad·400점 통과, 배포 대기(관문 닫힘)",
-   "run_1324": "완료(점검, Haiku 5.5, auto_prompt 전체 읽음, 서브에이전트 0·Opus 0): 13:24 git pull --rebase --autostash(새 변경 없음)→build.py(발행 1,226·예정 833, 종료 0)→check_links 끊긴 링크 0(1,279쪽)→final_check 종료 0→ad_check 종료 0·[차단] 0→site_audit --local --compare 점수 하락 없음(네이버·구글·AEO·GEO 100). 홈·sitemap 200. 푸시 관문 닫힘(2시간 34분 뒤 열림)이라 푸시 안 함, handoff.md 는 로컬 미푸시 상태라 건드리지 않음. 글·그림·보강·배포 없음(Haiku 실행은 점검만, 대량 수정은 재검수 원칙)."
+   "run_1324": "완료(점검, Haiku 5.5, auto_prompt 전체 읽음, 서브에이전트 0·Opus 0): 13:24 git pull --rebase --autostash(새 변경 없음)→build.py(발행 1,226·예정 833, 종료 0)→check_links 끊긴 링크 0(1,279쪽)→final_check 종료 0→ad_check 종료 0·[차단] 0→site_audit --local --compare 점수 하락 없음(네이버·구글·AEO·GEO 100). 홈·sitemap 200. 푸시 관문 닫힘(2시간 34분 뒤 열림)이라 푸시 안 함, handoff.md 는 로컬 미푸시 상태라 건드리지 않음. 글·그림·보강·배포 없음(Haiku 실행은 점검만, 대량 수정은 재검수 원칙).",
+   "점검 13:36": "Haiku 점검만, 글·그림 변경 없음"
   },
   "run_0052": "완료(점검, Haiku 5.5, auto_prompt 전체 읽음, 서브에이전트 0·Opus 0): 12/1 00:52 git pull(새 변경 없음, 자동 스태시 적용)→build.py(발행 1,224·예정 835)→check_links 끊긴 링크 0(1,277쪽)→final 통과→ad_check 종료 0→site_audit --local --compare 하락 없음(100·100·100·100). 다음 12편(worry-keeps-me-awake 등) 검수 기록 있음. 안전 grep: 노량진점은 바닥글 신고명 한 줄과 legalName만, 면허번호 없음, 119는 일산화탄소·기도 막힘 응급에만. 확인할 것: 본문·FAQ에 '한방신경정신과'(진료과목 이름)가 여러 페이지에 있음 — 정신과 언급 금지(11/27) 범위인지 원장님 판단 필요. 실제 사이트 홈·today·사이트맵 200. 푸시 관문 닫힘(약 53분 남음), 푸시 안 함.",
   "run_0120": "점검만(Haiku 5.5, 서브에이전트 0): build 발행 1,224·예정 835, 끊긴 링크 0, final·ad_check 통과(차단 0), site_audit --local --compare 하락 없음. 홈·sitemap 200. 푸시 관문 대기(01:45 이후)."

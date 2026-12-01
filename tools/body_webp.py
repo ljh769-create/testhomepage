@@ -10,7 +10,7 @@ from PIL import Image
 def conv(f):
     w = f[:-4] + ".webp"
     if not os.path.exists(w):
-        Image.open(f).save(w, "WEBP", quality=80, method=4)
+        Image.open(f).save(w, "WEBP", quality=74, method=6)   # 12/1: 배포 폴더가 1GB 에 가까워져 새 그림은 조금 더 줄임
     if os.path.getsize(w) > 1000 and not f.endswith("-1-sm.jpg"):
         os.remove(f)
     return f

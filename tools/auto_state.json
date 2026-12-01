@@ -1,7 +1,7 @@
 {
-  "last_run": "12/1 점검만(Haiku 5.5, 14:53)",
+  "last_run": "12/1 점검만(Haiku 5.5, 14:59)",
   "last_task": "점검만(build·링크·final·ad_check·400점), 배포 관문 대기",
-  "last_note": "완료(점검만, Haiku 5.5, auto_prompt 전체 읽음, 서브에이전트 0·Opus 0): 12/1 14:53 git pull --rebase --autostash(새 변경 없음)→build.py 종료 0(발행 1,227·예정 832, 추적 파일 변경 없음)→check_links 끊긴 링크 0(1,280쪽)→final_check 종료 0→ad_check 종료 0·[차단] 0·[경고] 0→site_audit --local --compare 점수 하락 없음(네이버·구글·AEO·GEO 100, 개선필요 0)→홈·today·sitemap 200. push_gate check 1(약 1시간 뒤 열림), 푸시 안 함, 로컬 커밋만. handoff.md 는 미푸시 커밋이 있어 '지금 하는 일' 줄을 push 하지 않음(push 하면 미배포 커밋까지 배포됨). 글·그림·보강·배포 없음(Haiku 실행은 점검만, 대량 수정은 재검수 원칙).",
+  "last_note": "완료(점검만, Haiku 5.5, auto_prompt 전체 읽음, 서브에이전트 0·Opus 0): 12/1 14:59 git pull --rebase --autostash(새 변경 없음)→build.py 종료 0(발행 1,227·예정 832, 추적 파일 변경 없음)→check_links 끊긴 링크 0(1,280쪽)→final_check 종료 0(노량진점 0·JSON-LD 오류 0·H1 문제 0)→ad_check 종료 0·[차단] 0→site_audit --local --compare 점수 하락 없음(네이버·구글·AEO·GEO 100, 개선필요 0)→홈·today·sitemap 200. push_gate check 1(약 1시간 뒤 열림), 푸시 안 함, 로컬 커밋만. handoff.md '지금 하는 일' 줄도 미푸시 커밋 때문에 push 하지 않음. 글·그림·보강·배포 없음(Haiku 실행은 점검만, 대량 수정은 재검수 원칙).",
   "days": {
     "2026-11-24": {
       "A": "완료 - 홈 200, 오늘 발행 10편 모두 200 (11/25부터 하루 2편)",
@@ -1935,5 +1935,6 @@
     "gate": "closed",
     "push": false
   },
-  "run_1452": "완료(점검만, Haiku 5.5, auto_prompt 전체 읽음, 서브에이전트 0·Opus 0): 12/1 14:53 git pull --rebase --autostash(새 변경 없음)→build.py 종료 0(발행 1,227·예정 832, 추적 파일 변경 없음)→check_links 끊긴 링크 0(1,280쪽)→final_check 종료 0→ad_check 종료 0·[차단] 0·[경고] 0→site_audit --local --compare 점수 하락 없음(네이버·구글·AEO·GEO 100, 개선필요 0)→홈·today·sitemap 200. push_gate check 1(약 1시간 뒤 열림), 푸시 안 함, 로컬 커밋만. handoff.md 는 미푸시 커밋이 있어 '지금 하는 일' 줄을 push 하지 않음(push 하면 미배포 커밋까지 배포됨). 글·그림·보강·배포 없음(Haiku 실행은 점검만, 대량 수정은 재검수 원칙)."
+  "run_1452": "완료(점검만, Haiku 5.5, auto_prompt 전체 읽음, 서브에이전트 0·Opus 0): 12/1 14:53 git pull --rebase --autostash(새 변경 없음)→build.py 종료 0(발행 1,227·예정 832, 추적 파일 변경 없음)→check_links 끊긴 링크 0(1,280쪽)→final_check 종료 0→ad_check 종료 0·[차단] 0·[경고] 0→site_audit --local --compare 점수 하락 없음(네이버·구글·AEO·GEO 100, 개선필요 0)→홈·today·sitemap 200. push_gate check 1(약 1시간 뒤 열림), 푸시 안 함, 로컬 커밋만. handoff.md 는 미푸시 커밋이 있어 '지금 하는 일' 줄을 push 하지 않음(push 하면 미배포 커밋까지 배포됨). 글·그림·보강·배포 없음(Haiku 실행은 점검만, 대량 수정은 재검수 원칙).",
+  "run_1459": "완료(점검만, Haiku 5.5, auto_prompt 전체 읽음, 서브에이전트 0·Opus 0): 12/1 14:59 git pull --rebase --autostash(새 변경 없음)→build.py 종료 0(발행 1,227·예정 832, 추적 파일 변경 없음)→check_links 끊긴 링크 0(1,280쪽)→final_check 종료 0(노량진점 0·JSON-LD 오류 0·H1 문제 0)→ad_check 종료 0·[차단] 0→site_audit --local --compare 점수 하락 없음(네이버·구글·AEO·GEO 100, 개선필요 0)→홈·today·sitemap 200. push_gate check 1(약 1시간 뒤 열림), 푸시 안 함, 로컬 커밋만. handoff.md '지금 하는 일' 줄도 미푸시 커밋 때문에 push 하지 않음. 글·그림·보강·배포 없음(Haiku 실행은 점검만, 대량 수정은 재검수 원칙)."
 }

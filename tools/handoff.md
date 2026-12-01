@@ -6,6 +6,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
+- 맥미니 자동 실행(Sonnet, 에이전트 동시 2개까지) · 반복 도입 문장 다듬기(content/posts/bulk-disease-*.md 의 "먼저 이렇게 여쭙니다" 첫 문장)·2/21 이후 예약 글 본문 그림(content/body-images.json, images/body) · 12/1 16:20 시작
 
 ## 최근 끝낸 일
 - 맥미니 자동 실행 · 12/1 16:01(Haiku 5.5, 서브에이전트 0) · 푸시 관문 열림 확인 → build·링크 0·final·ad_check [차단] 0·400점 하락 없음 → 로컬 커밋 전부 push(배포) → push_gate done → IndexNow. 글·그림·보강 없음(Haiku 점검 원칙).

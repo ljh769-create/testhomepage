@@ -30,14 +30,14 @@
   <url><loc>https://gooddreamclinic.com/terms.html</loc><lastmod>2026-12-02</lastmod><priority>0.3</priority></url>
   <url><loc>https://gooddreamclinic.com/guide/index.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
   <url><loc>https://gooddreamclinic.com/guide/insomnia/index.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
-  <url><loc>https://gooddreamclinic.com/guide/metabolic/index.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
+  <url><loc>https://gooddreamclinic.com/guide/metabolic/index.html</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://gooddreamclinic.com/guide/pain/index.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://gooddreamclinic.com/guide/shockwave/index.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://gooddreamclinic.com/guide/ultrasound/index.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://gooddreamclinic.com/guide/chuna/index.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://gooddreamclinic.com/guide/digestion/index.html</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://gooddreamclinic.com/guide/accident/index.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
-  <url><loc>https://gooddreamclinic.com/guide/women/index.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
+  <url><loc>https://gooddreamclinic.com/guide/women/index.html</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://gooddreamclinic.com/guide/pediatric/index.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://gooddreamclinic.com/guide/respiratory/index.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://gooddreamclinic.com/guide/skin/index.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
@@ -48,6 +48,7 @@
   <url><loc>https://gooddreamclinic.com/guide/diagnosis/index.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://gooddreamclinic.com/guide/local/index.html</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://gooddreamclinic.com/guide/digestion/recurring-mouth-ulcers-tongue-sores.html</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
+  <url><loc>https://gooddreamclinic.com/guide/women/mid-cycle-ovulation-pain.html</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://gooddreamclinic.com/guide/ultrasound/wrist-soft-lump-ultrasound-check.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://gooddreamclinic.com/guide/chuna/winter-curled-sleep-morning-back-pelvis-stiff.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://gooddreamclinic.com/guide/shockwave/inner-knee-below-joint-pain-shockwave.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
@@ -536,7 +537,7 @@
   <url><loc>https://gooddreamclinic.com/guide/pediatric/infant-heat-rash-baby-eczema-guide.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://gooddreamclinic.com/guide/pediatric/infant-colic-evening-crying-guide.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://gooddreamclinic.com/guide/digestion/incomplete-evacuation-frequent-stools-guide.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
-  <url><loc>https://gooddreamclinic.com/guide/metabolic/inbody-remeasure-records.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
+  <url><loc>https://gooddreamclinic.com/guide/metabolic/inbody-remeasure-records.html</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://gooddreamclinic.com/guide/pain/iliotibial-band-runner-outer-knee.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://gooddreamclinic.com/guide/digestion/ibs-diarrhea-morning-urgency.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://gooddreamclinic.com/guide/digestion/ibs-constipation-type.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>

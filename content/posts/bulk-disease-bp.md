@@ -2,6 +2,7 @@
 title: 수유를 하다 보면 목과 어깨, 날개뼈와 손목까지 아플 때는 무엇을 살피고 자세는 어떻게 바꾸나요?
 category: women
 slug: breastfeeding-posture-neck-shoulder-wrist-pain
+seo_title: 수유 중 목·어깨·손목 통증과 자세 바꾸기
 date: 2026-11-26
 updated: 2026-12-01
 summary: 하루 여러 번, 한 번에 수십 분씩 이어지는 수유는 목과 어깨, 날개뼈 사이, 손목에 차곡차곡 부담을 쌓습니다. 왜 이런 통증이 생기는지, 수유 자세와 일상에서 바꿔 볼 것, 한의원에서 함께 살피는 방법을 정리했습니다.

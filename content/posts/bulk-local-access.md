@@ -358,6 +358,7 @@ A: 전화(02-815-7510)나 네이버 예약(https://booking.naver.com/booking/13/
 title: 숭실대·중앙대 학생이 시험 기간에 목·어깨가 굳고 잠까지 무너질 때, 상도동 한의원에서는 무엇부터 살피나요?
 category: local
 slug: soongsil-chungang-exam-season-neck-sleep
+seo_title: 숭실대·중앙대생 시험 기간 목·어깨와 잠, 상도동 한의원 진료
 date: 2026-11-25
 updated: 2026-12-01
 summary: 시험 기간 목·어깨 뻐근함과 무너진 잠은 따로 오기보다 함께 오는 경우가 많습니다. 저는 맥부터 짚으며 잠·끼니·카페인·마음까지 하루의 리듬을 함께 여쭙고, 생활에서 바꿔 볼 것을 한두 가지로 정합니다.

@@ -2,6 +2,7 @@
 title: 연말 연탄 나눔 봉사로 언덕 골목에서 연탄을 나르고 온 다음 날 허리와 손목, 어깨가 뻐근할 때는 어떻게 살피나요?
 category: pain
 slug: year-end-briquette-volunteer-carrying-back-wrist-shoulder
+seo_title: 연탄 봉사 다음 날 허리·손목·어깨가 뻐근할 때
 date: 2026-11-25
 updated: 2026-12-01
 summary: 연탄 나눔 봉사는 한 장에 3kg이 넘는 연탄을 수백 번 받아 건네고 비탈을 오르내리는 일이라, 하루 이틀 뒤 허리 옆·팔뚝·어깨·허벅지가 뻐근해지기 쉽습니다. 넓게 퍼진 근육통인지, 한 자리가 찌릿하거나 다리가 저리는지부터 나눠 살핍니다.
@@ -179,6 +180,7 @@ A: 가루가 날리는 곳에 오래 있으면 목과 코가 따갑고 기침이
 title: 연말 여행이나 귀갓길에 고속버스·기차 좌석에서 고개를 떨군 채 잠든 뒤 목이 한쪽으로 잘 돌아가지 않을 때 추나 상담은 어떻게 하나요?
 category: chuna
 slug: year-end-bus-train-seat-nap-stiff-neck-chuna
+seo_title: 버스·기차에서 졸고 난 뒤 목이 안 돌아갈 때 추나 상담
 date: 2026-11-25
 updated: 2026-12-01
 updated: 2026-11-30
@@ -344,6 +346,7 @@ A: 추위에 어깨를 움츠리는 자세와 찬 바람, 연말의 피로와 �
 title: 연말 송년회 시즌에 퇴근 뒤 대리운전을 하며 새벽에 귀가하는 날이 늘어 잠이 쪼개질 때는 어떻게 나눠 자나요?
 category: insomnia
 slug: year-end-night-designated-driving-side-job-split-sleep
+seo_title: 대리운전 새벽 귀가로 잠이 쪼개질 때 나눠 자는 법
 date: 2026-11-25
 updated: 2026-12-01
 summary: 연말에 퇴근 뒤 대리운전으로 새벽에 귀가하면 잠이 쪼개지기 쉽습니다. 대리 나가는 밤을 주 2~3일로 정하고, 매일 같은 시간대에 자는 네 시간 남짓의 '기둥 잠'을 지키며, 운전 중 졸음이 오면 그날은 콜을 멈춥니다.
@@ -524,6 +527,7 @@ A: 몇 주 동안 밤에 깨어 있던 리듬이 몸에 남아 있어 며칠에�
 title: 연말 건강검진에서 대장내시경을 앞두고 있다면 사흘 전부터 식사는 어떻게 바꾸고, 장 정결제를 마시는 날은 어떻게 보내나요?
 category: digestion
 slug: year-end-checkup-colonoscopy-three-days-diet-bowel-prep
+seo_title: 대장내시경 전 사흘 식사와 장 정결제 마시는 날
 date: 2026-11-25
 updated: 2026-12-01
 summary: 대장내시경은 장이 깨끗해야 작은 변화까지 볼 수 있어, 검사 병원 안내문을 기준으로 사흘 전부터 씨 있는 과일·잡곡·해조류·김치를 줄이고, 장 정결제는 정해진 시각에 나눠 마시며, 복용 중인 약은 미리 검사 병원과 상의합니다.
@@ -695,6 +699,7 @@ A: 검사 병원의 안내를 먼저 따르고, 대개 죽이나 부드러운 �
 title: 한약을 먹고 있는데 독감 예방접종을 맞게 되었다면 한약과 한의원 진료 일정은 어떻게 맞추나요?
 category: herbal
 slug: flu-vaccine-while-taking-herbal-medicine-schedule
+seo_title: 한약 복용 중 독감 예방접종, 일정은 어떻게 맞추나요?
 date: 2026-11-25
 updated: 2026-12-01
 summary: 한약을 먹는 중이라도 독감 예방접종 여부는 접종 기관의 예진에서 판단합니다. 예진 때 한약을 먹고 있다고 알리고 한의원에도 접종 날짜를 알려 주시면, 접종 전후 복용과 진료 일정을 함께 정합니다.

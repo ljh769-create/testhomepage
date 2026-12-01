@@ -2,6 +2,7 @@
 title: 눈이나 한파 예보가 나온 밤, 다음 날 언덕길 출근과 운전이 걱정되어 잠을 설칠 때는 어떻게 살피나요?
 category: mental
 slug: snow-forecast-night-icy-commute-worry-sleep
+seo_title: 눈·한파 예보에 출근길 걱정으로 잠을 설칠 때
 date: 2026-11-25
 updated: 2026-12-01
 summary: 눈·한파 예보에 출근 걱정으로 잠을 설친다면 저녁에 갈 길과 출발 시각, 연락 문장을 정해 두고 예보 확인은 한 번으로 끝내세요. 걱정이 몇 주씩 이어지면 상담을 받아 보세요.
@@ -158,6 +159,7 @@ A: 평일은 오전 9시 30분부터 오후 8시까지이며 점심시간은 오
 title: 추워서 독서실 대신 집에서 공부하기 시작한 뒤 낮잠이 늘고 밤잠이 점점 늦어질 때는 어떻게 하나요?
 category: insomnia
 slug: winter-studying-at-home-instead-of-reading-room-sleep-rhythm
+seo_title: 집 공부를 시작한 뒤 낮잠이 늘고 밤잠이 늦어질 때
 date: 2026-11-25
 updated: 2026-12-01
 summary: 추위에 집에서 공부하며 낮잠이 늘고 밤잠이 늦어진다면, 일어나는 시각과 옷 갈아입기, 아침 10분 걷기로 집에서도 등교를 만들고 낮잠은 책상에서 20분 안으로 줄여 보세요.
@@ -662,6 +664,7 @@ A: 앓는 동안 길어진 낮잠과 누워 지낸 생활이 리듬을 뒤로 �
 title: 술을 잘 못 마시는데 연말 회식 날짜가 잡히면 며칠 전부터 마음이 무겁고 잠이 얕아질 때는 어떻게 살피나요?
 category: mental
 slug: cant-drink-year-end-dinner-dread-days-before
+seo_title: 술이 약한데 회식 걱정으로 잠이 얕아질 때
 date: 2026-11-25
 updated: 2026-12-01
 summary: 술이 잘 받지 않아 회식 전부터 마음이 무겁고 잠이 얕아진다면, 거절할 말과 음료 잔, 일어날 시각을 미리 정해 두세요. 몇 주씩 잠과 기분이 무너지면 상담을 받아 보세요.

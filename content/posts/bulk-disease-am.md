@@ -2,6 +2,7 @@
 title: 아침마다 일어나지 못하고 서 있으면 어지러운 청소년, 기립성 조절장애는 어떻게 살피나요?
 category: pediatric
 slug: teen-orthostatic-dysregulation-morning
+seo_title: 청소년 기립성 조절장애, 아침 기상 곤란과 어지럼
 date: 2026-11-26
 updated: 2026-12-01
 summary: 깨워도 일어나지 못하고 오전 내내 어지럽다가 오후가 되면 멀쩡해지는 청소년이 있습니다. 게으름으로 보기 쉬운 기립성 조절장애를 늦잠과 어떻게 나누고, 집과 한의원에서 무엇을 살피는지 정리했습니다.

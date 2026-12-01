@@ -2,6 +2,7 @@
 title: 연말 모임에서 하이볼이나 막걸리처럼 달달한 술을 자주 마시게 될 때 혈당과 중성지방은 어떻게 살피나요?
 category: metabolic
 slug: year-end-highball-makgeolli-sweet-alcohol-glucose-triglyceride
+seo_title: 하이볼·막걸리 같은 단 술과 혈당·중성지방 살피기
 date: 2026-11-25
 updated: 2026-11-29
 summary: 하이볼·막걸리처럼 단맛 도는 술은 당분이 더해져 연말 공복혈당과 중성지방 수치에 영향을 줄 수 있습니다. 무엇을, 몇 잔, 무엇과 함께 마셨는지 적어 보고, 당뇨약을 드신다면 저혈당 신호를 먼저 알아 두세요.
@@ -148,6 +149,7 @@ A: 술자리와 식사, 잠, 배변, 드시는 약을 여쭙고 모든 분께 �
 title: 혈압이 높은 편인데 겨울 목욕탕에서 뜨거운 탕과 냉탕을 오가도 괜찮은지 어떻게 살피나요?
 category: metabolic
 slug: winter-bathhouse-hot-cold-tub-blood-pressure-check
+seo_title: 혈압이 높은데 목욕탕 온탕·냉탕을 오가도 될까요?
 date: 2026-11-25
 updated: 2026-12-01
 summary: 뜨거운 탕에서는 혈압이 내려가고, 냉탕이나 찬 탈의실로 갑자기 나오면 혈압이 오를 수 있습니다. 혈압이 높거나 혈압약을 드신다면 냉온탕을 번갈아 오가지 말고, 술 마신 날·빈속·몹시 피곤한 날은 쉬어 가세요.
@@ -302,6 +304,7 @@ A: 모든 분께 맥을 짚어 몸 전체의 흐름을 보고, 집에서 잰 혈
 title: 추워서 저녁 식후 걷기를 못 하게 된 겨울, 혈당과 체중 관리는 실내에서 어떻게 이어 가나요?
 category: metabolic
 slug: winter-skipped-after-dinner-walk-indoor-glucose-movement
+seo_title: 겨울에 식후 걷기가 어려울 때 실내 혈당·체중 관리
 date: 2026-11-25
 updated: 2026-11-29
 summary: 봄가을 내내 이어 오던 저녁 식후 걷기가 추위로 끊기면 식후 혈당과 체중, 체성분이 조금씩 달라질 수 있습니다. 바깥 산책 대신 식사 뒤 15~30분 안에 실내에서 10~15분 몸을 움직이는 방법을 정해 두고, 인바디나 혈당 기록으로 변화를 확인해 보는 것이 출발점입니다.

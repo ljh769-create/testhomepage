@@ -2,6 +2,7 @@
 title: 부모님이 당뇨를 앓고 계신데 겨울 들어 식후 졸음이 심해지고 체중이 늘었을 때, 당화혈색소 검사는 언제 받아 보면 좋을까요?
 category: metabolic
 slug: parents-diabetes-winter-after-meal-drowsy-weight-hba1c
+seo_title: 당뇨 부모님의 식후 졸음·체중 증가, 당화혈색소 검사 시기
 date: 2026-11-25
 updated: 2026-11-30
 summary: 부모님이 당뇨인데 겨울 들어 식후 졸음이 심해지고 체중이 늘었다면 최근 검진 결과부터 보고, 검사한 지 1년이 넘었으면 지금 당화혈색소로 출발점을 잡아 둡니다. 식사 순서·식후 움직임·잠을 바꾸고 3개월쯤 뒤 다시 재어 흐름을 비교합니다.
@@ -174,6 +175,7 @@ A: 한의원에서는 생활을 정리하기 위한 출발점과 흐름을 함�
 title: 겨울에 귤·홍시·곶감을 간식처럼 자주 먹은 뒤 속이 쓰리거나 변이 굳고 배에 가스가 찰 때는 어떻게 살피나요?
 category: digestion
 slug: winter-fruit-tangerine-persimmon-snacking-stomach-stool
+seo_title: 귤·홍시·곶감 자주 먹고 속쓰림·변비·가스가 생길 때
 date: 2026-11-25
 updated: 2026-11-30
 summary: 귤을 빈속에 여러 개 먹으면 속이 쓰릴 수 있고, 감·곶감을 자주 먹으면 변이 굳기 쉬우며, 어떤 과일이든 한꺼번에 많이 먹으면 가스가 찰 수 있습니다. 하루 양과 먹는 시간을 정하고, 어떤 과일 뒤에 어떤 불편이 오는지 일주일만 기록해 보세요.
@@ -332,6 +334,7 @@ A: 맥부터 짚고, 짚는 동안 어떤 과일을 언제, 얼마나 드셨는�
 title: 연말 평가 결과가 기대보다 낮게 나온 뒤 이직할지 남을지 고민하며 잠이 얕아지고 몸이 굳을 때는 어떻게 살피나요?
 category: mental
 slug: year-end-review-disappointment-stay-or-leave-sleep-tension
+seo_title: 연말 평가에 실망해 이직을 고민하며 잠이 얕을 때
 date: 2026-11-25
 updated: 2026-12-01
 summary: 연말 평가 뒤 고민으로 잠이 얕아지고 몸이 굳는다면, 큰 결정은 낮에 기한을 정해 내리고 생각하는 시간과 쉬는 시간을 나눕니다. 2주 넘게 잠과 기분이 무너지면 상담을 받아 보세요.
@@ -489,6 +492,7 @@ A: 편하신 만큼만 말씀하시면 됩니다. 저는 평가 내용보다 그
 title: 실내외 온도 차가 큰 12월, 따뜻한 집이나 지하철에서 찬 바깥으로 나설 때마다 코가 막히고 아침마다 기침이 나올 때는 어떻게 살피나요?
 category: respiratory
 slug: december-indoor-outdoor-temperature-gap-stuffy-nose-morning-cough
+seo_title: 12월 온도 차에 코가 막히고 아침 기침이 날 때
 date: 2026-11-25
 updated: 2026-12-01
 summary: 따뜻한 실내와 찬 바깥을 오가면 코막힘과 맑은 콧물, 아침 기침이 나기 쉽습니다. 실내 온도와 습도를 맞추고 나설 때 코와 입을 가리며, 기침이 3주 넘게 이어지거나 숨이 차면 진료가 먼저입니다.
@@ -652,6 +656,7 @@ A: 증상이 심해지는 상황과 생활 환경을 먼저 여쭙고 맥부터 
 title: 난방을 세게 튼 방이나 사무실에 오래 있다가 밖으로 나오면 머리가 띵하고 어지러울 때는 어떻게 살피나요?
 category: neuro
 slug: long-stay-heated-room-headache-dizziness-fresh-air-check
+seo_title: 난방한 실내에서 나오면 머리가 띵하고 어지러울 때
 date: 2026-11-25
 updated: 2026-12-01
 summary: 닫힌 난방 공간에 오래 있다 갑자기 찬 바깥에 나가면 두통과 어지럼이 올 수 있습니다. 환기, 물, 천천히 일어나기를 챙기고, 여러 사람이 함께 아프면 일산화탄소를 의심해 바로 밖으로 나와 119에 연락합니다.

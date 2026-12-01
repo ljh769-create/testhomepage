@@ -2,6 +2,7 @@
 title: 추운 아침 차 앞유리에 낀 성에와 눈을 긁어 낸 뒤 팔꿈치 바깥과 어깨 뒤쪽이 시큰할 때는 어떻게 살피나요?
 category: pain
 slug: winter-windshield-frost-scraping-elbow-shoulder
+seo_title: 성에 긁어낸 뒤 팔꿈치 바깥·어깨 뒤가 시큰할 때
 date: 2026-11-25
 updated: 2026-12-01
 summary: 성에를 급히 긁고 팔꿈치와 어깨가 시큰하면 며칠은 쥐고 비트는 동작을 줄이고, 다음에는 히터로 녹인 뒤 긁으세요. 손 저림, 힘 빠짐, 가슴 답답함이 있으면 진료가 먼저입니다.
@@ -167,6 +168,7 @@ A: 생긴 지 얼마 안 된 통증은 먼저 쉬게 하고 동작을 조절하�
 title: 추운 버스 정류장에서 한쪽 다리에만 체중을 싣고 서서 기다리는 날이 이어진 뒤 골반 한쪽과 허리 아래가 뻐근할 때 추나 상담은 어떻게 하나요?
 category: chuna
 slug: winter-bus-stop-one-leg-standing-pelvis-chuna
+seo_title: 한쪽 다리로 서서 기다린 뒤 골반·허리 뻐근할 때 추나 상담
 date: 2026-11-25
 updated: 2026-12-01
 summary: 정류장에서 늘 같은 다리에 기대 서면 골반 한쪽과 허리 아래가 뻐근해지기 쉽습니다. 양발에 체중을 나눠 서 보고, 2~3주 넘게 이어지면 추나 상담을 받아 볼 수 있습니다.
@@ -330,6 +332,7 @@ A: 발뒤꿈치를 천천히 들었다 내리기, 엉덩이를 5초 조였다 �
 title: 몸을 데우려고 생강차·유자차·꿀차를 하루에 여러 잔 마신 뒤 속이 쓰리거나 더부룩할 때는 어떻게 살피나요?
 category: digestion
 slug: winter-ginger-yuja-honey-tea-many-cups-stomach
+seo_title: 생강차·유자차·꿀차를 자주 마신 뒤 속쓰림과 더부룩함
 date: 2026-11-25
 updated: 2026-12-01
 summary: 생강차·유자차·꿀차를 여러 잔 마신 뒤 속이 쓰리면 잔 수와 진하기, 당, 마시는 시간을 조절하고 일주일 기록해 보세요. 검은 변이나 삼키기 어려움이 있으면 진료가 먼저입니다.
@@ -496,6 +499,7 @@ A: 감초가 든 드링크나 차를 많이 오래 마시면 붓기나 혈압 �
 title: 겨울밤 배우자와 원하는 방 온도와 이불 두께가 달라 한 사람은 덥고 한 사람은 추워 잠을 설칠 때는 어떻게 하나요?
 category: insomnia
 slug: winter-couple-different-bedroom-temperature-blanket-sleep
+seo_title: 부부의 방 온도·이불 취향이 달라 잠을 설칠 때
 date: 2026-11-25
 updated: 2026-12-01
 summary: 부부가 원하는 방 온도가 달라 잠을 설친다면, 방은 조금 서늘하게 두고 추위를 타는 사람은 각자 이불과 잠옷, 발 보온을 더해 보세요. 땀이나 추위가 새로 심해지면 몸도 살핍니다.
@@ -660,6 +664,7 @@ A: 열감이 오르는 시각과 땀, 잠, 생리 주기 변화 등을 함께 �
 title: 연말 모임에서 취업·결혼·집 이야기를 물어 오면 마음이 움츠러들고, 다녀온 뒤 며칠씩 가라앉을 때는 어떻게 살피나요?
 category: mental
 slug: year-end-gathering-personal-questions-job-marriage-mood
+seo_title: 연말 모임의 취업·결혼 질문 뒤 마음이 가라앉을 때
 date: 2026-11-25
 updated: 2026-12-01
 summary: 연말 모임에서 취업·결혼·집 질문을 받고 마음이 움츠러들어 며칠씩 가라앉는다면, 미리 한두 문장의 대답과 머물 시간을 정해 두고, 다녀온 뒤에는 곱씹는 시간을 따로 정해 잠과 몸의 긴장부터 돌봅니다.

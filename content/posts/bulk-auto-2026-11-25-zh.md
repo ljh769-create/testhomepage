@@ -2,6 +2,7 @@
 title: 코가 막혀 약국 코 스프레이를 며칠 넘게 뿌리다 보니 안 뿌리면 더 꽉 막힐 때는 어떻게 살피나요?
 category: respiratory
 slug: decongestant-nasal-spray-overuse-rebound-stuffy-nose
+seo_title: 코 스프레이를 안 뿌리면 코가 더 꽉 막힐 때
 date: 2026-11-25
 updated: 2026-12-01
 summary: 약국의 혈관수축 코 스프레이를 며칠 넘게 쓰면 더 막히는 반동성 코막힘이 생길 수 있습니다. 성분과 사용 기간 확인, 약사·이비인후과와 줄이는 순서 정하기, 밤 생활 준비를 정리합니다.
@@ -175,6 +176,7 @@ A: 함께 받으실 수 있습니다. 줄이는 방법은 약사나 이비인후
 title: 연말에 무리하거나 찬바람을 맞은 뒤 입술 가장자리에 작은 물집이 무리 지어 올라올 때는 어떻게 살피나요?
 category: skin
 slug: year-end-fatigue-lip-edge-cluster-blisters-cold-sore
+seo_title: 입술 가장자리 작은 물집, 무리하거나 찬바람 맞은 뒤
 date: 2026-11-25
 updated: 2026-12-01
 summary: 입술 가장자리가 따끔하다가 작은 물집이 무리 지어 올라오면 단순포진일 수 있습니다. 물집이 있는 동안 옮기지 않는 법, 피부과·내과 상의 시점, 올라오는 계기를 기록하는 방법을 정리합니다.
@@ -355,6 +357,7 @@ A: 연말 일정을 짤 때 일찍 자는 날을 먼저 정해 두고, 술자리
 title: 연말 귀성길이나 여행길 버스·차 안에서 멀미가 나 머리가 아프고 어지러울 때, 어른은 어떻게 대비하나요?
 category: neuro
 slug: year-end-trip-adult-motion-sickness-headache-dizzy
+seo_title: 귀성길 차멀미로 두통·어지럼, 어른의 멀미 대비
 date: 2026-11-25
 updated: 2026-12-01
 summary: 어른의 차멀미·뱃멀미는 귀가 느끼는 흔들림과 눈이 보는 장면이 어긋날 때 생기기 쉽습니다. 자리 고르기, 가벼운 식사, 환기, 멀미약 고를 때와 운전 전 주의할 점을 정리합니다.
@@ -527,6 +530,7 @@ A: 몇 시간 쉬어도 그대로이거나 빙빙 도는 느낌, 귀 증상이 �
 title: 겨울 들어 가족마다 불편한 곳이 생겼을 때, 누가 먼저 한의원에 와 보면 좋을지 어떻게 정하나요?
 category: first-visit
 slug: family-several-unwell-who-visits-clinic-first
+seo_title: 겨울에 가족마다 불편할 때, 누가 먼저 한의원에 올까
 date: 2026-11-25
 updated: 2026-12-01
 summary: 가족 여럿이 불편할 때는 병원 진료가 급한 사람부터 가려낸 뒤, 일상이 크게 흔들린 사람과 오래 참아 온 사람 순으로 정해 보세요. 시간대 나누기와 진료 시간을 정리합니다.
@@ -699,6 +703,7 @@ A: 진료실에서 미리 말씀해 주시면 이야기를 충분히 나눈 뒤 
 title: 상도동·노량진 쪽으로 이사 와 처음 맞는 겨울, 언덕길과 외풍 드는 집에 몸이 적응하지 못할 때는 어떻게 챙기나요?
 category: local
 slug: moved-to-sangdo-noryangjin-first-winter-hills-drafty-home
+seo_title: 상도동·노량진 이사 첫겨울, 언덕길과 외풍 적응
 date: 2026-11-25
 updated: 2026-12-01
 summary: 이사 온 첫 겨울에는 외풍과 건조한 난방, 언덕길, 바뀐 생활 리듬이 겹쳐 몸이 힘들 수 있습니다. 집 안 온도·습도와 잠자리 맞추기, 언덕길 걷기, 미리 알아 둘 곳을 정리합니다.

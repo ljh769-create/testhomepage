@@ -360,6 +360,7 @@ A: 받고 계신 치료와 드시는 약을 모두 확인하고 신중하게 정
 title: 갱년기에 이유 없이 눈물이 나고 기분이 오르내리는 갱년기 우울·감정 기복은 어떻게 살피나요?
 category: mental
 slug: menopause-mood-swings-depression-guide
+seo_title: 갱년기 우울·감정 기복, 이유 없이 눈물이 날 때
 date: 2026-11-26
 updated: 2026-12-01
 updated: 2026-11-30
@@ -1081,6 +1082,7 @@ A: 삼킴 상태를 먼저 확인하고, 드시는 형태와 방법을 함께 �
 title: 나이 들며 말소리가 잘 안 들리고 되묻는 일이 늘어 노인성 난청이 걱정될 때는 무엇을 살피나요?
 category: neuro
 slug: age-related-hearing-loss-worry
+seo_title: 노인성 난청 걱정, 되묻는 일이 늘 때 살필 것
 date: 2026-11-26
 updated: 2026-12-01
 summary: 나이가 들면 높은 소리부터 서서히 잘 안 들리게 되는 노인성 난청이 흔합니다. 난청이 생기는 이유와 청력 검사·보청기를 미루지 말아야 하는 까닭, 이명·먹먹함과 함께 살필 점, 가족의 대화법을 정리했습니다.

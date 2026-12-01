@@ -2,6 +2,7 @@
 title: 연세 드신 부모님을 모시고 가다 교통사고가 났는데 부모님은 괜찮다고만 하실 때, 가족은 며칠 동안 무엇을 지켜보면 좋을까요?
 category: accident
 slug: accident-older-parent-passenger-says-fine-family-watch
+seo_title: 교통사고 뒤 부모님이 괜찮다고 할 때, 가족이 지켜볼 것
 date: 2026-11-25
 updated: 2026-12-01
 summary: 사고 뒤 부모님이 괜찮다고 하셔도 머리를 부딪혔거나 가슴·허리가 아프면 병원 검사가 먼저입니다. 이후 며칠에서 몇 주 동안 두통, 걸음, 말, 식사, 잠의 변화를 가족이 기록해 주세요.
@@ -160,6 +161,7 @@ A: 맥부터 짚어 보고, 사고 경위와 병원 검사 결과, 복용 약을
 title: 진맥을 받다가 맥이 고르지 않거나 한 번씩 쉬어 가는 것 같다는 말을 들었을 때는 무엇을 확인하나요?
 category: diagnosis
 slug: pulse-irregular-pause-noticed-next-check
+seo_title: 진맥에서 맥이 고르지 않다고 들었을 때 확인할 것
 date: 2026-11-25
 updated: 2026-12-01
 summary: 진맥에서 맥이 고르지 않다는 말을 들으면 손끝만으로는 종류를 가릴 수 없어 심전도 확인이 먼저입니다. 그사이 손목 맥박을 하루 두 번 1분씩 재어 기록해 오세요.
@@ -490,6 +492,7 @@ A: 평소 추위를 막기 위해 쓰는 것은 괜찮습니다. 다만 진찰 �
 title: 연말 건강검진에서 콩팥 기능 수치(크레아티닌·사구체여과율)가 경계라는 말을 들었을 때는 무엇부터 살피나요?
 category: metabolic
 slug: year-end-checkup-kidney-creatinine-egfr-borderline
+seo_title: 검진에서 콩팥 수치(크레아티닌)가 경계라고 들었을 때
 date: 2026-11-25
 updated: 2026-12-01
 summary: 크레아티닌과 사구체여과율은 전날의 술·고기·운동·물 부족, 근육량, 약에 따라 경계로 나올 수 있습니다. 소변 단백·혈압·혈당을 함께 보고 병원 안내에 맞춰 다시 확인하세요.
@@ -662,6 +665,7 @@ A: 네, 원내 혈액 검사에 신장 수치가 있습니다. 진단과 치료�
 title: 연말 건강검진 날짜가 생리 기간과 겹칠 것 같을 때, 검사 일정은 어떻게 잡으면 좋을까요?
 category: women
 slug: year-end-checkup-date-overlaps-period-scheduling
+seo_title: 검진일이 생리 기간과 겹칠 때 일정 잡는 법
 date: 2026-11-25
 updated: 2026-12-01
 summary: 소변·대변 잠혈·자궁경부 세포 검사는 생리혈이 섞이면 읽기 어려워 생리가 끝난 뒤로 잡는 것이 좋습니다. 당일 생리가 시작되면 검진 기관에 알려 미룰 검사를 상의하세요.

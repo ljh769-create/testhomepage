@@ -6,6 +6,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
+- 맥미니 자동 실행(Haiku 지휘, 서브에이전트 1개·Sonnet) · 12/1 09:35~ · 교차 검수 4편(first-visit-guide, lumbar-disc-red-flag-signs, shockwave-plantar-fascia, worry-keeps-me-awake) → content/posts/first-visit-guide.md · bulk-pain-pillars.md · bulk-devices.md · bulk-insomnia2.md · review_ledger.json · 커밋만(푸시는 관문 뒤)
 
 ## 최근 끝낸 일
 - 맥미니 자동 실행 · 12/1 06:15~07:00(Sonnet, 에이전트 동시 2개) · **교차 검수 93편**(공개 글 65편: 조회 글 29·메뉴 대표 36 / 예약 28편: 2/23~3/6 빠진 19·drip 밖 날짜 지정 9), **2/3~2/6 본문 그림 100장**. **06:51 배포 123bbe072(03:57~05:27 실행분 포함)·반영 확인·IndexNow.** 로컬 main 에 점검 점수 커밋 1개(다음 관문에서 함께). 다음: ① **교차 검수 없는 공개 글 924편**(조회·허브·최근 발행 순) ② 그림 2/7부터 ③ 18시 이후 F. style.css 미커밋 변경은 그대로 둠.

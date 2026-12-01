@@ -2277,7 +2277,7 @@ title: 연말에 기름진 음식을 많이 먹은 뒤 속이 불편할 때는 �
 category: digestion
 slug: stomach-after-party-food
 date: 2026-11-22
-updated: 2026-12-01
+updated: 2026-12-02
 summary: 기름지고 늦은 식사가 이어진 뒤 속이 더부룩할 때는 다음 한두 끼를 부드러운 음식으로 줄이고 술과 카페인을 쉬어 가며, 모임 사이 식사 간격과 잠을 함께 챙기도록 안내합니다.
 ---
 

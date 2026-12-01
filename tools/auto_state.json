@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-02 02:34",
- "last_task": "빌드·점검만(Haiku 5.5, 서브에이전트 0·Opus 0). build 종료 0(발행 1,229·예정 830), check_links 끊긴 링크 0(1,282쪽), final_check 종료 0, ad_check 차단 0·경고 0, 노량진점은 바닥글·legalName 만(0 위반), site_audit --local --compare 100×4 하락 없음. 푸시 관문 닫힘(1h30m 남음)이라 푸시 안 함. 산출물(빌드 결과)은 커밋하지 않음. 글 새로 쓰기·보강 없음.",
- "last_note": "12/2 02:27 실행(Haiku 5.5, auto_prompt 전체 읽음, 서브에이전트 0·Opus 0): 공유판 '지금 하는 일' 기록·push(31ae99a48, 공유판만) → git pull(새 변경 없음, 자동 스태시 적용) → build.py 완료(발행 1,229·예정 830, 종료 0) → check_links 끊긴 링크 0(1,282쪽) → final_check 종료 0 → ad_check 차단 0(종료 0, 경고 0) → site_audit --local --compare 점수 하락 없음(네이버·구글·AEO·GEO 100). 예정 앞 20편(drip 순서) 검수 기록 모두 있음. 푸시 관문 닫힘(1시간 38분 남음)이라 푸시 안 함. 글·그림 새로 만들기·보강은 하지 않음(Haiku 실행은 점검만 원칙, 대량 수정은 재검수 대상).",
+ "last_run": "2026-12-02 02:41",
+ "last_task": "빌드·점검만(Haiku 5.5, 서브에이전트 0·Opus 0). pull 최신(자동 스태시), build 종료 0(발행 1,229·예정 830), check_links 끊긴 링크 0(1,282쪽), final_check 종료 0, ad_check 종료 0·차단 0, site_audit --local --compare 100×4 하락 없음. 예정 앞 20편(drip 순서) 검수 기록 모두 있음. 푸시 관문 닫힘(약 1시간 24분 남음)이라 푸시 안 함. 산출물(빌드 결과)은 커밋하지 않음. 글 새로 쓰기·보강·그림 없음.",
+ "last_note": "12/2 02:40 실행(Haiku 5.5, auto_prompt 전체 읽음, 서브에이전트 0·Opus 0): git pull 최신(변경 없음) → build.py 완료(발행 1,229·예정 830, 종료 0) → check_links 끊긴 링크 0(1,282쪽) → final_check 종료 0 → ad_check 종료 0·차단 0 → site_audit --local --compare 점수 하락 없음(네이버·구글·AEO·GEO 100). 공유판 푸시는 하지 않음: 로컬 미푸시 커밋 2개(상태 기록)가 같이 배포되기 때문. 글·그림·보강 없음(Haiku 실행은 점검만 원칙).",
  "run_0212": "완료(점검, Haiku 5.5): 02:12 빌드·끊긴 링크 0·final·ad_check 통과·400점 하락 없음, 산출물 로컬 커밋 0c159548e, 푸시 관문 대기(1시간 52분).",
  "days": {
   "2026-11-24": {
@@ -2023,5 +2023,6 @@
   "model": "Haiku 5.5",
   "subagents": 0,
   "note": "build·links·final·ad·audit 전부 통과, 푸시 관문 대기"
- }
+ },
+ "run_0240": "완료(점검, Haiku 5.5): 02:40 빌드·끊긴 링크 0·final·ad_check 차단 0·400점 하락 없음, 예정 앞 20편 검수 기록 있음. 산출물 미커밋, 푸시 관문 대기(1시간 24분)."
 }

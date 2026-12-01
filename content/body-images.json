@@ -21957,5 +21957,115 @@
    "before": "## 스스로 점검해 보세요",
    "scene": "a clean bright consultation room with an empty chair and a small wooden desk, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
   }
+ ],
+ "worry-keeps-me-awake": [
+  {
+   "before": "## 먼저 이렇게 여쭙니다",
+   "scene": "a blank open notebook and a pencil on a bedside table beside a dim lamp, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 일상에서 먼저 해 볼 수 있는 것",
+   "scene": "a cup of warm barley tea on a wooden tray by a window at dusk, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 걱정과 불안은 어떻게 다른가요?",
+   "scene": "two smooth stones stacked on a linen cloth in soft light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 하루 중 어디서 걱정이 쌓이는지 찾아보세요",
+   "scene": "a quiet empty desk with a closed laptop and a plant in evening light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 걱정 노트는 이렇게 써 보세요",
+   "scene": "a blank journal with a fountain pen resting on it on a pale wooden table, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  }
+ ],
+ "weight-plateau": [
+  {
+   "before": "## 먼저 이렇게 여쭙니다",
+   "scene": "a simple white bowl of mixed vegetables and grains on a wooden table in morning light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 일상에서 먼저 해 볼 수 있는 것",
+   "scene": "a pair of plain walking shoes by a front door in soft light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 정체기와 실패는 어떻게 다른가요?",
+   "scene": "a winding empty trail through a quiet park in early morning, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 왜 더 굶으면 오히려 멈출까요?",
+   "scene": "a small plate with a boiled egg and a slice of bread on a linen napkin, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 숫자 말고 이것도 같이 보세요",
+   "scene": "a folded plain cotton shirt and a measuring tape coiled beside it on a shelf, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  }
+ ],
+ "neck-arm-numbness": [
+  {
+   "before": "## 먼저 이렇게 여쭙니다",
+   "scene": "a soft neck pillow on a plain bed with white linen sheets, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 일상에서 먼저 해 볼 수 있는 것",
+   "scene": "a desk with a laptop raised on a stand and a chair, tidy, window light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 베개와 잠자리도 봅니다",
+   "scene": "two pillows of different heights on a made bed in soft morning light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 예를 들면 이런 경우입니다",
+   "scene": "a smartphone-free quiet desk with a mug and a folded cardigan on a chair, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 한의원에서 함께 살필 수 있는 경우",
+   "scene": "a clean wooden clinic room with a bed covered in white linen and a folded towel, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  }
+ ],
+ "teen-late-sleep": [
+  {
+   "before": "## 먼저 이렇게 여쭙니다",
+   "scene": "an empty study desk with a lamp and a stack of plain notebooks at night, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 일상에서 먼저 해 볼 수 있는 것",
+   "scene": "sunlight falling through open curtains onto a made bed, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 보호자께",
+   "scene": "a kitchen table with two cups of tea and a small plate of fruit in warm light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 왜 주말에 몰아 자면 월요일이 더 힘들까요?",
+   "scene": "a rumpled bed with thick curtains half drawn in late morning light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 시간대별로 바꿔 볼 수 있는 것",
+   "scene": "a bedside table with a lamp, a glass of water and a closed book, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  }
+ ],
+ "high-triglycerides": [
+  {
+   "before": "## 먼저 이렇게 여쭙니다",
+   "scene": "a plain blank paper folder and a pen on a clean wooden desk, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 일상에서 먼저 해 볼 수 있는 것",
+   "scene": "a bowl of steamed vegetables and brown rice beside a glass of water, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 한의원에서 함께 살필 수 있는 경우",
+   "scene": "a tidy consultation desk with a small pulse cushion and a blank note pad, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 예를 들어 이런 경우가 있습니다",
+   "scene": "a late dinner table with a single covered dish and a pot of tea, quiet light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 스스로 점검해 보세요",
+   "scene": "a shopping basket with fresh greens, tofu and fruit on a kitchen counter, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  }
  ]
 }

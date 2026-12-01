@@ -1,7 +1,7 @@
 {
-  "last_run": "12/1 점검만(Haiku 5.5, 14:41)",
+  "last_run": "12/1 점검만(Haiku 5.5, 14:46)",
   "last_task": "점검만(build·링크·final·ad_check·400점), 배포 관문 대기",
-  "last_note": "완료(점검만, Haiku 5.5, auto_prompt 전체 읽음, 서브에이전트 0·Opus 0): 12/1 14:41 build.py 종료 0 → check_links 끊긴 링크 0(1,280쪽) → final_check 종료 0 → ad_check 종료 0·[차단] 0 → site_audit --local --compare 점수 하락 없음(네이버·구글·AEO·GEO 100) → 예정 글 다음 5편(worry-keeps-me-awake 외) 검수 기록 있음 확인 → 노량진점 이름은 바닥글 정식 명칭만 → AI 노출 점검 12월 기록 이미 있음(F2 건너뜀). 푸시 관문 닫힘(약 15:58 열림)이라 푸시 안 함, 로컬 커밋만. 글·그림·보강 없음(Haiku 실행은 점검만).",
+  "last_note": "완료(점검만, Haiku 5.5, auto_prompt 전체 읽음, 서브에이전트 0·Opus 0): 12/1 14:46 git pull 최신 상태 → build.py 종료 0(발행 1227편·예정 832편) → check_links 끊긴 링크 0(1,280쪽) → final_check 종료 0 → ad_check 종료 0·[차단] 0 → site_audit --local --compare 점수 하락 없음(네이버·구글·AEO·GEO 100) → 홈·today.html 200. 푸시 관문 닫힘(push_gate check 1시간 12분 남음, 약 15:58 열림)이라 푸시 안 함. 공유판 시작 줄도 푸시하지 않음(푸시하면 로컬 커밋 14개가 같이 배포되는 지난 사고 반복 방지). 글·그림·보강 없음(Haiku 실행은 점검만). 오후 F(자체평가)는 18시 이후 실행에서.",
   "days": {
     "2026-11-24": {
       "A": "완료 - 홈 200, 오늘 발행 10편 모두 200 (11/25부터 하루 2편)",

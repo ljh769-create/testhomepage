@@ -18899,5 +18899,335 @@
       "before": "## 다음 날 아침",
       "scene": "a bowl of clear warm bean sprout soup with a small bowl of soft rice and a cup of water on a wooden tray in morning light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
     }
+  ],
+  "winter-ventilation-timing-throat-comfort": [
+    {
+      "before": "## 왜 겨울 환기가 목을 불편하게 할까요",
+      "scene": "a living room window opened a small gap in crisp winter morning light with a sheer white curtain moving gently and frost on the outer glass, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 감기 기운과는 어떻게 다를까요?",
+      "scene": "a cup of warm barley tea with soft steam and a folded wool scarf on a wooden windowsill with a snowy blurred view outside, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 하루 중 언제 환기하면 부담이 적을까요?",
+      "scene": "a bright apartment room at sunny midday with the sliding balcony door slightly open and warm sunlight across a wooden floor, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 왜 목이 예민한 분이 따로 있을까요",
+      "scene": "a quiet bedroom with a small white humidifier releasing fine mist beside a made bed in soft grey winter light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 실내 습도와 난방은 어떻게 맞추면 좋을까요?",
+      "scene": "a damp white cotton towel hanging on a wooden drying rack next to a leafy green potted plant in a cozy heated room, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    }
+  ],
+  "winter-hot-pack-cramps-skin-care": [
+    {
+      "before": "## 이런 날 저온 화상이 생기기 쉬워요",
+      "scene": "a cozy sofa with a folded blanket and a warm water bottle in a plain knitted cover in dim winter evening light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 왜 핫팩이 저온 화상을 만들 수 있을까요?",
+      "scene": "a plain white fabric heat pouch resting on a thick folded cotton towel on a wooden table, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 일상에서 먼저 해 볼 수 있는 것",
+      "scene": "a neatly folded soft cotton undershirt with a warm water bottle in a beige fleece cover placed on top, on a linen bedspread, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 핫팩 말고 몸을 데우는 방법도 있어요",
+      "scene": "a wooden basin of warm water with gentle steam and a folded towel and thick wool socks on a bathroom floor, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 회사나 학교에서는 이렇게 챙겨 보세요",
+      "scene": "a tidy office chair with a folded plain lap blanket and a steaming ceramic mug on the desk beside a winter window, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    }
+  ],
+  "easily-startled-jumpy-sleep": [
+    {
+      "before": "## 왜 이런 불편이 생길 수 있나요",
+      "scene": "a calm dim bedroom at night with a softly glowing bedside lamp, a made bed and a closed curtain, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 저녁 시간을 이렇게 보내 보세요",
+      "scene": "a quiet living room corner in the evening with a floor lamp, an armchair, a folded knit throw and a cup of herbal tea, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 낮 동안 긴장을 덜어 두는 습관",
+      "scene": "a peaceful park bench under bare winter trees on a quiet sunny afternoon path, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 몸을 움직이면 긴장이 빠져나갈 길이 생깁니다",
+      "scene": "a pair of plain walking sneakers by an open front door leading to a quiet tree lined path, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 먹는 것도 예민함과 이어집니다",
+      "scene": "a simple warm dinner of rice, mild soup and steamed vegetables in ceramic bowls on a wooden table in soft light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    }
+  ],
+  "cold-day-morning-headache-pressure-check": [
+    {
+      "before": "## 왜 이런 불편이 생길 수 있나요",
+      "scene": "a frosty bedroom window at dawn with blue winter light and a rumpled white duvet in the foreground, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 왜 하필 아침에 머리가 아플까요?",
+      "scene": "a full glass of water and a small ceramic teapot on a bedside table in early morning light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 커피와 아침 식사는 두통과 어떤 관계가 있나요?",
+      "scene": "a breakfast tray with a bowl of warm porridge, a boiled egg and a small cup of coffee by a winter window, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 출근길과 등굣길은 어떻게 보내면 좋을까요?",
+      "scene": "a thick knitted scarf and a pair of wool gloves laid on a bench beside a front door with cold morning light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 잠자리는 어떻게 바꿔 볼 수 있을까요?",
+      "scene": "an empty neatly made bed with two plump white pillows and a folded quilt, a small warm bedside lamp, nobody in the room, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    }
+  ],
+  "morning-urgent-stool-before-commute": [
+    {
+      "before": "## 왜 이런 불편이 생길 수 있나요",
+      "scene": "a bright home entrance in early morning with a packed canvas work bag and a pair of leather shoes on the floor, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 왜 긴장하면 배가 먼저 반응할까요?",
+      "scene": "a tidy kitchen counter at dawn with a single mug and a laid out set of house keys and a folded scarf, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 일상에서 먼저 해 볼 수 있는 것",
+      "scene": "a glass of lukewarm water on a wooden kitchen table in soft morning sunlight, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 전날 저녁은 어떻게 보내면 좋을까요?",
+      "scene": "an evening kitchen table with a light meal of soft tofu, clear soup and steamed zucchini under a warm lamp, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 아침으로는 무엇을 먹으면 좋을까요?",
+      "scene": "a small bowl of smooth rice porridge with a ripe banana and a wooden spoon on a linen mat, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    }
+  ],
+  "winter-appetite-increase": [
+    {
+      "before": "## 왜 겨울에 식욕이 늘 수 있나요",
+      "scene": "a snowy evening view through a window beside a wooden table with a steaming bowl of warm soup, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 해가 짧아지면 몸의 시계도 흔들려요",
+      "scene": "long low winter sunbeams across an empty wooden living room floor with a window frame shadow and a pale sofa, empty room, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 왜 겨울에는 특히 탄수화물이 당길까요?",
+      "scene": "roasted sweet potatoes split open and steaming on a plain wooden board on a kitchen table, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 겨울 간식은 이렇게 즐기세요",
+      "scene": "a small plate with tangerines, a few walnuts and a cup of warm tea on a low wooden table, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 집 안에서 몸을 쓰는 작은 방법",
+      "scene": "a single straight wooden indoor staircase seen from the bottom with a round wooden handrail and soft daylight, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    }
+  ],
+  "hunger-wakes-me-at-night": [
+    {
+      "before": "## 진짜 배고픔과 습관 배고픔은 다른 얘기예요",
+      "scene": "a dark quiet kitchen at night lit only by a soft under cabinet lamp with a single glass of water on the counter, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 속쓰림을 허기로 느끼는 경우도 있어요",
+      "scene": "a bedside table at night with a glass of lukewarm water and a small glowing lamp next to a white pillow, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 저녁은 어떻게 차리면 좋을까요?",
+      "scene": "a balanced dinner of multigrain rice, grilled fish, tofu and green vegetables in ceramic dishes on a wooden table, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 늦게 퇴근하거나 교대근무를 하신다면?",
+      "scene": "a closed plain lunch box and a stainless thermos on an office desk under a single desk lamp at night, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 아침 한 끼가 밤을 바꾸기도 해요",
+      "scene": "a sunny breakfast table with a bowl of rice, warm soup and a rolled omelet in morning light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    }
+  ],
+  "study-calf-heaviness-long-sitting": [
+    {
+      "before": "## 왜 이런 불편이 생길 수 있나요",
+      "scene": "a quiet study desk with an empty wooden chair pulled out, stacked blank books and a desk lamp, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 책상 앞에서 바로 할 수 있는 것은 무엇인가요?",
+      "scene": "the space under a wooden desk showing a flat low rectangular wooden foot rest board on the floor next to the legs of an empty wooden chair, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 저녁과 주말에는 어떻게 하면 좋을까요?",
+      "scene": "a quiet riverside walking path in late afternoon light with an empty bench, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 신발과 옷차림도 영향을 주나요?",
+      "scene": "a pair of comfortable plain indoor slippers and a folded pair of loose grey cotton lounge pants on a bench, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 붓기는 어떻게 기록하면 좋을까요?",
+      "scene": "a blank open notebook with empty pages and a pencil beside a cup of tea on a light wooden desk, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    }
+  ],
+  "child-cold-hands-feet-winter": [
+    {
+      "before": "## 왜 겨울에 아이 손발이 찰 수 있나요",
+      "scene": "a tiny pair of wool mittens and a small knitted hat laid on a wooden bench by a snowy window, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 왜 땀 흘린 뒤에 더 추워질까요?",
+      "scene": "a drying rack with several small colorful socks and mittens hung up in a warm bright room, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 실내 온도는 어느 정도가 좋을까요?",
+      "scene": "a cozy living room with a soft rug, a basket of folded blankets and winter light through a window, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 먹는 것도 온기를 만들어요",
+      "scene": "a small bowl of warm vegetable soup with a small wooden spoon and a bowl of soft rice on a wooden table, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 잠자리 온기는 이렇게 챙겨요",
+      "scene": "a small neatly made low bed with a thick soft quilt and a gentle night lamp in a calm room, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    }
+  ],
+  "after-cleaning-dust-nose-throat-sting": [
+    {
+      "before": "## 왜 이런 불편이 생길 수 있나요",
+      "scene": "a wooden broom and a plain dustpan leaning against a white wall, a bright shaft of sunlight showing tiny floating dust motes in the air, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 어떤 청소가 먼지를 많이 일으킬까요?",
+      "scene": "an open storage closet with stacked plain cardboard boxes and folded winter blankets, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 마스크는 어떻게 쓰면 도움이 될까요?",
+      "scene": "a plain white disposable face mask and a pair of rubber gloves laid flat on a clean wooden table, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 청소 도구는 어떻게 고르면 좋을까요?",
+      "scene": "a flat microfiber mop, folded damp cloths and a plain bucket of water on a bright wooden floor, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 청소를 마친 뒤 몸은 어떻게 돌볼까요?",
+      "scene": "a cup of warm water beside an open window with a clean tidy room behind in soft light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    }
+  ],
+  "girl-first-period-parent-check": [
+    {
+      "before": "## 왜 이 시기에 살펴볼 것이 많을까요",
+      "scene": "a bright calm bedroom desk by a window with a small potted plant and a closed plain pastel notebook, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 대화는 어떤 말로 시작하면 좋을까요?",
+      "scene": "two plain white ceramic cups of amber tea on saucers on a small round wooden table by a sunny window, an empty chair on each side, nobody present, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 일상에서 먼저 해 볼 수 있는 것",
+      "scene": "a small plain fabric zip pouch beside a canvas backpack on a wooden chair, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 생리통이 있는 날 집에서는 어떻게 도와주나요?",
+      "scene": "a warm water bottle in a soft pink knitted cover resting on a made bed with a folded blanket, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 왜 잠과 식사가 주기에 영향을 줄 수 있나요",
+      "scene": "a wholesome breakfast tray with rice, soup, fruit slices and a glass of water in morning light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    }
+  ],
+  "year-end-gathering-introvert-recovery-time": [
+    {
+      "before": "## 연말, 이런 날들이 이어지면 지쳐요",
+      "scene": "an empty restaurant table after a gathering with plain glasses and small plates under warm string lights, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 왜 모임이 이어지면 기운이 빠질까요?",
+      "scene": "a quiet entryway at night with a coat hung on a hook and shoes taken off beside a soft lamp, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 일상에서 먼저 해 볼 수 있는 것",
+      "scene": "a single armchair beside a window with a folded wool blanket, a closed book and a steaming cup in dim warm light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 모임 다음 날은 이렇게 보내 보세요",
+      "scene": "a slow sunny morning bedroom with open curtains, white bedding and a glass of water on a tray, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 혼자 쉬는 시간은 이렇게 채워 보세요",
+      "scene": "a quiet winter park path with bare trees and soft morning sunlight, empty bench, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    }
+  ],
+  "cold-wind-face-jaw-tight-after-outdoors": [
+    {
+      "before": "## 왜 이런 불편이 생길 수 있나요",
+      "scene": "a windy winter street with bare tree branches and drifting snow in pale light, empty sidewalk, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 왜 추우면 이를 악물게 될까요?",
+      "scene": "a thick wool scarf and a knitted neck warmer hanging on a wooden coat rack by a frosted door window, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 실내에 들어온 뒤 30분은 어떻게 보내면 좋을까요?",
+      "scene": "a rolled warm steaming towel on a small wooden tray beside a cup of tea, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 잠잘 때 턱은 어떻게 쉬게 할 수 있을까요?",
+      "scene": "a calm night bedroom with a low soft pillow, a warm quilt and a dim lamp, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 식사는 어떻게 하면 턱이 편할까요?",
+      "scene": "a bowl of soft steamed egg custard, tender cooked vegetables and warm porridge on a wooden table, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    }
+  ],
+  "trapped-gas-pain-location-notes": [
+    {
+      "before": "## 왜 이런 불편이 생길 수 있나요",
+      "scene": "glasses of sparkling water with bubbles and a plain straw on a wooden table in bright light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 왜 아픈 위치가 계속 바뀔까요?",
+      "scene": "a long winding gravel path curving through a quiet green garden in soft morning light, landscape view, nobody present, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 일상에서 먼저 해 볼 수 있는 것",
+      "scene": "a calm dining table set with a small portion of warm food, a spoon and chopsticks resting neatly, unhurried mood, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 배 지도는 이렇게 그려 보세요",
+      "scene": "a blank open notebook with empty pages, two colored pencils and a cup of warm tea on a desk, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 가스를 줄이는 식사 요령",
+      "scene": "small ceramic dishes of cooked pumpkin, soft rice and mild steamed greens seen from above, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    }
+  ],
+  "unintended-weight-loss": [
+    {
+      "before": "## 왜 먼저 확인이 필요할까요",
+      "scene": "a soft cloth measuring-free still life: a plain leather belt coiled on a folded pair of trousers on a wooden chair in soft window light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 먼저 이렇게 여쭙니다",
+      "scene": "a quiet consultation desk with a blank notebook, a pen and a small plant by a bright window, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 일상에서 먼저 해 볼 수 있는 것",
+      "scene": "a simple nourishing meal of porridge, soft tofu, an egg and vegetables on a wooden tray, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 한의원에서 함께 살필 수 있는 경우",
+      "scene": "a calm clinic waiting corner with a wooden chair, a folded blanket and a cup of herbal tea, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    },
+    {
+      "before": "## 이렇게 기록해 오시면 상담이 쉬워집니다",
+      "scene": "a plain folder of blank papers and a blank notebook with a pencil on a wooden table, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+    }
   ]
 }

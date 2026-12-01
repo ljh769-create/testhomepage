@@ -21297,5 +21297,225 @@
    "before": "## 왜 이런 불편이 생길 수 있나요",
    "scene": "a water bottle on a park bench in morning light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
   }
+ ],
+ "sleep-and-metabolism": [
+  {
+   "before": "## 왜 잠이 모자라면 식욕과 혈당이 함께 흔들릴까요",
+   "scene": "a dim bedroom nightstand with a glass of water and a closed plain book beside a small lamp, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 밤의 허기는 의지 탓만이 아닙니다",
+   "scene": "a quiet kitchen at night with a bowl of fruit and a glass of water on the counter, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 자주 하는 오해, 조금 풀어 드릴게요",
+   "scene": "a bedroom window with a soft curtain in early morning blue light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 스스로 점검해 보세요",
+   "scene": "a folded plain blanket and a pillow on a neatly made bed in soft light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 일상에서 먼저 해 볼 수 있는 것",
+   "scene": "a wooden tray with a cup of warm tea and a small plate of sliced pear on a table, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  }
+ ],
+ "cholesterol-start-walking": [
+  {
+   "before": "## 왜 운동을 결심해도 며칠 만에 멈추게 될까요",
+   "scene": "a pair of plain gray walking shoes placed by a front door in morning light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 결과지의 콜레스테롤 칸, 이렇게 보세요",
+   "scene": "a wooden table with a bowl of oats, nuts and an apple in soft window light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 일주일에 한 번 세게보다, 자주 약하게",
+   "scene": "a quiet neighborhood sidewalk lined with winter trees in soft morning light, empty of people, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 걷기 힘든 날에는 무엇을 하면 될까요",
+   "scene": "a plain yoga mat rolled beside a chair in a bright living room, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 얼마나, 어디를 걸으면 좋을까요",
+   "scene": "a gently curving park path with bare trees and a bench in pale winter light, empty, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  }
+ ],
+ "before-taking-herbal-medicine": [
+  {
+   "before": "## 왜 미리 알려 주셔야 하나요",
+   "scene": "a tidy wooden desk with a blank notepad and a pen beside a cup of tea, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 보약보다 진맥과 상담이 먼저인 까닭",
+   "scene": "a quiet consultation room table with two empty chairs and soft daylight from a window, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 꼭 알려 주세요",
+   "scene": "a small basket holding plain pill organizers and several unlabeled amber bottles on a table, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 자주 하는 오해, 조금 풀어 드릴게요",
+   "scene": "a ceramic teapot and a small cup on a tray in warm light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 먼저 이렇게 여쭙니다",
+   "scene": "a bright kitchen counter with a glass of water and a bowl of fresh vegetables, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  }
+ ],
+ "reducing-sleeping-pills": [
+  {
+   "before": "## 왜 갑자기 끊으면 안 될까요",
+   "scene": "a bedside table with a lamp turned low and a glass of water in a quiet bedroom, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 줄이는 길은 처방한 의사와 함께 걷습니다",
+   "scene": "a plain wooden desk with an open blank notebook and a pen in soft light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 이런 경우가 많습니다",
+   "scene": "a made bed with soft linen sheets and a single pillow by a window at dusk, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 일상에서 먼저 해 볼 수 있는 것",
+   "scene": "a cozy armchair with a folded blanket next to a warm lamp, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 잠이 오지 않는 밤과 그다음 날",
+   "scene": "a bedroom window with sheer curtains and faint moonlight, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  }
+ ],
+ "herbal-medicine-liver-worry-before-during": [
+  {
+   "before": "## 왜 간 걱정이 생기고, 무엇을 먼저 볼까요",
+   "scene": "a ceramic cup of warm herbal tea steaming on a wooden table in soft light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 걱정의 사정에 따라 이렇게 살핍니다",
+   "scene": "an arrangement of dried medicinal herbs in small wooden bowls on a clean table, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 먹기 전과 먹는 동안 해 두실 일",
+   "scene": "a blank notebook and a pen beside a glass teapot on a desk, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 얼마나 지켜보고, 언제 진료를 받을까요",
+   "scene": "a sunlit windowsill with a small potted plant and a glass of water, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 좋은꿈참사랑한의원에 처음 오시면",
+   "scene": "a quiet clinic waiting area with a plain sofa and a low table in soft daylight, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  }
+ ],
+ "accident-care-return-to-exercise-steps": [
+  {
+   "before": "## 왜 서두르지도, 오래 쉬지도 않을까요",
+   "scene": "a pair of plain running shoes on a wooden floor beside a folded towel, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 하던 운동에 따라 이렇게 나눠 봅니다",
+   "scene": "a gym corner with a yoga mat and a pair of plain dumbbells in soft light, empty, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 이렇게 단계를 밟아 보세요",
+   "scene": "a flight of outdoor stone steps in soft morning light, empty of people, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 얼마나 지켜보고, 언제 진료를 받을까요",
+   "scene": "a folded towel and a water bottle with no label on a bench, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 좋은꿈참사랑한의원에 처음 오시면",
+   "scene": "a clean quiet treatment room with an empty bed and soft daylight from a window, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  }
+ ],
+ "teen-winter-intensive-academy-sitting-neck-eyes": [
+  {
+   "before": "## 왜 방학 특강 때 목과 눈이 먼저 지칠까요",
+   "scene": "a study desk with a closed plain textbook and a desk lamp in winter evening light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 이런 아이들을 자주 만납니다",
+   "scene": "a stack of plain unlabeled notebooks and pencils on a desk near a window, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 쉬는 시간 10분과 하루를 이렇게 나눠 보세요",
+   "scene": "a window with a view of bare winter trees and soft light on a desk, empty chair, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 부모님이 곁에서 해 주실 수 있는 일",
+   "scene": "a warm kitchen table with a mug of hot tea and a plate of fruit for a snack, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 좋은꿈참사랑한의원에 처음 오시면",
+   "scene": "a quiet clinic waiting area with a plain bench and soft daylight, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  }
+ ],
+ "rainy-snowy-day-route": [
+  {
+   "before": "## 왜 비 오는 날과 눈 오는 날은 같은 길도 다르게 걸어야 할까요",
+   "scene": "a rain-wet city sidewalk with reflections and fallen autumn leaves, empty of people, no cars, no people, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 구간별로 이렇게 오세요",
+   "scene": "a closed plain umbrella leaning against a wall by an entrance, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 먼저 이렇게 여쭙니다",
+   "scene": "a woven doormat and a wooden shoe rack by a front door with a plain folded towel, soft light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 우산과 신발, 그리고 두 손",
+   "scene": "a snowy sidewalk with a gentle slope and a handrail in soft gray light, empty of people, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 어르신이나 아이와 함께 오신다면",
+   "scene": "a warm entrance foyer with a mat and a coat hook with a plain scarf, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  }
+ ],
+ "snowy-road-low-speed-collision-next-day-neck": [
+  {
+   "before": "## 왜 사고 다음 날부터 목이 뻣뻣해질까요",
+   "scene": "a snow-covered quiet road with tire tracks in soft winter light, no cars, no people, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 이런 분들을 자주 뵙습니다",
+   "scene": "a folded plain scarf and a pair of gloves on a wooden bench, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 처음 며칠은 이렇게 지내 보세요",
+   "scene": "a soft pillow and a warm blanket on a sofa in a calm living room, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 하루 두 번, 목의 변화를 이렇게 적어 보세요",
+   "scene": "a blank notebook and a pen on a bedside table in morning light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 얼마나 지켜보고, 언제 진료를 받을까요",
+   "scene": "a cup of warm barley tea on a windowsill with soft snow light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  }
+ ],
+ "child-first-visit-what-to-bring": [
+  {
+   "before": "## 왜 보호자의 기록이 아이 대신 말해 줄까요",
+   "scene": "a plain canvas tote bag on a table with a blank notebook and a small water bottle with no label, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 챙길 것, 하나씩 이유와 함께",
+   "scene": "a neatly arranged flat lay of an unlabeled folder, a pen, and a clean handkerchief, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 일주일만 적어 오세요",
+   "scene": "a blank weekly notebook with a pen beside a cup of warm milk on a table, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 일상에서 먼저 해 볼 수 있는 것",
+   "scene": "a wooden table with a bowl of sliced fruit and a glass of water in soft light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  },
+  {
+   "before": "## 아이가 겁낼 때 보호자가 할 수 있는 말",
+   "scene": "a soft plush toy sitting on a quiet waiting room bench near a window, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+  }
  ]
 }

@@ -657,6 +657,8 @@ article .ctabox h2,article .answer+h2,article .toc+h2{border-top:0}
 @media (max-width:360px){.quickacts{gap:6px}.quickacts .qbtn{font-size:14px;padding:6px 4px}}
 html.night .quickacts .qbtn{background:var(--card);color:var(--ink);border-color:var(--line)}
 html.night .quickacts .qbook{background:var(--moon);border-color:var(--moon);color:#1F3552}
+.quickacts .qkakao,html.night .quickacts .qkakao{background:#FEE500;border-color:#FEE500;color:#191919}
+@media (max-width:639px){.quickacts.qa-end{flex-wrap:wrap}.quickacts.qa-end .qbtn{flex:1 1 calc(50% - 8px)}}
 .todayintro{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px 22px;margin:0 0 22px;box-shadow:var(--sh)}
 .todayintro p{margin:0 0 12px;line-height:1.85}.todayintro p:last-child{margin-bottom:0}
 .todaypop{margin:26px 0}

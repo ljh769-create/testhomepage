@@ -519,13 +519,15 @@ FAV_HEAD = '''<link rel="preconnect" href="https://fonts.googleapis.com">
 
 
 def quick_actions(up, pos):
-    """전화·네이버 예약·오시는 길 한 줄 버튼(페이지 위·끝). data-cta 는 예약·전화 클릭(GA4 booking_click·call_click)의 위치,
+    """전화·네이버 예약·(끝줄만 카톡 상담)·오시는 길 한 줄 버튼(페이지 위·끝). data-cta 는 예약·전화 클릭(GA4 booking_click·call_click)의 위치,
     data-link-location 은 오시는 길(내부 링크) 클릭 위치로 쓰인다(comfort.js). 하단 고정 바(.actbar)와 이름이 겹치지 않게 한다."""
     tel = re.sub(r"[^0-9+]", "", CFG["phone"])
     loc = f"quick_{pos}"
     return (f"<div class='quickacts qa-{pos}' data-cta='{loc}' role='group' aria-label='전화·네이버 예약·오시는 길 바로가기'>"
             f"<a class='qbtn qtel' href='tel:{tel}' data-link-location='{loc}'>전화<span class='qnum'> {E(CFG['phone'])}</span></a>"
             f"<a class='qbtn qbook' href='{BOOK_URL}' target='_blank' rel='noopener' data-link-location='{loc}'>네이버 예약</a>"
+            # 카카오톡 채널로도 예약·상담을 받는다(원장님 확인 11/29). 끝줄에만 넣어 화면 위쪽은 그대로 둔다.
+            + (f"<a class='qbtn qkakao' href='{KAKAO_URL}' target='_blank' rel='noopener' data-link-location='{loc}'>카톡 상담</a>" if pos == "end" else "") +
             f"<a class='qbtn qmap' href='{up}visit.html' data-link-location='{loc}'>오시는 길</a></div>")
 
 

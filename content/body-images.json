@@ -3233,8 +3233,8 @@
   },
   {
    "before": "일상에서",
-   "scene": "one banana and one whole peeled boiled egg on a small plain white plate on an empty light wooden table, minimal, nothing else on the table, no paper, no notes, still life only, no people, no hands, nobody in frame, no text, no letters, no numbers, no logos",
-   "skip": "2026-11-25 세 번 탈락(글자·어색한 물건·상표) — 다시 만들지 않음"
+   "scene": "a warm ceramic mug of herbal tea beside a folded wool scarf on a wooden table by a window, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos",
+   "still": true
   },
   {
    "before": "기록해",
@@ -22348,6 +22348,89 @@
   {
    "before": "이렇게 기록해 ",
    "scene": "a warm cup of tea on a wooden table in soft morning light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos",
+   "still": true
+  }
+ ],
+ "office-rounded-shoulder-frequent-headache-check": [
+  {
+   "before": "먼저 이렇게 여",
+   "scene": "a wooden desk with a laptop raised on a stand next to a plain blank notebook and a cup of tea in soft morning window light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "모니터·노트북",
+   "scene": "a desk monitor raised on a few plain books beside a small desk lamp and a folded wool blanket on a chair, soft daylight, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "눈의 피로·잠·",
+   "scene": "a bedroom with a reading lamp and a cup of tea on a nightstand, showing a relaxed and tired atmosphere, no people's faces, no text, no letters, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "일상에서 먼저",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a rolled towel and a doorframe in a bright hallway, pale wood and soft blue accents, bright daylight",
+   "still": true
+  },
+  {
+   "before": "이런 경우가",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: an office chair with a lumbar cushion beside a desk plant, warm honey tones, soft side light",
+   "still": true
+  },
+  {
+   "before": "이렇게 기록해",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a plain wall with two small hooks holding a backpack and a tote, soft natural window light, white and beige palette",
+   "still": true
+  }
+ ],
+ "quiet-winter-night-tinnitus-louder-at-bedtime": [
+  {
+   "before": "먼저 이렇게 여",
+   "scene": "a dim bedroom at night with a small bedside lamp, a folded blanket and a glass of water on a wooden nightstand, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "일상에서 먼저",
+   "scene": "a soft pillow and a folded cotton blanket on a bed beside a window with faint moonlight, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "한의원에서 함께",
+   "scene": "a traditional Korean medicine room with a low wooden table, dried herbs in a ceramic bowl and a small wooden scale, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos",
+   "still": true
+  }
+ ],
+ "winter-cough-fits-ending-in-gagging": [
+  {
+   "before": "먼저 이렇게 여",
+   "scene": "a glass of warm water and a ceramic cup with gentle steam on a wooden table beside a window with winter light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "일상에서 먼저",
+   "scene": "a small bowl of sliced pear and a wooden spoon on a wooden tray in soft kitchen light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "한의원에서 함께",
+   "scene": "a traditional Korean medicine room with a low wooden table, dried herbs in a ceramic bowl and a small wooden scale, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos",
+   "still": true
+  }
+ ],
+ "flying-with-stuffy-nose-ear-pain-year-end-trip": [
+  {
+   "before": "먼저 이렇게 여",
+   "scene": "a small carry-on suitcase and a folded plain scarf beside a window with soft winter sky light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "기내에서 하는",
+   "scene": "an airplane cabin window seen from inside with soft clouds outside and an empty seat, calm light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "한의원에서 함께",
+   "scene": "a traditional Korean medicine room with a low wooden table, dried herbs in a ceramic bowl and a small wooden scale, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos",
    "still": true
   }
  ]

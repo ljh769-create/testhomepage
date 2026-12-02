@@ -1,7 +1,7 @@
 {
- "last_run": "12/2 16:5x 3차(Sonnet 5.5, 서브에이전트 5+3·Opus 0): 조회 많은 글 10편 보강(+750~1,000자)+교차 검수(단정·반복 맺음·사실 순화). build 0·링크 0·final 0·ad_check 차단 0·400점 하락 없음. 주의: 시작 때 공유판 푸시로 앞선 로컬 커밋 4개가 관문 닫힌 채 같이 푸시됨(점검은 통과한 것들, 관문은 done 기록). 이번 보강분은 로컬 커밋만. / 12/2 16:15 실행(Sonnet 5.5, 서브에이전트 5+3·Opus 0): 조회 많은 글 10편 보강(accident-before-settlement-checklist·heartburn-acid-reflux·year-end-bus-train-seat-nap-stiff-neck-chuna·irritable-bowel·year-end-three-dinners-one-week-stomach-rest·herbal-taste-difficult-tips·after-exam-rhythm-reset·meditation-app-sleep-music-use·night-urination-sleep·vivid-dreams-unrefreshed, 각 +700~1,000자)+교차 검수(단정·후기투·중복·모순 문장 정리). build 0·링크 0·final 0·ad_check 차단 0·400점 하락 없음. 푸시 관문 닫힘(18:5x 열림)이라 로컬 커밋만. / 12/2 16:35 2묶음(Sonnet 5.5, 서브에이전트 5+3·Opus 0): 조회 많은 글 10편 추가 보강(loneliness-living-alone-studio·retired-long-days-low-energy-neighborhood·weekend-letdown-body-ache-after-tense-week·diet-consultation-what-we-check·exam-morning-breakfast-caffeine-plan·hba1c-test-day-prep·guilt-after-eating·prediabetes-meal-order·inbody-two-sheets-compare·noryangjin-instructor-standing-back-calf, 각 +900~1,000자)+교차 검수. 점검 통과. 푸시 관문 닫힘(18:5x)이라 로컬 커밋만.",
- "last_task": "12/2 15시대 실행(Sonnet 5.5, 서브에이전트 0·Opus 0): 예약 글 30편(drip 1050~1091 중 그림 없던 것 전부) 본문 그림 150장 생성·눈 확인(손·몸 나온 15장 교체)·WebP → 예약 글 전부 본문 그림 주문·생성 완료(drip 1,092편 중 그림 없는 글 0). build 0·링크 0·final 0·ad_check 차단 0·400점 하락 없음. 푸시 관문 닫힘(15:51 무렵 열림)이라 로컬 커밋만. 다음: 관문 열린 뒤 pull --rebase → 빌드·점검 → push → push_gate done → IndexNow, 18시 이후 자체평가(F), 조회 많은 글 보강.",
- "last_note": "12/2 08:15 실행(Sonnet 5.5, 서브에이전트 0·Opus 0): build 0·링크 0·final 0·ad_check 차단 0·400점 하락 없음. 그림 없는 예약 글 남은 약 189편(drip 234·235·239·240·418번부터). 푸시 관문 닫힘이라 로컬 커밋만. 주의: 100·154번은 기존 주문서(skip 자리)만 바꿈.",
+ "last_run": "2026-12-02 17:0x",
+ "last_task": "조회 많은 글 5편 보강·교차 검수",
+ "last_note": "12/2 16:40 실행(Sonnet 5.5, 서브에이전트 5+3·Opus 0): 조회 자료의 마지막 미보강 글 5편(accident-shoulder-arm·cholesterol-start-walking·dizziness-on-standing·heel-pain-first-steps·atopic-itching-daily-care, 각 +900자)+교차 검수(구분선 깨짐 복구·지어낸 말 순화). build 0·링크 0·final 0·ad_check 차단 0·400점 하락 없음. 푸시 관문 닫힘(19:28 무렵)이라 로컬 커밋만. 조회 자료의 63쪽 글은 모두 12/2에 보강됨 — 다음은 조회 자료가 갱신되길 기다리거나 보강 횟수 적은 글 순.",
  "run_0404": "12/2 04:04 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 점검만 — pull 새 변경 없음·build 0(발행 1,230·예정 829)·끊긴 링크 0(1,283쪽)·final 0·ad_check 차단 0·site_audit --local --compare 네이버·구글·AEO·GEO 전부 100, 하락 없음. 홈·today 200. 드립 앞 60편 검수 기록 전부 있음. 월간 AI 노출 12월 기록 이미 있음. 푸시 관문 닫힘(약 2시간 14분 남음)이라 푸시 안 함, 상태 기록·공유판만 로컬 커밋. 글 보강·그림·새 글 없음(Haiku 실행은 점검만 — 대량 수정은 재검수 필요, 메모리 지시).",
  "run_0212": "완료(점검, Haiku 5.5): 02:12 빌드·끊긴 링크 0·final·ad_check 통과·400점 하락 없음, 산출물 로컬 커밋 0c159548e, 푸시 관문 대기(1시간 52분).",
  "days": {
@@ -955,9 +955,12 @@
    "chars": 5672
   },
   "dizziness-on-standing": {
-   "count": 1,
+   "count": 2,
    "date": "2026-11-26",
-   "chars": 6155
+   "chars": 6155,
+   "dates": [
+    "2026-12-02"
+   ]
   },
   "tinnitus": {
    "count": 2,
@@ -1046,9 +1049,12 @@
    "chars": 5262
   },
   "atopic-itching-daily-care": {
-   "count": 1,
+   "count": 2,
    "date": "2026-11-26",
-   "chars": 5204
+   "chars": 5204,
+   "dates": [
+    "2026-12-02"
+   ]
   },
   "sudden-hives": {
    "count": 1,
@@ -1096,11 +1102,12 @@
    "chars": 6122
   },
   "accident-shoulder-arm": {
-   "count": 2,
+   "count": 3,
    "date": "2026-11-26",
    "chars": 6039,
    "dates": [
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-02"
    ]
   },
   "accident-neck-sprain": {
@@ -1124,11 +1131,12 @@
    "chars": 5668
   },
   "heel-pain-first-steps": {
-   "count": 2,
+   "count": 3,
    "date": "2026-11-26",
    "chars": 5530,
    "dates": [
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-02"
    ]
   },
   "sleep-and-metabolism": {
@@ -1137,11 +1145,12 @@
    "chars": 6218
   },
   "cholesterol-start-walking": {
-   "count": 2,
+   "count": 3,
    "date": "2026-11-26",
    "chars": 6001,
    "dates": [
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-02"
    ]
   },
   "before-taking-herbal-medicine": {

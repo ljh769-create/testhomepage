@@ -6,7 +6,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
-- 맥미니 자동 실행 · 12/2 16:5x(Sonnet 5.5, 서브에이전트 6+3·Opus 0) · 보강 0회 글 6편(sangdo-herbal-consult-what-to-bring·pulse-diagnosis-poor-sleep-tired-mind·business-trip-before-after-visit-plan·shockwave-after-session-daily-care·noryangjin-instructor-board-writing-shoulder·fifties-hand-work-finger-joint-ache) 보강·교차 검수 — bulk-r12-d·auto-2026-11-25-w·r9-e·r11-d·r12-b·r9-a 파일을 건드림.
+- (없음) 12/2 17시대 자동 실행 종료 — 글 6편 보강·교차 검수, 점검 통과, 로컬 커밋만(푸시 관문 닫힘).
 - (없음) 12/2 16시대 3차 자동 실행 종료 — 글 10편 보강·교차 검수, 점검 통과, 로컬 커밋만(푸시 관문 닫힘).
 - (없음) 12/2 16시대 2차 자동 실행 종료 — 글 10편 보강, 점검 통과, 푸시 관문 닫힘.
 - (없음) 12/2 16시대 자동 실행 종료 — 글 8편 보강, 점검 통과, 푸시 관문 닫힘.
@@ -17,6 +17,7 @@
 - (이전) 12/2 04:56 자동 실행 종료 — 점검만(build·링크·final·ad·audit 전부 통과, 하락 없음), 푸시 관문 닫힘(1시간 23분). 다음 실행은 관문 열린 뒤 푸시.
 
 ## 최근 끝낸 일
+- 맥미니 자동 실행 · 12/2 17시대(Sonnet 5.5, 서브에이전트 6+3·Opus 0) · **보강 0회 글 6편 보강**(sangdo-herbal-consult-what-to-bring·pulse-diagnosis-poor-sleep-tired-mind·business-trip-before-after-visit-plan·shockwave-after-session-daily-care·noryangjin-instructor-board-writing-shoulder·fifties-hand-work-finger-joint-ache)+교차 검수. 점검 통과, 로컬 커밋만. 대화 세션께: bulk-r12-d·auto-2026-11-25-w·r9-e·r11-d·r12-b·r9-a 는 로컬 main 기준으로.
 - 맥미니 자동 실행 · 12/2 16:40(Sonnet 5.5, 서브에이전트 5+3·Opus 0) · **조회 많은 글 5편 보강**(accident-shoulder-arm·cholesterol-start-walking·dizziness-on-standing·heel-pain-first-steps·atopic-itching-daily-care, 각 +900자)+교차 검수. build·링크 0·final·ad_check 차단 0·400점 하락 없음. 푸시 관문 닫힘(19:28 무렵)이라 로컬 커밋만. 대화 세션께: bulk-metabolic-accident-first·bulk-metabolic2·bulk-respiratory-skin-neuro-mental·bulk-pain 은 로컬 main 기준으로.
 - 맥미니 자동 실행 · 12/2 16시대 3차(Sonnet 5.5, 서브에이전트 5+3·Opus 0) · **조회 많은 글 10편 보강**(reading-checkup-results·pilates-start-neck-low-back-discomfort·rib-pain-intercostal-neuralgia-costochondritis·spinal-stenosis·wrist-ganglion-cyst-lump-come-and-go·paronychia-nail-fold-swelling·winter-shin-dry-itch-night·ultrasound-knee-fluid·post-period-fatigue-dizziness·menopause-mood-swings-depression-guide)+교차 검수. 점검 통과, 로컬 커밋만. 알림: 이 실행 시작 때 공유판 푸시에 앞선 로컬 커밋 4개가 함께 올라갔음(관문 규칙 어긋남, 점검은 통과한 것들). 대화 세션께: bulk-metabolic2·disease-be·disease-o·pillars-c·disease-m·disease-bi·r11-a·devices·disease-bf·disease-at 은 로컬 main 기준으로.
 - 맥미니 자동 실행 · 12/2 16시대 2차 2묶음(Sonnet 5.5, 서브에이전트 5+3·Opus 0) · **조회 많은 글 10편 추가 보강**(loneliness-living-alone-studio·retired-long-days-low-energy-neighborhood·weekend-letdown-body-ache-after-tense-week·diet-consultation-what-we-check·exam-morning-breakfast-caffeine-plan·hba1c-test-day-prep·guilt-after-eating·prediabetes-meal-order·inbody-two-sheets-compare·noryangjin-instructor-standing-back-calf)+교차 검수. 점검 통과, 푸시 관문 닫힘이라 로컬 커밋만. 대화 세션께: bulk-r11-c·r12-a·r12-b·r12-c·r5-e·r4-a·r13-b·metabolic2·inbody-two-sheets-compare 는 로컬 main 기준으로.

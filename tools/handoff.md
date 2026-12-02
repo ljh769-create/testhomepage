@@ -6,7 +6,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
-- 맥미니 자동 실행 · 12/2 19:5x 17차(Sonnet 5.5, 서브에이전트 3+3·Opus 0) 시작 — 보강 0회 글 7편 보강(content/posts/bulk-r5-a·bulk-r6-b·bulk-r9-c·bulk-r2-a), 로컬 커밋만(푸시 관문 닫힘).
+- (없음) 12/2 20시대 17차 자동 실행 종료 — 글 8편 보강·교차 검수, 점검 통과, 로컬 커밋만(푸시 관문 닫힘).
 - (없음) 12/2 20시대 16차 자동 실행 종료 — 글 6편 보강·교차 검수, 점검 통과, 로컬 커밋만(푸시 관문 닫힘).
 - (없음) 12/2 19시대 15차 자동 실행 종료 — 글 6편 보강·교차 검수, 점검 통과, 로컬 커밋만(푸시 관문 닫힘).
 - (없음) 12/2 19시대 13·14차 자동 실행 종료 — 글 12편 보강·교차 검수, 점검 통과, 로컬 커밋만(푸시 관문 닫힘).
@@ -31,6 +31,7 @@
 - (이전) 12/2 04:56 자동 실행 종료 — 점검만(build·링크·final·ad·audit 전부 통과, 하락 없음), 푸시 관문 닫힘(1시간 23분). 다음 실행은 관문 열린 뒤 푸시.
 
 ## 최근 끝낸 일
+- 맥미니 자동 실행 · 12/2 20시대 17차(Sonnet 5.5, 서브에이전트 3+3·Opus 0) · **보강 0회 글 8편 보강**(mock-exam-morning-stomach-upset·sitting-right-after-meal-study-bloating·class-break-quick-meals-balance·trapped-gas-pain-location-notes·throat-lump-feeling-after-meals·adult-motion-sickness-nausea-commute·shower-timing-before-bed·work-stress-chest-tightness)+교차 검수(지어낸 인용 삭제, 앞뒤 모순·단정 완화, 가스통증 글 소제목 순서 정리). build·링크 0·final·ad_check 차단 0·400점 하락 없음, 로컬 커밋만. 대화 세션께: bulk-r5-a·r6-b·r9-c·r2-a 는 로컬 main 기준으로.
 - 맥미니 자동 실행 · 12/2 20시대 16차(Sonnet 5.5, 서브에이전트 3+3·Opus 0) · **보강 0회 글 6편 보강**(adult-adhd-attention-worry·year-end-party-stomach·cold-weather-joint-stiffness·sangdo-sunday-holiday-hanbang-visit·year-end-trip-accident-away-from-home-follow-up·craniosacral-chuna-what-to-know-first-session)+교차 검수(진단 병원 권유·결과 암시 문장 정리, 두개천골추나는 시행 여부 전화 확인으로 완화). build·링크 0·final·ad_check 차단 0·400점 하락 없음, 로컬 커밋만. 대화 세션께: bulk-disease-ao·bulk-r3-b·bulk-r3-c·bulk-local-access·bulk-auto-2026-11-25-s·w 는 로컬 main 기준으로.
 - 맥미니 자동 실행 · 12/2 19시대 13·14차(Sonnet 5.5, 서브에이전트 3+3씩·Opus 0) · **보강 0회 글 12편 보강**(13차: dongjak-hangang-winter-riverside-walk-wind·hairdresser-shoulder-neck-ache·eating-before-acupuncture-meal-timing·year-end-bowling-next-day-wrist-elbow-back·weight-plateau·winter-heating-vaginal-dryness-itch-sting / 14차: shockwave-shoulder-calcific-tendinitis·sangdo-uphill-shopping-bags-wrist-elbow·deadline-week-sleep-plan-office-workers·social-anxiety-tension-around-people·kimjang-day-after-wrist-thumb-ache·inbody-770-left-right-limb-muscle-gap-winter, 각 +700~910자)+교차 검수(약침·온열치료 등 사실 목록 밖 치료 삭제·교체, 진료실 경험처럼 읽히는 문장 일반화). build·링크 0·final·ad_check 차단 0·400점 하락 없음, 로컬 커밋만. 대화 세션께: bulk-auto-2026-11-25-p·q·v·x, bulk-r7-c·r8-a·r12-a·r12-c·r13-a, bulk-disease-y, bulk-metabolic-accident-first, bulk-shockwave-pillars 는 로컬 main 기준으로.
 - 맥미니 자동 실행 · 12/2 19시대 12차(Sonnet 5.5, 서브에이전트 3+3·Opus 0) · **보강 0회 글 6편 보강**(hypnic-jerk-startle-falling-asleep·menopause-night-sweats-waking·convenience-store-meals-what-to-change-first·chuna-after-day-care·teacher-standing-voice-neck-shoulder·hba1c-what-the-number-means)+교차 검수. build·링크 0·final·ad_check 차단 0·400점 하락 없음, 로컬 커밋만. 대화 세션께: bulk-auto-2026-11-25-b·r11-c·r11-d·r12-c·r13-b·r8-a 는 로컬 main 기준으로.

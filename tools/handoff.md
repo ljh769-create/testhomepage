@@ -6,7 +6,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
-- 맥미니 자동 실행 · 12/2 17:50 7차(Sonnet 5.5, 서브에이전트 3+3·Opus 0) · 보강 0회 글 6편 보강·교차 검수 — content/posts/bulk-auto-2026-11-25-m·o·p·q.md. 푸시 관문 닫힘(1시간 40분), 로컬 커밋만.
+- (없음) 12/2 17시대 7차 자동 실행 종료 — 글 6편 보강·교차 검수, 점검 통과, 로컬 커밋만(푸시 관문 닫힘).
 - (없음) 12/2 17시대 6차 자동 실행 종료 — 글 6편 보강·교차 검수(이번 실행 합계 18편), 점검 통과, 로컬 커밋만(푸시 관문 닫힘).
 - (없음) 12/2 17시대 5차 자동 실행 종료 — 글 6편 보강·교차 검수, 점검 통과, 로컬 커밋만(푸시 관문 닫힘).
 - (없음) 12/2 17시대 4차 자동 실행 종료 — 글 6편 보강·교차 검수, 점검 통과, 로컬 커밋만(푸시 관문 닫힘).
@@ -23,6 +23,7 @@
 - (이전) 12/2 04:56 자동 실행 종료 — 점검만(build·링크·final·ad·audit 전부 통과, 하락 없음), 푸시 관문 닫힘(1시간 23분). 다음 실행은 관문 열린 뒤 푸시.
 
 ## 최근 끝낸 일
+- 맥미니 자동 실행 · 12/2 17시대 7차(Sonnet 5.5, 서브에이전트 3+3·Opus 0) · **보강 0회 글 6편 보강**(first-visit-vague-unwell-no-single-symptom·year-end-visit-parents-home-winter-health-look·winter-fingertip-split-cracks-sting-water·child-growth-consult-prep-before-winter-break·year-end-nothing-accomplished-empty-feeling·winter-oyster-shellfish-vomiting-diarrhea-fluids-recovery)+교차 검수. build·링크 0·final·ad_check 차단 0·400점 하락 없음, 로컬 커밋만. 대화 세션께: bulk-auto-2026-11-25-m·o·p·q 는 로컬 main 기준으로.
 - 맥미니 자동 실행 · 12/2 17시대 6차(Sonnet 5.5, 서브에이전트 3+3·Opus 0) · **보강 0회 글 6편 보강**(pregnancy-planning-couple-lifestyle·frequent-cystitis-feeling-women·symptom-changed-after-visit-how-to-contact·bus-taxi-sudden-stop-passenger-neck-back·menopause-palpitations-sudden-pounding·sangdo-downhill-morning-shin-ankle)+교차 검수, '전문적인 심리 지원 안내' 문장 3곳(accident-weekend·bus-taxi·accident-neck-back-pain FAQ)을 한의원에서 함께 살피는 말로 교체(정신과 언급 금지 취지). 이번 실행 3묶음 18편, build·링크 0·final·ad_check 차단 0·400점 하락 없음, 로컬 커밋만. 대화 세션께: bulk-r11-c·r7-c·r12-d·r12-c·r12-a·accident-neck-back-pain 은 로컬 main 기준으로.
 - 맥미니 자동 실행 · 12/2 17시대 5차(Sonnet 5.5, 서브에이전트 3+3·Opus 0) · **보강 0회 글 6편 보강**(blood-test-results-bring-to-visit·winter-chilblains-red-swollen-toes-fingers·herbal-medicine-year-end-drinking-season·inbody-body-fat-belly-tracking·year-end-review-results-waiting-sleep·desk-drawer-snacks-overtime-office)+교차 검수. build·링크 0·final·ad_check 차단 0·400점 하락 없음, 로컬 커밋만. 대화 세션께: bulk-r11-d·bulk-auto-2026-11-25-a·bulk-r12-d·bulk-r12-c 는 로컬 main 기준으로.
 - 맥미니 자동 실행 · 12/2 17시대 4차(Sonnet 5.5, 서브에이전트 3+3·Opus 0) · **보강 0회 글 6편 보강**(irregular-cycle-after-weight-change·soongsil-student-all-nighter-sleep-rhythm·soongsil-exam-period-indigestion·cold-lower-belly-during-period·three-lines-before-consultation·accident-weekend-fender-bender-when-visit)+교차 검수. 점검 통과, 로컬 커밋만. 대화 세션께: bulk-r11-c·r12-a·r9-e·r12-d 는 로컬 main 기준으로.

@@ -6,6 +6,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
+- 맥미니 자동 실행 · 12/2 17시대 6차(Sonnet 5.5, 서브에이전트 3+3·Opus 0) 시작 — 보강 0회 글 6편(pregnancy-planning-couple-lifestyle·frequent-cystitis-feeling-women·symptom-changed-after-visit-how-to-contact·bus-taxi-sudden-stop-passenger-neck-back·menopause-palpitations-sudden-pounding·sangdo-downhill-morning-shin-ankle) 보강·교차 검수. 로컬 커밋만.
 - (없음) 12/2 17시대 5차 자동 실행 종료 — 글 6편 보강·교차 검수, 점검 통과, 로컬 커밋만(푸시 관문 닫힘).
 - (없음) 12/2 17시대 4차 자동 실행 종료 — 글 6편 보강·교차 검수, 점검 통과, 로컬 커밋만(푸시 관문 닫힘).
 - (없음) 12/2 17시대 3차 자동 실행 종료 — 글 6편 보강·교차 검수, 점검 통과, 로컬 커밋만(푸시 관문 닫힘).

@@ -6,7 +6,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
-- 맥미니 자동 실행 · 12/2 16:1x 시작(Sonnet 5.5, 서브에이전트 4 이내·Opus 0) · 조회 많은 글 8편 보강(content/posts: shockwave-guide·knee-stairs-down·bloating-after-meals·ultrasound-guide·bulk-r12-b·bulk-disease-at·bulk-r8-c·bulk-r12-d). 푸시 관문 닫힘(약 18:55)이라 로컬 커밋만.
+- (없음) 12/2 16시대 자동 실행 종료 — 글 8편 보강, 점검 통과, 푸시 관문 닫힘.
 - (없음) 12/2 15시대 자동 실행 종료 — 그림 없던 예약 글 30편 본문 그림 150장, 점검 통과, 푸시 관문 닫힘.
 - (없음) 12/2 14시대 자동 실행 종료 — 예약 글 20편 본문 그림 100장, 점검 통과, 푸시 관문 닫힘.
 - (없음) 12/2 13:3x 자동 실행 종료 — 예약 글 20편 본문 그림 100장, 점검 통과, 푸시 관문 닫힘.
@@ -14,6 +14,7 @@
 - (이전) 12/2 04:56 자동 실행 종료 — 점검만(build·링크·final·ad·audit 전부 통과, 하락 없음), 푸시 관문 닫힘(1시간 23분). 다음 실행은 관문 열린 뒤 푸시.
 
 ## 최근 끝낸 일
+- 맥미니 자동 실행 · 12/2 16시대(Sonnet 5.5, 서브에이전트 4·Opus 0) · **조회 많은 글 8편 보강**(shockwave-guide·knee-stairs-down·menopause-transition·bloating-after-meals·ultrasound-guide 2~3차 +900~1,000자, skipping-meals-binge-at-night-student·menopause-mood-swings-depression-guide 1차 +1,500자, moving-new-home-sleep·noryangjin-chuna-before-first-self-check 2차)+교차 검수. build·링크 0·final·ad_check 차단 0·400점 하락 없음. 푸시 관문 닫힘(18:55 무렵)이라 로컬 커밋만(공유판도 푸시 안 함). 대화 세션께: content/posts(위 글이 든 파일)는 로컬 main 기준으로. 다음: 관문 열린 뒤 pull --rebase → 빌드·점검 → push → push_gate done → IndexNow, 18시 이후 자체평가(F).
 - 맥미니 자동 실행 · 12/2 15시대 3차(Sonnet 5.5, 서브에이전트 4·Opus 0) · **조회 많은 글 9편 2차 보강**(각 +1,000자, 새 정보만)+교차 검수(반복 틀·지어낸 인용 정리), 티로 새 노트 28개 제외 기록. **15:54 푸시(ebf7b2fae)·배포 성공·반영 확인(late-night-eating 새 소제목 노출, 홈·today·sitemap 200)·IndexNow 72개 주소.** 푸시 관문 다음은 18:55 무렵. 다음: 18시 이후 자체평가(F), 조회 많은 글 보강 계속. 대화 세션께: content/posts 는 로컬 main 기준으로.
 - 맥미니 자동 실행 · 12/2 15시대(Sonnet 5.5, 서브에이전트 0·Opus 0) · 예약 글 30편(drip 1050~1091 중 그림 없던 것 전부) 본문 그림 150장 생성·눈 확인(손·몸 나온 15장 교체)·WebP → **예약 글 전부 본문 그림 완료**, build·링크 0·final·ad_check 차단 0·400점 하락 없음. 푸시 관문 닫힘이라 로컬 커밋만(공유판도 푸시 안 함 — 미푸시 커밋이 같이 나가기 때문). 다음: 관문(15:51 무렵) 열린 뒤 pull --rebase → 빌드·점검 → push → push_gate done → IndexNow. 대화 세션께: content/body-images.json·images/body 는 로컬 main 기준으로.
 - 맥미니 자동 실행 · 12/2 14시대 2차(Sonnet 5.5, 서브에이전트 0·Opus 0) · 예약 글 20편 본문 그림 100장 생성·눈 확인(손·와인잔 5장 교체)·WebP, build·링크 0·final·ad_check 차단 0·400점 하락 없음. 푸시 관문 닫힘이라 로컬 커밋만. 다음: 그림 없는 예약 글 남은 30편(drip 1050번 이후).

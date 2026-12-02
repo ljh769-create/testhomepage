@@ -298,7 +298,7 @@ def plan():
     except Exception: force = False
     if force or (u and u.get("w", 0) >= 90):
         # 원장님 12/3 "하이쿠로 해 ... 100% 맞춰서": 모델은 Haiku 고정, 속도가 모자라면 서브에이전트 수로 올린다
-        agents = [1, 3, 5, 8][tier]
+        agents = [1, 3, 5, 6][tier]
         return ("haiku", "medium", agents, msg + f" → Haiku 고정, 서브에이전트 {agents}")
     return (*TIERS[tier], msg)
 

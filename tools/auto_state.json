@@ -1,7 +1,7 @@
 {
-  "last_run": "12/03 04:4x (Haiku 5.5, 서브에이전트 1(Sonnet)·Opus 0, 수동 1회 auto_prompt 실행)",
-  "last_task": "점검만 (build·링크·final·ad_check 차단 0·site_audit 로컬 100×4 하락 없음, GA4·GSC 갱신, 드립 앞 10편 검수 기록 10/10 확인, 푸시 관문 닫힘 — 로컬 커밋만)",
-  "last_note": "12/3 점검 통과(build·링크·final·ad·감사 100). B5: 핵심 분류 229편 중 가장 짧은 글도 4,928자로 목표(2,500~3,500) 이상 — 보강 대상 없음, 글 수정 없음.",
+  "last_run": "12/03 04:4x (Haiku 5.5, 서브에이전트 0·Opus 0, 수동 1회 auto_prompt 실행)",
+  "last_task": "점검만 (build·링크 1288쪽 0·final 0·ad_check 차단 0·site_audit --local --compare 100×4 하락 없음, 홈·today 200, 드립 앞 60편 검수 기록 전부 확인, 발행 1235편 안내 그림 전부 있음, 푸시 관문 닫힘 — 로컬 커밋만)",
+  "last_note": "12/3 점검 통과. B5: 조회 상위 글 중 파일이 있는 것은 1만자 안팎(knee-stairs-down 10,754·shockwave-guide 11,228·bloating-after-meals 10,125·ultrasound-guide 10,161)이라 늘릴 필요 없음. 글 수정 없음. F(저녁 자체평가)는 18시 이후 실행에서 한다.",
   "run_0404": "12/2 04:04 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 점검만 — pull 새 변경 없음·build 0(발행 1,230·예정 829)·끊긴 링크 0(1,283쪽)·final 0·ad_check 차단 0·site_audit --local --compare 네이버·구글·AEO·GEO 전부 100, 하락 없음. 홈·today 200. 드립 앞 60편 검수 기록 전부 있음. 월간 AI 노출 12월 기록 이미 있음. 푸시 관문 닫힘(약 2시간 14분 남음)이라 푸시 안 함, 상태 기록·공유판만 로컬 커밋. 글 보강·그림·새 글 없음(Haiku 실행은 점검만 — 대량 수정은 재검수 필요, 메모리 지시).",
   "run_0212": "완료(점검, Haiku 5.5): 02:12 빌드·끊긴 링크 0·final·ad_check 통과·400점 하락 없음, 산출물 로컬 커밋 0c159548e, 푸시 관문 대기(1시간 52분).",
   "days": {

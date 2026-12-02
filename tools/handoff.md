@@ -6,6 +6,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
+- (맥미니 자동 실행, Haiku 5.5, 서브에이전트 최대 1·Opus 0) 12/3 02:2x 시작 — 점검(build·링크·final·ad_check·400점 비교), 데이터 갱신, 예정 글 검수 기록. 파일: 점검 산출물·content/review_ledger.json (사용자 세션 파일은 건드리지 않음).
 - (없음) 12/2 23:4x 자동 실행(Haiku 5.5, 서브에이전트 0, Opus 0) 종료 — 점검 통과, GA4·GSC 갱신, 검수 기록 전부 확인, 글 수정 없음, 푸시 관문 닫힘이라 로컬 커밋만.
 - (없음) 12/2 23:3x 자동 실행(Haiku 5.5, 서브에이전트 0, Opus 0) 종료 — pull 새 변경 없음, build·끊긴 링크 0·final 0·ad 차단 0·점수 100 유지, 예정 글 다음 8편 검수 기록 확인(모두 기록됨), 조회 상위 shockwave-guide 자료 대조(의료광고 금지어 0·장비 사실 일치, 전문 재검수는 아님), 로컬 커밋만(푸시 관문 닫힘).
 - (없음) 12/2 23시대 자동 실행 종료 — 점검 통과(끊긴 링크 0·final 0·ad 차단 0·점수 100 유지), 조회 상위 글 3편 재검수(고칠 것 없음), 로컬 커밋만(푸시 관문 닫힘).
@@ -240,3 +241,5 @@
 ## 윈도우 PC만 할 수 있는 일
 - 이 PC 안의 원본 자료: images 폴더 원본 사진(환자정보 확인 필요), 티로·지피티 자료 정리, Chrome 연결(구글·빙·네이버 관리 화면)
 - 대화 세션 · 12/2 · **본문 그림 CI 누락 고침**: body-images-auto.json 이 gitignore 라 GitHub 매일 빌드에서 자동 본문 그림이 빠져 배포되고 있었음(예: loss-of-appetite 저장소 5장·사이트 0장). build.py 가 로컬 빌드 때 content/body-images-auto.snapshot.json 사본을 쓰고, 초안 파일이 없으면 사본을 읽음. **자동 실행께: 빌드 뒤 이 사본 파일이 바뀌면 함께 커밋해 주세요**(초안 파일 자체는 계속 커밋하지 않음). 홈·글 구조화 데이터에 logo 추가.
+- 대화 세션 · 12/3 · **[작업 중 — 자동 실행은 아래 20편을 고치지 말아 주세요(12/4 밤까지)]** 조회 상위 20편을 대행사급(본문 1만 자+·소제목 15개+·본문 그림 15장+)으로 다시 씁니다: before-sleep-reading, how-to-keep-sleep-diary, sleep-onset-difficulty, moving-new-home-sleep, palpitations-anxiety, accident-dizziness-headache, late-night-eating, prepare-medication-list, accident-shoulder-arm, accident-before-settlement-checklist, knee-stairs-down, shockwave-guide, ultrasound-guide, noryangjin-chuna-before-first-self-check, facial-muscle-twitching, bloating-after-meals, salty-food-blood-pressure, menopause-transition, menopause-mood-swings-depression-guide, skipping-meals-binge-at-night-student. 브랜치 content/premium-20(worktree /tmp/hanui-wt-premium), 관문 열릴 때 대화 세션이 푸시.
+- 대화 세션 · 12/3 · **완료·배포(e6b019d13)**: 조회 상위 20편 대행사급 보강(본문 1만 1천~1만 2천 자·소제목 18개·본문 그림 14~15장, 새 그림 214장) + 화면 점검(소개·FAQ 대표 사진 실사, 바로가기 12.5px, 경로 링크 터치 영역). 위 20편 잠금 해제 — 자동 실행이 다시 보강해도 됩니다(새 길이·그림 위치 before 조각 유지). 원장님 확인 대기: 충격파 금기, 추나 미루는 경우, 초음파 유도 약침, 혈압 기준값, 우울감 글 외부 진료 안내 수위, 무릎 계단 딛는 순서.

@@ -1,7 +1,7 @@
 {
-  "last_run": "2026-12-03 00:4x (Haiku, 서브에이전트 1·Sonnet, Opus 0)",
-  "last_task": "점검·GA4/GSC 갱신(Haiku 5.5, 서브에이전트 0, Opus 0, 푸시 관문 닫힘)",
-  "last_note": "12/3 자동 실행: 조회 상위 글 3편 보강(updated 12/3, 점검 통과), 푸시 관문 닫힘(로컬 커밋만)",
+  "last_run": "2026-12-03 00:4x (Haiku 5.5, 서브에이전트 1·Sonnet, Opus 0)",
+  "last_task": "조회 상위 글 보강 1편(skipping-meals-binge-at-night-student, bulk-r12-b.md: 처음 오시면 진행 문단 추가, updated 12/3) + 점검(build·링크 0·final·ad 차단 0·400점 하락 없음), 검수 대기 0(예정 1092편·공개 1234편 전부 검수 기록), 안내 그림 누락 0, 푸시 관문 닫힘(로컬 커밋만)",
+  "last_note": "12/3 자동 실행: 보강 1편 추가, 점검 통과, 푸시 관문 닫힘(1시간52분 뒤 열림)",
   "run_0404": "12/2 04:04 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 점검만 — pull 새 변경 없음·build 0(발행 1,230·예정 829)·끊긴 링크 0(1,283쪽)·final 0·ad_check 차단 0·site_audit --local --compare 네이버·구글·AEO·GEO 전부 100, 하락 없음. 홈·today 200. 드립 앞 60편 검수 기록 전부 있음. 월간 AI 노출 12월 기록 이미 있음. 푸시 관문 닫힘(약 2시간 14분 남음)이라 푸시 안 함, 상태 기록·공유판만 로컬 커밋. 글 보강·그림·새 글 없음(Haiku 실행은 점검만 — 대량 수정은 재검수 필요, 메모리 지시).",
   "run_0212": "완료(점검, Haiku 5.5): 02:12 빌드·끊긴 링크 0·final·ad_check 통과·400점 하락 없음, 산출물 로컬 커밋 0c159548e, 푸시 관문 대기(1시간 52분).",
   "days": {
@@ -1804,9 +1804,10 @@
       ]
     },
     "skipping-meals-binge-at-night-student": {
-      "count": 1,
+      "count": 2,
       "dates": [
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "menopause-mood-swings-depression-guide": {

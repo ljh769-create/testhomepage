@@ -6,7 +6,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
-- 맥미니 자동 실행 · 12/2 18시대 10차(Sonnet 5.5, 서브에이전트 3+3·Opus 0) · 보강 0회 글 6편(online-lecture-eye-neck-strain·late-snack-next-morning-heavy-stomach·chewing-habit-and-digestion-link·memorizing-foggy-focus-breaks·morning-urgent-stool-before-commute·short-breaks-workday) 보강·교차 검수 · content/posts/bulk-r5-a·r6-b·r3-e.md · 18:4x 시작
+- (없음) 12/2 18시대 10차 자동 실행 종료 — 글 6편 보강·교차 검수, 점검 통과, 로컬 커밋만(푸시 관문 닫힘).
 - (없음) 12/2 18시대 9차 자동 실행 종료 — 글 6편 보강·교차 검수, 점검 통과, 로컬 커밋만(푸시 관문 닫힘).
 - (없음) 12/2 18시대 8차 자동 실행 종료 — 글 6편 보강·교차 검수, 점검 통과, 로컬 커밋만(푸시 관문 닫힘).
 - (없음) 12/2 17시대 7차 자동 실행 종료 — 글 6편 보강·교차 검수, 점검 통과, 로컬 커밋만(푸시 관문 닫힘).
@@ -26,6 +26,7 @@
 - (이전) 12/2 04:56 자동 실행 종료 — 점검만(build·링크·final·ad·audit 전부 통과, 하락 없음), 푸시 관문 닫힘(1시간 23분). 다음 실행은 관문 열린 뒤 푸시.
 
 ## 최근 끝낸 일
+- 맥미니 자동 실행 · 12/2 18시대 10차(Sonnet 5.5, 서브에이전트 3+3·Opus 0) · **보강 0회 글 6편 보강**(online-lecture-eye-neck-strain·memorizing-foggy-focus-breaks·late-snack-next-morning-heavy-stomach·chewing-habit-and-digestion-link·morning-urgent-stool-before-commute·short-breaks-workday, 각 +800~980자)+교차 검수. build·링크 0·final·ad_check 차단 0·400점 하락 없음. 푸시 관문 닫힘이라 로컬 커밋만.
 - 맥미니 자동 실행 · 12/2 18시대 9차(Sonnet 5.5, 서브에이전트 3+3·Opus 0) · **보강 0회 글 6편 보강**(ultrasound-back-of-knee-swelling·student-vacation-visit-time-planning·sudden-panic-on-subway·shockwave-blood-thinner-tell-first·working-mom-fatigue-no-time-rest·shockwave-hip-side-pain-lying-on-side)+교차 검수(확인 안 된 진료 방식·지어낸 숫자·장비 용도 일반론 삭제). build·링크 0·final·ad_check 차단 0·400점 하락 없음, 로컬 커밋만. 대화 세션께: bulk-r11-b·r11-c·r7-c 는 로컬 main 기준으로.
 - 맥미니 자동 실행 · 12/2 18시대 8차(Sonnet 5.5, 서브에이전트 3+3·Opus 0) · **보강 0회 글 6편 보강**(between-classes-student-visit·heat-rash-summer-sweat-folds·year-end-karaoke-next-day-hoarse-throat·teen-skips-breakfast-before-school·college-studio-cooking-meal-rhythm·ultrasound-finger-catching-trigger)+교차 검수(초음파 준비 절차 등 미확인 문장 삭제). build·링크 0·final·ad_check 차단 0·400점 하락 없음, 로컬 커밋만. 저녁 자체평가(F)는 바탕 화면이 막혀 ~/홈페이지_운영일지.md 에 기록. 대화 세션께: bulk-r9-e·r11-a·r11-b·r12-c·auto-2026-11-25-a 는 로컬 main 기준으로.
 - 맥미니 자동 실행 · 12/2 17시대 7차(Sonnet 5.5, 서브에이전트 3+3·Opus 0) · **보강 0회 글 6편 보강**(first-visit-vague-unwell-no-single-symptom·year-end-visit-parents-home-winter-health-look·winter-fingertip-split-cracks-sting-water·child-growth-consult-prep-before-winter-break·year-end-nothing-accomplished-empty-feeling·winter-oyster-shellfish-vomiting-diarrhea-fluids-recovery)+교차 검수. build·링크 0·final·ad_check 차단 0·400점 하락 없음, 로컬 커밋만. 대화 세션께: bulk-auto-2026-11-25-m·o·p·q 는 로컬 main 기준으로.

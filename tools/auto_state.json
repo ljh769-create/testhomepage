@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-02 19:4x",
- "last_task": "보강 0회 글 6편 보강·교차 검수(13차)",
- "last_note": "12/2 19시대 13차(Sonnet 5.5, 서브에이전트 3+3·Opus 0): 보강 6편(dongjak-hangang-winter-riverside-walk-wind·hairdresser-shoulder-neck-ache·eating-before-acupuncture-meal-timing·year-end-bowling-next-day-wrist-elbow-back·weight-plateau·winter-heating-vaginal-dryness-itch-sting, 각 +700~900자)+교차 검수(사실 목록 밖 치료·위험한 안내·단정 어투 정리). build·링크 0·final·ad_check 차단 0·400점 하락 없음. 푸시 관문 닫힘이라 로컬 커밋만. 다음: 보강 0회 글 짧은 순 계속.",
+ "last_run": "2026-12-02 19:5x",
+ "last_task": "보강 0회 글 6편 보강·교차 검수(14차)",
+ "last_note": "12/2 19시대 14차(Sonnet 5.5, 서브에이전트 3+3·Opus 0): 보강 6편(shockwave-shoulder-calcific-tendinitis·sangdo-uphill-shopping-bags-wrist-elbow·deadline-week-sleep-plan-office-workers·social-anxiety-tension-around-people·kimjang-day-after-wrist-thumb-ache·inbody-770-left-right-limb-muscle-gap-winter, 각 +820~910자)+교차 검수(약침·온열 등 사실 목록 밖 치료 정리, 진료실 경험처럼 읽히는 문장 일반화). build·링크 0·final·ad_check 차단 0·400점 하락 없음. 푸시 관문 닫힘이라 로컬 커밋만. 다음: 보강 0회 글 짧은 순 계속.",
  "run_0404": "12/2 04:04 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 점검만 — pull 새 변경 없음·build 0(발행 1,230·예정 829)·끊긴 링크 0(1,283쪽)·final 0·ad_check 차단 0·site_audit --local --compare 네이버·구글·AEO·GEO 전부 100, 하락 없음. 홈·today 200. 드립 앞 60편 검수 기록 전부 있음. 월간 AI 노출 12월 기록 이미 있음. 푸시 관문 닫힘(약 2시간 14분 남음)이라 푸시 안 함, 상태 기록·공유판만 로컬 커밋. 글 보강·그림·새 글 없음(Haiku 실행은 점검만 — 대량 수정은 재검수 필요, 메모리 지시).",
  "run_0212": "완료(점검, Haiku 5.5): 02:12 빌드·끊긴 링크 0·final·ad_check 통과·400점 하락 없음, 산출물 로컬 커밋 0c159548e, 푸시 관문 대기(1시간 52분).",
  "days": {
@@ -2439,6 +2439,42 @@
    ]
   },
   "winter-heating-vaginal-dryness-itch-sting": {
+   "count": 1,
+   "dates": [
+    "2026-12-02"
+   ]
+  },
+  "shockwave-shoulder-calcific-tendinitis": {
+   "count": 1,
+   "dates": [
+    "2026-12-02"
+   ]
+  },
+  "sangdo-uphill-shopping-bags-wrist-elbow": {
+   "count": 1,
+   "dates": [
+    "2026-12-02"
+   ]
+  },
+  "deadline-week-sleep-plan-office-workers": {
+   "count": 1,
+   "dates": [
+    "2026-12-02"
+   ]
+  },
+  "social-anxiety-tension-around-people": {
+   "count": 1,
+   "dates": [
+    "2026-12-02"
+   ]
+  },
+  "kimjang-day-after-wrist-thumb-ache": {
+   "count": 1,
+   "dates": [
+    "2026-12-02"
+   ]
+  },
+  "inbody-770-left-right-limb-muscle-gap-winter": {
    "count": 1,
    "dates": [
     "2026-12-02"

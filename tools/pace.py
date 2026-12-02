@@ -35,7 +35,8 @@ STATE = ROOT / ".pace.json"
 SCORE_TXT = pathlib.Path.home() / "Desktop" / "이용률_점수.txt"
 WINDOW = 5 * 3600
 WEEK = 7 * 86400
-TARGET = 0.99              # 리셋 직전에 100% 소진이 목표
+TARGET = 1.00              # 원장님 12/3 "내일 3시에 100% 맞춰서": 리셋 2시간 전(금 03시)에 100%
+EARLY = 2 * 3600
 AHEAD_SLACK = 5            # 이상적 사용량보다 5%p 넘게 앞서면 쉼
 WEEK_SLACK = 3             # 주간은 3%p
 WEEK_GUARD = False         # 주간 한도 보호 끔(원장님 지시 2026-11-25). True 로 바꾸면 주간 사용량이 앞서갈 때 쉼
@@ -267,7 +268,7 @@ def next_plan(s, w, w_reset, now):
     if abs(p.get("reset", 0) - w_reset) > 3600:      # 새 주
         p = {"reset": w_reset, "tier": 1, "tier_t": now, "samples": []}
     p["samples"] = [x for x in p["samples"] if now - x[0] <= PLAN_LOOKBACK] + [[now, w]]
-    hours = max(0.5, (w_reset - now) / 3600)
+    hours = max(0.5, (w_reset - EARLY - now) / 3600)
     need = max(0.0, TARGET * 100 - w) / hours
     since = [x for x in p["samples"] if x[0] >= p["tier_t"]]
     rate = None
@@ -278,8 +279,8 @@ def next_plan(s, w, w_reset, now):
         if new != p["tier"]:
             p["tier"], p["tier_t"] = new, now
     s["plan"] = p
-    tier = 0 if w >= 97 and hours > 3 else p["tier"]   # 너무 일찍 100% 에 닿아 멈추지 않게
-    msg = f"이번 주 {w}%, 99%까지 시간당 {need:.2f}% 필요" + (f", 최근 {rate:.2f}%" if rate is not None else "") + f", 단계 {tier}"
+    tier = 0 if w >= 98 and hours > 3 else p["tier"]   # 너무 일찍 100% 에 닿아 멈추지 않게
+    msg = f"이번 주 {w}%, 100%(금 03시)까지 시간당 {need:.2f}% 필요" + (f", 최근 {rate:.2f}%" if rate is not None else "") + f", 단계 {tier}"
     return tier, msg
 
 
@@ -296,7 +297,9 @@ def plan():
     try: force = now < float(open(ff).read().strip())
     except Exception: force = False
     if force or (u and u.get("w", 0) >= 90):
-        tier, msg = 0, msg + " → 90%·원장님 지시로 Haiku 고정"
+        # 원장님 12/3 "하이쿠로 해 ... 100% 맞춰서": 모델은 Haiku 고정, 속도가 모자라면 서브에이전트 수로 올린다
+        agents = [1, 3, 5, 8][tier]
+        return ("haiku", "medium", agents, msg + f" → Haiku 고정, 서브에이전트 {agents}")
     return (*TIERS[tier], msg)
 
 

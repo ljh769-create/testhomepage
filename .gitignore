@@ -68,3 +68,4 @@ tools/.last_push
 # GA4 조회·클릭 자료(tools/ga4_views.py) — 공개 저장소에 올리지 않음
 content/_views.json
 content/_gsc.json
+tools/.naver_channel.json

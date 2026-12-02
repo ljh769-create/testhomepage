@@ -36,6 +36,7 @@
 - (이전) 12/2 04:56 자동 실행 종료 — 점검만(build·링크·final·ad·audit 전부 통과, 하락 없음), 푸시 관문 닫힘(1시간 23분). 다음 실행은 관문 열린 뒤 푸시.
 
 ## 최근 끝낸 일
+- (없음) 12/2 22:57 자동 실행(Haiku 5.5, 서브에이전트 0·Opus 0) — 점검만: pull 새 변경 없음 → GA4·GSC 갱신 → build 0(발행 1,233·예정 826) → 끊긴 링크 0(1,286쪽) → final 0 → ad_check 차단 0 → site_audit --local --compare 100·하락 없음. 푸시 관문 닫힘(15분 남음)이라 상태 기록만 로컬 커밋, 글 수정 없음.
 - (없음) 12/2 22:43 자동 실행(Haiku, 점검만) — build·링크 0·final·ad_check 차단 0·400점 하락 없음, 푸시 관문 닫힘(34분 남음)이라 로컬 상태 커밋만.
 - (없음) 12/2 22:35 자동 실행(Haiku, 점검만) — build·링크 0·final·ad_check 차단 0·400점 하락 없음, 푸시 관문 닫힘(39분 남음)이라 로컬 상태 커밋만.
 - 맥미니 자동 실행 · 12/2 20시대 22차(Sonnet 5.5, 서브에이전트 2+2·Opus 0) · **보강 0회 글 6편 보강**(sleep-is-the-best-tonic-meaning·winter-less-activity-same-weight-body-fat-up·midnight-wide-awake-lying-down·buffet-overeating-stomach-heavy·morning-headache-on-waking·awake-at-3am-what-to-do)+교차 검수. build·링크 0·final·ad_check 차단 0·400점 하락 없음, 로컬 커밋만. 대화 세션께: bulk-cards-a·auto-2026-11-25-k·r9-c·r8-b·r6-c·insomnia3 는 로컬 main 기준으로.

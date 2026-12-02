@@ -471,7 +471,7 @@ LEGAL_NAME = "좋은꿈참사랑한의원 노량진점"
 def clinic_ld(fn, title, desc, kind="WebPage", extra=None):
     """메인의 MedicalClinic(@id #clinic)을 참조하는 구조화 데이터. visit 는 주소·영업시간·전화까지 넣는다."""
     cid = (BASE or "") + "/#clinic"
-    node = {"@type": "MedicalClinic", "@id": cid, "name": CFG["clinic_name"], "legalName": LEGAL_NAME, "url": (BASE or "") + "/", "telephone": "+82-2-815-7510"}
+    node = {"@type": "MedicalClinic", "@id": cid, "name": CFG["clinic_name"], "legalName": LEGAL_NAME, "url": (BASE or "") + "/", "telephone": "+82-2-815-7510", "logo": (BASE or "") + "/icon-512.png"}
     if kind == "visit":
         try:
             src = (ROOT / "index.html").read_text(encoding="utf-8")
@@ -987,9 +987,19 @@ REAL_BY_CAT = {"pain": _P + ["explain-xray", "explain-spine"], "chuna": _P + ["d
 try:
     BODY_PLAN = json.loads((ROOT / "content" / "body-images.json").read_text(encoding="utf-8"))
     _auto = ROOT / "content" / "body-images-auto.json"  # 로컬 AI 장면 초안(tools/plan_scenes.py) — 다른 작업과 덮어쓰지 않게 따로 둠
+    # 초안 파일은 맥미니에만 있어(gitignore) GitHub 매일 빌드에는 없다 → 그대로 두면 배포 때 본문 그림 수백 편이 빠진다(12/2 확인).
+    # 로컬 빌드 때 사본(snapshot)을 함께 써 두고, 초안 파일이 없는 곳(CI)에서는 사본을 읽는다. 사본은 빌드만 쓰는 파일이라 손으로 고치지 않는다.
+    _snap = ROOT / "content" / "body-images-auto.snapshot.json"
+    _auto_plan = {}
     if _auto.exists():
-        for _k, _v in json.loads(_auto.read_text(encoding="utf-8")).items():
-            BODY_PLAN.setdefault(_k, _v)
+        _auto_plan = json.loads(_auto.read_text(encoding="utf-8"))
+        _snap_text = json.dumps(_auto_plan, ensure_ascii=False, sort_keys=True, indent=0) + "\n"
+        if not _snap.exists() or _snap.read_text(encoding="utf-8") != _snap_text:
+            _snap.write_text(_snap_text, encoding="utf-8")
+    elif _snap.exists():
+        _auto_plan = json.loads(_snap.read_text(encoding="utf-8"))
+    for _k, _v in _auto_plan.items():
+        BODY_PLAN.setdefault(_k, _v)
 except (OSError, ValueError):
     BODY_PLAN = {}
 
@@ -1185,7 +1195,7 @@ def build_post(p, posts):
         {"@type": "MedicalWebPage", "name": p["title"], "headline": p["title"], "description": p["summary"],
          "inLanguage": "ko", "datePublished": p["date"], "dateModified": p["updated"],
          "author": {"@type": "MedicalClinic", "name": CFG["clinic_name"]},
-         "publisher": {"@type": "MedicalClinic", "name": CFG["clinic_name"], "telephone": "+82-" + CFG["phone"].lstrip("0")},
+         "publisher": {"@type": "MedicalClinic", "name": CFG["clinic_name"], "telephone": "+82-" + CFG["phone"].lstrip("0"), "logo": {"@type": "ImageObject", "url": f"{BASE}/icon-512.png", "width": 512, "height": 512}},
          "isPartOf": {"@type": "CollectionPage", "name": "한방가이드"}},
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "홈", "item": f"{BASE}/"},

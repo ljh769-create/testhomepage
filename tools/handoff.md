@@ -230,3 +230,4 @@
 
 ## 윈도우 PC만 할 수 있는 일
 - 이 PC 안의 원본 자료: images 폴더 원본 사진(환자정보 확인 필요), 티로·지피티 자료 정리, Chrome 연결(구글·빙·네이버 관리 화면)
+- 대화 세션 · 12/2 · **본문 그림 CI 누락 고침**: body-images-auto.json 이 gitignore 라 GitHub 매일 빌드에서 자동 본문 그림이 빠져 배포되고 있었음(예: loss-of-appetite 저장소 5장·사이트 0장). build.py 가 로컬 빌드 때 content/body-images-auto.snapshot.json 사본을 쓰고, 초안 파일이 없으면 사본을 읽음. **자동 실행께: 빌드 뒤 이 사본 파일이 바뀌면 함께 커밋해 주세요**(초안 파일 자체는 계속 커밋하지 않음). 홈·글 구조화 데이터에 logo 추가.

@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-02 22:xx",
- "last_task": "보강 0회 글 6편 보강(26차)",
- "last_note": "12/2 26차(Sonnet 5.5, 서브에이전트 2·Opus 0): 6편 보강. 금지어 검색 0, build·링크 0·ad_check 차단 0·400점 하락 없음. 푸시 관문 닫힘.",
+ "last_run": "2026-12-02 21:3x",
+ "last_task": "보강 0회 글 6편 보강(27차)",
+ "last_note": "12/2 27차(Sonnet 5.5, 서브에이전트 2·Opus 0): 6편 보강(각 +700~1,100자), 본인 검수. build·링크 0·ad_check 차단 0·400점 하락 없음. 푸시 관문 닫힘.",
  "run_0404": "12/2 04:04 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 점검만 — pull 새 변경 없음·build 0(발행 1,230·예정 829)·끊긴 링크 0(1,283쪽)·final 0·ad_check 차단 0·site_audit --local --compare 네이버·구글·AEO·GEO 전부 100, 하락 없음. 홈·today 200. 드립 앞 60편 검수 기록 전부 있음. 월간 AI 노출 12월 기록 이미 있음. 푸시 관문 닫힘(약 2시간 14분 남음)이라 푸시 안 함, 상태 기록·공유판만 로컬 커밋. 글 보강·그림·새 글 없음(Haiku 실행은 점검만 — 대량 수정은 재검수 필요, 메모리 지시).",
  "run_0212": "완료(점검, Haiku 5.5): 02:12 빌드·끊긴 링크 0·final·ad_check 통과·400점 하락 없음, 산출물 로컬 커밋 0c159548e, 푸시 관문 대기(1시간 52분).",
  "days": {
@@ -2919,6 +2919,42 @@
    ]
   },
   "year-end-tangerine-rice-cake-snack-blood-sugar": {
+   "count": 1,
+   "dates": [
+    "2026-12-02"
+   ]
+  },
+  "low-mood-depression": {
+   "count": 1,
+   "dates": [
+    "2026-12-02"
+   ]
+  },
+  "child-easily-upset-stomach-chehae": {
+   "count": 1,
+   "dates": [
+    "2026-12-02"
+   ]
+  },
+  "exercise-dark-urine-check": {
+   "count": 1,
+   "dates": [
+    "2026-12-02"
+   ]
+  },
+  "prediabetes-blood-sugar": {
+   "count": 1,
+   "dates": [
+    "2026-12-02"
+   ]
+  },
+  "breastfeeding-posture-neck-shoulder-wrist-pain": {
+   "count": 1,
+   "dates": [
+    "2026-12-02"
+   ]
+  },
+  "chuna-correction-guide": {
    "count": 1,
    "dates": [
     "2026-12-02"

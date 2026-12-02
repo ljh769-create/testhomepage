@@ -1,7 +1,7 @@
 {
  "last_run": "2026-12-02 18:4x",
- "last_task": "보강 0회 글 6편 보강·교차 검수(8차)·저녁 자체평가(F)",
- "last_note": "12/2 18시대 8차(Sonnet 5.5, 서브에이전트 3+3·Opus 0): 보강 6편(between-classes-student-visit·heat-rash-summer-sweat-folds·year-end-karaoke-next-day-hoarse-throat·teen-skips-breakfast-before-school·college-studio-cooking-meal-rhythm·ultrasound-finger-catching-trigger, 각 +900~940자)+교차 검수(단정·지어낸 임상 설명·미확인 초음파 준비 절차 삭제). build·링크 0·final·ad_check 차단 0·400점 하락 없음. 푸시 관문 닫힘이라 로컬 커밋만. 바탕 화면 접근이 막혀 운영일지는 ~/홈페이지_운영일지.md 에 기록. 다음: 보강 0회 글 짧은 순 계속.",
+ "last_task": "보강 0회 글 6편 보강·교차 검수(9차)",
+ "last_note": "12/2 18시대 9차(Sonnet 5.5, 서브에이전트 3+3·Opus 0): 보강 6편(ultrasound-back-of-knee-swelling·student-vacation-visit-time-planning·sudden-panic-on-subway·shockwave-blood-thinner-tell-first·working-mom-fatigue-no-time-rest·shockwave-hip-side-pain-lying-on-side, 각 +850~1,050자)+교차 검수(확인 안 된 진료 방식·지어낸 숫자·집중형/방사형 용도 설명 삭제, 반복 틀 정리). build·링크 0·final·ad_check 차단 0·400점 하락 없음. 푸시 관문 닫힘이라 로컬 커밋만. 다음: 보강 0회 글 짧은 순 계속.",
  "run_0404": "12/2 04:04 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 점검만 — pull 새 변경 없음·build 0(발행 1,230·예정 829)·끊긴 링크 0(1,283쪽)·final 0·ad_check 차단 0·site_audit --local --compare 네이버·구글·AEO·GEO 전부 100, 하락 없음. 홈·today 200. 드립 앞 60편 검수 기록 전부 있음. 월간 AI 노출 12월 기록 이미 있음. 푸시 관문 닫힘(약 2시간 14분 남음)이라 푸시 안 함, 상태 기록·공유판만 로컬 커밋. 글 보강·그림·새 글 없음(Haiku 실행은 점검만 — 대량 수정은 재검수 필요, 메모리 지시).",
  "run_0212": "완료(점검, Haiku 5.5): 02:12 빌드·끊긴 링크 0·final·ad_check 통과·400점 하락 없음, 산출물 로컬 커밋 0c159548e, 푸시 관문 대기(1시간 52분).",
  "days": {
@@ -2263,6 +2263,42 @@
    "dates": [
     "2026-12-02"
    ]
+  },
+  "ultrasound-back-of-knee-swelling": {
+   "count": 1,
+   "dates": [
+    "2026-12-02"
+   ]
+  },
+  "student-vacation-visit-time-planning": {
+   "count": 1,
+   "dates": [
+    "2026-12-02"
+   ]
+  },
+  "sudden-panic-on-subway": {
+   "count": 1,
+   "dates": [
+    "2026-12-02"
+   ]
+  },
+  "shockwave-blood-thinner-tell-first": {
+   "count": 1,
+   "dates": [
+    "2026-12-02"
+   ]
+  },
+  "working-mom-fatigue-no-time-rest": {
+   "count": 1,
+   "dates": [
+    "2026-12-02"
+   ]
+  },
+  "shockwave-hip-side-pain-lying-on-side": {
+   "count": 1,
+   "dates": [
+    "2026-12-02"
+   ]
   }
  },
  "director_confirm_pending": [
@@ -2556,5 +2592,8 @@
  "run_1750": "12/2 17시대 3차(Sonnet 5.5, 서브에이전트 3+3·Opus 0): 보강 0회 글 6편(chuna-touching-other-areas-why·winter-dry-room-dawn-dry-mouth-waking·exam-student-handwriting-wrist-thumb·late-delivery-dinner-heartburn-night·after-kimjang-cold-water-finger-joints-morning-stiff·cold-wind-ear-ache-behind-ear-pulling, 각 +700~1,000자)+교차 검수(단정 순화·응급 신호 구역 밖 반복 삭제·약 임의 중단 방지 문장·겹친 진료 안내 정리). build·링크 0·final·ad_check 차단 0·400점 하락 없음. 푸시 관문 닫힘이라 로컬 커밋만. 다음: 보강 0회 글을 글자 수 짧은 순으로.",
  "run_1805": "12/2 17시대 4차(Sonnet 5.5, 서브에이전트 3+3·Opus 0): 보강 0회 글 6편(irregular-cycle-after-weight-change·soongsil-student-all-nighter-sleep-rhythm·soongsil-exam-period-indigestion·cold-lower-belly-during-period·three-lines-before-consultation·accident-weekend-fender-bender-when-visit, 각 +900~1,000자)+교차 검수(단정 완화·확인 안 된 '영상 보여 주기' 삭제·근거 약한 문장 삭제). build·링크 0(1,285쪽)·final·ad_check 차단 0·400점 하락 없음. 푸시 관문 닫힘이라 로컬 커밋만. 다음: 보강 0회 글 글자 수 짧은 순 계속, 18시 이후 자체평가(F).",
  "run_1815": "12/2 17시대 5차(Sonnet 5.5, 서브에이전트 3+3·Opus 0): 보강 0회 글 6편(blood-test-results-bring-to-visit·winter-chilblains-red-swollen-toes-fingers·herbal-medicine-year-end-drinking-season·inbody-body-fat-belly-tracking·year-end-review-results-waiting-sleep·desk-drawer-snacks-overtime-office, 각 +900~1,000자)+교차 검수(응급성 문장 삭제·단정 완화·근거 약한 문장 정리). 푸시 관문 닫힘이라 로컬 커밋만. 다음: 보강 0회 글 글자 수 짧은 순 계속, 18시 이후 자체평가(F).",
- "run_1830": "12/2 17시대 6차(Sonnet 5.5, 서브에이전트 3+3·Opus 0): 보강 0회 글 6편(pregnancy-planning-couple-lifestyle·frequent-cystitis-feeling-women·symptom-changed-after-visit-how-to-contact·bus-taxi-sudden-stop-passenger-neck-back·menopause-palpitations-sudden-pounding·sangdo-downhill-morning-shin-ankle, 각 +870~980자)+교차 검수. 이번 실행 합계 18편. '전문적인 심리 지원 안내' 문장 2곳(accident-weekend·bus-taxi) 교체 — content/posts/accident-neck-back-pain.md 에도 같은 문장이 남아 있어 다음 실행에서 정리. 푸시 관문 닫힘이라 로컬 커밋만. 다음: 보강 0회 글 글자 수 짧은 순 계속, 18시 이후 자체평가(F)."
+ "run_1830": "12/2 17시대 6차(Sonnet 5.5, 서브에이전트 3+3·Opus 0): 보강 0회 글 6편(pregnancy-planning-couple-lifestyle·frequent-cystitis-feeling-women·symptom-changed-after-visit-how-to-contact·bus-taxi-sudden-stop-passenger-neck-back·menopause-palpitations-sudden-pounding·sangdo-downhill-morning-shin-ankle, 각 +870~980자)+교차 검수. 이번 실행 합계 18편. '전문적인 심리 지원 안내' 문장 2곳(accident-weekend·bus-taxi) 교체 — content/posts/accident-neck-back-pain.md 에도 같은 문장이 남아 있어 다음 실행에서 정리. 푸시 관문 닫힘이라 로컬 커밋만. 다음: 보강 0회 글 글자 수 짧은 순 계속, 18시 이후 자체평가(F).",
+ "run_1845": {
+  "note": "9차 보강 6편"
+ }
 }

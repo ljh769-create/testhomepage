@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-02 18:0x",
+ "last_run": "2026-12-02 17:5x",
  "last_task": "보강 0회 글 6편 보강·교차 검수",
- "last_note": "12/2 17시대 2차(Sonnet 5.5, 서브에이전트 6+3·Opus 0): 보강 0회 글 6편(year-end-party-return-home-empty-low-mood·noryangjin-lecture-room-dry-throat·previous-herbal-pouch-prescription-memo-use·exam-candidate-anxiety-before-test·sangdo-senior-winter-indoor-days-short-sleep·shockwave-before-first-session-know, 각 +600~900자)+교차 검수(지어낸 인용·점수 기준·진료시간 오기 정리, 단정 순화). build·링크 0·final·ad_check 차단 0·400점 하락 없음. 푸시 관문 닫힘이라 로컬 커밋만. 다음: 보강 0회 글(약 1,026편)을 글자 수 짧은 순으로.",
+ "last_note": "12/2 17시대 3차(Sonnet 5.5, 서브에이전트 3+3·Opus 0): 보강 0회 글 6편(chuna-touching-other-areas-why·winter-dry-room-dawn-dry-mouth-waking·exam-student-handwriting-wrist-thumb·late-delivery-dinner-heartburn-night·after-kimjang-cold-water-finger-joints-morning-stiff·cold-wind-ear-ache-behind-ear-pulling, 각 +700~1,000자)+교차 검수(단정 순화·응급 신호 구역 밖 반복 삭제·약 임의 중단 방지 문장·겹친 진료 안내 정리). build·링크 0·final·ad_check 차단 0·400점 하락 없음. 푸시 관문 닫힘이라 로컬 커밋만. 다음: 보강 0회 글을 글자 수 짧은 순으로.",
  "run_0404": "12/2 04:04 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 점검만 — pull 새 변경 없음·build 0(발행 1,230·예정 829)·끊긴 링크 0(1,283쪽)·final 0·ad_check 차단 0·site_audit --local --compare 네이버·구글·AEO·GEO 전부 100, 하락 없음. 홈·today 200. 드립 앞 60편 검수 기록 전부 있음. 월간 AI 노출 12월 기록 이미 있음. 푸시 관문 닫힘(약 2시간 14분 남음)이라 푸시 안 함, 상태 기록·공유판만 로컬 커밋. 글 보강·그림·새 글 없음(Haiku 실행은 점검만 — 대량 수정은 재검수 필요, 메모리 지시).",
  "run_0212": "완료(점검, Haiku 5.5): 02:12 빌드·끊긴 링크 0·final·ad_check 통과·400점 하락 없음, 산출물 로컬 커밋 0c159548e, 푸시 관문 대기(1시간 52분).",
  "days": {
@@ -2046,6 +2046,42 @@
    "dates": [
     "2026-12-02"
    ]
+  },
+  "chuna-touching-other-areas-why": {
+   "count": 1,
+   "dates": [
+    "2026-12-02"
+   ]
+  },
+  "winter-dry-room-dawn-dry-mouth-waking": {
+   "count": 1,
+   "dates": [
+    "2026-12-02"
+   ]
+  },
+  "exam-student-handwriting-wrist-thumb": {
+   "count": 1,
+   "dates": [
+    "2026-12-02"
+   ]
+  },
+  "late-delivery-dinner-heartburn-night": {
+   "count": 1,
+   "dates": [
+    "2026-12-02"
+   ]
+  },
+  "after-kimjang-cold-water-finger-joints-morning-stiff": {
+   "count": 1,
+   "dates": [
+    "2026-12-02"
+   ]
+  },
+  "cold-wind-ear-ache-behind-ear-pulling": {
+   "count": 1,
+   "dates": [
+    "2026-12-02"
+   ]
   }
  },
  "director_confirm_pending": [
@@ -2335,5 +2371,6 @@
  "run_1400": "12/2 13:5x 실행(Sonnet 5.5, 서브에이전트 0·Opus 0): 예약 글 10편(drip 989~998급: after-helicobacter-eradication-record 외 9편) 본문 그림 50장 생성·눈 확인(손 나온 1장·글씨 의심 1장 교체)·WebP. build 0·링크 0·final 0·ad_check 차단 0·400점 하락 없음. 푸시 관문 닫힘이라 로컬 커밋만. 다음: 그림 없는 예약 글 남은 약 69편(drip 순서대로).",
  "run_1430": "12/2 14시대 실행(Sonnet 5.5, 서브에이전트 0·Opus 0): 예약 글 20편(drip 952·999~1008·1011 / 1012·1013·1015~1017·1019~1022·1024) 본문 그림 100장 생성·눈 확인(손·줄자·글자·사람 나온 15장 교체)·WebP. build 0·링크 0·final 0·ad_check 차단 0·400점 하락 없음. 푸시 관문 닫힘이라 로컬 커밋만. 다음: 그림 없는 예약 글 남은 약 50편(drip 순서대로).",
  "run_1615": "12/2 16:15 실행(Sonnet 5.5, 서브에이전트 5+3·Opus 0): 조회 많은 글 10편 보강(accident-before-settlement-checklist·heartburn-acid-reflux·year-end-bus-train-seat-nap-stiff-neck-chuna·irritable-bowel·year-end-three-dinners-one-week-stomach-rest·herbal-taste-difficult-tips·after-exam-rhythm-reset·meditation-app-sleep-music-use·night-urination-sleep·vivid-dreams-unrefreshed, 각 +700~1,000자)+교차 검수(단정·후기투·중복·모순 문장 정리). build 0·링크 0·final 0·ad_check 차단 0·400점 하락 없음. 푸시 관문 닫힘(18:5x 열림)이라 로컬 커밋만.",
- "run_1635": "12/2 16:35 2묶음(Sonnet 5.5, 서브에이전트 5+3·Opus 0): 조회 많은 글 10편 추가 보강(loneliness-living-alone-studio·retired-long-days-low-energy-neighborhood·weekend-letdown-body-ache-after-tense-week·diet-consultation-what-we-check·exam-morning-breakfast-caffeine-plan·hba1c-test-day-prep·guilt-after-eating·prediabetes-meal-order·inbody-two-sheets-compare·noryangjin-instructor-standing-back-calf, 각 +900~1,000자)+교차 검수. 점검 통과. 푸시 관문 닫힘(18:5x)이라 로컬 커밋만."
+ "run_1635": "12/2 16:35 2묶음(Sonnet 5.5, 서브에이전트 5+3·Opus 0): 조회 많은 글 10편 추가 보강(loneliness-living-alone-studio·retired-long-days-low-energy-neighborhood·weekend-letdown-body-ache-after-tense-week·diet-consultation-what-we-check·exam-morning-breakfast-caffeine-plan·hba1c-test-day-prep·guilt-after-eating·prediabetes-meal-order·inbody-two-sheets-compare·noryangjin-instructor-standing-back-calf, 각 +900~1,000자)+교차 검수. 점검 통과. 푸시 관문 닫힘(18:5x)이라 로컬 커밋만.",
+ "run_1750": "12/2 17시대 3차(Sonnet 5.5, 서브에이전트 3+3·Opus 0): 보강 0회 글 6편(chuna-touching-other-areas-why·winter-dry-room-dawn-dry-mouth-waking·exam-student-handwriting-wrist-thumb·late-delivery-dinner-heartburn-night·after-kimjang-cold-water-finger-joints-morning-stiff·cold-wind-ear-ache-behind-ear-pulling, 각 +700~1,000자)+교차 검수(단정 순화·응급 신호 구역 밖 반복 삭제·약 임의 중단 방지 문장·겹친 진료 안내 정리). build·링크 0·final·ad_check 차단 0·400점 하락 없음. 푸시 관문 닫힘이라 로컬 커밋만. 다음: 보강 0회 글을 글자 수 짧은 순으로."
 }

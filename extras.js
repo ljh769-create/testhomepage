@@ -30,7 +30,7 @@
     + ".symsearch .none{margin-top:14px;color:#5b6475;font-size:15px}"
     + ".floatacts{display:none}"
     + "@media (min-width:1024px){.floatacts{display:flex;flex-direction:column;gap:10px;position:fixed;right:22px;bottom:110px;z-index:30}"
-    + ".floatacts a{display:flex;flex-direction:column;align-items:center;justify-content:center;width:62px;height:62px;border-radius:50%;background:#fff;border:1px solid #dce8f5;box-shadow:0 6px 18px rgba(31,53,82,.12);color:#1f3552;text-decoration:none;font:500 11.5px 'Noto Sans KR',sans-serif;letter-spacing:-.02em}"
+    + ".floatacts a{display:flex;flex-direction:column;align-items:center;justify-content:center;width:62px;height:62px;border-radius:50%;background:#fff;border:1px solid #dce8f5;box-shadow:0 6px 18px rgba(31,53,82,.12);color:#1f3552;text-decoration:none;font:500 12.5px 'Noto Sans KR',sans-serif;letter-spacing:-.02em}"
     + ".floatacts a svg{width:20px;height:20px;margin-bottom:3px}"
     + ".floatacts a.book{background:#1f3552;color:#fff;border-color:#1f3552}"
     + ".floatacts a:hover{transform:translateY(-1px)}"

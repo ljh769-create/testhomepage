@@ -1453,6 +1453,10 @@ def build_videos():
                                      jsonld({"@context": "https://schema.org", "@graph": ld}), "videos.html", "website", hero=hero_html(0, "home", "방송·영상 보기", "방송 출연과 한의원 소개 영상")))
 
 
+# 하위 페이지 대표 사진을 실제 한의원 사진으로(12/3 화면 점검: 소개 페이지가 잠자는 그림, 처음·FAQ 가 같은 사진이던 것)
+SUB_HERO_IMG = {"about.html": "real/team-arms.webp", "faq.html": "real/room-consult1.webp"}
+
+
 SUBPAGES = [  # (파일, 제목, 설명, 대표그림 분류, 부제, 홈에서 가져올 구역 id)
     ("about.html", "한의원 소개", "상도역 좋은꿈참사랑한의원 대표원장 인사말과 의료진, 진료 원칙을 소개합니다. 모두 맥부터 짚고, 지난 이야기를 이어서 묻고, 생활과 마음까지 함께 살피는 진료와 우리가 말하는 회복을 담았습니다.", "home",
      "인사말 · 의료진 · 진료 원칙", ["greeting", "about", "pillars", "recovery"]),
@@ -1490,7 +1494,7 @@ def build_subpages():
         ld = clinic_ld(fn, f"{title} | {CFG['clinic_name']}", desc, kind, {"mainEntity": faq_entities(html)} if kind == "faq" else None)
         write(ROOT / fn, shell(f"{title} | {CFG['clinic_name']}", desc, 0, body, ld, fn, "website",
                                extra_js='<script src="config.js"></script><script src="app.js"></script>',
-                               hero=hero_html(0, cat, title, sub, False)))
+                               hero=hero_html(0, cat, title, sub, False, img=SUB_HERO_IMG.get(fn))))
 
 
 BRANCHES = [  # (이름, 주소, 전화, 메모) — 공개된 지점 홈페이지·의료정보 사이트 기준(2026-11 확인)

@@ -1,7 +1,7 @@
 {
- "last_run": "12/03 08:37 (Haiku 5.5, 서브에이전트 0·Opus 0)",
- "last_task": "12/3 12/03 08:37 자동 점검 1회(Haiku 5.5, 서브에이전트 0·Opus 0, 점검 전용): pull 새 변경 없음, GA4·GSC 갱신(서치콘솔 클릭 11·노출 262·검색어 24), build 완료(발행 1,235·예정 824), 끊긴 링크 0(1,288쪽), final 0, ad 차단 0, site_audit --local --compare 100×4 하락 없음, 드립 앞 20편 검수 기록 20/20, 홈·today·sitemap 200, 글 수정 없음. 푸시 관문 닫힘(2h46m)이라 푸시 안 함, 로컬 커밋만. 티로: list_notes 2쪽 확인(1쪽 11월 22·12월 78, 2쪽 전부 11월), 3쪽부터 Sonnet 단계.",
- "last_note": "12/3 08:2x 실행: handoff 읽음 → pull 새 변경 없음 → build 0(발행 1,235·예정 824) → check_links 끊긴 링크 0(1,288쪽) → final 0 → ad_check 차단 0 → site_audit --local --compare 100×4 하락 없음 → 푸시(미푸시 27커밋, 안내 그림 6장 포함) → push_gate done → indexnow 68개 주소 200. 티로: 최우선 지시서(content/research/tiro_handoff_20261203.md) 확인, 12/3 Haiku 단계 목록만 — list_notes 1쪽 100건(11월 22·12월 78, 다음 쪽 있음), 진행표 content/research/tiro_drafts/progress.md(비공개, gitignore) 작성. 전사 정독은 12/4 Sonnet 단계로 넘김. 글·그림 수정 없음.",
+ "last_run": "12/03 08:43~09:00 (Haiku 5.5, 서브에이전트 Sonnet 5·Opus 0)",
+ "last_task": "12/3 08:43 자동 실행: 안내 그림 10장 (D: 예약 글 내일·모레 발행분 — kimchi-season-salt-intake 등 연말·새해 글) → 스펙 서브에이전트 5개 → tools/info_svg.py 생성 → 눈 확인 → build·링크·final·ad·감사 통과, 로컬 커밋(푸시 관문 닫힘 2h39m). 검수: 예약 앞 200편 전부 검수 기록 있음(drip 1092 전부 ledger 기록 확인). 티로: Haiku 단계(목록 확인만, 3쪽 이후 12/4 Sonnet).",
+ "last_note": "12/3 08:43 실행: handoff 기록 → 안내 그림 10장(images/info/post-*.svg) → 빌드 검사 통과 → 로컬 커밋 → 푸시 안 함(관문 닫힘). 글 본문 수정 없음.",
  "run_0404": "12/2 04:04 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 점검만 — pull 새 변경 없음·build 0(발행 1,230·예정 829)·끊긴 링크 0(1,283쪽)·final 0·ad_check 차단 0·site_audit --local --compare 네이버·구글·AEO·GEO 전부 100, 하락 없음. 홈·today 200. 드립 앞 60편 검수 기록 전부 있음. 월간 AI 노출 12월 기록 이미 있음. 푸시 관문 닫힘(약 2시간 14분 남음)이라 푸시 안 함, 상태 기록·공유판만 로컬 커밋. 글 보강·그림·새 글 없음(Haiku 실행은 점검만 — 대량 수정은 재검수 필요, 메모리 지시).",
  "run_0212": "완료(점검, Haiku 5.5): 02:12 빌드·끊긴 링크 0·final·ad_check 통과·400점 하락 없음, 산출물 로컬 커밋 0c159548e, 푸시 관문 대기(1시간 52분).",
  "days": {

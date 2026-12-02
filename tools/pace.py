@@ -28,7 +28,7 @@
   python3 tools/pace.py effort    # 이번 실행에 쓸 생각 깊이
   python3 tools/pace.py status    # 현재 상태 + 최근 점수
 """
-import json, re, sys, time, datetime, pathlib, subprocess
+import os, json, re, sys, time, datetime, pathlib, subprocess
 
 ROOT = pathlib.Path(__file__).resolve().parent
 STATE = ROOT / ".pace.json"
@@ -291,6 +291,12 @@ def plan():
         save(s)
     else:
         tier, msg = (s.get("plan") or {}).get("tier", 1), "실측 실패, 직전 단계 유지"
+    # 원장님 12/02 "90% 다 하이쿠로 다 내려 모든 창을": 이번 주 90% 이상이거나 ~/.hanui_force_haiku(끝 시각 epoch) 기간이면 Haiku
+    ff = os.path.expanduser("~/.hanui_force_haiku")
+    try: force = now < float(open(ff).read().strip())
+    except Exception: force = False
+    if force or (u and u.get("w", 0) >= 90):
+        tier, msg = 0, msg + " → 90%·원장님 지시로 Haiku 고정"
     return (*TIERS[tier], msg)
 
 

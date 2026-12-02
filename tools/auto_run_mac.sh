@@ -74,6 +74,7 @@ START=$(date +%s)
 git pull --rebase --autostash >/dev/null 2>&1
 bash tools/sync_memory.sh >/dev/null 2>&1 || true   # 두 컴퓨터 장기기억 맞추기
 python3 tools/ga4_views.py >/dev/null 2>&1 || true   # 최상위 원칙 ①(11/28): GA4 조회·클릭 → content/_views.json (보강 순서·문의 개선에 씀)
+python3 tools/gsc_queries.py >/dev/null 2>&1 || true   # 12/2 서치콘솔 연결: 검색어·페이지 → content/_gsc.json
 date > "$LOCK"
 log "자동 작업 시작"
 # 원장님 지시(2026-11-26 "리필되면 바로 시작하고 알람주고"): 한도 중이면 짧게 확인만 하고, 풀렸으면 바로 알림 뒤 시작

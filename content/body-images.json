@@ -26598,5 +26598,545 @@
    "scene": "a quiet living room with a reading lamp and an armchair in the evening, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
    "still": true
   }
+ ],
+ "zero-sugar-drinks-habit-questions": [
+  {
+   "before": "제로 음료는 무엇으로",
+   "scene": "a row of plain unlabeled glass bottles with clear sparkling water and lemon slices on a kitchen counter, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "탄산과 카페인은",
+   "scene": "a plain white cup of black coffee next to a glass of sparkling water on a wooden table, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "물이 밍밍해서",
+   "scene": "a glass pitcher of water with cucumber and mint slices on a bright table, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "단맛이 당기는 순간에는",
+   "scene": "a small bowl of fresh berries and a cup of warm tea on a windowsill, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "잠이 얕아졌다면",
+   "scene": "a bedside table with a glass of water and a small lamp in soft evening light, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  }
+ ],
+ "morning-stretch-order-gentle": [
+  {
+   "before": "아침 뻣뻣함과",
+   "scene": "a rolled yoga mat on a wooden floor beside a bright window in early morning light, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "스트레칭할 때 숨은",
+   "scene": "a quiet bedroom corner with folded blanket and soft morning sunlight on the floor, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "잠자리는 어떻게",
+   "scene": "a neatly made bed with a pillow and a soft blanket in warm morning light, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "바쁜 아침",
+   "scene": "a kitchen counter with a cup of warm water and a window with soft morning light, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "저녁 스트레칭과는",
+   "scene": "a living room floor with a cushion and a folded towel in soft evening light, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  }
+ ],
+ "drinking-snack-choices-gathering": [
+  {
+   "before": "어떤 안주를 고르면",
+   "scene": "a wooden serving board with sliced cucumber, plain tofu cubes and cherry tomatoes, top-down still life on a white table, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "술자리 중에는",
+   "scene": "a small table with water glasses and a bowl of nuts in warm indoor light, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "술자리 뒤에는",
+   "scene": "a glass of warm honey-less barley tea and a small bowl of soup on a quiet table at night, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "약을 먹고 있다면",
+   "scene": "a small weekly pill organizer with plain compartments beside a glass of water on a table, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "스스로 점검해 보는",
+   "scene": "a blank notebook with a pen beside a cup of tea on a wooden desk, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  }
+ ],
+ "after-retirement-long-naps-short-nights": [
+  {
+   "before": "낮잠과 밤잠은",
+   "scene": "a sofa with a folded blanket and a cushion in afternoon sunlight, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "아침 햇빛은",
+   "scene": "a window with morning sunlight falling on a wooden floor and a potted plant, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "저녁 시간을",
+   "scene": "a quiet living room with a reading lamp and an armchair in the evening, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "새벽에 깼을 때는",
+   "scene": "a bedside lamp glowing softly beside a glass of water in a dim bedroom, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "가족은 어떻게",
+   "scene": "two cups of tea and a small plate of fruit on a family dining table, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  }
+ ],
+ "stretching-tingling-stop-signs": [
+  {
+   "before": "몸이 보내는 느낌",
+   "scene": "a rolled exercise mat and a small towel on a bright living room floor, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "부위마다 찌릿함이",
+   "scene": "a wooden chair beside a window with a folded blanket in soft light, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "영상이나 수업을",
+   "scene": "a laptop-free living room corner with an exercise mat and a water bottle, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "하루 중 찌릿함을",
+   "scene": "a tidy home desk with an ergonomic chair and a small plant in daylight, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "몸은 따로",
+   "scene": "a pair of comfortable walking shoes beside a mat on a wooden floor, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  }
+ ],
+ "checkup-eve-meal-fasting-prep": [
+  {
+   "before": "전날 저녁은",
+   "scene": "a dinner plate of white rice and baked white fish with a small bowl of clear soup, top-down still life on a table, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "금식은 언제부터",
+   "scene": "an empty clean dinner table with a single glass of water in the evening light, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "매일 먹는 약은",
+   "scene": "a small weekly pill organizer and a glass of water on a kitchen counter, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "수면내시경을 받는",
+   "scene": "a small packed bag with a folded cardigan and a water bottle by the front door, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "검진을 마친 뒤",
+   "scene": "a bowl of warm porridge and a spoon on a wooden table in morning light, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  }
+ ],
+ "insomnia-three-types-how-to-tell": [
+  {
+   "before": "잠들기 어려운",
+   "scene": "a dim bedroom with a pillow and a lamp turned low at night, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "왜 이런 불편이",
+   "scene": "a bedside window with curtains and faint moonlight on the bed linen, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "늦게 잔 날에도",
+   "scene": "a bedroom window with morning light and a neatly folded blanket, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "낮에 무엇을",
+   "scene": "a park path in bright daylight with empty benches and trees, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "잠자리에서 바로",
+   "scene": "a bed with two pillows and a soft warm lamp in a calm room, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  }
+ ],
+ "stair-climbing-exercise-start-caution": [
+  {
+   "before": "오르기와 내려오기는",
+   "scene": "a clean indoor staircase with a wooden handrail in daylight, empty, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "계단을 오르는 자세는",
+   "scene": "a pair of sneakers on the bottom step of an apartment staircase, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "계단 운동 전후에는",
+   "scene": "a folded towel and a water bottle on a step in soft light, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "무릎에서 소리가",
+   "scene": "a quiet stairwell with a window and a handrail, empty, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "신발과 계단 환경도",
+   "scene": "a pair of cushioned walking shoes beside a non-slip stair mat, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  }
+ ],
+ "numbers-improved-keep-habits": [
+  {
+   "before": "무엇을 남기고",
+   "scene": "a bowl of mixed vegetables and a plain grain dish on a table in morning light, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "기록을 이어 가는",
+   "scene": "a blank notebook and a pen on a desk beside a cup of tea, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "몸의 느낌을",
+   "scene": "a quiet park path with trees in soft morning light, empty, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "보상은 음식 말고",
+   "scene": "a potted plant and a folded book on a living room table in warm light, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "다음 검진은 어떻게",
+   "scene": "a clean folder of papers and a pen on a desk beside a window, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  }
+ ],
+ "doctor-explanation-questions-after-results": [
+  {
+   "before": "설명을 듣는 자리에서",
+   "scene": "a plain consultation room desk with a closed folder and a pen, empty chairs, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "꼭 챙겨 물어볼",
+   "scene": "a blank notepad and a pen on a wooden table in soft light, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "집에 돌아와서",
+   "scene": "a home entrance with a coat on a hook and a bag on the shelf, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "질문 메모",
+   "scene": "a small spiral notebook left open to a blank page with a pen on a desk, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "짧은 진료 시간을",
+   "scene": "a quiet waiting area with empty chairs and a small plant in daylight, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  }
+ ],
+ "week-before-checkup-sudden-diet-change": [
+  {
+   "before": "왜 검진 직전에",
+   "scene": "a plain bowl of salad and a bowl of rice on a table in normal light, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "금식 안내는",
+   "scene": "an empty plate and a glass of water on a clean table in morning light, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "검진 전날과",
+   "scene": "a bedside table with a glass of water and a small lamp in the evening, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "결과를 받은 뒤에야",
+   "scene": "a desk with a closed folder and a cup of tea beside a window, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "검진 직후 첫 식사는",
+   "scene": "a bowl of warm rice porridge on a wooden tray with a folded cloth napkin beside it, still life, steam rising, spoon resting still on the tray, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  }
+ ],
+ "waist-smaller-weight-same": [
+  {
+   "before": "허리둘레는 무엇을",
+   "scene": "a plain measuring tape coiled on a wooden table, no numbers visible, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "체중은 그대로인데",
+   "scene": "a pair of loose trousers folded on a chair in morning light, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "옷의 맞음도",
+   "scene": "a belt and a folded shirt on a neat wardrobe shelf, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "붓기와 살은",
+   "scene": "a bowl of fresh vegetables and a glass of water on a kitchen table, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "다음 한 달",
+   "scene": "a blank notebook and a pen on a desk beside a potted plant, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  }
+ ],
+ "normal-results-still-tired": [
+  {
+   "before": "왜 검사 결과와",
+   "scene": "a quiet desk with a closed folder of papers and a cup of tea in soft light, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "피로를 만드는",
+   "scene": "a tidy bedroom with a pillow and a lamp, warm tone, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "집에서 먼저 해 볼",
+   "scene": "a warm blanket and a cup of herbal tea on a sofa near a window, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "계절과 환경도",
+   "scene": "a window with soft winter light and a plant on the sill, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "영양제를 먼저",
+   "scene": "a small dish of mixed nuts and a glass of water on a table, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  }
+ ],
+ "home-glucose-log-what-to-add": [
+  {
+   "before": "꼭 함께 적으면",
+   "scene": "a plain blank notebook with a pen beside a small bowl of food on a table, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "측정할 때 흔히",
+   "scene": "a small closed zip pouch on a table beside a glass of water, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "식후 혈당을",
+   "scene": "a bowl of vegetables and a bowl of rice on a table beside a window, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "저혈당 느낌은",
+   "scene": "a small plate of crackers and a glass of juice-free water on a table, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "외식이나 명절처럼",
+   "scene": "a simple festive table with plain dishes and teacups, still life, nobody present, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  }
+ ],
+ "medication-numbers-better-dont-stop": [
+  {
+   "before": "수치가 좋아졌다는",
+   "scene": "a closed folder of papers and a cup of tea on a desk by a window, still life, pen lying still, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "약 정리표는",
+   "scene": "a weekly pill organizer with plain compartments on a wooden table, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "약을 먹으며 불편할",
+   "scene": "a glass of water and a small plain dish on a bedside table, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "왜 영양제와",
+   "scene": "several plain unlabeled supplement bottles beside a tea cup on a table, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "약을 빠뜨리지",
+   "scene": "a kitchen counter with a weekly pill organizer next to a kettle in morning light, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  }
+ ],
+ "shift-worker-checkup-timing-meals": [
+  {
+   "before": "왜 밤에 일하면",
+   "scene": "a dark city street seen through a window at night, no people, empty, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "근무 중 식사는",
+   "scene": "a lunch box with rice and vegetables on a plain table under a lamp, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "퇴근 뒤 잠을",
+   "scene": "a bedroom with blackout curtains and a pillow in dim light, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "카페인과 졸음",
+   "scene": "a cup of coffee and a glass of water on a desk at night under a desk lamp, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "야간 근무 중 몸을",
+   "scene": "an empty corridor with a window and soft light, no people, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  }
+ ],
+ "food-diary-photo-vs-writing": [
+  {
+   "before": "사진 기록의 좋은",
+   "scene": "a plate of simple food on a table seen from above, no phone visible, still life, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "글 기록의 좋은",
+   "scene": "a plain blank notebook with a pen beside a cup of tea, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "기록에서 무엇을",
+   "scene": "a week of simple meals arranged on a table seen from above on plain plates, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "앱을 쓰면",
+   "scene": "a tidy kitchen counter with a closed notebook, a fruit bowl and a kettle, still life, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "외식과 모임이",
+   "scene": "a restaurant table with plain dishes and teacups in warm light, nobody present, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  }
+ ],
+ "food-diary-week-what-to-look": [
+  {
+   "before": "끼니와 끼니 사이",
+   "scene": "three empty plates in a row on a table in morning light, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "먹은 뒤 몸의",
+   "scene": "a bowl of warm soup and a spoon resting in a saucer on a wooden table in calm light, still life, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "평일과 주말의",
+   "scene": "a weekday desk lunch and a relaxed weekend brunch table side by side on a counter, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "마신 것도 함께",
+   "scene": "a glass of water, a cup of tea and a cup of coffee in a row on a table, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "다음 한 주에",
+   "scene": "a closed notebook and a pen lying still on a desk beside a window, still life, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  }
+ ],
+ "before-gym-after-checkup-questions": [
+  {
+   "before": "등록하기 전에",
+   "scene": "a plain gym bag and a pair of sneakers by a front door, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "관절마다 미리",
+   "scene": "a rolled exercise mat on a clean wooden floor beside a window, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "트레이너나 강사에게는",
+   "scene": "a quiet empty gym corner with a rack of plain dumbbells, no people, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "운동 전후 식사는",
+   "scene": "a banana and a glass of water on a kitchen counter in morning light, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "헬스장 가기 전",
+   "scene": "a living room with a mat, a water bottle and a small towel on the floor, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  }
+ ],
+ "weight-goal-process-not-number": [
+  {
+   "before": "행동 목표는 어떻게",
+   "scene": "a table with a plate of vegetables and a glass of water in morning light, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "저울 말고 볼",
+   "scene": "a folded pair of trousers and a belt on a chair in soft light, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "숫자가 한동안",
+   "scene": "a quiet park path in soft light with fallen leaves, empty, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "회식·명절이",
+   "scene": "a plain festive table with simple dishes and teacups, nobody present, soft natural light, no people, no hands, no arms, no fingers, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  },
+  {
+   "before": "기록은 달력",
+   "scene": "a wooden desk with a potted plant, a cup of tea and a closed plain hardcover book, still life, soft natural light, no people, no hands, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
+  }
  ]
 }

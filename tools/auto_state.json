@@ -1,5 +1,5 @@
 {
- "last_run": "12/2 15시대 실행(Sonnet 5.5, 서브에이전트 0·Opus 0): 예약 글 30편(drip 1050~1091 중 그림 없던 것 전부) 본문 그림 150장 생성·눈 확인(손·몸 나온 15장 교체)·WebP → 예약 글 전부 본문 그림 주문·생성 완료(drip 1,092편 중 그림 없는 글 0). build 0·링크 0·final 0·ad_check 차단 0·400점 하락 없음. 푸시 관문 닫힘(15:51 무렵 열림)이라 로컬 커밋만. 다음: 관문 열린 뒤 pull --rebase → 빌드·점검 → push → push_gate done → IndexNow, 18시 이후 자체평가(F), 조회 많은 글 보강.",
+ "last_run": "12/2 15시대 2차 실행(Sonnet 5.5, 서브에이전트 4·Opus 0): 조회 많은 글 9편 2차 보강(각 +1,000자, 새 정보만)+교차 검수(반복 틀 4곳·지어낸 인용 정리), 티로 새 노트 28개 제외 기록. build·링크 0·final·ad_check 차단 0·400점 하락 없음. 푸시 관문 닫힘(15:5x 열림).",
  "last_task": "12/2 15시대 실행(Sonnet 5.5, 서브에이전트 0·Opus 0): 예약 글 30편(drip 1050~1091 중 그림 없던 것 전부) 본문 그림 150장 생성·눈 확인(손·몸 나온 15장 교체)·WebP → 예약 글 전부 본문 그림 주문·생성 완료(drip 1,092편 중 그림 없는 글 0). build 0·링크 0·final 0·ad_check 차단 0·400점 하락 없음. 푸시 관문 닫힘(15:51 무렵 열림)이라 로컬 커밋만. 다음: 관문 열린 뒤 pull --rebase → 빌드·점검 → push → push_gate done → IndexNow, 18시 이후 자체평가(F), 조회 많은 글 보강.",
  "last_note": "12/2 08:15 실행(Sonnet 5.5, 서브에이전트 0·Opus 0): build 0·링크 0·final 0·ad_check 차단 0·400점 하락 없음. 그림 없는 예약 글 남은 약 189편(drip 234·235·239·240·418번부터). 푸시 관문 닫힘이라 로컬 커밋만. 주의: 100·154번은 기존 주문서(skip 자리)만 바꿈.",
  "run_0404": "12/2 04:04 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 점검만 — pull 새 변경 없음·build 0(발행 1,230·예정 829)·끊긴 링크 0(1,283쪽)·final 0·ad_check 차단 0·site_audit --local --compare 네이버·구글·AEO·GEO 전부 100, 하락 없음. 홈·today 200. 드립 앞 60편 검수 기록 전부 있음. 월간 AI 노출 12월 기록 이미 있음. 푸시 관문 닫힘(약 2시간 14분 남음)이라 푸시 안 함, 상태 기록·공유판만 로컬 커밋. 글 보강·그림·새 글 없음(Haiku 실행은 점검만 — 대량 수정은 재검수 필요, 메모리 지시).",
@@ -1330,39 +1330,45 @@
    ]
   },
   "sleep-onset-difficulty": {
-   "count": 1,
+   "count": 2,
    "dates": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-12-02"
    ]
   },
   "accident-dizziness-headache": {
-   "count": 1,
+   "count": 2,
    "dates": [
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-02"
    ]
   },
   "palpitations-anxiety": {
-   "count": 1,
+   "count": 2,
    "dates": [
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-02"
    ]
   },
   "late-night-eating": {
-   "count": 1,
+   "count": 2,
    "dates": [
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-02"
    ]
   },
   "salty-food-blood-pressure": {
-   "count": 1,
+   "count": 2,
    "dates": [
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-02"
    ]
   },
   "facial-muscle-twitching": {
-   "count": 1,
+   "count": 2,
    "dates": [
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-02"
    ]
   },
   "shockwave-exercise-stretching-after-session": {
@@ -1666,21 +1672,24 @@
    ]
   },
   "before-sleep-reading": {
-   "count": 1,
+   "count": 2,
    "dates": [
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-02"
    ]
   },
   "how-to-keep-sleep-diary": {
-   "count": 1,
+   "count": 2,
    "dates": [
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-02"
    ]
   },
   "prepare-medication-list": {
-   "count": 1,
+   "count": 2,
    "dates": [
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-02"
    ]
   },
   "shockwave-guide": {

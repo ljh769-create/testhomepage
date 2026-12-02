@@ -132,6 +132,72 @@
 "before": "얼마나 지켜보고",
 "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a quiet living room with a sofa, a folded blanket and a small plant on a side table, warm grey tones, gentle morning light",
 "still": true
+},
+{
+"alt": "아침의 조용한 침실",
+"before": "불편이 생길",
+"scene": "a quiet bedroom in the morning with an unmade bed, a neck pillow and soft light through curtains, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "빈 영상 판독대",
+"before": "엑스레이는",
+"scene": "a bright empty room with a blank illuminated viewing panel on a wall, clean floor, soft light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "빈 노트와 펜",
+"before": "어떤 형식으로",
+"scene": "a blank notebook, a pen and a smartphone lying face down on a wooden desk beside a cup of tea, soft light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "나란히 놓인 빈 노트 두 권",
+"before": "나눠 적어야",
+"scene": "two blank notebooks side by side on a table with a rubber band around one, soft light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "머리맡 협탁",
+"before": "자주 빠뜨리는",
+"scene": "a bedside table with a glass of water, a sleep mask and a small lamp in dim warm light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "거실 소파 위 담요",
+"before": "처음 며칠은",
+"scene": "a neatly folded knitted blanket and two soft cushions on a light linen sofa in a calm living room, soft afternoon light, empty room, no people, no hands, no faces, no text, no letters, no numbers, no logos, no devices",
+"still": true
+},
+{
+"alt": "해 질 녘 주차된 차 안",
+"before": "마음의 변화",
+"scene": "an empty wooden bench beside a tall window with a single potted plant and long morning shadows on a pale wall, empty room, no people, no hands, no faces, no text, no letters, no numbers, no logos, no devices",
+"still": true
+},
+{
+"alt": "진료 책상 위 펼친 노트",
+"before": "기록은 이렇게 활용",
+"scene": "a blank open notebook lying on a clinic desk beside a small potted plant, soft light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "서류철이 놓인 책상",
+"before": "서류 이야기가",
+"scene": "a tidy desk with a clear plastic file folder holding blank papers, a stapler and a lamp, evening light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "노트가 든 가방",
+"before": "상담이 쉬워집니다",
+"scene": "a canvas tote bag with a blank notebook sticking out sitting on a chair by a window, soft light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "한의원 접수대",
+"before": "접수와 진료 시간",
+"scene": "a clinic reception counter with a wooden desk, a small bell and a vase of flowers, no screens lit, soft daylight, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
 }
 ],
 "accident-care-return-to-exercise-steps": [
@@ -485,6 +551,72 @@
 {
 "before": "이렇게 기록해 오시면",
 "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a hall bench with a car seat cushion and a folded light jacket, a small key tray beside, soft entryway light, walnut and cream palette",
+"still": true
+},
+{
+"alt": "주차된 차의 운전석",
+"before": "아플 수 있나요",
+"scene": "the driver's seat of a parked car seen from the open door, seatbelt resting neatly beside the seat and the steering wheel, calm morning light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "의자와 수건이 놓인 방",
+"before": "날개뼈 안쪽",
+"scene": "a wooden chair with a folded towel draped over its back in front of a mirror that reflects only an empty bedroom, soft light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "차 뒷좌석과 손잡이",
+"before": "사고 모양에 따라",
+"scene": "the back seat of a parked sedan with a hand grip strap hanging above the door, soft daylight, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "높이가 다른 벽 고리 세 개",
+"before": "구간으로 나눠",
+"scene": "a row of three wall hooks at increasing heights with a light cardigan hanging on the middle one, plain wall, soft light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "손목 받침이 있는 책상",
+"before": "손끝 저림",
+"scene": "a ceramic mug of warm tea on a desk beside a wrist rest cushion and a mouse, monitor off, soft light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "팔을 받치는 책상",
+"before": "일하는 자리로",
+"scene": "an office desk with an adjustable chair, a keyboard and mouse close to the edge and a forearm support pad, window light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "현관의 외투 걸이",
+"before": "스스로 점검해",
+"scene": "a hallway with a coat rack holding a light jacket on a hook and an empty full-length mirror, soft light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "창가에 걸린 셔츠",
+"before": "일상에서 먼저",
+"scene": "a cotton shirt hanging on a hanger by a bedroom window with the sleeves out, soft morning light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "햇살 드는 베란다",
+"before": "아침부터 밤까지",
+"scene": "a sunny apartment balcony with a low drying rack and a laundry basket, morning light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "초음파 진료실",
+"before": "처음 오시면",
+"scene": "an ultrasound examination room with a clean bed, a small ultrasound machine with its screen off and a rolling stool, calm light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "저녁 창가의 차 한 잔",
+"before": "작은 차이를",
+"scene": "an open window with sheer curtains blowing gently and a cup of tea on the sill at sunset, calm warm light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
 "still": true
 }
 ],
@@ -8130,6 +8262,72 @@
 "before": "스스로 점검해 보세요",
 "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a quiet windowsill with a warm folded compress towel on a saucer and a small succulent, soft diffused light, pale celadon palette",
 "still": true
+},
+{
+"alt": "나란히 놓인 두 개의 컵",
+"before": "한쪽 얼굴 떨림은",
+"scene": "Two identical white ceramic cups placed side by side on a light wooden shelf, perfectly symmetrical arrangement, soft window light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "잔물결이 이는 물그릇",
+"before": "자주 하는 오해",
+"scene": "A bowl of clear water on a wooden table with gentle ripples and soft light reflecting, calm and still, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "창가 책상 위 보리차",
+"before": "일상에서 먼저 해",
+"scene": "A wooden desk by a window with a small plant, a ceramic mug of barley tea and an unplugged desk lamp, soft morning light, no screens, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "먼 산이 보이는 창가",
+"before": "눈을 쉬게 해",
+"scene": "A window view of distant green hills and a wide sky seen from a bright empty room, soft daylight on the sill, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "저녁 사무실의 빈 의자와 외투",
+"before": "바쁜 시기를",
+"scene": "A tidy stack of closed binders and a coat hanging on the back of a chair in an empty office at dusk, warm lamp light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "의자에 걸쳐진 담요",
+"before": "목과 어깨의 긴장",
+"scene": "A folded warm blanket draped over the back of a wooden chair beside a window, soft light, cozy and empty, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "아몬드가 담긴 작은 접시",
+"before": "영양제를 먹어",
+"scene": "A small ceramic dish with a few whole almonds and a glass of water on a wooden tray, soft daylight, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "빈 커피잔",
+"before": "커피도 안 마시고",
+"scene": "An empty white coffee cup on a saucer beside a closed window with morning light, nothing else on the table, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "복도의 나란한 세 개의 문",
+"before": "안과, 신경과",
+"scene": "Three plain wooden doors in a quiet bright hallway, each slightly different in color, soft light, no signs, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "차분한 진료실",
+"before": "함께 살필 수 있는",
+"scene": "A calm treatment room with a padded table covered with a plain white sheet and a folded towel, soft natural light from a window, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "빈 노트와 연필",
+"before": "기록해 오시면",
+"scene": "A plain empty notebook with blank pages and a pencil beside a glass of water on a light wooden table, soft daylight, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
 }
 ],
 "facial-numbness-tingling-cheek": [
@@ -13819,6 +14017,72 @@
 "before": "이렇게 기록해 오시면 상담이",
 "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a tidy bed with a light blanket, a small fan and a glass of water on the nightstand, soft evening glow, soft blue accents",
 "still": true
+},
+{
+"alt": "햇살 속 들꽃 화병",
+"before": "왜 갱년기에",
+"scene": "a vase of fresh wildflowers on a kitchen table in warm sunlight, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "비 오는 창가",
+"before": "무엇이 겹쳐",
+"scene": "a rainy window with soft grey light, a lit lamp and a mug on the sill, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "대추와 도자기 찻주전자",
+"before": "한의학에서는",
+"scene": "a small ceramic teapot, a few dried jujubes and dried herbs on a linen cloth on a wooden tray, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "소파 위 담요와 쿠션",
+"before": "말을 건네면",
+"scene": "a plain folded blanket and two cushions on a sofa in warm lamp light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "밤 부엌의 따뜻한 차",
+"before": "마음에 닿는 길",
+"scene": "a late-night kitchen counter with a cup of warm tea and a small lamp, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "햇빛과 그늘이 나뉜 창가 화분",
+"before": "우울은 어떻게",
+"scene": "a window sill with a potted plant half in sun and half in soft shade, cloudy sky outside, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "찻잔이 놓인 작은 탁자",
+"before": "먼저 이렇게",
+"scene": "a small table with a tea set and a soft chair in warm daylight, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "현관의 산책 신발",
+"before": "일상에서 먼저",
+"scene": "walking shoes placed by a sunlit front door with a hat hanging on a hook, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "나무 선반의 도자기 항아리",
+"before": "한의원에서 함께",
+"scene": "a warm wooden shelf with small ceramic jars and a green plant in soft light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "상담 책상과 의자",
+"before": "첫 방문은",
+"scene": "a tidy wooden consultation table with two chairs and a cup of tea, calm window light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "아늑한 안락의자",
+"before": "자주 받는 질문",
+"scene": "a cozy armchair with a folded throw blanket beside a floor lamp, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
 }
 ],
 "menopause-night-sweats-waking": [
@@ -14340,6 +14604,72 @@
 {
 "before": "이렇게 기록해 오시면 상담이",
 "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a bedside table with a small lamp, a potted plant and a familiar soft blanket in a new apartment, bright morning sun, white and soft yellow palette",
+"still": true
+},
+{
+"alt": "이삿짐 상자가 쌓인 거실",
+"before": "왜 이사 뒤에",
+"scene": "an apartment living room with taped cardboard boxes and a rolled-up rug, afternoon light through a bare window, wooden floor, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "새 집 현관의 실내 슬리퍼",
+"before": "새 집 적응",
+"scene": "the entryway of a new apartment with a pair of house slippers on the floor and a window showing unfamiliar rooftops outside, daylight, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "짐을 싸는 이사 전 풍경",
+"before": "이사 전 일주일",
+"scene": "rolls of packing tape and plain bubble wrap on a wooden floor beside a half-packed plain cardboard box, a pillow set aside on a chair, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "첫날 밤을 위한 상자",
+"before": "첫날 상자",
+"scene": "a single open plain cardboard box on a bedroom floor holding a folded pillowcase, folded pajamas, a small bedside lamp and a toothbrush cup, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "따뜻한 침실과 가습기",
+"before": "방 온도와",
+"scene": "a floor-heated apartment bedroom in winter with a thick quilt on the bed and a small humidifier emitting soft mist on the floor, gentle window light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "아침 햇빛이 드는 새 집 창가",
+"before": "첫 2주",
+"scene": "a morning apartment window with sunlight falling across a wooden floor and a small plant, a pair of walking shoes by the door, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "새 집 창가의 밤 풍경",
+"before": "누웠는데 잠이",
+"scene": "a windowsill at night in a new apartment with a potted plant and distant city lights through the glass, quiet mood, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "이사 중 주방 조리대",
+"before": "커피와 술",
+"scene": "a kitchen counter in a new apartment with a few unpacked mugs, a kettle and an open cardboard box, a cup of barley tea in warm light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "나란히 놓인 두 개의 베개",
+"before": "가족마다",
+"scene": "a child-sized plain pillow and an adult pillow side by side on a bed with a small night light and a soft plush toy, no people, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "정돈된 새 침실",
+"before": "스스로 점검",
+"scene": "a tidy new bedroom with pale curtains, a bed and a bedside lamp, a window open slightly with a breeze moving the curtain, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "아침 책상 위 노트와 화분",
+"before": "얼마나 지켜보고",
+"scene": "a wooden desk with a small plant, a closed plain notebook and a pencil, morning sunlight, new apartment, no people, no hands, no faces, no text, no letters, no numbers, no logos",
 "still": true
 }
 ],
@@ -20713,6 +21043,72 @@
 {
 "before": "한의원에서 함께",
 "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a late-evening kitchen counter with a small bowl of warm soup lit by a single lamp, warm grey tones, gentle evening light",
+"still": true
+},
+{
+"alt": "밤의 공부 책상",
+"before": "하루가 어떻게",
+"scene": "a study desk at night with a lamp, an empty coffee cup and a stack of closed plain textbooks with blank covers, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "밤 책상의 간식",
+"before": "배고픔과 먹고 싶음",
+"scene": "plain unprinted snack bags and an instant cup noodle bowl on a desk at night beside a lamp, convenience-store style, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "아이스 커피와 노트",
+"before": "공부 효율과",
+"scene": "a plain plastic iced coffee cup with a straw next to a blank notebook on a desk in afternoon light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "따뜻한 저녁 밥상",
+"before": "시험이 끝난 날",
+"scene": "a Korean dinner table with a bowl of soup, rice and several side dishes in warm evening light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "늦은 밤 부엌",
+"before": "어떤 모양일까요",
+"scene": "a late-night kitchen counter with a lamp, a bowl of ramen and a plate of rice balls, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "도시락과 바나나",
+"before": "하루 식사 시간표",
+"scene": "a lunch box with a rice ball, boiled eggs, cherry tomatoes and a banana on a wooden desk, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "따뜻한 두유와 바나나",
+"before": "허기가 몰려올 때",
+"scene": "a mug of warm soy milk and a banana on a desk at night in lamp light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "저녁 부엌의 따뜻한 국",
+"before": "보호자께서는",
+"scene": "a home kitchen with a pot of warm soup on the stove and a rice cooker in soft evening light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "창가의 작은 새싹 화분",
+"before": "몇 주에 걸쳐",
+"scene": "a row of small potted seedlings on a sunny windowsill, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "차분한 잠자리",
+"before": "잠과 몸 전체",
+"scene": "a calm bedroom with a lit bedside lamp, a made bed with plain linen and a window showing the night sky, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+"still": true
+},
+{
+"alt": "해 질 녘 창가의 차 한 잔",
+"before": "자주 받는 질문",
+"scene": "a window sill at dusk with a small plant and a cup of tea, no people, no hands, no faces, no text, no letters, no numbers, no logos",
 "still": true
 }
 ],

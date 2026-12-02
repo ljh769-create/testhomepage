@@ -6,7 +6,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
-- 맥미니 자동 실행 · 12/2 17시대 4차(Sonnet 5.5, 서브에이전트 3+3·Opus 0) 시작 — 보강 0회 글 6편(irregular-cycle-after-weight-change·soongsil-student-all-nighter-sleep-rhythm·soongsil-exam-period-indigestion·cold-lower-belly-during-period·three-lines-before-consultation·accident-weekend-fender-bender-when-visit) 보강·교차 검수. 푸시 관문 닫힘이라 로컬 커밋만.
+- (없음) 12/2 17시대 4차 자동 실행 종료 — 글 6편 보강·교차 검수, 점검 통과, 로컬 커밋만(푸시 관문 닫힘).
 - (없음) 12/2 17시대 3차 자동 실행 종료 — 글 6편 보강·교차 검수, 점검 통과, 로컬 커밋만(푸시 관문 닫힘).
 - (없음) 12/2 17시대 2차 자동 실행 종료 — 글 6편 보강·교차 검수, 점검 통과, 로컬 커밋만(푸시 관문 닫힘).
 - (없음) 12/2 17시대 자동 실행 종료 — 글 6편 보강·교차 검수, 점검 통과, 로컬 커밋만(푸시 관문 닫힘).
@@ -20,6 +20,7 @@
 - (이전) 12/2 04:56 자동 실행 종료 — 점검만(build·링크·final·ad·audit 전부 통과, 하락 없음), 푸시 관문 닫힘(1시간 23분). 다음 실행은 관문 열린 뒤 푸시.
 
 ## 최근 끝낸 일
+- 맥미니 자동 실행 · 12/2 17시대 4차(Sonnet 5.5, 서브에이전트 3+3·Opus 0) · **보강 0회 글 6편 보강**(irregular-cycle-after-weight-change·soongsil-student-all-nighter-sleep-rhythm·soongsil-exam-period-indigestion·cold-lower-belly-during-period·three-lines-before-consultation·accident-weekend-fender-bender-when-visit)+교차 검수. 점검 통과, 로컬 커밋만. 대화 세션께: bulk-r11-c·r12-a·r9-e·r12-d 는 로컬 main 기준으로.
 - 맥미니 자동 실행 · 12/2 17시대 3차(Sonnet 5.5, 서브에이전트 3+3·Opus 0) · **보강 0회 글 6편 보강**(chuna-touching-other-areas-why·winter-dry-room-dawn-dry-mouth-waking·exam-student-handwriting-wrist-thumb·late-delivery-dinner-heartburn-night·after-kimjang-cold-water-finger-joints-morning-stiff·cold-wind-ear-ache-behind-ear-pulling)+교차 검수. 점검 통과, 로컬 커밋만. 대화 세션께: bulk-r8-e·auto-2026-11-25-w·r12-b·r12-a·auto-2026-11-25-a 는 로컬 main 기준으로.
 - 맥미니 자동 실행 · 12/2 17시대 2차(Sonnet 5.5, 서브에이전트 6+3·Opus 0) · **보강 0회 글 6편 보강**(year-end-party-return-home-empty-low-mood·noryangjin-lecture-room-dry-throat·previous-herbal-pouch-prescription-memo-use·exam-candidate-anxiety-before-test·sangdo-senior-winter-indoor-days-short-sleep·shockwave-before-first-session-know)+교차 검수. 점검 통과, 로컬 커밋만. 대화 세션께: bulk-auto-2026-11-25-w·r12-b·r7-c·r11-c·r12-a·r11-d 는 로컬 main 기준으로.
 - 맥미니 자동 실행 · 12/2 17시대(Sonnet 5.5, 서브에이전트 6+3·Opus 0) · **보강 0회 글 6편 보강**(sangdo-herbal-consult-what-to-bring·pulse-diagnosis-poor-sleep-tired-mind·business-trip-before-after-visit-plan·shockwave-after-session-daily-care·noryangjin-instructor-board-writing-shoulder·fifties-hand-work-finger-joint-ache)+교차 검수. 점검 통과, 로컬 커밋만. 대화 세션께: bulk-r12-d·auto-2026-11-25-w·r9-e·r11-d·r12-b·r9-a 는 로컬 main 기준으로.

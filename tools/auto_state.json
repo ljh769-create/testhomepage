@@ -1,7 +1,7 @@
 {
-  "last_run": "2026-12-02 22:57",
-  "last_task": "점검만(Haiku)",
-  "last_note": "(없음) 12/2 22:57 자동 실행(Haiku 5.5, 서브에이전트 0·Opus 0) — 점검만: pull 새 변경 없음 → GA4·GSC 갱신 → build 0(발행 1,233·예정 826) → 끊긴 링크 0(1,286쪽) → final 0 → ad_check 차단 0 → site_audit --local --compare 100·하락 없음. 푸시 관문 닫힘(15분 남음)이라 상태 기록만 로컬 커밋, 글 수정 없음.",
+  "last_run": "2026-12-02 23:20",
+  "last_task": "점검 + 조회 상위 글 3편 재검수(Haiku, 서브에이전트 1·Sonnet)",
+  "last_note": "(없음) 12/2 23:20 자동 실행(Haiku 5.5, 서브에이전트 1·Sonnet, Opus 0) — build(발행 1,233·예정 826) → check_links 끊긴 링크 0(1,286쪽) → final_check 0 → ad_check 차단 0 → site_audit --local --compare 100·하락 없음. published 1,233편 전부 review_ledger 에 기록됨 확인(미검수 0). 조회 상위 3편(heartburn-acid-reflux, knee-stairs-down, bloating-after-meals) 전문 재검수: 고칠 것 없음, 원장님 확인 필요 없음(인바디 770·한약 보름 간격 문장은 사실 목록과 일치, 상도역 표기는 허용 범위). 푸시 관문 닫힘(약 2시간 40분 남음) → 로컬 커밋만. 22:43 보강 95편 교차 검수 건은 그대로 원장님 결정 대기.",
   "run_0404": "12/2 04:04 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 점검만 — pull 새 변경 없음·build 0(발행 1,230·예정 829)·끊긴 링크 0(1,283쪽)·final 0·ad_check 차단 0·site_audit --local --compare 네이버·구글·AEO·GEO 전부 100, 하락 없음. 홈·today 200. 드립 앞 60편 검수 기록 전부 있음. 월간 AI 노출 12월 기록 이미 있음. 푸시 관문 닫힘(약 2시간 14분 남음)이라 푸시 안 함, 상태 기록·공유판만 로컬 커밋. 글 보강·그림·새 글 없음(Haiku 실행은 점검만 — 대량 수정은 재검수 필요, 메모리 지시).",
   "run_0212": "완료(점검, Haiku 5.5): 02:12 빌드·끊긴 링크 0·final·ad_check 통과·400점 하락 없음, 산출물 로컬 커밋 0c159548e, 푸시 관문 대기(1시간 52분).",
   "days": {

@@ -6,6 +6,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
+- (없음) 12/2 20시대 21차 자동 실행 종료 — 글 6편 보강·교차 검수, 점검 통과, 로컬 커밋만(푸시 관문 닫힘).
 - (없음) 12/2 20시대 20차 자동 실행 종료 — 글 6편 보강·교차 검수, 점검 통과, 로컬 커밋만(푸시 관문 닫힘).
 - (없음) 12/2 20시대 19차 자동 실행 종료 — 글 6편 보강·교차 검수, 점검 통과, 로컬 커밋만(푸시 관문 닫힘).
 - (없음) 12/2 20시대 18차 자동 실행 종료 — 글 6편 보강·교차 검수, 점검 통과, 로컬 커밋만(푸시 관문 닫힘).
@@ -34,6 +35,7 @@
 - (이전) 12/2 04:56 자동 실행 종료 — 점검만(build·링크·final·ad·audit 전부 통과, 하락 없음), 푸시 관문 닫힘(1시간 23분). 다음 실행은 관문 열린 뒤 푸시.
 
 ## 최근 끝낸 일
+- 맥미니 자동 실행 · 12/2 20시대 21차(Sonnet 5.5, 서브에이전트 2+2·Opus 0) · **보강 0회 글 6편 보강**(mask-dry-mouth-breathing·older-adult-early-waking-naps·hot-vs-cold-pack-which-when·on-blood-pressure-medication·premenstrual-chills-achy-feeling-winter·indoor-mold-smell-cough-stuffy-nose)+교차 검수. build·링크 0·final·ad_check 차단 0·400점 하락 없음, 로컬 커밋만. 대화 세션께: bulk-r6-a·r5-d·r10-b·metabolic3·auto-2026-11-25-l·r8-e 는 로컬 main 기준으로.
 - 맥미니 자동 실행 · 12/2 20시대 20차(Sonnet 5.5, 서브에이전트 2+2·Opus 0) · **보강 0회 글 6편 보강**(acupuncture-chuna-order-and-choice·month-before-exam-burnout-rest-plan·waiting-exam-results-anxiety·neck-warmth-for-tension-headache·cold-drink-triggers-cough·period-low-back-tailbone-ache)+교차 검수(결과 암시 문장 완화). build·링크 0·final·ad_check 차단 0·400점 하락 없음, 로컬 커밋만. 대화 세션께: bulk-tiro-c·r5-a·r10-b·r6-a·r6-b 는 로컬 main 기준으로.
 - 맥미니 자동 실행 · 12/2 20시대 19차(Sonnet 5.5, 서브에이전트 3+3·Opus 0) · **보강 0회 글 6편 보강**(why-press-abdomen-arm-in-pain-visit·chuna-acupuncture-whole-body-view·late-study-night-sleep-onset·energy-drink-dependence-night-study·sleepy-after-meals-why·year-end-floor-seating-cross-legged-pelvis-chuna)+교차 검수(진료 절차 단정·약 이름 예시·금단 기간 완화). build·링크 0·final·ad_check 차단 0·400점 하락 없음, 로컬 커밋만.
 - 맥미니 자동 실행 · 12/2 20시대 18차(Sonnet 5.5, 서브에이전트 3+3·Opus 0) · **보강 0회 글 6편 보강**(study-calf-heaviness-long-sitting·crying-easily·irregular-appetite-swings-meals·drinking-water-during-meals-digestion·after-cleaning-dust-nose-throat-sting·self-employed-revenue-worry-night-waking)+교차 검수(결과 암시·지어낸 인용·운영 절차 문장 정리). build·링크 0·final·ad_check 차단 0·400점 하락 없음, 로컬 커밋만. 대화 세션께: bulk-r5-a·r2-a·r6-b·r8-e·r10-a 는 로컬 main 기준으로.

@@ -75,10 +75,16 @@
    "guide/first-visit/returning-visit-what-we-check.html"
   ],
   "HTfLRvgiZvvg8": [
-   "guide/first-visit/returning-visit-what-we-check.html"
+   "guide/first-visit/returning-visit-what-we-check.html",
+   "guide/pain/knee-osteoarthritis.html",
+   "guide/respiratory/adult-frequent-colds-low-immunity.html",
+   "guide/first-visit/health-is-more-than-no-pain.html"
   ],
   "yaPDnawBLVpcs": [
-   "guide/first-visit/returning-visit-what-we-check.html"
+   "guide/first-visit/returning-visit-what-we-check.html",
+   "guide/pain/iliotibial-band-runner-outer-knee.html",
+   "guide/neuro/headache-after-poor-sleep.html",
+   "guide/first-visit/health-is-more-than-no-pain.html"
   ],
   "FBtMQ44qm1BrC": [
    "guide/first-visit/returning-visit-what-we-check.html",
@@ -88,13 +94,27 @@
    "guide/insomnia/insomnia-guide.html"
   ],
   "S7GWJgqsHnEV4": [
-   "guide/insomnia/insomnia-guide.html"
+   "guide/insomnia/insomnia-guide.html",
+   "guide/insomnia/menopause-insomnia-sleep-guide.html"
   ],
   "D2F9odRw12j7x": [
    "guide/pain/forward-head-neck-stiffness.html"
   ],
   "TBnh47VKye4b4": [
    "guide/pain/forward-head-neck-stiffness.html"
+  ],
+  "e1A2Sic7LCUXj": [
+   "guide/metabolic/inbody-body-fat-belly-tracking.html"
+  ],
+  "b2v7N8T7vEcFm": [
+   "guide/digestion/bloating-after-meals.html",
+   "guide/first-visit/sleep-is-the-best-tonic-meaning.html"
+  ],
+  "ASxxocSaEoV8e": [
+   "guide/first-visit/sleep-is-the-best-tonic-meaning.html"
+  ],
+  "saaj9JX8xFVkd": [
+   "guide/insomnia/worry-keeps-me-awake.html"
   ]
  },
  "excluded": {
@@ -209,7 +229,6 @@
   "pHJ9oLJ6wHPV4": "2026-11-29: 통화 녹음 — 말투 지침 대상에서 제외(열어 보지 않음)",
   "NRL78jyt92KCs": "2026-11-29 확인: 환자·청중 대상 진료 설명이 아님(반영 안 함)",
   "DKcEzzcrzVxP3": "2026-11-29: 개인 모임 녹음, 진료 설명 아님(본문 열어 보지 않음)",
-  "yaPDnawBLVpcs": "2026-11-29: 진료 설명 구간만 비식별해 말투 지침(비공개)에 반영, 글에는 아직 옮기지 않음",
   "tNzEm4iyVMaKX": "2026-11-29: 진료 설명 구간만 비식별해 말투 지침(비공개)에 반영, 글에는 아직 옮기지 않음",
   "WZ4TNdc8SKujK": "2026-11-30: 제목상 신앙 내용 — 진료 설명 아님(본문 열어 보지 않음)",
   "apXThxbZ4sdcd": "2026-11-30: 통화 녹음 — 진료 설명 자료에서 제외(본문 열어 보지 않음)",

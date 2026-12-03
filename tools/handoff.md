@@ -6,7 +6,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
-- 없음 (12/04 01:2x 실행 종료, Haiku 5.5)
+- 12/04 01:4x 자동 실행(Haiku 5.5): B5 보강 4편(before-sleep-reading·knee-stairs-down·shockwave-guide·accident-dizziness-headache, 서브에이전트 2 Sonnet), 공유판 기록. 공유 작업 트리의 다른 미커밋 변경은 건드리지 않음.
 
 ## 최근 끝낸 일
 - 12/04 01:2x 자동 실행(Haiku 5.5, 서브에이전트 0·Opus 0, 점검 전용): 티로 auth_status 다시 '권한 미승인'으로 거절(정독 0, 원장님 승인 필요). build 발행 1,239·예정 820, 끊긴 링크 0(1,292쪽), final 0, ad_check 차단 0, site_audit --local --compare 100×4 하락 없음. push_gate check 는 0(3시간 지남)이지만 미푸시 52커밋이 원장님 확인 대기라 푸시 안 함(git push 는 미푸시 전체가 나가므로 쓰지 않음, 로컬 커밋만).

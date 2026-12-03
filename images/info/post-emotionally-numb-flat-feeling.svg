@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="감정이 무뎌진 느낌 살피기">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E6F0FA"/><stop offset="1" stop-color="#F4F8FC"/></linearGradient>
+<filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="6" stdDeviation="9" flood-color="#1F3552" flood-opacity=".12"/></filter></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<circle cx="160" cy="640" r="180" fill="#DCE8F5" opacity=".5"/>
+<text x="48" y="72" font-family="'Nanum Myeongjo','Noto Serif KR','Malgun Gothic',serif" font-size="38" font-weight="800" fill="#1F3552">감정이 무뎌진 느낌 살피기</text>
+<text x="50" y="112" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="20" font-weight="700" fill="#38608F">잠과 식사, 쉬는 시간부터 돌봅니다</text>
+<g filter="url(#sh)"><rect x="40" y="140" width="540" height="330" rx="22" fill="#fff"/></g>
+<g transform="translate(310,290)"><circle r="120" fill="#DCE8F5"/><g fill="none" stroke="#38608F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="-90" y="-45" width="180" height="110" rx="16" fill="#fff"/><path d="M-60,-45 L50,-95"/><circle cx="-35" cy="10" r="30"/><circle cx="-35" cy="10" r="8" fill="#38608F"/><path d="M30,-10 h40 M30,10 h40 M30,30 h40"/></g></g>
+<text x="310" y="448" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="20" font-weight="700" fill="#38608F" text-anchor="middle">마음의 볼륨이 작아진 상태일 수 있어요</text>
+<g filter="url(#sh)"><rect x="610" y="140" width="550" height="330" rx="22" fill="#fff"/></g>
+<text x="640" y="190" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="21" font-weight="800" fill="#38608F">먼저 살펴보는 것</text>
+<circle cx="665" cy="225" r="16" fill="#1F3552"/><text x="665" y="231" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">1</text><text x="696" y="232" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="24" font-weight="700" fill="#1F3552">오래 쉬지 못하고 달려왔는지</text>
+<circle cx="665" cy="305" r="16" fill="#1F3552"/><text x="665" y="311" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">2</text><text x="696" y="312" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="24" font-weight="700" fill="#1F3552">잠이 얕고 짧은 날이 이어지는지</text>
+<circle cx="665" cy="385" r="16" fill="#1F3552"/><text x="665" y="391" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">3</text><text x="696" y="392" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="24" font-weight="700" fill="#1F3552">끼니를 거르는 날이 늘었는지</text>
+<g filter="url(#sh)"><rect x="40" y="492" width="1120" height="118" rx="18" fill="#FFF3E3" stroke="#F29A38" stroke-width="3"/></g>
+<text x="68" y="531" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="22" font-weight="800" fill="#C25E00">먼저 확인이 필요한 신호</text>
+<text x="68" y="562" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="20" font-weight="500" fill="#3F3A33">스스로를 해칠 생각이 드는 경우</text>
+<text x="68" y="592" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="20" font-weight="500" fill="#3F3A33">이런 생각이 들면 109로 바로 연락</text>
+<text x="600" y="648" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="18" font-weight="500" fill="#3F5672" text-anchor="middle">좋은꿈참사랑한의원 · 02-815-7510 · 일반 건강 정보이며 진단·치료를 대신하지 않습니다</text>
+</svg>

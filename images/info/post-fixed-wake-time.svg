@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="일어나는 시각, 일정하게 맞춰 볼까요">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8f4fd"/><stop offset="1" stop-color="#ffffff"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<rect x="0" y="0" width="1200" height="14" fill="#2f80d0"/>
+<text x="60" y="80" font-size="40" font-weight="700" fill="#1b4f8a" text-anchor="start" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">일어나는 시각, 일정하게 맞춰 볼까요</text>
+<text x="60" y="128" font-size="26" font-weight="400" fill="#3a7bbf" text-anchor="start" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">잠드는 시각보다 기상 시각을 먼저</text>
+<rect x="60" y="160" width="560" height="410" rx="24" fill="#ffffff" stroke="#bcdcf5" stroke-width="3"/>
+<circle cx="340" cy="350" r="70" fill="#ffd36b"/>
+<rect x="80" y="350" width="520" height="150" fill="#d6ecfb"/><rect x="80" y="350" width="520" height="6" fill="#2f80d0"/>
+<g stroke="#ffd36b" stroke-width="8" stroke-linecap="round"><line x1="340" y1="240" x2="340" y2="262"/><line x1="240" y1="290" x2="256" y2="304"/><line x1="440" y1="290" x2="424" y2="304"/><line x1="210" y1="350" x2="232" y2="350"/><line x1="470" y1="350" x2="448" y2="350"/></g>
+<circle cx="130" cy="240" r="18" fill="#2f80d0"/><circle cx="200" cy="240" r="18" fill="#2f80d0"/><circle cx="270" cy="240" r="18" fill="#2f80d0"/><circle cx="340" cy="240" r="18" fill="#2f80d0"/><circle cx="410" cy="240" r="18" fill="#2f80d0"/><circle cx="480" cy="240" r="18" fill="#2f80d0"/><circle cx="550" cy="240" r="18" fill="#2f80d0"/>
+<text x="130" y="208" font-size="18" font-weight="500" fill="#3a7bbf" text-anchor="middle" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">월</text><text x="200" y="208" font-size="18" font-weight="500" fill="#3a7bbf" text-anchor="middle" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">화</text><text x="270" y="208" font-size="18" font-weight="500" fill="#3a7bbf" text-anchor="middle" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">수</text><text x="340" y="208" font-size="18" font-weight="500" fill="#3a7bbf" text-anchor="middle" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">목</text><text x="410" y="208" font-size="18" font-weight="500" fill="#3a7bbf" text-anchor="middle" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">금</text><text x="480" y="208" font-size="18" font-weight="500" fill="#3a7bbf" text-anchor="middle" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">토</text><text x="550" y="208" font-size="18" font-weight="500" fill="#3a7bbf" text-anchor="middle" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">일</text>
+<rect x="270" y="400" width="140" height="60" rx="12" fill="#ffffff" stroke="#2f80d0" stroke-width="4"/><rect x="282" y="410" width="50" height="22" rx="10" fill="#8cc4ee"/>
+<rect x="80" y="508" width="170" height="46" rx="23" fill="#d6ecfb"/>
+<text x="165" y="539" font-size="20" font-weight="600" fill="#1b4f8a" text-anchor="middle" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">기상 시각 고정</text>
+<rect x="260" y="508" width="170" height="46" rx="23" fill="#d6ecfb"/>
+<text x="345" y="539" font-size="20" font-weight="600" fill="#1b4f8a" text-anchor="middle" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">주말에도 비슷하게</text>
+<rect x="440" y="508" width="170" height="46" rx="23" fill="#d6ecfb"/>
+<text x="525" y="539" font-size="20" font-weight="600" fill="#1b4f8a" text-anchor="middle" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">알람 미루기 줄이기</text>
+<rect x="660" y="160" width="480" height="410" rx="24" fill="#fff4e5" stroke="#f59a23" stroke-width="4"/>
+<rect x="660" y="160" width="480" height="76" rx="24" fill="#f59a23"/><rect x="660" y="200" width="480" height="36" fill="#f59a23"/>
+<text x="900" y="210" font-size="30" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">먼저 확인이 필요한 신호</text>
+<circle cx="700" cy="291" r="10" fill="#f59a23"/>
+<text x="726" y="300" font-size="28" font-weight="600" fill="#6b3d00" text-anchor="start" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">낮에 참기 어려운 졸음</text>
+<circle cx="700" cy="401" r="10" fill="#f59a23"/>
+<text x="726" y="410" font-size="28" font-weight="600" fill="#6b3d00" text-anchor="start" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">자다가 숨이 멎는 것 같을 때</text>
+<rect x="0" y="600" width="1200" height="75" fill="#2f80d0"/>
+<text x="600" y="646" font-size="23" font-weight="500" fill="#ffffff" text-anchor="middle" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">좋은꿈참사랑한의원 · 02-815-7510 · 일반 건강 정보이며 진단·치료를 대신하지 않습니다</text>
+</svg>

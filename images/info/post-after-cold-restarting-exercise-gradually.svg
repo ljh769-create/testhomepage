@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="감기 뒤 운동, 가볍게 다시 시작해요">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8f4fd"/><stop offset="1" stop-color="#ffffff"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<rect x="0" y="0" width="1200" height="14" fill="#2f80d0"/>
+<text x="60" y="80" font-size="40" font-weight="700" fill="#1b4f8a" text-anchor="start" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">감기 뒤 운동, 가볍게 다시 시작해요</text>
+<text x="60" y="128" font-size="26" font-weight="400" fill="#3a7bbf" text-anchor="start" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">말을 할 수 있을 정도의 걷기부터</text>
+<rect x="60" y="160" width="560" height="410" rx="24" fill="#ffffff" stroke="#bcdcf5" stroke-width="3"/>
+<rect x="130" y="400" width="110" height="100" rx="8" fill="#8cc4ee"/><rect x="270" y="340" width="110" height="160" rx="8" fill="#5aa9e6"/><rect x="410" y="280" width="110" height="220" rx="8" fill="#2f80d0"/>
+<text x="185" y="445" font-size="20" font-weight="600" fill="#1b4f8a" text-anchor="middle" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">가벼운 걷기</text><text x="325" y="395" font-size="20" font-weight="600" fill="#ffffff" text-anchor="middle" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">조금 더</text><text x="465" y="335" font-size="20" font-weight="600" fill="#ffffff" text-anchor="middle" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">평소 운동</text>
+<path d="M140 220 L470 220" stroke="#2f80d0" stroke-width="5" stroke-dasharray="4 14" stroke-linecap="round"/><path d="M470 220 l-18 -12 m18 12 l-18 12" stroke="#2f80d0" stroke-width="5" fill="none" stroke-linecap="round"/>
+<text x="300" y="200" font-size="20" font-weight="600" fill="#3a7bbf" text-anchor="middle" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">몸의 반응을 보며 단계적으로</text>
+<rect x="80" y="508" width="170" height="46" rx="23" fill="#d6ecfb"/>
+<text x="165" y="539" font-size="20" font-weight="600" fill="#1b4f8a" text-anchor="middle" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">열 내린 뒤 며칠</text>
+<rect x="260" y="508" width="170" height="46" rx="23" fill="#d6ecfb"/>
+<text x="345" y="539" font-size="20" font-weight="600" fill="#1b4f8a" text-anchor="middle" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">수면·입맛 확인</text>
+<rect x="440" y="508" width="170" height="46" rx="23" fill="#d6ecfb"/>
+<text x="525" y="539" font-size="20" font-weight="600" fill="#1b4f8a" text-anchor="middle" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">다음 날 피로 기록</text>
+<rect x="660" y="160" width="480" height="410" rx="24" fill="#fff4e5" stroke="#f59a23" stroke-width="4"/>
+<rect x="660" y="160" width="480" height="76" rx="24" fill="#f59a23"/><rect x="660" y="200" width="480" height="36" fill="#f59a23"/>
+<text x="900" y="210" font-size="30" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">먼저 확인이 필요한 신호</text>
+<circle cx="700" cy="291" r="10" fill="#f59a23"/>
+<text x="726" y="300" font-size="28" font-weight="600" fill="#6b3d00" text-anchor="start" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">열이 다시 오르거나 숨참</text>
+<circle cx="700" cy="401" r="10" fill="#f59a23"/>
+<text x="726" y="410" font-size="28" font-weight="600" fill="#6b3d00" text-anchor="start" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">운동 중 가슴 통증·숨참</text>
+<rect x="0" y="600" width="1200" height="75" fill="#2f80d0"/>
+<text x="600" y="646" font-size="23" font-weight="500" fill="#ffffff" text-anchor="middle" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">좋은꿈참사랑한의원 · 02-815-7510 · 일반 건강 정보이며 진단·치료를 대신하지 않습니다</text>
+</svg>

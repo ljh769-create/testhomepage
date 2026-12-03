@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="아이 몸무게 걱정, 기록부터 시작해요">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8f4fd"/><stop offset="1" stop-color="#ffffff"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<rect x="0" y="0" width="1200" height="14" fill="#2f80d0"/>
+<text x="60" y="80" font-size="40" font-weight="700" fill="#1b4f8a" text-anchor="start" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">아이 몸무게 걱정, 기록부터 시작해요</text>
+<text x="60" y="128" font-size="26" font-weight="400" fill="#3a7bbf" text-anchor="start" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">또래 비교보다 아이 자신의 흐름을</text>
+<rect x="60" y="160" width="560" height="410" rx="24" fill="#ffffff" stroke="#bcdcf5" stroke-width="3"/>
+<line x1="110" y1="440" x2="560" y2="440" stroke="#bcdcf5" stroke-width="4"/><line x1="110" y1="440" x2="110" y2="190" stroke="#bcdcf5" stroke-width="4"/>
+<polyline points="130,410 220,380 310,340 400,320 490,280 545,255" fill="none" stroke="#2f80d0" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="130" cy="410" r="9" fill="#ffffff" stroke="#2f80d0" stroke-width="5"/><circle cx="220" cy="380" r="9" fill="#ffffff" stroke="#2f80d0" stroke-width="5"/><circle cx="310" cy="340" r="9" fill="#ffffff" stroke="#2f80d0" stroke-width="5"/><circle cx="400" cy="320" r="9" fill="#ffffff" stroke="#2f80d0" stroke-width="5"/><circle cx="490" cy="280" r="9" fill="#ffffff" stroke="#2f80d0" stroke-width="5"/><circle cx="545" cy="255" r="9" fill="#ffffff" stroke="#2f80d0" stroke-width="5"/>
+<text x="335" y="238" font-size="22" font-weight="600" fill="#3a7bbf" text-anchor="middle" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">아이 자신의 변화 흐름</text>
+
+<rect x="80" y="508" width="170" height="46" rx="23" fill="#d6ecfb"/>
+<text x="165" y="539" font-size="20" font-weight="600" fill="#1b4f8a" text-anchor="middle" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">식사·간식</text>
+<rect x="260" y="508" width="170" height="46" rx="23" fill="#d6ecfb"/>
+<text x="345" y="539" font-size="20" font-weight="600" fill="#1b4f8a" text-anchor="middle" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">잠·활동</text>
+<rect x="440" y="508" width="170" height="46" rx="23" fill="#d6ecfb"/>
+<text x="525" y="539" font-size="20" font-weight="600" fill="#1b4f8a" text-anchor="middle" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">최근 아팠던 일</text>
+<rect x="660" y="160" width="480" height="410" rx="24" fill="#fff4e5" stroke="#f59a23" stroke-width="4"/>
+<rect x="660" y="160" width="480" height="76" rx="24" fill="#f59a23"/><rect x="660" y="200" width="480" height="36" fill="#f59a23"/>
+<text x="900" y="210" font-size="30" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">먼저 확인이 필요한 신호</text>
+<circle cx="700" cy="291" r="10" fill="#f59a23"/>
+<text x="726" y="300" font-size="28" font-weight="600" fill="#6b3d00" text-anchor="start" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">체중 감소, 성장 멈춘 듯함</text>
+<circle cx="700" cy="401" r="10" fill="#f59a23"/>
+<text x="726" y="410" font-size="28" font-weight="600" fill="#6b3d00" text-anchor="start" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">구토·설사·복통, 열 지속</text>
+<rect x="0" y="600" width="1200" height="75" fill="#2f80d0"/>
+<text x="600" y="646" font-size="23" font-weight="500" fill="#ffffff" text-anchor="middle" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">좋은꿈참사랑한의원 · 02-815-7510 · 일반 건강 정보이며 진단·치료를 대신하지 않습니다</text>
+</svg>

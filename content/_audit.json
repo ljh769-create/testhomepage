@@ -4986,7 +4986,7 @@
  },
  {
   "tag": "진단",
-  "time": "2026-12-03 08:09",
+  "time": "2026-12-03 11:30",
   "base": "https://gooddreamclinic.com",
   "home_status": 200,
   "result": {
@@ -5713,7 +5713,7 @@
     {
      "name": "표(table) 사용",
      "status": "ok",
-     "why": "10/10 페이지"
+     "why": "9/10 페이지"
     },
     {
      "name": "감수자 표기(본문)",

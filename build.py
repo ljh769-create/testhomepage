@@ -1887,7 +1887,7 @@ def build_acupuncture():
             "<p class='lead'>침 치료는 아픈 부위에 직접 놓기도 하고, 한의학적 변증에 따라 손발처럼 떨어진 곳에 놓기도 합니다. "
             "침의 개수나 자극의 세기가 치료의 질을 정하지 않습니다. 지금 이 몸에 필요한 자리와 자극량을 고르는 것이 중요합니다.</p>"
             "<img class='photo soft wide' src='images/real/r3-treatment-room-beds-1.webp' alt='침상이 놓인 밝은 치료실과 안쪽 복도' width='1200' height='1600' loading='lazy'>"
-            "<h2>사암침</h2>"
+            "<h2>사암침은 어떤 침법인가요?</h2>"
             "<p>사암침은 오행과 경락의 원리로 혈자리를 고르는 조선시대부터 전해 온 침법입니다. 아픈 부위만 보지 않고 체온, 소화, 수면, 배설 같은 전신 상태를 함께 고려합니다. "
             "저희는 국소 치료와 전신 치료를 상황에 맞게 함께 씁니다. 전통 이론에 따른 설명과 현대 연구로 확인된 내용은 구분해서 말씀드립니다.</p>"
             "<p>어느 자리에 침을 놓을지는 진찰에서 정합니다. 좋은꿈참사랑한의원은 모든 분께 진맥을 하고, 잠·소화·몸의 온기·대소변을 함께 여쭌 뒤 그날의 자리와 자극을 고릅니다. "
@@ -1902,8 +1902,8 @@ def build_acupuncture():
             f"<section class='faqblock'><h2>자주 묻는 질문</h2>{faq}</section>"
             f"<p class='note'>감수: {E(CFG['clinic_name'])} 대표원장 이종호(한의사) · 마지막 확인 {TODAY} · 일반적인 건강 정보이며 진단·치료를 대신하지 않습니다. 문의 02-815-7510</p>"
             "</section>")
-    title = "침 치료·사암침"
-    desc = "좋은꿈참사랑한의원의 침 치료 안내: 아픈 부위와 손발처럼 떨어진 자리, 사암침, 복부 중심의 장부경락침, 지금 몸에 맞는 자리와 자극량을 고르는 방법과 침 맞은 뒤 주의할 점."
+    title = "사암침·침 치료"
+    desc = "사암침은 오행과 경락의 원리로 혈자리를 고르는 침법입니다. 좋은꿈참사랑한의원의 사암침, 복부 중심의 장부경락침, 지금 몸에 맞는 자리와 자극량을 고르는 방법과 침 맞은 뒤 주의할 점."
     ld = clinic_ld("acupuncture.html", f"{title} | {CFG['clinic_name']}", desc, "faq", {"mainEntity": faq_entities(body)})
     write(ROOT / "acupuncture.html", shell(f"{title} 안내 | {CFG['clinic_name']}", desc, 0, body, ld, "acupuncture.html", "website",
                                            hero=hero_html(0, "pain", title, "지금 이 몸에 필요한 자리와 자극량을 고릅니다", False, img="real/room-bed1.jpg")))

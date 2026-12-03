@@ -3588,5 +3588,15 @@
   "run_0805": "12/3 08:05 자동 실행 1회(Haiku 5.5, auto_prompt 전체 읽음, 서브에이전트 0·Opus 0, 점검 전용·메모리 'Haiku 글 대량 수정 금지' 따름): git fetch(origin 대비 0, 로컬 미푸시 24커밋)→pull 새 변경 없음→build.py 종료 0(발행 1,235·예정 824)→check_links 끊긴 링크 0(1,288쪽)→final_check 0→ad_check 0(차단 0)→site_audit --local --compare 네이버·구글·AEO·GEO 100·하락 없음→ga4_views·gsc_queries 갱신(GSC 28일 클릭 11·노출 262·검색어 24)→홈·today·sitemap 200→드립 앞 20편 검수 기록 20/20. 글·그림 수정 없음. 푸시 관문 닫힘(약 18분 뒤 열림 표시였으나 이 실행은 푸시 안 함: 미푸시 24커밋이 HEAD 에 함께 있어 push 하면 전부 배포됨). 월요일 표·저녁 자체평가(F)는 이 시각엔 해당 없음.",
   "run_0815": "완료(점검만, Haiku 5.5): 12/3 08:15 자동 실행 1회(Haiku 5.5, auto_prompt 전체 읽음, 서브에이전트 0·Opus 0, 점검 전용·메모리 'Haiku 글 대량 수정 금지' 따름): handoff 읽음→git fetch(origin 대비 뒤처짐 0, 로컬 미푸시 26커밋)→pull 새 변경 없음→build.py 종료 0(발행 1,235·예정 824)→check_links 끊긴 링크 0(1,288쪽)→final_check 0→ad_check 차단 0→site_audit --local --compare 네이버·구글·AEO·GEO 100·하락 없음→ga4_views·gsc_queries 갱신(GSC 28일 클릭 11·노출 262·검색어 24)→홈·today·sitemap 200→드립 앞 20편 검수 기록 20/20(다음 5편 전부 기록됨)→푸시 관문 닫힘(0시간 5분 남음)이라 푸시 안 함, 로컬 커밋만. 글·그림 수정 없음.",
   "run_0829": "점검: pull 새 변경 없음, build 0(발행 1,235·예정 824), 끊긴 링크 0, final 0, ad 차단 0, 감사 100×4 하락 없음, GA4·GSC 갱신. 푸시 관문 닫힘(2h53m)이라 푸시 안 함",
-  "run_0944": "12/3 12/03 09:44 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 점검만 — pull 새 변경 없음·build 완료(발행 1,236·예정 823)·끊긴 링크 0(1,289쪽)·final 0·ad_check 차단 0·site_audit --local --compare 100×4 하락 없음. 글 수정·그림·새 글 없음. 푸시 관문 닫힘이라 푸시 안 함."
+  "run_0944": "12/3 12/03 09:44 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 점검만 — pull 새 변경 없음·build 완료(발행 1,236·예정 823)·끊긴 링크 0(1,289쪽)·final 0·ad_check 차단 0·site_audit --local --compare 100×4 하락 없음. 글 수정·그림·새 글 없음. 푸시 관문 닫힘이라 푸시 안 함.",
+  "run_0959": {
+    "time": "2026-12-03 09:57",
+    "task": "점검만",
+    "gate": "closed",
+    "push": false,
+    "model": "Haiku 5.5",
+    "subagents": 0,
+    "opus": 0,
+    "note": "auto_prompt 전체 읽음. pull 새 변경 없음(로컬 미푸시 16커밋). build 종료0(발행 1,236·예정 823). check_links 끊긴 링크 0(1,289쪽). final 0. ad_check 차단 0. site_audit --local --compare 100×4 하락 없음. ga4_views·gsc_queries 갱신(서치콘솔 클릭 11·노출 262). 티로: Haiku 단계 목록 확인 완료, 정독은 12/4 Sonnet. 글 수정 없음. 푸시 관문 닫힘(1h25m 남음)."
+  }
 }

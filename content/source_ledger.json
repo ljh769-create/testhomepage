@@ -178,7 +178,20 @@
   ],
   "Bw1fhpE9zvEez": "2026-12-04 run0558-C 업무 대화 위주(설명 문장만 골라 확인), 반영할 일반 진료 설명 없음",
   "9HT2uk98Lu7Q7": "2026-12-04 run0558-C 업무·사적 대화, 반영 없음",
-  "oKvLvfv5J6AWD": "2026-12-04 run0558-C 정독, 기존 글과 겹치는 설명뿐이라 새 반영 없음"
+  "oKvLvfv5J6AWD": "2026-12-04 run0558-C 정독, 기존 글과 겹치는 설명뿐이라 새 반영 없음",
+  "8bHf18bGSfxBm": [
+   "guide/digestion/older-adult-constipation-guide.html"
+  ],
+  "Nhpsvcp5RHnNz": [
+   "guide/pain/chronic-low-back-pain-recurring-guide.html"
+  ],
+  "qZRud4v9egVS2": [
+   "guide/neuro/older-adult-low-energy-lying-down.html"
+  ],
+  "JX69hQVuKRvct": [
+   "guide/pain/ankle-fracture-rehab-after-cast.html",
+   "guide/pain/heel-pain-first-steps.html"
+  ]
  },
  "excluded": {
   "f6rKtWYFdu3BU": "2026-11-26 검토: 여러 한의사의 맥진 실습(원장님 강의 아님), 쓸 만한 요점은 pulse-guide·칼럼에 이미 있음",
@@ -392,6 +405,8 @@
   "CiVHxVKgHJTzx": "2026-12-04 전문 확인: 차트 프로그램 시연 강연(화자가 다른 강사로 보임), 반영 없음",
   "7eVHvYMaod69r": "2026-12-04 전문 확인: 책·차트 프로그램 강연(화자가 다른 강사로 보임), 반영 없음",
   "onZjTW91VwtGT": "2026-12-04 전문 확인: 외부 노무 강연·공연·주변 대화, 진료 설명 없음",
-  "ZS9eHms6Uebhr": "2026-12-04: 전문 정독, 인사·단편 대화만 있어 반영할 설명 없음"
+  "ZS9eHms6Uebhr": "2026-12-04: 전문 정독, 인사·단편 대화만 있어 반영할 설명 없음",
+  "KxNWSXjUujeyM": "2026-12-04 run0558-D 정독, 내부 업무·처방·판매 대화라 반영 없음",
+  "Z1r5H2b1TLmjy": "2026-12-04 run0558-D 정독, 업무·사적 대화와 개별 환자 상담, 반영 없음"
  }
 }

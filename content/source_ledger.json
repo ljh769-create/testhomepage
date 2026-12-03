@@ -115,6 +115,17 @@
   ],
   "saaj9JX8xFVkd": [
    "guide/insomnia/worry-keeps-me-awake.html"
+  ],
+  "1LUwM5AnUyMf2": [
+   "guide/neuro/chronic-fatigue.html",
+   "guide/pain/swimmers-shoulder-pain-after-swimming.html"
+  ],
+  "tNzEm4iyVMaKX": [
+   "guide/skin/recurrent-acne.html",
+   "guide/mental/exam-stress-focus.html",
+   "guide/mental/exam-candidate-anxiety-before-test.html",
+   "guide/pediatric/exam-teen-irritability-parents.html",
+   "guide/mental/body-life-mind-asked-together.html"
   ]
  },
  "excluded": {
@@ -316,6 +327,14 @@
   "c3xsCtRPe8zng": "2026-12-02: 통화 녹음 — 진료 설명 자료에서 제외(본문 열어 보지 않음)",
   "i6vBhKEh6jEdM": "2026-12-02: 통화 녹음 — 진료 설명 자료에서 제외(본문 열어 보지 않음)",
   "ds8YhrEB54KRc": "2026-12-02: 통화 녹음 — 진료 설명 자료에서 제외(본문 열어 보지 않음)",
-  "ocwnJ41NnVCuQ": "2026-12-02: 운영·치료 전략 회의 — 직원 회의라 제외(본문 열어 보지 않음)"
+  "ocwnJ41NnVCuQ": "2026-12-02: 운영·치료 전략 회의 — 직원 회의라 제외(본문 열어 보지 않음)",
+  "L8x8SrTzZKmMq": "2026-12-04: 직원 운영 회의와 개별 한약 상담(가격·개인 사정)뿐, 대상 분류에 옮길 일반 설명 없음",
+  "yUxtHzmX3tcGb": "2026-12-04: 공간·인력·근로조건 논의",
+  "qMp9JPKQpTBxC": "2026-12-04: 운영 회의·잡담 위주, 진료 구간은 화자 표시가 없어 원장 발언 확정 불가",
+  "KmyndK3mGmSwJ": "2026-12-04: 운영 회의 위주, 상담 구간은 화자 표시 없음(원장 확정 불가)",
+  "N4s9Lr6HfFVeQ": "2026-12-04: 운영·개인 대화 위주, 식사 조절 설명은 비만 분류(다른 담당)라 대상 분류 반영 없음",
+  "QkKKgDNgsNnTZ": "2026-12-04: 예약·운영 회의, 상담 구간은 통증·개별 복용 안내(가격 포함)라 반영 없음",
+  "vQzAYA7zZasr4": "2026-12-04: 매출·진료 프로세스 회의, 개별 상담(가격)·통증 위주라 반영 없음",
+  "RH2b9sfVNKUxr": "2026-12-04: 직원 채용·인센티브·가격 논의라 제외"
  }
 }

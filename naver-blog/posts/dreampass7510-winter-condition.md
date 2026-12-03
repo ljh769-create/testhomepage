@@ -199,7 +199,7 @@ review: pending
 
 진료 예약: 네이버 예약 https://booking.naver.com/booking/13/bizes/311933 · 전화 02-815-7510
 함께 읽으면 좋은 글(좋은꿈참사랑한의원 홈페이지)
-- 노량진 학원 강의실 냉난방 속에서 목이 칼칼하고 코가 마를 때: https://gooddreamclinic.com/guide/respiratory/noryangjin-lecture-room-dry-throat.html?utm_source=naver_blog&utm_medium=dreampass7510
-- 독서실 난방 때문에 코가 마르고 코피가 살짝 날 때: https://gooddreamclinic.com/guide/respiratory/reading-room-heater-dry-nose-bleed-student.html?utm_source=naver_blog&utm_medium=dreampass7510
-- 혼자 사는 수험생이 감기에 걸렸을 때 공부와 쉬기는 어떻게 정하나요?: https://gooddreamclinic.com/guide/respiratory/living-alone-student-cold-rest-plan.html?utm_source=naver_blog&utm_medium=dreampass7510
-- 수험생이 쉽게 지치고 집중이 오래가지 않을 때: https://gooddreamclinic.com/guide/pediatric/exam-student-stamina-focus-guide.html?utm_source=naver_blog&utm_medium=dreampass7510
+- 노량진 학원 강의실 냉난방 속에서 목이 칼칼하고 코가 마를 때: https://gooddreamclinic.com/guide/respiratory/noryangjin-lecture-room-dry-throat.html?utm_source=naver&utm_medium=blog&utm_campaign=dreampass7510
+- 독서실 난방 때문에 코가 마르고 코피가 살짝 날 때: https://gooddreamclinic.com/guide/respiratory/reading-room-heater-dry-nose-bleed-student.html?utm_source=naver&utm_medium=blog&utm_campaign=dreampass7510
+- 혼자 사는 수험생이 감기에 걸렸을 때 공부와 쉬기는 어떻게 정하나요?: https://gooddreamclinic.com/guide/respiratory/living-alone-student-cold-rest-plan.html?utm_source=naver&utm_medium=blog&utm_campaign=dreampass7510
+- 수험생이 쉽게 지치고 집중이 오래가지 않을 때: https://gooddreamclinic.com/guide/pediatric/exam-student-stamina-focus-guide.html?utm_source=naver&utm_medium=blog&utm_campaign=dreampass7510

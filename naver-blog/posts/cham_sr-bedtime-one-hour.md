@@ -166,7 +166,7 @@ review: pending
 
 진료 예약: 네이버 예약 https://booking.naver.com/booking/13/bizes/311933 · 전화 02-815-7510
 함께 읽으면 좋은 글(좋은꿈참사랑한의원 홈페이지)
-- 잠들기까지 오래 걸릴 때: https://gooddreamclinic.com/guide/insomnia/sleep-onset-difficulty.html?utm_source=naver_blog&utm_medium=cham_sr
-- 잠들기 전 목욕, 언제 어떻게: https://gooddreamclinic.com/guide/insomnia/bath-before-sleep.html?utm_source=naver_blog&utm_medium=cham_sr
-- 걱정 때문에 잠이 안 올 때: https://gooddreamclinic.com/guide/insomnia/worry-keeps-me-awake.html?utm_source=naver_blog&utm_medium=cham_sr
-- 불면·수면 안내: https://gooddreamclinic.com/sleep.html?utm_source=naver_blog&utm_medium=cham_sr
+- 잠들기까지 오래 걸릴 때: https://gooddreamclinic.com/guide/insomnia/sleep-onset-difficulty.html?utm_source=naver&utm_medium=blog&utm_campaign=cham_sr
+- 잠들기 전 목욕, 언제 어떻게: https://gooddreamclinic.com/guide/insomnia/bath-before-sleep.html?utm_source=naver&utm_medium=blog&utm_campaign=cham_sr
+- 걱정 때문에 잠이 안 올 때: https://gooddreamclinic.com/guide/insomnia/worry-keeps-me-awake.html?utm_source=naver&utm_medium=blog&utm_campaign=cham_sr
+- 불면·수면 안내: https://gooddreamclinic.com/sleep.html?utm_source=naver&utm_medium=blog&utm_campaign=cham_sr

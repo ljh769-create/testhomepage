@@ -159,7 +159,7 @@ review: pending
 
 진료 예약: 네이버 예약 https://booking.naver.com/booking/13/bizes/311933 · 전화 02-815-7510
 함께 읽으면 좋은 글(좋은꿈참사랑한의원 홈페이지)
-- 새벽에 일찍 깨는 잠, 어떻게 살필까: https://gooddreamclinic.com/guide/insomnia/waking-at-dawn.html?utm_source=naver_blog&utm_medium=cham_sr
-- 밤에 자꾸 시계를 보게 될 때: https://gooddreamclinic.com/guide/insomnia/clock-watching-at-night.html?utm_source=naver_blog&utm_medium=cham_sr
-- 수면 일기 쓰는 법: https://gooddreamclinic.com/guide/insomnia/how-to-keep-sleep-diary.html?utm_source=naver_blog&utm_medium=cham_sr
-- 코골이와 수면 무호흡: https://gooddreamclinic.com/guide/insomnia/snoring-sleep-apnea.html?utm_source=naver_blog&utm_medium=cham_sr
+- 새벽에 일찍 깨는 잠, 어떻게 살필까: https://gooddreamclinic.com/guide/insomnia/waking-at-dawn.html?utm_source=naver&utm_medium=blog&utm_campaign=cham_sr
+- 밤에 자꾸 시계를 보게 될 때: https://gooddreamclinic.com/guide/insomnia/clock-watching-at-night.html?utm_source=naver&utm_medium=blog&utm_campaign=cham_sr
+- 수면 일기 쓰는 법: https://gooddreamclinic.com/guide/insomnia/how-to-keep-sleep-diary.html?utm_source=naver&utm_medium=blog&utm_campaign=cham_sr
+- 코골이와 수면 무호흡: https://gooddreamclinic.com/guide/insomnia/snoring-sleep-apnea.html?utm_source=naver&utm_medium=blog&utm_campaign=cham_sr

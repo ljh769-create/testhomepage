@@ -166,7 +166,7 @@ review: pending
 
 진료 예약: 네이버 예약 https://booking.naver.com/booking/13/bizes/311933 · 전화 02-815-7510
 함께 읽으면 좋은 글(좋은꿈참사랑한의원 홈페이지)
-- 제가 환자분께 두 손목을 내어 달라고 하는 이유: https://gooddreamclinic.com/column-pulse.html?utm_source=naver_blog&utm_medium=hcning20
-- 진맥 안내: https://gooddreamclinic.com/pulse.html?utm_source=naver_blog&utm_medium=hcning20
-- 맥이 건너뛰는 느낌, 다음에 확인할 것: https://gooddreamclinic.com/guide/diagnosis/pulse-irregular-pause-noticed-next-check.html?utm_source=naver_blog&utm_medium=hcning20
-- 처음 오시는 분께: https://gooddreamclinic.com/first.html?utm_source=naver_blog&utm_medium=hcning20
+- 제가 환자분께 두 손목을 내어 달라고 하는 이유: https://gooddreamclinic.com/column-pulse.html?utm_source=naver&utm_medium=blog&utm_campaign=hcning20
+- 진맥 안내: https://gooddreamclinic.com/pulse.html?utm_source=naver&utm_medium=blog&utm_campaign=hcning20
+- 맥이 건너뛰는 느낌, 다음에 확인할 것: https://gooddreamclinic.com/guide/diagnosis/pulse-irregular-pause-noticed-next-check.html?utm_source=naver&utm_medium=blog&utm_campaign=hcning20
+- 처음 오시는 분께: https://gooddreamclinic.com/first.html?utm_source=naver&utm_medium=blog&utm_campaign=hcning20

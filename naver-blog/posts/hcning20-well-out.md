@@ -198,7 +198,7 @@ review: pending
 
 진료 예약: 네이버 예약 https://booking.naver.com/booking/13/bizes/311933 · 전화 02-815-7510
 함께 읽으면 좋은 글(좋은꿈참사랑한의원 홈페이지)
-- 허리가 아파서 왔는데 대변과 소변은 왜 묻나요?: https://gooddreamclinic.com/guide/diagnosis/diagnosis-why-ask-bowel-urine.html?utm_source=naver_blog&utm_medium=hcning20
-- 변비가 오래 이어질 때 한의원에서는 무엇을 먼저 묻나요?: https://gooddreamclinic.com/guide/digestion/chronic-constipation.html?utm_source=naver_blog&utm_medium=hcning20
-- 변이 늘 묽고 무른 만성 묽은 변은 어떻게 살피나요?: https://gooddreamclinic.com/guide/digestion/chronic-loose-stool-soft-bowel-guide.html?utm_source=naver_blog&utm_medium=hcning20
-- 설사·변비가 반복되는 과민성 장 증후군: https://gooddreamclinic.com/guide/digestion/irritable-bowel.html?utm_source=naver_blog&utm_medium=hcning20
+- 허리가 아파서 왔는데 대변과 소변은 왜 묻나요?: https://gooddreamclinic.com/guide/diagnosis/diagnosis-why-ask-bowel-urine.html?utm_source=naver&utm_medium=blog&utm_campaign=hcning20
+- 변비가 오래 이어질 때 한의원에서는 무엇을 먼저 묻나요?: https://gooddreamclinic.com/guide/digestion/chronic-constipation.html?utm_source=naver&utm_medium=blog&utm_campaign=hcning20
+- 변이 늘 묽고 무른 만성 묽은 변은 어떻게 살피나요?: https://gooddreamclinic.com/guide/digestion/chronic-loose-stool-soft-bowel-guide.html?utm_source=naver&utm_medium=blog&utm_campaign=hcning20
+- 설사·변비가 반복되는 과민성 장 증후군: https://gooddreamclinic.com/guide/digestion/irritable-bowel.html?utm_source=naver&utm_medium=blog&utm_campaign=hcning20

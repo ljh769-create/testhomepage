@@ -174,7 +174,7 @@ review: pending
 
 진료 예약: 네이버 예약 https://booking.naver.com/booking/13/bizes/311933 · 전화 02-815-7510
 함께 읽으면 좋은 글(좋은꿈참사랑한의원 홈페이지)
-- 교통사고 진료 안내: https://gooddreamclinic.com/guide/accident/index.html?utm_source=naver_blog&utm_medium=dream7510
-- 교통사고 뒤 운동, 언제 어떻게 다시 시작할까: https://gooddreamclinic.com/guide/accident/accident-care-return-to-exercise-steps.html?utm_source=naver_blog&utm_medium=dream7510
-- 사고 뒤 놀란 마음과 잠: https://gooddreamclinic.com/guide/accident/accident-anxiety-sleep.html?utm_source=naver_blog&utm_medium=dream7510
-- 사고 뒤 턱이 불편할 때: https://gooddreamclinic.com/guide/accident/accident-jaw-tmj-pain-after-collision.html?utm_source=naver_blog&utm_medium=dream7510
+- 교통사고 진료 안내: https://gooddreamclinic.com/guide/accident/index.html?utm_source=naver&utm_medium=blog&utm_campaign=dream7510
+- 교통사고 뒤 운동, 언제 어떻게 다시 시작할까: https://gooddreamclinic.com/guide/accident/accident-care-return-to-exercise-steps.html?utm_source=naver&utm_medium=blog&utm_campaign=dream7510
+- 사고 뒤 놀란 마음과 잠: https://gooddreamclinic.com/guide/accident/accident-anxiety-sleep.html?utm_source=naver&utm_medium=blog&utm_campaign=dream7510
+- 사고 뒤 턱이 불편할 때: https://gooddreamclinic.com/guide/accident/accident-jaw-tmj-pain-after-collision.html?utm_source=naver&utm_medium=blog&utm_campaign=dream7510

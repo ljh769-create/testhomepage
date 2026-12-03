@@ -166,7 +166,7 @@ review: pending
 
 진료 예약: 네이버 예약 https://booking.naver.com/booking/13/bizes/311933 · 전화 02-815-7510
 함께 읽으면 좋은 글(좋은꿈참사랑한의원 홈페이지)
-- 자고 일어나면 목이 아픈 것은 베개 때문일까요: https://gooddreamclinic.com/guide/pain/neck-pain-after-sleeping.html?utm_source=naver_blog&utm_medium=dream7510
-- 목 담·목 염좌가 자꾸 반복될 때는 어떻게 살피나요: https://gooddreamclinic.com/guide/pain/recurrent-neck-crick-sprain.html?utm_source=naver_blog&utm_medium=dream7510
-- 아침에 일어나자마자 머리가 무겁고 아플 때: https://gooddreamclinic.com/guide/neuro/heavy-head-on-waking-pillow-snoring.html?utm_source=naver_blog&utm_medium=dream7510
-- 상도동·노량진 추나요법 안내: https://gooddreamclinic.com/guide/chuna/index.html?utm_source=naver_blog&utm_medium=dream7510
+- 자고 일어나면 목이 아픈 것은 베개 때문일까요: https://gooddreamclinic.com/guide/pain/neck-pain-after-sleeping.html?utm_source=naver&utm_medium=blog&utm_campaign=dream7510
+- 목 담·목 염좌가 자꾸 반복될 때는 어떻게 살피나요: https://gooddreamclinic.com/guide/pain/recurrent-neck-crick-sprain.html?utm_source=naver&utm_medium=blog&utm_campaign=dream7510
+- 아침에 일어나자마자 머리가 무겁고 아플 때: https://gooddreamclinic.com/guide/neuro/heavy-head-on-waking-pillow-snoring.html?utm_source=naver&utm_medium=blog&utm_campaign=dream7510
+- 상도동·노량진 추나요법 안내: https://gooddreamclinic.com/guide/chuna/index.html?utm_source=naver&utm_medium=blog&utm_campaign=dream7510

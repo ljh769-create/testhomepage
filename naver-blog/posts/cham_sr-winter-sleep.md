@@ -157,7 +157,7 @@ review: pending
 
 진료 예약: 네이버 예약 https://booking.naver.com/booking/13/bizes/311933 · 전화 02-815-7510
 함께 읽으면 좋은 글(좋은꿈참사랑한의원 홈페이지)
-- 겨울 아침, 일어나기 힘들 때: https://gooddreamclinic.com/guide/insomnia/winter-morning-hard-to-wake.html?utm_source=naver_blog&utm_medium=cham_sr
-- 발이 차서 잠들기 어려울 때: https://gooddreamclinic.com/guide/insomnia/cold-feet-sleep.html?utm_source=naver_blog&utm_medium=cham_sr
-- 동지 무렵, 기상 리듬 맞추기: https://gooddreamclinic.com/guide/insomnia/winter-solstice-wake-rhythm.html?utm_source=naver_blog&utm_medium=cham_sr
-- 밤에 소변 때문에 깰 때: https://gooddreamclinic.com/guide/insomnia/night-urination-sleep.html?utm_source=naver_blog&utm_medium=cham_sr
+- 겨울 아침, 일어나기 힘들 때: https://gooddreamclinic.com/guide/insomnia/winter-morning-hard-to-wake.html?utm_source=naver&utm_medium=blog&utm_campaign=cham_sr
+- 발이 차서 잠들기 어려울 때: https://gooddreamclinic.com/guide/insomnia/cold-feet-sleep.html?utm_source=naver&utm_medium=blog&utm_campaign=cham_sr
+- 동지 무렵, 기상 리듬 맞추기: https://gooddreamclinic.com/guide/insomnia/winter-solstice-wake-rhythm.html?utm_source=naver&utm_medium=blog&utm_campaign=cham_sr
+- 밤에 소변 때문에 깰 때: https://gooddreamclinic.com/guide/insomnia/night-urination-sleep.html?utm_source=naver&utm_medium=blog&utm_campaign=cham_sr

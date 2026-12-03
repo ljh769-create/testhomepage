@@ -164,7 +164,7 @@ review: pending
 
 진료 예약: 네이버 예약 https://booking.naver.com/booking/13/bizes/311933 · 전화 02-815-7510
 함께 읽으면 좋은 글(좋은꿈참사랑한의원 홈페이지)
-- 손발이 찬 분들을 위한 안내: https://gooddreamclinic.com/guide/women/cold-hands-feet.html?utm_source=naver_blog&utm_medium=hcning20
-- 손가락이 하얗게 변할 때, 레이노 현상: https://gooddreamclinic.com/guide/neuro/raynaud-phenomenon-white-fingers-cold.html?utm_source=naver_blog&utm_medium=hcning20
-- 몸이 찬 체질, 양허란 무엇인가요: https://gooddreamclinic.com/guide/diagnosis/yang-deficiency-cold-body-meaning.html?utm_source=naver_blog&utm_medium=hcning20
-- 위는 뜨겁고 아래는 찬 상열하한: https://gooddreamclinic.com/guide/diagnosis/upper-heat-lower-cold-sangyeol-haham-meaning.html?utm_source=naver_blog&utm_medium=hcning20
+- 손발이 찬 분들을 위한 안내: https://gooddreamclinic.com/guide/women/cold-hands-feet.html?utm_source=naver&utm_medium=blog&utm_campaign=hcning20
+- 손가락이 하얗게 변할 때, 레이노 현상: https://gooddreamclinic.com/guide/neuro/raynaud-phenomenon-white-fingers-cold.html?utm_source=naver&utm_medium=blog&utm_campaign=hcning20
+- 몸이 찬 체질, 양허란 무엇인가요: https://gooddreamclinic.com/guide/diagnosis/yang-deficiency-cold-body-meaning.html?utm_source=naver&utm_medium=blog&utm_campaign=hcning20
+- 위는 뜨겁고 아래는 찬 상열하한: https://gooddreamclinic.com/guide/diagnosis/upper-heat-lower-cold-sangyeol-haham-meaning.html?utm_source=naver&utm_medium=blog&utm_campaign=hcning20

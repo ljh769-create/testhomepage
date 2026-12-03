@@ -155,7 +155,7 @@ review: pending
 
 진료 예약: 네이버 예약 https://booking.naver.com/booking/13/bizes/311933 · 전화 02-815-7510
 함께 읽으면 좋은 글(좋은꿈참사랑한의원 홈페이지)
-- 거북목과 목 뒤 뻐근함은 한의원에서 어떻게 살피나요?: https://gooddreamclinic.com/guide/pain/forward-head-neck-stiffness.html?utm_source=naver_blog&utm_medium=dreampass7510
-- 오래 앉아 있으면 허리가 아플 때: https://gooddreamclinic.com/guide/pain/low-back-pain-sitting.html?utm_source=naver_blog&utm_medium=dreampass7510
-- 눈이 뻑뻑하고 쉽게 피로할 때: https://gooddreamclinic.com/guide/neuro/dry-eye-syndrome-eye-fatigue.html?utm_source=naver_blog&utm_medium=dreampass7510
-- 수험생이 쉽게 지치고 집중이 오래가지 않을 때: https://gooddreamclinic.com/guide/pediatric/exam-student-stamina-focus-guide.html?utm_source=naver_blog&utm_medium=dreampass7510
+- 거북목과 목 뒤 뻐근함은 한의원에서 어떻게 살피나요?: https://gooddreamclinic.com/guide/pain/forward-head-neck-stiffness.html?utm_source=naver&utm_medium=blog&utm_campaign=dreampass7510
+- 오래 앉아 있으면 허리가 아플 때: https://gooddreamclinic.com/guide/pain/low-back-pain-sitting.html?utm_source=naver&utm_medium=blog&utm_campaign=dreampass7510
+- 눈이 뻑뻑하고 쉽게 피로할 때: https://gooddreamclinic.com/guide/neuro/dry-eye-syndrome-eye-fatigue.html?utm_source=naver&utm_medium=blog&utm_campaign=dreampass7510
+- 수험생이 쉽게 지치고 집중이 오래가지 않을 때: https://gooddreamclinic.com/guide/pediatric/exam-student-stamina-focus-guide.html?utm_source=naver&utm_medium=blog&utm_campaign=dreampass7510

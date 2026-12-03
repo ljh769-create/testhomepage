@@ -535,15 +535,15 @@ SKIP_LINK = '<a class="skip" href="#main">본문 바로가기</a>'
 
 
 def sticky_bar(up=""):
-    """모바일(768px 미만) 하단 고정 바: 전화·네이버 예약·카톡 상담·오시는 길. 스크립트 없이 링크만(style.css .sbar).
+    """모바일(768px 미만) 하단 고정 바: 네이버 예약·전화·카톡 상담 3개(원장님 12/04). 스크립트 없이 링크만(style.css .sbar).
+    클릭은 comfort.js 가 기존 이름(booking_click·call_click·kakao_click, cta_position=sticky_bar)으로 GA4 에 남긴다.
     넓은 화면은 기존처럼 app-lite.js/app.js 의 .actbar(768~1023px)와 extras.js 의 둥근 버튼(1024px~)을 쓴다."""
     tel = re.sub(r"[^0-9+]", "", CFG["phone"])
     a = "data-link-location='sticky_bar'"
-    return ("<nav class='sbar' data-cta='sticky_bar' aria-label='전화·예약·상담·오시는 길 바로가기'>"
-            f"<a class='sb-tel' href='tel:{tel}' {a} aria-label='전화 {E(CFG['phone'])}'>전화</a>"
+    return ("<nav class='sbar' data-cta='sticky_bar' aria-label='네이버 예약·전화·카톡 상담 바로가기'>"
             f"<a class='sb-book' href='{BOOK_URL}' target='_blank' rel='noopener' {a}>네이버 예약</a>"
-            f"<a class='sb-kakao' href='{KAKAO_URL}' target='_blank' rel='noopener' {a}>카톡 상담</a>"
-            f"<a class='sb-map' href='{up}visit.html' {a}>오시는 길</a></nav>")
+            f"<a class='sb-tel' href='tel:{tel}' {a} aria-label='전화 {E(CFG['phone'])}'>전화<small>{E(CFG['phone'])}</small></a>"
+            f"<a class='sb-kakao' href='{KAKAO_URL}' target='_blank' rel='noopener' {a}>카톡 상담</a></nav>")
 
 
 def inject_ux():

@@ -158,7 +158,7 @@ review: pending
 
 진료 예약: 네이버 예약 https://booking.naver.com/booking/13/bizes/311933 · 전화 02-815-7510
 함께 읽으면 좋은 글(좋은꿈참사랑한의원 홈페이지)
-- 집에서 공부하기 시작한 뒤 낮잠이 늘고 밤잠이 늦어질 때: https://gooddreamclinic.com/guide/insomnia/winter-studying-at-home-instead-of-reading-room-sleep-rhythm.html?utm_source=naver_blog&utm_medium=dreampass7510
-- 수능이 끝나고 첫 아르바이트, 손목·허리·발바닥이 아플 때: https://gooddreamclinic.com/guide/pain/after-suneung-first-part-time-job-wrist-back-sole-pain.html?utm_source=naver_blog&utm_medium=dreampass7510
-- 배가 고프지 않아도 계속 먹게 되는 날: https://gooddreamclinic.com/guide/metabolic/emotional-eating-stress-binge.html?utm_source=naver_blog&utm_medium=dreampass7510
-- 불면·수면 안내: https://gooddreamclinic.com/sleep.html?utm_source=naver_blog&utm_medium=dreampass7510
+- 집에서 공부하기 시작한 뒤 낮잠이 늘고 밤잠이 늦어질 때: https://gooddreamclinic.com/guide/insomnia/winter-studying-at-home-instead-of-reading-room-sleep-rhythm.html?utm_source=naver&utm_medium=blog&utm_campaign=dreampass7510
+- 수능이 끝나고 첫 아르바이트, 손목·허리·발바닥이 아플 때: https://gooddreamclinic.com/guide/pain/after-suneung-first-part-time-job-wrist-back-sole-pain.html?utm_source=naver&utm_medium=blog&utm_campaign=dreampass7510
+- 배가 고프지 않아도 계속 먹게 되는 날: https://gooddreamclinic.com/guide/metabolic/emotional-eating-stress-binge.html?utm_source=naver&utm_medium=blog&utm_campaign=dreampass7510
+- 불면·수면 안내: https://gooddreamclinic.com/sleep.html?utm_source=naver&utm_medium=blog&utm_campaign=dreampass7510

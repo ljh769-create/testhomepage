@@ -186,7 +186,7 @@ review: pending
 
 진료 예약: 네이버 예약 https://booking.naver.com/booking/13/bizes/311933 · 전화 02-815-7510
 함께 읽으면 좋은 글(좋은꿈참사랑한의원 홈페이지)
-- 허리를 갑자기 삐끗했을 때: https://gooddreamclinic.com/guide/pain/acute-low-back-sprain.html?utm_source=naver_blog&utm_medium=dream7510
-- 아침에 일어날 때 허리가 뻣뻣하다면: https://gooddreamclinic.com/guide/pain/morning-low-back-pain-waking-stiff.html?utm_source=naver_blog&utm_medium=dream7510
-- 김장처럼 쪼그려 앉아 하는 일 뒤 허리·무릎: https://gooddreamclinic.com/guide/pain/kimjang-squat-floor-work-low-back-knee.html?utm_source=naver_blog&utm_medium=dream7510
-- 추나요법 안내: https://gooddreamclinic.com/guide/chuna/index.html?utm_source=naver_blog&utm_medium=dream7510
+- 허리를 갑자기 삐끗했을 때: https://gooddreamclinic.com/guide/pain/acute-low-back-sprain.html?utm_source=naver&utm_medium=blog&utm_campaign=dream7510
+- 아침에 일어날 때 허리가 뻣뻣하다면: https://gooddreamclinic.com/guide/pain/morning-low-back-pain-waking-stiff.html?utm_source=naver&utm_medium=blog&utm_campaign=dream7510
+- 김장처럼 쪼그려 앉아 하는 일 뒤 허리·무릎: https://gooddreamclinic.com/guide/pain/kimjang-squat-floor-work-low-back-knee.html?utm_source=naver&utm_medium=blog&utm_campaign=dream7510
+- 추나요법 안내: https://gooddreamclinic.com/guide/chuna/index.html?utm_source=naver&utm_medium=blog&utm_campaign=dream7510

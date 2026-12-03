@@ -170,7 +170,7 @@ review: pending
 
 진료 예약: 네이버 예약 https://booking.naver.com/booking/13/bizes/311933 · 전화 02-815-7510
 함께 읽으면 좋은 글(좋은꿈참사랑한의원 홈페이지)
-- 추나요법 안내: https://gooddreamclinic.com/guide/chuna/index.html?utm_source=naver_blog&utm_medium=dream7510
-- 목을 돌릴 때 뚝뚝 소리가 난다면: https://gooddreamclinic.com/guide/chuna/neck-cracking-sound-when-turning.html?utm_source=naver_blog&utm_medium=dream7510
-- 처음 오시는 분께: https://gooddreamclinic.com/first.html?utm_source=naver_blog&utm_medium=dream7510
-- 진료안내: https://gooddreamclinic.com/treatments.html?utm_source=naver_blog&utm_medium=dream7510
+- 추나요법 안내: https://gooddreamclinic.com/guide/chuna/index.html?utm_source=naver&utm_medium=blog&utm_campaign=dream7510
+- 목을 돌릴 때 뚝뚝 소리가 난다면: https://gooddreamclinic.com/guide/chuna/neck-cracking-sound-when-turning.html?utm_source=naver&utm_medium=blog&utm_campaign=dream7510
+- 처음 오시는 분께: https://gooddreamclinic.com/first.html?utm_source=naver&utm_medium=blog&utm_campaign=dream7510
+- 진료안내: https://gooddreamclinic.com/treatments.html?utm_source=naver&utm_medium=blog&utm_campaign=dream7510

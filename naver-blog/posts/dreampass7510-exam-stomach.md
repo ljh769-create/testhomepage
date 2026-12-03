@@ -147,7 +147,7 @@ D-7부터 D-5까지는 평소대로 드시되 야식과 폭식만 정리합니�
 
 진료 예약: 네이버 예약 https://booking.naver.com/booking/13/bizes/311933 · 전화 02-815-7510
 함께 읽으면 좋은 글(좋은꿈참사랑한의원 홈페이지)
-- 툭하면 체하고 급체가 되풀이될 때: https://gooddreamclinic.com/guide/digestion/frequent-chehae-adult-indigestion-guide.html?utm_source=naver_blog&utm_medium=dreampass7510
-- 아침마다 배가 꾸르륵거리고 급하게 화장실을 찾을 때: https://gooddreamclinic.com/guide/digestion/ibs-diarrhea-morning-urgency.html?utm_source=naver_blog&utm_medium=dreampass7510
-- 자주 체한다는 느낌, 식체는 무엇을 뜻하나요?: https://gooddreamclinic.com/guide/digestion/frequent-indigestion-sikche.html?utm_source=naver_blog&utm_medium=dreampass7510
-- 진맥 안내: https://gooddreamclinic.com/pulse.html?utm_source=naver_blog&utm_medium=dreampass7510
+- 툭하면 체하고 급체가 되풀이될 때: https://gooddreamclinic.com/guide/digestion/frequent-chehae-adult-indigestion-guide.html?utm_source=naver&utm_medium=blog&utm_campaign=dreampass7510
+- 아침마다 배가 꾸르륵거리고 급하게 화장실을 찾을 때: https://gooddreamclinic.com/guide/digestion/ibs-diarrhea-morning-urgency.html?utm_source=naver&utm_medium=blog&utm_campaign=dreampass7510
+- 자주 체한다는 느낌, 식체는 무엇을 뜻하나요?: https://gooddreamclinic.com/guide/digestion/frequent-indigestion-sikche.html?utm_source=naver&utm_medium=blog&utm_campaign=dreampass7510
+- 진맥 안내: https://gooddreamclinic.com/pulse.html?utm_source=naver&utm_medium=blog&utm_campaign=dreampass7510

@@ -162,7 +162,7 @@ review: pending
 
 진료 예약: 네이버 예약 https://booking.naver.com/booking/13/bizes/311933 · 전화 02-815-7510
 함께 읽으면 좋은 글(좋은꿈참사랑한의원 홈페이지)
-- 한약 안내: https://gooddreamclinic.com/guide/herbal/index.html?utm_source=naver_blog&utm_medium=hcning20
-- 한약을 짓는 곳, 원내 탕전실: https://gooddreamclinic.com/herbal-room.html?utm_source=naver_blog&utm_medium=hcning20
-- 한약과 간, 복용 전후에 궁금한 것: https://gooddreamclinic.com/guide/herbal/herbal-medicine-liver-worry-before-during.html?utm_source=naver_blog&utm_medium=hcning20
-- 한약 복용 중 독감 예방접종 일정: https://gooddreamclinic.com/guide/herbal/flu-vaccine-while-taking-herbal-medicine-schedule.html?utm_source=naver_blog&utm_medium=hcning20
+- 한약 안내: https://gooddreamclinic.com/guide/herbal/index.html?utm_source=naver&utm_medium=blog&utm_campaign=hcning20
+- 한약을 짓는 곳, 원내 탕전실: https://gooddreamclinic.com/herbal-room.html?utm_source=naver&utm_medium=blog&utm_campaign=hcning20
+- 한약과 간, 복용 전후에 궁금한 것: https://gooddreamclinic.com/guide/herbal/herbal-medicine-liver-worry-before-during.html?utm_source=naver&utm_medium=blog&utm_campaign=hcning20
+- 한약 복용 중 독감 예방접종 일정: https://gooddreamclinic.com/guide/herbal/flu-vaccine-while-taking-herbal-medicine-schedule.html?utm_source=naver&utm_medium=blog&utm_campaign=hcning20

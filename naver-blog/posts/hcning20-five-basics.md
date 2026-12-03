@@ -184,7 +184,7 @@ review: pending
 글: 좋은꿈참사랑한의원 대표원장 이종호(한의사)
 일반적인 건강 정보이며 진단·치료를 대신하지 않습니다. 치료 방법과 경과는 사람마다 다릅니다.
 함께 읽으면 좋은 글(좋은꿈참사랑한의원 홈페이지)
-- 제가 환자분께 두 손목을 내어 달라고 하는 이유: https://gooddreamclinic.com/column-pulse.html?utm_source=naver_blog&utm_medium=hcning20
-- 받은 건강을 단단히 지키는 일, 양생 이야기: https://gooddreamclinic.com/column-keep-health.html?utm_source=naver_blog&utm_medium=hcning20
-- 불면·수면 안내: https://gooddreamclinic.com/sleep.html?utm_source=naver_blog&utm_medium=hcning20
-- 처음 오시는 분께: https://gooddreamclinic.com/first.html?utm_source=naver_blog&utm_medium=hcning20
+- 제가 환자분께 두 손목을 내어 달라고 하는 이유: https://gooddreamclinic.com/column-pulse.html?utm_source=naver&utm_medium=blog&utm_campaign=hcning20
+- 받은 건강을 단단히 지키는 일, 양생 이야기: https://gooddreamclinic.com/column-keep-health.html?utm_source=naver&utm_medium=blog&utm_campaign=hcning20
+- 불면·수면 안내: https://gooddreamclinic.com/sleep.html?utm_source=naver&utm_medium=blog&utm_campaign=hcning20
+- 처음 오시는 분께: https://gooddreamclinic.com/first.html?utm_source=naver&utm_medium=blog&utm_campaign=hcning20

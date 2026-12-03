@@ -73,6 +73,6 @@ review: auto
 - 주소: 서울 동작구 만양로2길 2 신성빌딩 3층·5층 (7호선 상도역 3번 출구)
 - 진료시간: 평일 09:30~20:00 (점심 13:00~14:00) · 토·일·공휴일 09:30~15:00
 - 전화: 02-815-7510 · 네이버 예약 · 카카오톡 상담
-- 홈페이지 원문: https://gooddreamclinic.com/guide/herbal/sangdo-herbal-consult-what-to-bring.html?utm_source=naver_blog&utm_medium=blog&utm_campaign=guide&utm_content=sangdo-herbal-consult-what-to-bring
+- 홈페이지 원문: https://gooddreamclinic.com/guide/herbal/sangdo-herbal-consult-what-to-bring.html?utm_source=naver&utm_medium=blog&utm_campaign=blog&utm_campaign=guide&utm_content=sangdo-herbal-consult-what-to-bring
 
 *이 글은 일반적인 건강 정보이며 개인의 진단이나 치료를 대신하지 않습니다. 증상이 있거나 복용 중인 약이 있다면 진료를 통해 확인하세요. 사진은 좋은꿈참사랑한의원에서 직접 찍은 사진입니다.*

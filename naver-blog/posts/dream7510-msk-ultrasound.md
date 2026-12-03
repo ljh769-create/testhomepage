@@ -172,7 +172,7 @@ review: pending
 
 진료 예약: 네이버 예약 https://booking.naver.com/booking/13/bizes/311933 · 전화 02-815-7510
 함께 읽으면 좋은 글(좋은꿈참사랑한의원 홈페이지)
-- 초음파 화면에서는 무엇을 보나요: https://gooddreamclinic.com/guide/ultrasound/ultrasound-what-we-look-on-screen.html?utm_source=naver_blog&utm_medium=dream7510
-- 한의원에서 초음파 진단은 어떤 순서로 진행되나요: https://gooddreamclinic.com/guide/ultrasound/ultrasound-exam-visit-flow.html?utm_source=naver_blog&utm_medium=dream7510
-- 초음파 진찰 받는 날, 진통제·파스·핫팩은 어떻게 하나요: https://gooddreamclinic.com/guide/ultrasound/ultrasound-exam-day-painkiller-patch-hot-pack.html?utm_source=naver_blog&utm_medium=dream7510
-- 상도동·노량진 초음파 진단 안내: https://gooddreamclinic.com/guide/ultrasound/index.html?utm_source=naver_blog&utm_medium=dream7510
+- 초음파 화면에서는 무엇을 보나요: https://gooddreamclinic.com/guide/ultrasound/ultrasound-what-we-look-on-screen.html?utm_source=naver&utm_medium=blog&utm_campaign=dream7510
+- 한의원에서 초음파 진단은 어떤 순서로 진행되나요: https://gooddreamclinic.com/guide/ultrasound/ultrasound-exam-visit-flow.html?utm_source=naver&utm_medium=blog&utm_campaign=dream7510
+- 초음파 진찰 받는 날, 진통제·파스·핫팩은 어떻게 하나요: https://gooddreamclinic.com/guide/ultrasound/ultrasound-exam-day-painkiller-patch-hot-pack.html?utm_source=naver&utm_medium=blog&utm_campaign=dream7510
+- 상도동·노량진 초음파 진단 안내: https://gooddreamclinic.com/guide/ultrasound/index.html?utm_source=naver&utm_medium=blog&utm_campaign=dream7510

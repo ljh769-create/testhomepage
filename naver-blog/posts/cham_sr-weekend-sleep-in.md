@@ -166,7 +166,7 @@ review: pending
 
 진료 예약: 네이버 예약 https://booking.naver.com/booking/13/bizes/311933 · 전화 02-815-7510
 함께 읽으면 좋은 글(좋은꿈참사랑한의원 홈페이지)
-- 주말·휴가 늦잠 뒤 머리가 지끈거릴 때: https://gooddreamclinic.com/guide/neuro/weekend-sleep-in-headache-holiday.html?utm_source=naver_blog&utm_medium=cham_sr
-- 겨울 주말 종일 이불 속, 밤에 잠이 안 올 때: https://gooddreamclinic.com/guide/insomnia/winter-weekend-indoors-in-bed-all-day-night-insomnia.html?utm_source=naver_blog&utm_medium=cham_sr
-- 침대에 오래 누워 있으면 잠이 깊어질까요: https://gooddreamclinic.com/guide/insomnia/time-in-bed-too-long.html?utm_source=naver_blog&utm_medium=cham_sr
-- 불면·수면 안내: https://gooddreamclinic.com/sleep.html?utm_source=naver_blog&utm_medium=cham_sr
+- 주말·휴가 늦잠 뒤 머리가 지끈거릴 때: https://gooddreamclinic.com/guide/neuro/weekend-sleep-in-headache-holiday.html?utm_source=naver&utm_medium=blog&utm_campaign=cham_sr
+- 겨울 주말 종일 이불 속, 밤에 잠이 안 올 때: https://gooddreamclinic.com/guide/insomnia/winter-weekend-indoors-in-bed-all-day-night-insomnia.html?utm_source=naver&utm_medium=blog&utm_campaign=cham_sr
+- 침대에 오래 누워 있으면 잠이 깊어질까요: https://gooddreamclinic.com/guide/insomnia/time-in-bed-too-long.html?utm_source=naver&utm_medium=blog&utm_campaign=cham_sr
+- 불면·수면 안내: https://gooddreamclinic.com/sleep.html?utm_source=naver&utm_medium=blog&utm_campaign=cham_sr

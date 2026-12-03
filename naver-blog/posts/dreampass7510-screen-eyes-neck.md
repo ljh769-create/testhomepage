@@ -166,7 +166,7 @@ review: pending
 
 진료 예약: 네이버 예약 https://booking.naver.com/booking/13/bizes/311933 · 전화 02-815-7510
 함께 읽으면 좋은 글(좋은꿈참사랑한의원 홈페이지)
-- 인강을 오래 보면 눈이 뻑뻑하고 머리가 무거울 때는 어떻게 하나요?: https://gooddreamclinic.com/guide/neuro/online-lecture-eye-fatigue-heavy-head.html?utm_source=naver_blog&utm_medium=dreampass7510
-- 화면을 보다 고개를 들면 먼 곳 초점이 늦게 맞고 눈이 침침할 때는 어떻게 살피나요?: https://gooddreamclinic.com/guide/neuro/slow-eye-focus-blurry-after-screen.html?utm_source=naver_blog&utm_medium=dreampass7510
-- 거북목과 목 뒤 뻐근함은 한의원에서 어떻게 살피나요?: https://gooddreamclinic.com/guide/pain/forward-head-neck-stiffness.html?utm_source=naver_blog&utm_medium=dreampass7510
-- 모니터를 오래 보고 나면 눈이 뻑뻑하고 이마와 관자놀이가 아플 때는 어떻게 하나요?: https://gooddreamclinic.com/guide/neuro/eye-strain-headache-screen-work.html?utm_source=naver_blog&utm_medium=dreampass7510
+- 인강을 오래 보면 눈이 뻑뻑하고 머리가 무거울 때는 어떻게 하나요?: https://gooddreamclinic.com/guide/neuro/online-lecture-eye-fatigue-heavy-head.html?utm_source=naver&utm_medium=blog&utm_campaign=dreampass7510
+- 화면을 보다 고개를 들면 먼 곳 초점이 늦게 맞고 눈이 침침할 때는 어떻게 살피나요?: https://gooddreamclinic.com/guide/neuro/slow-eye-focus-blurry-after-screen.html?utm_source=naver&utm_medium=blog&utm_campaign=dreampass7510
+- 거북목과 목 뒤 뻐근함은 한의원에서 어떻게 살피나요?: https://gooddreamclinic.com/guide/pain/forward-head-neck-stiffness.html?utm_source=naver&utm_medium=blog&utm_campaign=dreampass7510
+- 모니터를 오래 보고 나면 눈이 뻑뻑하고 이마와 관자놀이가 아플 때는 어떻게 하나요?: https://gooddreamclinic.com/guide/neuro/eye-strain-headache-screen-work.html?utm_source=naver&utm_medium=blog&utm_campaign=dreampass7510

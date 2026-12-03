@@ -9,6 +9,7 @@
 - (이전 실행 기록) 12/04 01:4x 자동 실행(Haiku 5.5): B5 보강 4편(before-sleep-reading·knee-stairs-down·shockwave-guide·accident-dizziness-headache, 서브에이전트 2 Sonnet), 공유판 기록. 공유 작업 트리의 다른 미커밋 변경은 건드리지 않음.
 
 ## 최근 끝낸 일
+- 12/04 02:4x 자동 실행(Haiku 5.5, 서브에이전트 0·Opus 0, 점검 전용): build 발행 1,239·예정 820, 끊긴 링크 0(1,292쪽), final 0, ad_check 차단 0, site_audit --local --compare 네이버·구글·AEO·GEO 전부 100, 하락 없음, 홈·feed 200. push_gate check 는 0(3시간 지남)이지만 미푸시 60커밋(원장님 확인 대기)이 있어 푸시 안 함(로컬 기록 커밋만, 공유판 파일만 커밋).
 - 12/04 02:3x 자동 실행(Haiku 5.5, 서브에이전트 0·Opus 0, 점검 전용): 티로 auth_status 권한 미승인 재거절(정독 0, 원장님 승인 필요). build 발행 1,239·예정 820, 끊긴 링크 0(1,292쪽), final 통과, ad_check 차단 0, site_audit --local --compare 100×4 하락 없음, 사이트 홈·feed 200. push_gate check 는 0(3시간 지남)이지만 미푸시 59커밋이 원장님 확인 대기라 푸시 안 함(로컬 기록 커밋만).
 - 12/04 02:2x 자동 실행(Haiku 5.5, 서브에이전트 0·Opus 0, 점검 전용): 티로 auth_status 권한 미승인 재거절(정독 0, 원장님 승인 필요, 정독은 05:00 뒤 Sonnet 몫). build 발행 1,239·예정 820, 끊긴 링크 0(1,292쪽), final 통과, ad_check 차단 0, site_audit --local --compare 100×4 하락 없음. 푸시 안 함(미푸시 58커밋 원장님 확인 대기), 로컬 기록 커밋만.
 - 12/04 02:1x 자동 실행(Haiku 5.5, 서브에이전트 0·Opus 0, 점검 전용): 티로 auth_status 권한 미승인 재거절(정독 0, 원장님 승인 필요). build 발행 1,239·예정 820, 끊긴 링크 0(1,292쪽), final 0, ad_check 차단 0, site_audit --local --compare 100×4 하락 없음. 예정 1,092편 전부 검수 장부 기록 있음. push_gate check 0이지만 미푸시 57커밋이 원장님 확인 대기라 푸시 안 함(git push 는 미푸시 전체가 나가므로 쓰지 않음, 로컬 커밋만).

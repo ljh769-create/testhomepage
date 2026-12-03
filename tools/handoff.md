@@ -12,6 +12,7 @@
 - (이전 실행 기록) 12/04 01:4x 자동 실행(Haiku 5.5): B5 보강 4편(before-sleep-reading·knee-stairs-down·shockwave-guide·accident-dizziness-headache, 서브에이전트 2 Sonnet), 공유판 기록. 공유 작업 트리의 다른 미커밋 변경은 건드리지 않음.
 
 ## 최근 끝낸 일
+- 12/04 06시 자동 실행(Sonnet): 티로 8건 확인, 기존 글 6편 반영·교차 검수, 점검 통과, 로컬 커밋만(관문 닫힘). 남음: saaj·ASxx·QS81·b2v7·e1A2 전문 정독, 옛 excluded 노트 재검토.
 - 12/04 05:4x 자동 실행(Sonnet, 서브에이전트 동시 2 이하·Opus 0): 티로 12편 전문 정독 반영(L8x8·yUxt·1LUw·qMp9·Kmyn·N4s9·QkKK·vQzA·RH2b·tNzE·HTfL·yaPD), 교차 검수 뒤 남은 것은 첫 묶음 7편 + 둘째 묶음 3편(나머지 삭제). build·링크 0·final·ad·400점 통과, 로컬 커밋만(관문 닫힘). 남음: 다른 긴 노트·통화 정독, 네이버 블로그 12/12~18 예약.
 - 12/04 05:16 자동 실행(Sonnet, 서브에이전트 동시 2·Opus 0): 티로 녹음 발췌 정독, 예약·공개 글에 원장 설명 문단 반영 후 별도 교차 검수(남은 것 10편, 나머지는 검수에서 삭제). build 1240/819·끊긴 링크 0·final·ad_check 통과·100×4. 관문 닫힘(07:14 무렵)이라 로컬 커밋만. 남음: 긴 노트 전문 정독(HTfLRvgiZvvg8, yaPDnawBLVpcs 등), 네이버 블로그 12/12~18 예약.
 - 12/04 05:0x 맥미니 자동 실행(Sonnet): 티로 정독 시작(list_notes·get_note_transcript 는 허용됨, auth_status 만 거절이니 부르지 말 것). 기존 글 6편 반영 + 검색 노출 9편·사암침 보강, 교차 검수, 로컬 커밋 1832cf2f5(미배포, 다음 관문 때 배포). 블로그 예약은 안 함.

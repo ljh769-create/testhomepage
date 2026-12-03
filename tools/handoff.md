@@ -11,6 +11,7 @@
 - (이전 실행 기록) 12/04 01:4x 자동 실행(Haiku 5.5): B5 보강 4편(before-sleep-reading·knee-stairs-down·shockwave-guide·accident-dizziness-headache, 서브에이전트 2 Sonnet), 공유판 기록. 공유 작업 트리의 다른 미커밋 변경은 건드리지 않음.
 
 ## 최근 끝낸 일
+- 12/04 04:2x 자동 실행(Haiku 5.5, 서브에이전트 1 Sonnet 검수, Opus 0): 티로 auth_status 권한 미승인 거절(정독 0, 원장님 승인 필요). 미검수 Haiku 수정 4쪽(bulk-metabolic-accident-first·shockwave-guide 글, accident-dizziness-headache·shockwave-guide 가이드)을 Sonnet 독립 검수 → 전부 통과(문제 0). build 발행 1,240·예정 819, 끊긴 링크 0(1,293쪽), final·ad_check 통과, site_audit --local --compare 100×4 하락 없음. push_gate 열림 → 미푸시 76커밋 푸시(e9b24eba7..83b892be4), push_gate done 기록, 2분 뒤 indexnow 실행. 공유 작업 트리의 미커밋 변경(171개)은 건드리지 않음.
 - 12/04 04:07 자동 실행(Haiku 5.5, 서브에이전트 0·Opus 0, 점검 전용): 티로 auth_status 가 "권한 미승인"으로 거절(정독 0, 원장님 승인 필요 — 최우선 과제 계속 막힘). build 발행 1,240·예정 819, 끊긴 링크 0(1,293쪽), final·ad_check 통과, site_audit --local --compare 네이버·구글·AEO·GEO 전부 100, 하락 없음. push_gate check 는 0이지만 미푸시 75커밋에 교차 검수 안 된 Haiku 수정이 섞여 있어 푸시 안 함(HEAD:main 누출 방지). 공유판 기록만 로컬 커밋.
 - 12/04 03:5x 자동 실행(Haiku 5.5, 서브에이전트 0·Opus 0, 점검 전용): 티로 auth_status 가 이번에도 "권한 미승인"으로 거절(정독 0, 원장님 승인 필요). push_gate check 는 0이지만 미푸시 73커밋에 교차 검수 안 된 Haiku 수정이 섞여 있어 푸시 안 함(HEAD:main 누출 방지). 공유판 기록만 로컬 커밋.
 - 12/04 03:5x 자동 실행(Haiku 5.5, 서브에이전트 0·Opus 0, 점검 전용): 티로 auth_status 다시 '권한 미승인' 거절(정독 0, 원장님 승인 필요). build 발행 1,239·예정 820, 끊긴 링크 0(1,292쪽), final 통과, ad_check 차단 0, site_audit --local --compare 100×4 하락 없음. push_gate check 는 0이지만 미푸시 72커밋에 교차 검수 안 된 Haiku 수정(안내 그림·글 보강)이 섞여 있어 푸시 안 함(HEAD:main 누출 방지). 로컬 기록 커밋만.

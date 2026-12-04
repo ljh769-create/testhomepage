@@ -13,6 +13,7 @@
 - (이전 실행 기록) 12/04 01:4x 자동 실행(Haiku 5.5): B5 보강 4편(before-sleep-reading·knee-stairs-down·shockwave-guide·accident-dizziness-headache, 서브에이전트 2 Sonnet), 공유판 기록. 공유 작업 트리의 다른 미커밋 변경은 건드리지 않음.
 
 ## 최근 끝낸 일
+- 12/05 01:39~01:49 맥미니 자동 실행(Sonnet 5.5, 서브에이전트 동시 2·Opus 0): 오래된 검수 글 300편 재검수(문장 단위 수정), 새 티로 0건. 빌드·링크 0·final·ad·400점 통과, 로컬 커밋(미배포, 관문 02:20 무렵). naver-blog/ 손대지 않음.
 - 12/05 01:26~01:3x 맥미니 자동 실행(Sonnet 5.5, 서브에이전트 동시 2·Opus 0): 서치콘솔 노출 글 28편 + 오래된 검수 글 60편 재검수(소폭 수정), 새 티로 반영 0, 빌드·링크 0·final·ad·400점 통과, 로컬 커밋(미배포, 관문 02:20 무렵 뒤 첫 실행이 pull --rebase→빌드·점검→push→push_gate done→indexnow). 검수 에이전트 하나가 `rm /tmp/rv_*` 를 실행함 — /tmp 의 rv_ 파일이 필요했던 작업은 다시 만들 것. naver-blog/ 는 손대지 않음.
 - 12/05 01:2x 맥미니 자동 실행(Sonnet 5.5, 서브에이전트 2·Opus 0): 조회 상위 22편 재검수(6편 최소 수정), 새 티로 업무 통화 1건(반영 0). 빌드·링크 0·final·ad·400점 통과, 로컬 커밋(미배포). 관문(02:20 무렵) 뒤 첫 실행이 pull --rebase→빌드·점검→push→push_gate done→indexnow. noryangjin-instructor-standing-back-calf 의 "일주일에 두세 번 넘게 쥐" 강의 기준은 출처 미확인. naver-blog/ 손대지 않음.
 - 12/05 01:0x 맥미니 자동 실행(Sonnet 5.5, 서브에이전트 2·Opus 0): 조회 상위 35편 본문 그림 348장 점검, 22장 교체. 점검 통과, 로컬 커밋(미배포, 관문 02:20 무렵). 새 티로 0건. naver-blog/ 손대지 않음.

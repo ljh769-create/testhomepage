@@ -13,6 +13,7 @@
 - (이전 실행 기록) 12/04 01:4x 자동 실행(Haiku 5.5): B5 보강 4편(before-sleep-reading·knee-stairs-down·shockwave-guide·accident-dizziness-headache, 서브에이전트 2 Sonnet), 공유판 기록. 공유 작업 트리의 다른 미커밋 변경은 건드리지 않음.
 
 ## 최근 끝낸 일
+- 12/04 20:5x 자동 실행(Sonnet 5.5, 서브에이전트 1·Opus 0): 직전 '맥 먼저 짚어요' 치환분 교차 검수 — '맥부터 청해요' 10곳 고침. 새 티로 0건, 빌드·링크 0·final·ad·400점 통과, 로컬 커밋(미배포, 관문 23:18 무렵). 메인 폴더의 미커밋 그림·body-images.json 은 손대지 않음.
 - 12/04 20:4x 자동 실행(Sonnet 5.5, 서브에이전트 0·Opus 0): 새 티로는 1분 미만 통화 3건(미정독). 61번 반복되던 '맥 먼저 짚어요' 첫 문장을 여섯 꼴로 나눔(규칙 치환, 표본 diff 확인, 별도 교차 검수는 안 함). 빌드·링크 0·final·ad·400점 통과, 로컬 커밋(미배포, 관문 23:18 무렵).
 - 12/04 20:3x 자동 실행(Sonnet 5.5, 서브에이전트 0·Opus 0): 새 티로 반영 대상 0, '교차 검수 전' 3편(knee-pain-weight-loss-eating-first·yo-yo-rebound-diet-plateau-guide·menopause-transition) 오늘 추가 문단 검수 통과, 홈·today·사이트맵 200. 푸시 안 함(관문 23:18 무렵). 메인 폴더 미커밋 그림(삭제 8점 분 18파일 포함)·body-images.json 은 손대지 않음.
 - 12/04 19:5x~20:3x 자동 실행(Sonnet 5.5, 서브에이전트 0·Opus 0): 19:40 이후 새 티로는 47초 통화 1건(미정독). 관문이 열려 밀린 커밋 27건과 빌드 결과를 배포(bb2ae6f59), Actions 성공, indexnow 209개 주소, 실제 사이트 점검 4영역 100, 홈·새 페이지 200. 메인 폴더의 추적 안 되던 빌드 결과 1개(원격과 동일)는 지우고 맞춤. 미커밋 그림·body-images.json 은 손대지 않음.

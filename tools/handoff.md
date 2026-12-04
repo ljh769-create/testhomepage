@@ -17,6 +17,7 @@
 - (이전 실행 기록) 12/04 01:4x 자동 실행(Haiku 5.5): B5 보강 4편(before-sleep-reading·knee-stairs-down·shockwave-guide·accident-dizziness-headache, 서브에이전트 2 Sonnet), 공유판 기록. 공유 작업 트리의 다른 미커밋 변경은 건드리지 않음.
 
 ## 최근 끝낸 일
+- 12/05 04:14 자동 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 점검 1회. pull 새 변경 없음, build 발행 1,245·예정 814, 끊긴 링크 0(1,298쪽), final 0, ad_check 차단 0, 400점(네이버·구글·AEO·GEO 100) 하락 없음. 티로 권한 미승인 그대로(정독 0). 빌드 산출물과 auto_state 는 로컬 커밋만, 푸시 관문 닫힘(약 1시간 뒤) — 공유판은 이 상태에서 push 하면 미배포 커밋까지 올라가므로(12/2 누출 사고) 푸시 안 함.
 - 12/05 03:4x 자동 실행(Haiku 5.5, 서브에이전트 0): 티로 권한 재확인 미승인(정독 0). 공개 글 2,060편 검수 기록 누락 0 확인. 서치콘솔 8~30위 보강 후보 3편 선정(본문 수정 없음). 운영일지 기록.
 - 12/05 03:3x 자동 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 데이터 연결 갱신(`tools/ga4_views.py` → content/_views.json: 최근 28일 조회 497·카톡·예약·전화 클릭 18, `tools/gsc_queries.py` → content/_gsc.json: 11/05~12/02 클릭 12·노출 272). 보강 후보(노출 있고 순위 8~20위): cold-drinks-stomach-upset, diarrhea-after-meals, navel-pulsing-felt-lying-down-abdominal-exam. 글·블로그 손대지 않음(content/posts 는 재검수 중, naver-blog 는 다른 세션 미커밋 작업, 관문 닫힘). 운영일지 기록. 자동 실행 상태(auto_state.json) 미수정.
 - 12/05 03:22~03:3x 자동 실행(Haiku 5.5, 서브에이전트 최대 1·Opus 0): 점검만. 홈 200, 12/5~12/7 공개 예정 글 15편 검수 기록 확인, 로컬 감사 4영역 100. 글 수정·배포 없음(관문 05:20 무렵 닫힘, 로컬 main 미푸시 9커밋 — HEAD:main 푸시 금지). 운영일지 기록. 자동 실행 상태(auto_state.json)는 충돌 피해 안 고침.

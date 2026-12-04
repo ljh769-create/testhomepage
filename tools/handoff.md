@@ -28,6 +28,7 @@
 - (이전 실행 기록) 12/04 01:4x 자동 실행(Haiku 5.5): B5 보강 4편(before-sleep-reading·knee-stairs-down·shockwave-guide·accident-dizziness-headache, 서브에이전트 2 Sonnet), 공유판 기록. 공유 작업 트리의 다른 미커밋 변경은 건드리지 않음.
 
 ## 최근 끝낸 일
+- 12/05 06:45~06:58 맥미니 자동 실행(Sonnet 5.5, 서브에이전트 동시 2·Opus 0): 4/17~5/15 예정 글 142편 본문 그림 710장 점검, 17장 교체 — 예정 글 그림 점검 한 바퀴 끝. 새 티로는 통화뿐(제목만 확인, 정독 0). 홈 200, 빌드·링크 0·final·ad_check·검색 구조·400점 통과. 로컬 커밋(미배포) — 관문 열리면 pull --rebase→빌드·점검→push→push_gate done→indexnow. naver-blog/ 손대지 않음.
 - 12/05 06:25~06:39 맥미니 자동 실행(Sonnet 5.5, 서브에이전트 동시 2·Opus 0): 1/17~4/16 예정 글 450편 본문 그림 점검, 49장 교체. 티로는 읽힘(허용: list_notes·search_notes·get_note·get_note_transcript, auth_status 만 미허용 — 새벽 Haiku 실행의 '권한 거절'은 이것). 새 티로 반영 대상 0(기록된 통화 이후 새 노트 없음). 다음 그림 점검은 4/17 예정 글부터. 로컬 커밋(미배포) — 관문 열리면 pull --rebase→빌드·점검→push→push_gate done→indexnow. naver-blog/ 손대지 않음.
 - 12/05 05:4x 자동 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 티로 auth_status 권한 거절 6회째(정독 0, 원장님 승인 필요). pull(autostash) 새 변경 0. build 성공(발행 1,245·예정 814), 끊긴 링크 0(1,298쪽), final 0, ad_check 차단 0, site_audit --local --compare 네이버·구글·AEO·GEO 100 하락 없음. '노량진점'은 legalName·llms.txt 정식 명칭 설명만(허용 예외). 푸시 관문 닫힘(2시간 46분 남음)이라 푸시 안 함, 로컬 커밋만. naver-blog/ 미커밋 변경은 건드리지 않음.
 - 12/05 05:0x 자동 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 티로 auth_status 권한 거절 유지(재시도 1회, 정독 0, 원장님 승인 필요). pull 새 변경 0(로컬 미푸시 10커밋). build 성공(발행 1,245·예정 814), 끊긴 링크 0(1,298쪽), final 0, ad_check 차단 0, site_audit --local --compare 네이버·구글·AEO·GEO 100 하락 없음. 빌드 산출물 변경 없음(추적 파일 변경 0). 푸시 관문 닫힘(약 18분 남음)이라 로컬 커밋만. naver-blog/ 미커밋 변경은 건드리지 않음.

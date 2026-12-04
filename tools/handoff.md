@@ -6,7 +6,6 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
-- 12/04 14:3x 맥미니 자동 실행(Sonnet 5.5): **네이버 12/12~17 원고 8편 예약 거는 중**(블로그 크롬 9333~9336 사용 — 다른 실행은 이 창들과 naver-blog/post_sched.mjs 를 쓰지 말 것, 같은 8편 다시 걸지 말 것).
 - 12/04 08:5x 자동 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 메인 폴더 ~/hanui 가 다른 세션의 대화형 리베이스 중(content/_audit.json UU 충돌, 중단 흔적 .git/rebase-merge) — 손대지 않음, pull·빌드·푸시 보류. 티로 list_notes 100건 확인(최근 12/2~3 통화 위주 55건이 source_ledger 에 없음, 정독 0 — 통화는 비식별 필요). 관문 닫힘(1시간 24분). 이 공유판 커밋만 origin/main 위에 따로 올림.
 - (이전 실행 기록) 12/04 04:3x 자동 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 티로 auth_status '권한 미승인' 거절, 정독·목록 0. progress.md 에 기록만 함(공유 작업 트리 미커밋 변경은 건드리지 않음).
 - (이전 실행 기록) 12/04 04:0x 자동 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 티로 list_notes 11월 2페이지까지 확인(200건, 3페이지 이후 남음), 정독 0. 푸시 보류(미푸시 74커밋에 교차 검수 안 된 Haiku 수정분 포함, HEAD:main 누출 방지). 공유판·progress 기록만 로컬 커밋.
@@ -14,6 +13,7 @@
 - (이전 실행 기록) 12/04 01:4x 자동 실행(Haiku 5.5): B5 보강 4편(before-sleep-reading·knee-stairs-down·shockwave-guide·accident-dizziness-headache, 서브에이전트 2 Sonnet), 공유판 기록. 공유 작업 트리의 다른 미커밋 변경은 건드리지 않음.
 
 ## 최근 끝낸 일
+- 12/04 14:26~15:2x 맥미니 자동 실행(Sonnet 5.5, 서브에이전트 0·Opus 0): **네이버 12/12~17 8편 예약 완료**(로그인 계정 4개 확인, 네이버 예약 목록 대조). dream7510 12/12 12:00 뒤꿈치 첫발·12/15 12:00 발목 접질림 / hcning20 12/13 08:00 야식·12/16 08:00 건강검진 결과지 / dreampass7510 12/13 19:00 공부 졸음·12/16 19:00 시험긴장 / cham_sr 12/14 21:00 꿈·12/17 21:00 야간뇨. **다시 걸지 말 것.** 주의: post_sched.mjs 는 원고의 category 를 읽지 않으니 `--category=` 를 꼭 줄 것(첫 편이 '소개글'로 들어가 내가 건 그 1건만 지우고 다시 걸었음). 카드는 가린 사진으로 다시 그림. 티로 13시 이후 새 노트 반영 0. 글·홈페이지 배포 변경 없음.
 - 12/04 13:22~14:2x 자동 실행(Sonnet 5.5, 서브에이전트 동시 2·Opus 0): **auto-1155 배포 완료(c2f8b4675, 14:15, 사진 환자정보·가격·효과 문구 가림)** + 원인 소제목 2편, 400점, indexnow 155. 네이버 12/12~18 원고 8편 완성(블로그별 2편: cham_sr-vivid-dreams·night-urination, dream7510-heel-first-step·ankle-sprain-first-48h, dreampass7510-study-drowsiness·exam-nervous-heart, hcning20-late-night-eating·checkup-sheet) 독립 검수·ad_check 통과, **예약은 아직 안 함**(예약 가능한 실행/대화 세션에서 로그인 계정 확인 뒤). PREMIUM_BRIEF 의 옛 주차·추나 문구 갱신.
 - 12/04 13:1x 자동 실행(Sonnet 5.5, 서브에이전트 동시 2·Opus 0): 홈·사이트맵 200, 티로 12시 이후 새 노트는 짧은 통화뿐(반영 0). **공개 사진 재점검(real 75·gallery/herbpub 99장)** — explain-xray(MRI 환자정보 머리글)·gallery/entrance2(가격표·효능 배너)·room-hall1(효과 문구)·room-bed-hall·room-desk·room-consult3(금액 안내)·consult-tablet(NO.1) 가림, auto-1155 에 커밋(빌드·링크 0·ad_check·400점 통과). **아직 미배포 — 관문(14:1x) 뒤 첫 실행이 auto-1155 를 꼭 배포.** 남은 판단(원장님): team-smile·team-tray·staff-group1 TV 의 ○ 가린 대기자 이름, 같은 사진을 쓴 네이버 카드·이미 올라간 글의 그림.
 - 12/04 13:06~13:07 자동 실행(Sonnet 5.5, 서브에이전트 0·Opus 0): 홈·사이트맵 200, 비즈채널 정상(ELIGIBLE), GA4·서치콘솔 갱신(많이 본 글은 검수일 최신), 티로 12/4 12시 이후 새 노트는 18~71초 통화 3건뿐(미정독·반영 0), 네이버 초안 4편 ad_check 통과. 글·배포 변경 없음. auto-1155 는 아직 미배포 — 관문(14:1x 무렵) 열린 뒤 실행이 배포.

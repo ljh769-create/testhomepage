@@ -558,7 +558,7 @@
   },
   {
    "before": "시기별로",
-   "scene": "a car parked in a quiet underground garage seen from the side, soft overhead lights, calm atmosphere, no people, license plate not visible, no people's faces, no text, no logos"
+   "scene": "a quiet empty road lined with trees in soft evening light, soft window light, no people"
   },
   {
    "before": "사고 뒤 첫 몇",
@@ -5281,7 +5281,7 @@
   },
   {
    "before": "다시 오시는 날",
-   "scene": "a calendar-free tidy entryway with a tote bag and a folded memo on a small shelf, morning light, no people, no people's faces, no text, no numbers, no logos"
+   "scene": "a plain canvas tote bag hanging on a wooden peg by a door, soft window light, no people"
   },
   {
    "before": "메모를 쓰다 보면 본인이",
@@ -36787,6 +36787,1235 @@
    "scene": "A pair of light dumbbells and a resistance band on a yoga mat beside a gym water bottle, no people, no hands, no faces, no text, no letters, no numbers, no logos",
    "still": true,
    "done_still": true
+  }
+ ],
+ "frequent-cystitis-feeling-women": [
+  {
+   "before": "먼저 이렇게 여",
+   "scene": "A large glass of water and a bowl of cranberries on a sunny kitchen windowsill, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "일상에서 먼저 ",
+   "scene": "a bathroom sink with a glass of water and a small towel hanging nearby, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "얼마나 지켜보고",
+   "scene": "A glass of water and a folded white towel on a bedside table in soft morning light"
+  },
+  {
+   "before": "스스로 점검해 보세요",
+   "scene": "objects and setting only, absolutely no people and no body parts except possibly one hand: objects and setting only, no people, no hands, no legs, no feet, no text: a large glass pitcher of plain water with two glasses on a kitchen counter, warm morning light, pale wood and cream palette",
+   "still": true
+  },
+  {
+   "before": "한의원에서 함께 살필 수",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a soft heating pad in a cream cover on a bed beside a mug of warm barley tea, soft blue accents, bright airy daylight",
+   "still": true
+  }
+ ],
+ "fatigue-check-blood-test-when": [
+  {
+   "before": "맥으로 보는 피",
+   "scene": "a close-up of a person's wrist with a faint pulse visible, hand slightly curled, soft natural light, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "혈액검사는 이럴",
+   "scene": "A cup of warm barley tea and a small bowl of nuts on a wooden table by a window"
+  },
+  {
+   "before": "2주 동안 이렇",
+   "scene": "A sofa with a crumpled throw blanket and two weeks of afternoon light suggested by a wilting flower vase, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "먼저 이렇게 여쭙니다",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a bowl of warm porridge and a cup of tea on a bedside tray beside a folded blanket, soft diffused light, warm grey tones",
+   "still": true
+  },
+  {
+   "before": "얼마나 지켜보고, 언제",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a window seat with a soft cushion, a glass of water and a trailing plant, quiet afternoon sunlight, ivory and soft peach palette",
+   "still": true
+  }
+ ],
+ "eye-strain-headache-screen-work": [
+  {
+   "before": "왜 이런 불편이",
+   "scene": "a person sitting at a desk with a computer screen, squinting slightly, with a soft lamp lighting the workspace, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "일상에서 먼저 ",
+   "scene": "objects and setting only, absolutely no people and no body parts except possibly one hand: a person stretching their neck and shoulders while sitting at a desk, with a notebook and pen on the table, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "한의원에서 함께",
+   "scene": "A warm desk lamp beside a potted plant and a ceramic mug on a quiet wooden desk at dusk",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "먼저 이렇게 여쭙니다",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a bright desk with an adjustable lamp, folded round eyeglasses and a small plant by the window, bright morning sun, white and soft yellow palette",
+   "still": true
+  },
+  {
+   "before": "이렇게 기록해 오시면 상담이",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a warm folded cotton towel and a glass of water on a window ledge facing green trees, soft natural window light, white and beige palette",
+   "still": true
+  }
+ ],
+ "driving-right-after-treatment-check": [
+  {
+   "before": "자주 하는 오해",
+   "scene": "A parked car in a quiet lot under trees with leaves on the windshield in afternoon light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "일상에서 먼저 ",
+   "scene": "a person standing in a kitchen with a glass of water and a small bowl of herbal tea on the counter, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "얼마나 지켜보면",
+   "scene": "A wooden bench under autumn trees in a quiet park with soft afternoon light"
+  },
+  {
+   "before": "먼저 이렇게 여쭙니다",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a quiet driveway scene with a closed wooden gate, a stone path and a potted plant in morning light, soft natural window light, white and beige palette",
+   "still": true
+  },
+  {
+   "before": "한의원에서 함께 살필 수",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a wooden bench with a glass of water, a small dish of dried fruit and a folded cloth, warm grey tones, gentle morning light",
+   "still": true
+  }
+ ],
+ "driver-holding-urine-low-water-constipation": [
+  {
+   "before": "왜 이런 불편이",
+   "scene": "A plain glass flask of water on a wooden table by a window overlooking a quiet tree lined road",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "일상에서 먼저 ",
+   "scene": "a close-up of a hand holding a bottle of water and a small pack of fiber supplements on a kitchen counter, natural light, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "한의원에서 함께",
+   "scene": "a traditional Korean medicine cabinet with various herbal packages and a small bowl of steamed mugwort, soft lighting from a window, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "먼저 이렇게 여쭙니다",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a clear water bottle and a small cushion on a plain wooden bench seat, soft natural light, warm grey tones",
+   "still": true
+  },
+  {
+   "before": "이렇게 기록해 오시면 상담이",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a glass pitcher of water, a bowl of prunes and sliced pear on a bright kitchen table, soft natural window light, white and beige palette",
+   "still": true
+  }
+ ],
+ "dizziness-spinning-vs-lightheaded-describe": [
+  {
+   "before": "왜 이런 불편이",
+   "scene": "A spiral staircase seen from above in soft natural light, curving gently downward, calm and quiet with warm natural light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "일상에서 먼저 ",
+   "scene": "a close-up of a person's hands holding a cup of warm water and gently massaging their temples, in a simple living room with soft natural light, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "이렇게 기록해 ",
+   "scene": "A wooden spinning top and a glass of water on a white table in soft light"
+  },
+  {
+   "before": "먼저 이렇게 여쭙니다",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a round spinning wooden top and a glass of water on a plain table in front of a bright window, soft blue accents, white palette",
+   "still": true
+  },
+  {
+   "before": "한의원에서 함께 살필 수",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a sturdy wooden chair beside a bed with a glass water jug on the nightstand, gentle morning light, pale wood and cream palette",
+   "still": true
+  }
+ ],
+ "dinner-alcohol-sleep": [
+  {
+   "before": "먼저 이렇게 여",
+   "scene": "a kitchen table with a bowl of steaming rice, a side of vegetables, and a glass of water on a wooden surface under warm lighting, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "일상에서 먼저 ",
+   "scene": "A glass of warm water and a small unlit candle on a bedside table in evening light"
+  },
+  {
+   "before": "이렇게 기록해 ",
+   "scene": "a nightstand with a lamp, a glass of water, and a small notebook open on a folded blanket, under a window with soft light, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "한의원에서 함께 살필 수",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a quiet dining table with a bowl of warm vegetable soup, a wooden spoon and an empty glass of water under a pendant lamp, warm beige palette",
+   "still": true
+  }
+ ],
+ "designer-creative-pressure-restless-mind": [
+  {
+   "before": "왜 이런 불편이",
+   "scene": "a person sitting at a desk with a cluttered notebook and a stressed expression, focusing on a screen with scattered ideas, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "일상에서 먼저 ",
+   "scene": "a person holding a pen and writing in a notebook by a window with soft natural light, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "한의원에서 함께",
+   "scene": "A cluttered design desk with color swatches, a sketching easel and scattered paint brushes under a lamp at night, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "먼저 이렇게 여쭙니다",
+   "scene": "A glass jar of colored pencils and a potted plant on a pale desk by a window",
+   "still": true
+  },
+  {
+   "before": "이렇게 기록해 오시면 상담이",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a wooden walking path seen through a window with a rolled yoga mat and a cup of tea on the sill, bright airy daylight, sage green palette",
+   "still": true
+  }
+ ],
+ "deer-antler-lukyong-notes": [
+  {
+   "before": "먼저 이렇게 여",
+   "scene": "a person sitting on a traditional Korean wooden chair with a small bowl of herbs and a notebook in front of them, natural daylight streaming through a paper window, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "스스로 점검해 ",
+   "scene": "Dried herbs and sliced roots in small wooden bowls on a linen cloth in soft light"
+  },
+  {
+   "before": "한의원에서 함께",
+   "scene": "a traditional Korean herbal medicine cabinet with several small jars and a wooden tray, placed on a low table in a quiet study room, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "상담 전에 확인하면 좋은 것",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a wooden bowl of dried jujubes, goji berries and sliced ginger on a kitchen table, warm morning light, pale wood and cream palette",
+   "still": true
+  },
+  {
+   "before": "일상에서 먼저 해 볼 수",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a glass kettle and a ceramic cup of warm barley tea beside a wooden spoon on a tray, soft blue accents, bright airy daylight",
+   "still": true
+  }
+ ],
+ "courier-rider-handlebar-wrist-shoulder": [
+  {
+   "before": "먼저 이렇게 여",
+   "scene": "objects and setting only, absolutely no people and no body parts except possibly one hand: a person sitting on a motorcycle with hands on the handlebars, showing tense shoulder and wrist area, natural daylight, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "스스로 점검해 ",
+   "scene": "close-up of a person's right wrist and forearm with visible tension lines and slight swelling, soft indoor lighting, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "이렇게 기록해 ",
+   "scene": "objects and setting only, absolutely no people and no body parts except possibly one hand: a notebook on a desk with a pen and a small chart showing daily posture and pain tracking, natural light from the window, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "일상에서 먼저 ",
+   "scene": "A pair of soft work gloves and a folded warm scarf on a wooden bench by a sunny window",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "한의원에서 함께",
+   "scene": "A plain canvas delivery bag and a steel flask on a wooden bench in morning light",
+   "still": true,
+   "done_still": true
+  }
+ ],
+ "courier-meals-in-vehicle-rushed": [
+  {
+   "before": "왜 이런 불편이",
+   "scene": "A simple rice ball, boiled eggs and a banana on a linen cloth in warm light"
+  },
+  {
+   "before": "일상에서 먼저 ",
+   "scene": "A thermal lunch bag and a thermos placed on a parcel van seat beside stacked cardboard boxes in daylight, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "한의원에서 함께",
+   "scene": "A warm rice ball, a boiled egg and a banana on a small cloth on a van passenger seat in soft morning light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "먼저 이렇게",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a small lunch box holding plain rice and a boiled egg on a wooden table beside a cloth napkin, pale wood and soft blue accents, bright daylight",
+   "still": true
+  },
+  {
+   "before": "이렇게 기록해",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a stainless steel thermos and a folded cloth napkin on a bench by a sunny window, creamy neutral palette, diffused afternoon light",
+   "still": true
+  }
+ ],
+ "coffee-tea-during-herbal-medicine": [
+  {
+   "before": "먼저 이렇게 여",
+   "scene": "A cup of warm tea with a small green sprig on a white saucer on a marble table"
+  },
+  {
+   "before": "예를 들면 이런",
+   "scene": "a person's hands holding a cup of green tea with a small herbal medicine pouch on the table, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "스스로 점검해 ",
+   "scene": "A cup of coffee and a cup of herbal tea side by side on a wooden tray in soft light"
+  },
+  {
+   "before": "일상에서 먼저 해 볼 수",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a ceramic coffee mug and a white teapot sitting side by side on a wooden tray by a window, soft natural light, white and beige palette",
+   "still": true
+  },
+  {
+   "before": "지켜보고, 언제 확인하면",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a clear glass pitcher of plain water with lemon slices and a tumbler on a kitchen counter, bright daylight, pale wood palette",
+   "still": true
+  }
+ ],
+ "clinic-space-tour-text": [
+  {
+   "before": "상담실과 진료실",
+   "scene": "a modern consultation room with wooden desks, soft lighting, and a calm atmosphere, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "갖추고 있는 장",
+   "scene": "A calm waiting area with wooden benches, a tall leafy plant and warm light through frosted glass windows, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "오시는 길",
+   "scene": "A quiet path lined with yellow ginkgo trees in a park in autumn sunlight",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "먼저 이렇게 여쭙니다",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: two wooden chairs facing each other across a small round table with a teapot and empty cups, a potted ficus beside them, warm grey and ivory palette",
+   "still": true
+  },
+  {
+   "before": "이렇게 기록해 오시면 상담이",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a wooden tray with a kettle and a ceramic cup beside a window plant on a quiet pale wooden desk, soft blue accents, bright daylight",
+   "still": true
+  }
+ ],
+ "clinic-parking-and-car-access": [
+  {
+   "before": "왜 미리 확인하",
+   "scene": "a quiet residential side street with a row of trees and an empty parking space in soft morning light, cars blurred in the distance without plates, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "주차할 수 있는",
+   "scene": "An empty small parking lot beside low buildings with painted lines and potted trees, calm and quiet with warm natural light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "이용할 때 알아",
+   "scene": "A car key and a smartphone screen down on a cafe table beside a window overlooking a street, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "주차는 이렇게 확인하세요",
+   "scene": "A cloth tote bag hanging on a wooden peg beside a bright window",
+   "still": true
+  },
+  {
+   "before": "오시기 전에 챙겨 두면 좋은",
+   "scene": "objects and setting only, absolutely no people and no body parts except possibly one hand: objects and setting only, no people, no hands, no legs, no feet, no text: a rolled umbrella, a tote bag and a water bottle on an entryway bench, bright daylight, warm grey palette",
+   "still": true
+  }
+ ],
+ "clinic-departments-overview": [
+  {
+   "before": "진료과목과 살피",
+   "scene": "A calm wooden room with a herb drawer cabinet, cushions and a potted plant, bare walls"
+  },
+  {
+   "before": "진료는 이렇게 ",
+   "scene": "a person sitting on a comfortable chair with legs crossed, a warm cup of herbal tea placed beside them, soft lighting in a quiet consultation room, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "진료 시간과 연",
+   "scene": "A calm waiting room with two wooden chairs and a potted plant against a bare white wall",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "먼저 이렇게 여쭙니다",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a wooden table with two empty cushioned chairs and a ceramic teapot between them, soft natural window light, white and beige palette",
+   "still": true
+  },
+  {
+   "before": "이렇게 기록해 오시면 상담이",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a linen-covered tray with a wooden pencil cup and a small vase of dried flowers on a desk, warm grey tones, gentle morning light",
+   "still": true
+  }
+ ],
+ "chuna-exam-student-long-sitting-noryangjin": [
+  {
+   "before": "이런 분들을 자",
+   "scene": "A study hall with rows of empty partitioned desks and lamps glowing late at night, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "몰아서 세게보다",
+   "scene": "a close-up of hands adjusting a posture corrector on a chair, with a book open on the desk, soft natural light, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "얼마나 지켜보고",
+   "scene": "A simple wooden chair with a cushion and a pink exercise ball in a bright bare room",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "독서실 책상에서",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a plain study desk with a pen cup, a desk lamp and a seat cushion on a hard chair, soft sage green accents, calm bright room",
+   "still": true
+  },
+  {
+   "before": "좋은꿈참사랑한의원에",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a quiet study-room desk with a lumbar cushion on the chair, a coiled stretching band and a thermos of tea, soft lamp light, muted olive and beige palette",
+   "still": true
+  }
+ ],
+ "cholesterol-triglyceride-numbers-daily-life": [
+  {
+   "before": "이런 분들을 자",
+   "scene": "a person sitting at a kitchen table with a cup of tea and a tablet, looking concerned, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "걷기는 크게보다",
+   "scene": "A glass of water and a bowl of fresh green vegetables on a sunny kitchen counter"
+  },
+  {
+   "before": "얼마나 지켜보고",
+   "scene": "A pair of walking shoes beside a basket of mackerel, tofu and leafy greens on a kitchen floor, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "일주일, 이렇게 바꿔 보세요",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a glass cruet of olive oil, a bowl of walnuts and a plate of fresh vegetables on a counter, bright daylight, white and olive palette",
+   "still": true
+  },
+  {
+   "before": "먼저 이렇게 여쭙니다",
+   "scene": "A bowl of oats and fresh greens on a linen cloth beside a wooden cutting board",
+   "still": true
+  }
+ ],
+ "child-growth-spurt-leg-ache-night": [
+  {
+   "before": "왜 이런 불편이",
+   "scene": "a child's legs curled up on a bed, feet slightly raised, soft light from a window casting gentle shadows, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "먼저 이렇게 여",
+   "scene": "a parent sitting on a sofa with a child, both looking concerned, soft lighting from a lamp, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "일상에서 먼저 ",
+   "scene": "a child's feet on a floor with a small mat, light coming from a window, showing the soles of the feet, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "한의원에서 함께 살필 수",
+   "scene": "objects and setting only, absolutely no people and no body parts except possibly one hand: objects and setting only, absolutely no people and no body parts except possibly one hand: objects and setting only, no people, no hands, no legs, no feet, no text: a rolled soft blanket, a small bedside lamp and a wooden toy in a quiet bedroom, bright morning sun, white and soft yellow palette",
+   "still": true,
+   "skip": true
+  },
+  {
+   "before": "이렇게 기록해 오시면 상담이",
+   "scene": "A soft folded blanket and plain wooden cubes on a rug by a sunny window",
+   "still": true
+  }
+ ],
+ "child-frequent-colds-daycare": [
+  {
+   "before": "왜 이런 불편이",
+   "scene": "A folded small towel and a cup of warm water on a wooden table by a window"
+  },
+  {
+   "before": "일상에서 먼저 ",
+   "scene": "a child's hands holding a warm cup of herbal tea on a kitchen table, sunlight coming through the window, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "한의원에서 함께",
+   "scene": "a child's back view sitting on a treatment table in a traditional medicine clinic, soft lighting and herbal items on the table, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "먼저 이렇게 여쭙니다",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a small ceramic bowl of steamed pear with a spoon on a wooden tray, warm grey and linen palette, gentle diffused light",
+   "still": true
+  },
+  {
+   "before": "이렇게 기록해 오시면 상담이",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a wooden toy train on a play mat by a sunny window with a basket of soft blankets, pale wood and sage green palette, soft window light",
+   "still": true
+  }
+ ],
+ "child-bedwetting-school-age": [
+  {
+   "before": "왜 이런 불편이",
+   "scene": "a child's bed with a small nightlight on the bedside table, soft light casting a warm glow on the pillow and blanket, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "일상에서 먼저 ",
+   "scene": "a parent sitting on a cushioned chair by a low table, holding a cup of warm water and a notebook, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "한의원에서 함께",
+   "scene": "Dried herbs in a wooden compartment tray on a table in soft natural light"
+  },
+  {
+   "before": "이렇게 기록해 오시면 상담이",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a stack of clean folded cotton towels beside a wooden step stool in a bright bathroom corner with a potted plant, soft daylight, white and pale blue palette",
+   "still": true
+  }
+ ],
+ "busy-schedule-herbal-timing-talk": [
+  {
+   "before": "자주 하는 오해",
+   "scene": "A cup of herbal tea and a small plate of dried jujubes on a white desk by a window"
+  },
+  {
+   "before": "스스로 점검해 ",
+   "scene": "a person standing in a hallway with a small notebook in one hand and a cup of tea in the other, looking down at the notebook, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "한의원에서 함께",
+   "scene": "A herbal pouch tucked into the side pocket of a work tote beside a thermos on an office desk, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "먼저 이렇게 여쭙니다",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a ceramic cup of warm tea and a wooden tray with a small dish of dried persimmon on a kitchen table by a window, soft diffused light, ivory and soft peach palette",
+   "still": true
+  },
+  {
+   "before": "언제 다시 상의하면 좋을까요",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a short wooden table with a bowl of rice porridge, a glass of water and a folded napkin near a bright window, white and light oak palette",
+   "still": true
+  }
+ ],
+ "bring-other-hospital-test-results-how": [
+  {
+   "before": "검사 종류별로 ",
+   "scene": "A neat tote bag with a water bottle and folded scarf resting on a waiting bench beside a plant, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "한의원에서 함께",
+   "scene": "Two cushioned chairs by a round table with a potted plant in a bright quiet consultation corner, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "이렇게 기록해 ",
+   "scene": "A cup of green tea and a plain linen folder on a wooden table in soft light"
+  },
+  {
+   "before": "일상에서 먼저",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a canvas tote bag on a hallway chair beside a small plant and an umbrella, soft natural window light, white and beige palette",
+   "still": true
+  },
+  {
+   "before": "얼마나 지켜보고",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a lamp-lit table with a magnifying glass and a cup of tea, warm grey tones, gentle evening light",
+   "still": true
+  }
+ ],
+ "bring-mri-xray-to-visit": [
+  {
+   "before": "왜 검사 자료가",
+   "scene": "A large flat tote bag leaning against a wooden chair by an apartment door in soft morning light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "가져오면 좋은 ",
+   "scene": "A plain cloth tote bag and a blank white envelope on a wooden table by a window"
+  },
+  {
+   "before": "한의원에서 하는",
+   "scene": "A large envelope and a small CD case resting on a wooden table beside a tote bag, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "이렇게 기록해 ",
+   "scene": "A large flat tote bag leaning against a wooden chair by an apartment door in morning light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "이렇게 기록해 ",
+   "scene": "A canvas bag with a water bottle in its pocket resting on a waiting bench beside a plant, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  }
+ ],
+ "booking-naver-phone-kakao": [
+  {
+   "before": "왜 예약을 먼저",
+   "scene": "A cup of warm tea on a side table beside a pale blue armchair in soft daylight"
+  },
+  {
+   "before": "예약과 문의 방",
+   "scene": "A corded landline telephone on a wooden side table beside a small vase of flowers in warm light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "예약할 때 알려",
+   "scene": "A smartphone with a dark screen and a corded landline telephone on a wooden counter, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "한의원에서 함께 살필 수",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a wooden bench at a quiet bus stop with fallen autumn leaves, soft natural light, warm grey tones",
+   "still": true
+  },
+  {
+   "before": "이렇게 기록해 오시면 상담이",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: plain walking shoes beside an umbrella stand and a potted plant near a door, pale wood and soft blue accents",
+   "still": true
+  }
+ ],
+ "before-visit-tongue-preparation": [
+  {
+   "before": "자주 하는 오해",
+   "scene": "A cup of dark coffee and a plate of colored candies on a kitchen table in morning sun, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "일상에서 먼저 ",
+   "scene": "a wooden toothbrush resting beside a glass of water on a white bathroom counter, soft window light, no people"
+  },
+  {
+   "before": "한의원에서 함께",
+   "scene": "A glass of plain water and a toothbrush cup on a bright bathroom shelf, calm and quiet with warm natural light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "이런 경우입니다",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a bowl of plain boiled white rice and a cup of plain warm water on a wooden table, creamy neutral palette, diffused afternoon light",
+   "still": true
+  },
+  {
+   "before": "진료실에서 혀를",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a bathroom shelf with a glass of plain water and a soft toothbrush, a coffee cup set aside at the edge, bright morning light, white and pale aqua palette",
+   "still": true
+  }
+ ],
+ "after-acupuncture-daily-life-cautions": [
+  {
+   "before": "자주 하는 오해",
+   "scene": "a folded white towel and a cup of warm barley tea on a wooden stool, soft window light, no people"
+  },
+  {
+   "before": "일상에서 먼저 ",
+   "scene": "a person standing in a kitchen with a bowl of warm water and a soft towel, gently cleaning their face with a sponge, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "치료 뒤 시간대",
+   "scene": "a cup of warm tea beside a folded knit blanket on a sofa, soft window light, no people"
+  },
+  {
+   "before": "예를 들면 이런 경우입니다",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a clean bathroom shelf with a bar of soap, a wooden brush and a small plant, soft natural light, white palette",
+   "still": true
+  },
+  {
+   "before": "스스로 점검해 보세요",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a rolled yoga mat and a pair of light dumbbells resting beside a sunny living room window, gentle afternoon light, pale wood palette",
+   "still": true
+  }
+ ],
+ "acupuncture-bruise-soreness-what-to-know": [
+  {
+   "before": "왜 이런 반응이",
+   "scene": "A cold compress wrapped in a cloth on a wooden tray beside a glass of water, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "일상에서 먼저 ",
+   "scene": "a cup of amber tea beside a closed linen notebook and a pencil on a wooden table, soft window light, no people"
+  },
+  {
+   "before": "이렇게 기록해 ",
+   "scene": "A small notepad and pencil on a nightstand beside a softly glowing lamp, calm and quiet with warm natural light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "예를 들면 이런 경우입니다",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a soft cushion and a folded cotton cloth on a bedside table with a bowl of cool water and a small plant, calm daylight, white and light oak palette",
+   "still": true
+  },
+  {
+   "before": "따라 이렇게 살펴보세요",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a bowl of lukewarm water with a folded clean towel on a wooden stool by a window, soft diffused light, ivory and soft peach palette",
+   "still": true
+  }
+ ],
+ "accident-visit-timing-questions": [
+  {
+   "before": "왜 이런 불편이",
+   "scene": "a calm intersection at dusk with traffic lights glowing softly and wet asphalt reflecting the light, no vehicles in focus, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "한의원에서 상담",
+   "scene": "a person sitting on a cushion in a traditional Korean medicine clinic, looking calm and focused, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "이렇게 기록해 ",
+   "scene": "a closed linen notebook, a pencil and a glass of water on a wooden table, soft window light, no people"
+  },
+  {
+   "before": "한의원에서 함께 살필 수",
+   "scene": "objects and setting only, absolutely no people and no body parts except possibly one hand: objects and setting only, no people, no hands, no legs, no feet, no text: a quiet bedroom with a made bed, a neck pillow and a glass of water on the nightstand by a window, gentle morning light, white and beige palette",
+   "still": true
+  }
+ ],
+ "accident-passenger-back-seat": [
+  {
+   "before": "먼저 이렇게 여",
+   "scene": "The empty back seat of a car with a seatbelt and a cushion in soft afternoon light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "예를 들면 이런",
+   "scene": "an empty car front seat with a small folded blanket in calm daylight, soft window light, no people"
+  },
+  {
+   "before": "한의원에서 함께",
+   "scene": "a person sitting on a traditional Korean medical bed with a cup of herbal tea and a notebook on the table, soft natural light from a window, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "일상에서 먼저",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: the empty back seat of a parked car with a folded blanket and a plain cushion, seat belt buckled, warm honey tones, soft side light",
+   "still": true
+  },
+  {
+   "before": "이렇게 기록해",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a quiet entry hallway bench with neatly placed shoes and a folded cardigan, soft natural window light, white and beige palette",
+   "still": true
+  }
+ ],
+ "accident-day-after-stiffness-start": [
+  {
+   "before": "먼저 이렇게 여",
+   "scene": "a rolled warm towel on a pale sofa cushion, soft window light, no people"
+  },
+  {
+   "before": "예를 들면 이런",
+   "scene": "A rumpled bed in morning light with a warm pack on the nightstand, calm and quiet with warm natural light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "한의원에서 함께",
+   "scene": "a person sitting on a floor mat with a folded blanket and a small herbal medicine jar, facing away from the camera, natural light from a window, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "스스로 점검해 보세요",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a folded soft neck cushion on a sofa beside a rolled blanket and a lamp in a calm living room, soft natural window light, warm beige palette",
+   "still": true
+  },
+  {
+   "before": "이렇게 기록해 오시면 상담이",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a quiet bed with a folded quilt, a rolled towel and a glass of water on a nightstand, gentle morning light, white and beige palette",
+   "still": true
+  }
+ ],
+ "year-end-party-sleep": [
+  {
+   "before": "이런 분들을 자",
+   "scene": "a quiet dim bedroom with a neatly made bed and a small warm lamp, soft window light, no people",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "모임 전, 모임",
+   "scene": "A bowl of light soup and a glass of water on a table beside a coat hung by the door after a winter evening, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "연말이 지나간 ",
+   "scene": "A neatly made bed with fresh linens and a winter sunrise glowing through sheer curtains in early January, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "끊으시라는 말씀이 아닙니다",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a table with a few empty glasses of water and a bowl of clear soup under a soft lamp after a gathering, ivory and soft peach palette",
+   "still": true
+  },
+  {
+   "before": "좋은꿈참사랑한의원에 처음",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a neatly made bed with a folded duvet, a lamp turned low and a pitcher of water on the nightstand, soft diffused light, cream and sage green palette",
+   "still": true
+  }
+ ],
+ "winter-morning-hard-to-wake": [
+  {
+   "before": "이런 분들을 자",
+   "scene": "A thick duvet piled on a bed in a dark winter bedroom with faint blue light through frosty windows, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "겨울 아침, 일",
+   "scene": "a person in pajamas standing by a window, looking out at the snowy street with a warm cup of tea in hand, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "얼마나 지켜보고",
+   "scene": "a steaming cup of tea on a bedside table next to a rumpled duvet on a winter morning, soft window light, no people"
+  },
+  {
+   "before": "낮추어 정하고, 꾸준하게",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a wooden stool with a folded wool sweater beside a bed and a mug of warm tea, soft morning light, warm beige palette",
+   "still": true
+  },
+  {
+   "before": "맥도 겨울에는 조금 가라앉습",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a frosted window at pale winter sunrise, thick knitted blanket over a warm bed, steaming ginger tea on the sill, cool blue and cream palette",
+   "still": true
+  }
+ ],
+ "whiplash-injury-overview": [
+  {
+   "before": "먼저 이렇게 여",
+   "scene": "a quiet empty tree lined road in soft morning mist, soft window light, no people",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "상황별 예시",
+   "scene": "a person sitting on a bench outside, gently tapping their hand with a stick while looking at a notebook, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "얼마나 지켜보고",
+   "scene": "a car headrest and a soft neck pillow seen inside a parked car on an autumn street, no badges, no people, no hands, no faces, no text, no letters, no numbers, no logos, no labels",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "따라 살피는 점이 다릅니다",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a soft cervical neck pillow and a folded blanket on a bed beside a window, gentle morning light, white and beige palette",
+   "still": true
+  },
+  {
+   "before": "스스로 점검해 보세요",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a wooden chair with a rolled blanket placed behind its headrest and a water glass, soft blue accents, bright daylight",
+   "still": true
+  }
+ ],
+ "swelling-edema-when-to-see-doctor": [
+  {
+   "before": "왜 이런 불편이",
+   "scene": "a rolled towel and a small cushion on a wooden floor beside a basin of water, soft window light, no people"
+  },
+  {
+   "before": "일상에서 먼저 ",
+   "scene": "a person sitting on a low stool with both hands on their knees, gently massaging their legs, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "한의원에서 함께",
+   "scene": "a traditional Korean medicine cabinet with various herbs and a ceramic bowl on a wooden table, under warm lighting, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "먼저 이렇게 여쭙니다",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a glass of water and a bowl of steamed vegetables on a wooden table, pale wood and soft blue accents, calm daylight",
+   "still": true
+  },
+  {
+   "before": "이렇게 기록해 오시면 상담이",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a bright kitchen counter with a glass jug of water, a bowl of fruit and a woven basket, white and light oak palette",
+   "still": true
+  }
+ ],
+ "normal-weight-obesity-checkup": [
+  {
+   "before": "왜 이런 불편이",
+   "scene": "A plate of fried snacks next to a bowl of fresh salad on a kitchen table in daylight, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "확인해 볼 것",
+   "scene": "a simple bowl of vegetables, a glass of water and a rolled exercise mat on a table, soft window light, no people"
+  },
+  {
+   "before": "한의원에서 함께",
+   "scene": "a traditional Korean medicine cabinet with herbal ingredients and a wooden spoon, soft natural light, no face visible, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "이렇게 기록해 오시면 상담이",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a bowl of mixed salad with chickpeas and a glass of water on a wooden table beside a rolled yoga mat, bright daylight, sage palette",
+   "still": true
+  },
+  {
+   "before": "먼저 이렇게 여쭙니다",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a bowl of brown rice with steamed vegetables and grilled tofu on a wooden tray with a water glass, bright kitchen, green and beige palette",
+   "still": true
+  }
+ ],
+ "long-drive-back-leg": [
+  {
+   "before": "왜 이런 불편이",
+   "scene": "an empty car front seat with a small lumbar cushion in daylight, soft window light, no people"
+  },
+  {
+   "before": "일상에서 먼저 ",
+   "scene": "an empty wooden bench at a quiet rest area with trees at sunrise, soft window light, no people",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "한의원에서 함께",
+   "scene": "a person lying on a traditional Korean massage table with a blanket, one leg slightly raised, soft lighting from a desk lamp, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "먼저 이렇게 여",
+   "scene": "A highway rest area at dawn with an empty bench and a parked car with its door open, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "이렇게 기록해 ",
+   "scene": "A car seat with a lumbar cushion and a thermos in the cup holder in afternoon light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  }
+ ],
+ "joint-pain-ultrasound": [
+  {
+   "before": "초음파로 확인하",
+   "scene": "a rolled warm towel and a small cushion on a white bed, soft window light, no people"
+  },
+  {
+   "before": "초음파로 확인하",
+   "scene": "Soft knitted leg warmers folded on a wooden bench beside cushioned walking shoes, calm and quiet with warm natural light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "이런 분들을 자",
+   "scene": "An apartment stairwell with a sturdy handrail and soft light from a window, calm and quiet with warm natural light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "집에서 먼저 해 볼 것",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a soft kneeling pad and a rolled towel on a wooden floor by a window, warm grey and linen palette, gentle diffused light",
+   "still": true
+  },
+  {
+   "before": "얼마나 지켜보고, 언제",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a wooden chair and a walking cane in a sunlit hallway, pale wood and sage green palette, soft window light",
+   "still": true
+  }
+ ],
+ "how-much-water-metabolism": [
+  {
+   "before": "먼저 이렇게 여",
+   "scene": "A clear glass carafe of water with lemon slices on a sunny kitchen counter, calm and quiet with warm natural light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "일상에서 먼저 ",
+   "scene": "a person sitting at a desk with a water bottle and a notebook open on a laptop, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "한의원에서 함께",
+   "scene": "two plain glass jars of grain and a glass of water on a wooden counter, soft window light, no people"
+  },
+  {
+   "before": "내 몸에 맞는 양을 가늠하는",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: three glasses of water filled to different levels in a row on a kitchen counter, warm morning light, pale wood and cream palette",
+   "still": true
+  },
+  {
+   "before": "붓는 날에도 물을 함부로",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a tall glass of water beside a bowl of barley and a bowl of steamed red beans, soft blue accents, bright airy daylight",
+   "still": true
+  }
+ ],
+ "herbal-with-western-meds-foods": [
+  {
+   "before": "왜 먹고 있는 ",
+   "scene": "a kitchen counter with a bowl of herbs and a small bottle of medicine next to a notebook and pen, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "알려 주실 때 ",
+   "scene": "bowls of rice and vegetables with a plain ceramic teapot on a kitchen table, soft window light, no people",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "이렇게 기록해 ",
+   "scene": "a person placing a folded notebook and a small container of herbs into a medical bag at a wooden table, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "먼저 이렇게 여쭙니다",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a wooden tray with a glass of water, a small ceramic dish and a folded napkin beside a bowl of fruit, soft morning light, white and beige palette",
+   "still": true
+  },
+  {
+   "before": "한의원에서 함께 살필 수",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a kitchen table with a cutting board of sliced cucumber, an orange and a ceramic teapot, soft natural window light, cream palette",
+   "still": true
+  }
+ ],
+ "headache-weather-change": [
+  {
+   "before": "왜 이런 불편이",
+   "scene": "Dark rain clouds gathering over apartment rooftops seen through a window with raindrops, calm and quiet with warm natural light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "일상에서 먼저 ",
+   "scene": "a cup of green tea and a pencil beside a closed notebook near a rainy window, soft window light, no people"
+  },
+  {
+   "before": "한의원에서 함께",
+   "scene": "a traditional Korean medicine cabinet with various dried herbs and a small wooden scale on a wooden table, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "먼저 이렇게 여쭙니다",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a rainy window with water drops and a ceramic mug of warm tea on the sill, warm grey and linen palette, gentle diffused light",
+   "still": true
+  },
+  {
+   "before": "이렇게 기록해 오시면 상담이",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a window with grey clouds, a potted plant and a warm blanket on an armchair, pale wood and sage green palette, soft window light",
+   "still": true
+  }
+ ],
+ "exam-study-afternoon-slump": [
+  {
+   "before": "왜 이런 불편이",
+   "scene": "a wooden desk by a sunny window with a cup of tea and a small potted plant, soft window light, no people",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "일상에서 먼저 ",
+   "scene": "a cup of herbal tea on a wooden desk with a notebook and a small bowl of rice cakes, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "이렇게 기록해 ",
+   "scene": "a notebook open on a desk with a pen and a small jar of ginseng paste beside it, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "점심은 무엇을",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a lunch tray with rice, soup and small side dishes on a quiet table, soft natural window light, white and beige palette",
+   "still": true
+  },
+  {
+   "before": "카페인은 양과 시각",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: an afternoon study desk with a small ceramic cup of green tea, a glass carafe of water and a sliced apple on a plate, desk lamp switched off, warm sunlight, pale wood tones",
+   "still": true
+  }
+ ],
+ "exam-stress-constipation-stomachache": [
+  {
+   "before": "먼저 이렇게 여",
+   "scene": "a person sitting on a cushion with closed eyes and a warm cup of herbal tea on a wooden tray beside them, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "상황별 예시",
+   "scene": "a closed notebook, a pen and a cup of warm tea on a small table, soft window light, no people"
+  },
+  {
+   "before": "한의원에서 함께",
+   "scene": "A bowl of warm rice porridge, a glass of water and sliced kiwi on a study desk beside workbooks, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "일상에서 먼저 해 볼 수",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a glass jar of dried prunes and a bowl of cooked oats with a wooden spoon on a kitchen counter, soft natural window light, warm beige palette",
+   "still": true
+  },
+  {
+   "before": "지켜보고 언제 상담할까요",
+   "scene": "objects and setting only, absolutely no people and no body parts except possibly one hand: objects and setting only, no people, no hands, no legs, no feet, no text: a cup of warm water beside a bowl of steamed sweet potato on a table, gentle morning light, white and pale wood palette",
+   "still": true
+  }
+ ],
+ "evening-visit-preparation": [
+  {
+   "before": "왜 저녁 방문은",
+   "scene": "A neighborhood street at twilight with warm shop lights and a bus stop lit by a streetlamp, no one around, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "방문 전에 준비",
+   "scene": "a closed notebook and two cups of tea on a table under a warm lamp, soft window light, no people"
+  },
+  {
+   "before": "이렇게 기록해 ",
+   "scene": "A work bag, umbrella and folded jacket on a bench by an office door at dusk, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "진료 당일 낮에는 이렇게",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a light lunch of soup and rice on a tray at a sunny table, warm grey and linen palette, gentle diffused light",
+   "still": true
+  },
+  {
+   "before": "진료 뒤 저녁 시간은 이렇게",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a warm bowl of soup and a soft blanket on a sofa at dusk, pale wood and sage green palette, soft window light",
+   "still": true
+  }
+ ],
+ "cold-weather-joint-stiffness": [
+  {
+   "before": "왜 이런 불편이",
+   "scene": "close-up of a person's stiff and sore knee joint in a living room, with a blanket wrapped around the legs, soft natural light from a window, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "예를 들면 이런",
+   "scene": "a person's hand with stiff and swollen fingers, sitting on a couch with a warm blanket, holding a cup of hot tea, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "일상에서 먼저 ",
+   "scene": "a person's feet and lower legs in a bathroom, gently massaging the soles with a foot scrub brush under warm bathroom lighting, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "스스로 점검해 ",
+   "scene": "a pair of thick knitted wool socks folded on a soft rug beside a window, soft window light, no people",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "이렇게 기록해 ",
+   "scene": "A frosty window with a thick blanket on a chair and a steaming bowl of jujube broth on the sill, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  }
+ ],
+ "chuna-insurance-coverage-overview": [
+  {
+   "before": "먼저 이렇게 여",
+   "scene": "A neat document envelope and a pen on a clean wooden desk beside a green plant, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "보험과 별개로 ",
+   "scene": "A small leather wallet and a plain paper envelope on a wooden counter beside a potted plant, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "스스로 점검해 ",
+   "scene": "a closed linen notebook and a pen on a wooden table beside a small plant, soft window light, no people"
+  },
+  {
+   "before": "상황별 예시",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a wooden tray with a ceramic bowl of rice, chopsticks on a rest and a small plant beside a window, soft diffused light, white and beige palette",
+   "still": true
+  },
+  {
+   "before": "이렇게 기록해 오시면 상담이",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a small desk with a ceramic jar of pens and a green plant in a sunlit corner, quiet afternoon sunlight, ivory and soft peach palette",
+   "still": true
+  }
+ ],
+ "accident-insurance-treatment-flow": [
+  {
+   "before": "왜 이런 불편이",
+   "scene": "an empty car seat with a seat belt and a small cushion in daylight, soft window light, no people"
+  },
+  {
+   "before": "먼저 이렇게 여",
+   "scene": "a person's hand holding a phone with a concerned expression, sitting in a car seat with a seatbelt, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "일반적인 흐름",
+   "scene": "A parked car in a quiet apartment lot beside a row of ginkgo trees in calm daylight, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "전화하기 전에 적어 둘 질문",
+   "scene": "objects and setting only, absolutely no people and no body parts except possibly one hand: objects and setting only, absolutely no people and no body parts except possibly one hand: objects and setting only, no people, no hands, no legs, no feet, no text: a tidy desk with a pencil, a small plant and an empty ceramic cup, soft natural window light, white and beige palette",
+   "still": true,
+   "skip": true
+  },
+  {
+   "before": "일상에서 먼저 해 볼 수 있",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a soft neck pillow and warm folded towel on a sofa beside a mug of barley tea, calm living room, afternoon light, warm grey and cream palette",
+   "still": true
+  }
+ ],
+ "accident-dizziness-nausea-sleep-split": [
+  {
+   "before": "세 가지를 나눠",
+   "scene": "a view through a car windshield of an empty calm road at daytime, soft window light, no people"
+  },
+  {
+   "before": "일상에서 먼저 ",
+   "scene": "a person sitting on a cushion with a cup of herbal tea and a notebook, focusing on breathing and posture, no people's faces, no text, no letters, no numbers, no logos"
+  },
+  {
+   "before": "한의원에서 함께",
+   "scene": "A dim bedroom with a pillow propped up, a glass of water and soft lamp light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true,
+   "done_still": true
+  },
+  {
+   "before": "상황별 예시",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a quiet bedroom with upright pillows, a glass of water and half-drawn curtains, bright morning sun, white and soft yellow palette",
+   "still": true
+  },
+  {
+   "before": "얼마나 지켜보고 언제",
+   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a sofa with a soft cushion, a glass of ginger water and a bowl of sliced lemon, soft natural window light, white and beige palette",
+   "still": true
   }
  ]
 }

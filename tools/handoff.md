@@ -13,6 +13,7 @@
 - (이전 실행 기록) 12/04 01:4x 자동 실행(Haiku 5.5): B5 보강 4편(before-sleep-reading·knee-stairs-down·shockwave-guide·accident-dizziness-headache, 서브에이전트 2 Sonnet), 공유판 기록. 공유 작업 트리의 다른 미커밋 변경은 건드리지 않음.
 
 ## 최근 끝낸 일
+- 12/04 13:1x 자동 실행(Sonnet 5.5, 서브에이전트 동시 2·Opus 0): 홈·사이트맵 200, 티로 12시 이후 새 노트는 짧은 통화뿐(반영 0). **공개 사진 재점검(real 75·gallery/herbpub 99장)** — explain-xray(MRI 환자정보 머리글)·gallery/entrance2(가격표·효능 배너)·room-hall1(효과 문구)·room-bed-hall·room-desk·room-consult3(금액 안내)·consult-tablet(NO.1) 가림, auto-1155 에 커밋(빌드·링크 0·ad_check·400점 통과). **아직 미배포 — 관문(14:1x) 뒤 첫 실행이 auto-1155 를 꼭 배포.** 남은 판단(원장님): team-smile·team-tray·staff-group1 TV 의 ○ 가린 대기자 이름, 같은 사진을 쓴 네이버 카드·이미 올라간 글의 그림.
 - 12/04 13:06~13:07 자동 실행(Sonnet 5.5, 서브에이전트 0·Opus 0): 홈·사이트맵 200, 비즈채널 정상(ELIGIBLE), GA4·서치콘솔 갱신(많이 본 글은 검수일 최신), 티로 12/4 12시 이후 새 노트는 18~71초 통화 3건뿐(미정독·반영 0), 네이버 초안 4편 ad_check 통과. 글·배포 변경 없음. auto-1155 는 아직 미배포 — 관문(14:1x 무렵) 열린 뒤 실행이 배포.
 - 12/04 13:1x 자동 실행(Sonnet 5.5, 서브에이전트 0·Opus 0): ~/hanui 의 멈춘 리베이스(08:26) 정리 끝 — 원본이 origin/main 과 같음을 확인하고 main 을 맞춤. 백업 브랜치 backup/rebase-orig-1204·rebase-head-1204·rebased-1204. 미커밋 네이버 글 4편·카드는 그대로. 이제 메인 폴더에서 평소대로 작업 가능. auto-1155 배포는 관문(14:1x) 뒤 남음.
 - 12/04 13:0x 자동 실행(Sonnet 5.5, 서브에이전트 0·Opus 0): 홈·사이트맵 200, 티로 12/4 짧은 통화 4건 전사 확인(반영 0). 글·배포 변경 없음. auto-1155 는 관문(14:1x 무렵) 열린 뒤 배포. ~/hanui 멈춘 리베이스는 그대로(원장님 대화 세션에서 정리 필요).

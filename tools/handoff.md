@@ -13,6 +13,7 @@
 - (이전 실행 기록) 12/04 01:4x 자동 실행(Haiku 5.5): B5 보강 4편(before-sleep-reading·knee-stairs-down·shockwave-guide·accident-dizziness-headache, 서브에이전트 2 Sonnet), 공유판 기록. 공유 작업 트리의 다른 미커밋 변경은 건드리지 않음.
 
 ## 최근 끝낸 일
+- 12/04 11:1x 자동 실행(Sonnet, 서브에이전트 1·Opus 0): 메인 폴더 리베이스에 묶여 있던 미배포 10커밋의 원본을 worktree 로 옮겨 배포(79ff6dc7a, 400점, indexnow). ~/hanui 의 리베이스 상태는 그대로 두었음 — main 을 다시 push 하지 말 것(내용은 이미 배포됨, 정리는 원장님 대화 세션에서). 티로 새 노트 12건 확인(반영 0, 원장님께 텔레그램 보고). 미배포: 브랜치 auto-1115(source_ledger·_audit 기록) → 다음 관문 때 함께 배포.
 - 12/04 08:1x 자동 실행(Sonnet, 서브에이전트 2·Opus 0): 티로 12/3 새 통화 14건 확인(반영 0), 검색 8~30위 10편 점검(갈비뼈 통증 1편 보강·검수), 네 영역 100점. 로컬 커밋(미배포, 관문 10:14 무렵 열리면 pull --rebase→빌드·점검→push→push_gate done→indexnow).
 - 12/04 07:5x 자동 실행(Sonnet, 서브에이전트 동시 2·Opus 0): 공개 글 57편 독립 검수, 점검 통과, 로컬 커밋(미배포). 관문(10:14 무렵) 열리면 pull --rebase→빌드·점검→push→push_gate done→indexnow. 네이버 블로그 12/12~18 예약은 미착수.
 - 12/04 07:4x 자동 실행(Sonnet, 서브에이전트 2·Opus 0): 티로 반영분 9편 독립 검수(4편 손봄), 검색 8~30위 5편 제목·첫 문단 보강, 점검 통과, 로컬 커밋. 관문(10:14 무렵) 열리면 pull --rebase→빌드·점검→push→push_gate done→indexnow. 네이버 블로그 12/12~18 예약은 미착수.

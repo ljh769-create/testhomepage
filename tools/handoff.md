@@ -13,6 +13,7 @@
 - (이전 실행 기록) 12/04 01:4x 자동 실행(Haiku 5.5): B5 보강 4편(before-sleep-reading·knee-stairs-down·shockwave-guide·accident-dizziness-headache, 서브에이전트 2 Sonnet), 공유판 기록. 공유 작업 트리의 다른 미커밋 변경은 건드리지 않음.
 
 ## 최근 끝낸 일
+- 12/04 18:21~ 자동 실행(Sonnet 5.5, 서브에이전트 0·Opus 0): 미배포 커밋 HEAD 를 별도 worktree 에서 점검(빌드·링크 0·final·ad_check·400점 통과), 홈·사이트맵 200. 티로 16시 이후 통화 5건은 본문 읽기 권한이 거절돼 미정독. 푸시 안 함(관문 20:18 무렵). ~/hanui 의 미커밋 그림 변경은 그대로(body-images.json 이 18:21 에도 갱신됨 — 다른 작업 중일 수 있음).
 - 12/04 18:15~18:3x 맥미니 자동 실행(Sonnet 5.5, 서브에이전트 0·Opus 0): 자동 시작 때 pull 충돌(handoff.md)로 멈춘 리베이스 정리, 로컬 커밋 보존. 재발 방지로 ~/hanui/.git/info/attributes 에 handoff.md merge=union. 티로 13시 이후 목록 확인(반영 0), 남은 말투 다듬기 대상 0. **미배포 로컬 커밋은 관문(20:18 무렵) 뒤 pull --rebase→빌드·점검→push→push_gate done→indexnow, Actions 성공 확인.** ~/hanui 의 미커밋 body-images.json·images/body(추가·삭제 40여 파일)는 주인 확인 필요 — 커밋·되돌리기 하지 않음.
 - 12/04 18:05~18:2x 맥미니 자동 실행(Sonnet 5.5, 서브에이전트 1·Opus 0): 티로 z9kNinHE6sUqX(137분, 앞 10여 분만 읽혔던 것) 끝까지 읽고 글 2곳 반영(weight-plateau, year-end-checkup-several-values-crept-up), 점검·400점 통과. **~/hanui 로컬 커밋 db9d3f41b(미배포)** — 관문(20:18 무렵) 뒤 앞 커밋들과 함께 배포. ~/hanui 의 미커밋 content/body-images.json·images/body 변경은 이번 실행 것이 아니라 그대로 둠(주인 확인 전 커밋·되돌리기 금지).
 - 12/04 17:57~18:0x 맥미니 자동 실행(Sonnet 5.5, 서브에이전트 0): 저녁 자체평가, 배포 폴더 950MB 초과 시 본문 그림 줄이는 단계 추가(daily.yml·tools/shrink_site_images.py). **미배포 로컬 커밋** — 관문 열리면 배포하고 GitHub Actions 성공 확인.

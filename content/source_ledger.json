@@ -65,14 +65,18 @@
    "guide/pain/knee-pain-weight-loss-eating-first.html"
   ],
   "WNzNV3uSRXQk8": [
-   "guide/first-visit/first-visit-guide.html"
+   "guide/first-visit/first-visit-guide.html",
+   "guide/pain/lumbar-disc-nonsurgical-care-guide.html",
+   "guide/pain/myofascial-pain-syndrome-chronic-knots.html"
   ],
   "cYGymg7W3jfUo": [
    "guide/first-visit/first-visit-guide.html",
    "guide/pain/patellofemoral-front-knee-pain.html"
   ],
   "1av8JUQ7mmYBg": [
-   "guide/first-visit/first-visit-guide.html"
+   "guide/first-visit/first-visit-guide.html",
+   "guide/pain/spinal-stenosis.html",
+   "guide/chuna/speak-up-during-treatment-discomfort.html"
   ],
   "zcB71Hv5UvrJM": [
    "guide/first-visit/returning-visit-what-we-check.html"
@@ -154,7 +158,9 @@
    "guide/mental/body-life-mind-asked-together.html"
   ],
   "YmkAagJB21UeY": [
-   "guide/first-visit/strength-check-before-after-correction.html"
+   "guide/first-visit/strength-check-before-after-correction.html",
+   "is-chuna-just-bone-setting",
+   "guide/neuro/tinnitus.html"
   ],
   "BFoKZSeVULfF3": [
    "guide/pain/joint-pain-weather-change.html",
@@ -173,7 +179,10 @@
    "guide/women/postpartum-wrist-back.html"
   ],
   "y7MCWKzBbjP1x": [
-   "guide/chuna/chuna-pelvis-imbalance.html"
+   "guide/chuna/chuna-pelvis-imbalance.html",
+   "guide/pain/tmj-disorder-jaw-pain-opening.html",
+   "guide/women/postpartum-pelvic-pubic-pain.html",
+   "why-low-back-pain-keeps-coming-back"
   ],
   "fZ8djKp8eHaCq": [
    "guide/pain/seventies-bathroom-entrance-fall-proofing.html",
@@ -192,7 +201,10 @@
   ],
   "Bw1fhpE9zvEez": "2026-12-04 run0558-C 업무 대화 위주(설명 문장만 골라 확인), 반영할 일반 진료 설명 없음",
   "9HT2uk98Lu7Q7": "2026-12-04 run0558-C 업무·사적 대화, 반영 없음",
-  "oKvLvfv5J6AWD": "2026-12-04 run0558-C 정독, 기존 글과 겹치는 설명뿐이라 새 반영 없음",
+  "oKvLvfv5J6AWD": [
+   "2026-12-04 run0558-C 정독, 기존 글과 겹치는 설명뿐이라 새 반영 없음",
+   "strength-check-before-after-correction"
+  ],
   "8bHf18bGSfxBm": [
    "guide/digestion/older-adult-constipation-guide.html"
   ],
@@ -208,7 +220,9 @@
   "SF4Qw15mJBWTP": [
    "guide/pediatric/sever-disease-child-heel-pain.html",
    "guide/metabolic/crash-diet-rebound.html",
-   "guide/diagnosis/pulse-athletes-manual-workers.html"
+   "guide/diagnosis/pulse-athletes-manual-workers.html",
+   "guide/pain/forties-restart-exercise-body-check-before.html",
+   "crash-diet-rebound"
   ],
   "3nGTXh78fCPmJ": [
    "guide/shockwave/shockwave-back-of-knee-popliteal-pain.html"
@@ -224,6 +238,10 @@
   ],
   "z9kNinHE6sUqX": [
    "guide/metabolic/reading-hba1c.html"
+  ],
+  "YVNSJxw8jVnry": [
+   "guide/metabolic/prediabetes-blood-sugar.html",
+   "reading-hba1c"
   ]
  },
  "excluded": {
@@ -447,7 +465,7 @@
   "ugpaWGPCaTk1K": "12/04 전문: 원내 진료 운영 회의",
   "KACQDNL9ha8r4": "12/04 전문: 원내 회의·식사 대화",
   "L62iBEXCC78X8": "12/04 전문: 신앙 강의(비진료)",
-  "VNJB5ymRzXABK": "2026-12-04 전문 정독: 치료실 응대 녹음, 화자(원장/다른 의료진) 확정 불가, 환자 실명 포함 — 반영 없음",
+  "VNJB5ymRzXABK": "2026-12-04 전문 확인: 화자 확정 불가 — 반영 없음",
   "S1L1yZxXCB2ck": "2026-12-04 전문 정독: 개별 상담(가격·할인·양약 관련 단정 발언) — 반영 없음",
   "g2syMTt8TorLd": "2026-12-04 전문 정독: 탕전 교육·직원 업무·개인 대화 — 반영 없음",
   "5r5aqzSGjoV1U": "2026-12-04 전문 정독(문단 1~96): 업체·보험 상담, 직원 대화, 환자 통화. 개인정보 음성 포함 — 반영 없음",
@@ -482,6 +500,8 @@
   "2LPjrZ4exyNTD": "2026-12-04 전사 전체 확인: 사적·업무 통화 — 반영 없음",
   "yqdboJbTAwuu4": "2026-12-04 전사 전체 확인: 사적·업무 통화 — 반영 없음",
   "WHwZJ2jrbJ575": "2026-12-04 전사 전체 확인: 사적·업무 통화 — 반영 없음",
-  "P6Y7g6v2cySj7": "2026-12-04 전문 확인: 사적 통화 — 반영 없음"
+  "P6Y7g6v2cySj7": "2026-12-04 전문 확인: 사적 통화 — 반영 없음",
+  "VAfApBhznEjWy": "2026-12-04 전문 확인: 직원 관리 통화 — 반영 없음",
+  "dB9UnKXLevAYS": "2026-12-04 제목 확인: 노무 통화 — 열지 않음"
  }
 }

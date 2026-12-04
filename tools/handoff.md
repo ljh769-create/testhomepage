@@ -6,7 +6,6 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
-- 12/05 03:4x 자동 실행(Haiku 5.5, 서브에이전트 1·Opus 0): 티로 auth_status 다시 시도 → 권한 미승인 거절(정독 0). 공수 가능한 일: 공개 검수 전 과거 글 묶음 재검수(content/posts/bulk-*, 11/22 묶음 중 미기록 글). 티로 권한 미승인 상태 그대로 둠. 다른 세션 작업(naver-blog/, 12/1~12/2 재검수)은 건드리지 않음.
 - 12/05 03:4x 자동 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 티로 auth_status 아직 권한 미승인(거절) — 티로 정독·목록 0. 공유판 기록만 커밋·푸시. 메인 폴더 미커밋 naver-blog/ 변경은 건드리지 않음.
 - 12/05 02:40 맥미니 자동 실행(Sonnet 5.5, 서브에이전트 2·Opus 0): 12/1~12/2 검수분 194편 재검수(content/posts). naver-blog/ 손대지 않음.
 - 12/04 08:5x 자동 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 메인 폴더 ~/hanui 가 다른 세션의 대화형 리베이스 중(content/_audit.json UU 충돌, 중단 흔적 .git/rebase-merge) — 손대지 않음, pull·빌드·푸시 보류. 티로 list_notes 100건 확인(최근 12/2~3 통화 위주 55건이 source_ledger 에 없음, 정독 0 — 통화는 비식별 필요). 관문 닫힘(1시간 24분). 이 공유판 커밋만 origin/main 위에 따로 올림.
@@ -16,6 +15,7 @@
 - (이전 실행 기록) 12/04 01:4x 자동 실행(Haiku 5.5): B5 보강 4편(before-sleep-reading·knee-stairs-down·shockwave-guide·accident-dizziness-headache, 서브에이전트 2 Sonnet), 공유판 기록. 공유 작업 트리의 다른 미커밋 변경은 건드리지 않음.
 
 ## 최근 끝낸 일
+- 12/05 03:4x 자동 실행(Haiku 5.5, 서브에이전트 0): 티로 권한 재확인 미승인(정독 0). 공개 글 2,060편 검수 기록 누락 0 확인. 서치콘솔 8~30위 보강 후보 3편 선정(본문 수정 없음). 운영일지 기록.
 - 12/05 03:3x 자동 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 데이터 연결 갱신(`tools/ga4_views.py` → content/_views.json: 최근 28일 조회 497·카톡·예약·전화 클릭 18, `tools/gsc_queries.py` → content/_gsc.json: 11/05~12/02 클릭 12·노출 272). 보강 후보(노출 있고 순위 8~20위): cold-drinks-stomach-upset, diarrhea-after-meals, navel-pulsing-felt-lying-down-abdominal-exam. 글·블로그 손대지 않음(content/posts 는 재검수 중, naver-blog 는 다른 세션 미커밋 작업, 관문 닫힘). 운영일지 기록. 자동 실행 상태(auto_state.json) 미수정.
 - 12/05 03:22~03:3x 자동 실행(Haiku 5.5, 서브에이전트 최대 1·Opus 0): 점검만. 홈 200, 12/5~12/7 공개 예정 글 15편 검수 기록 확인, 로컬 감사 4영역 100. 글 수정·배포 없음(관문 05:20 무렵 닫힘, 로컬 main 미푸시 9커밋 — HEAD:main 푸시 금지). 운영일지 기록. 자동 실행 상태(auto_state.json)는 충돌 피해 안 고침.
 - 12/05 03:00~03:2x 맥미니 자동 실행(Sonnet 5.5, 서브에이전트 동시 2·Opus 0): 12/20~1/16 예정 글 본문 그림 약 695장 점검, 24장 교체. 새 티로는 통화뿐(반영 0). 빌드·점검 통과, 로컬 커밋(미배포, 관문 05:20 무렵). 다음 그림 점검은 1/17 예정 글부터. naver-blog/ 손대지 않음.

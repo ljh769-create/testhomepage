@@ -393,7 +393,7 @@ summary: 설태는 혀 표면에 끼는 얇은 막으로 건강한 사람에게�
 
 ## 함께 읽으면 좋은 글
 
-- [한의원에서 혀를 보는 설진은 무엇을 살피는 검사인가요?](../first-visit/tongue-diagnosis-what-we-look-at.html)
+- [설진은 어떻게 보고, 집에서 본 내 혀와 무엇이 다른가요?](../first-visit/tongue-diagnosis-what-we-look-at.html)
 - [혀 가장자리의 이 자국과 혀의 갈라짐은 무엇을 살피는 단서인가요?](../first-visit/tongue-teeth-marks-cracks-meaning.html)
 - [한의원 방문 전에 혀는 어떻게 두면 진료가 정확해지나요?](../first-visit/before-visit-tongue-preparation.html)
 
@@ -609,7 +609,7 @@ summary: 혀 치흔은 혀 가장자리에 남는 이 자국으로, 갈라짐과
 
 ## 함께 읽으면 좋은 글
 
-- [한의원에서 혀를 보는 설진은 무엇을 살피는 검사인가요?](tongue-diagnosis-what-we-look-at)
+- [설진은 어떻게 보고, 집에서 본 내 혀와 무엇이 다른가요?](tongue-diagnosis-what-we-look-at)
 - [혀에 하얗거나 노란 막이 끼는 설태는 무엇을 뜻하나요?](tongue-coating-white-yellow-meaning)
 - [혀의 색과 모양으로 몸 상태를 읽는 방법에는 어떤 한계가 있나요?](tongue-color-shape-limits-of-reading)
 
@@ -817,7 +817,7 @@ summary: 혀의 색과 모양은 조명과 직전의 음식, 약, 보는 사람�
 
 ## 함께 읽으면 좋은 글
 
-- [한의원에서 혀를 보는 설진은 무엇을 살피는 검사인가요?](tongue-diagnosis-what-we-look-at)
+- [설진은 어떻게 보고, 집에서 본 내 혀와 무엇이 다른가요?](tongue-diagnosis-what-we-look-at)
 - [혀 가장자리의 이 자국과 혀의 갈라짐은 무엇을 살피는 단서인가요?](tongue-teeth-marks-cracks-meaning)
 - [한의원 방문 전에 혀는 어떻게 두면 진료가 정확해지나요?](before-visit-tongue-preparation)
 
@@ -1026,7 +1026,7 @@ summary: 방문 직전에는 혀를 세게 닦거나 색이 진한 음식과 음
 
 ## 함께 읽으면 좋은 글
 
-- [한의원에서 혀를 보는 설진은 무엇을 살피는 검사인가요?](tongue-diagnosis-what-we-look-at)
+- [설진은 어떻게 보고, 집에서 본 내 혀와 무엇이 다른가요?](tongue-diagnosis-what-we-look-at)
 - [설진 전에 커피나 사탕을 먹으면 혀 색이 달라지나요?](diagnosis-tongue-after-coffee-food)
 - [맥을 짚기 전에 운동이나 카페인은 어떻게 하면 되나요?](before-pulse-check-preparation)
 
@@ -1626,7 +1626,7 @@ summary: 한의원 문진은 아픈 곳 하나만 묻지 않고 몸의 온기, �
 ## 함께 읽으면 좋은 글
 
 - [한의원에서 손목 맥을 짚는 진맥은 무엇인가요?](pulse-diagnosis-what-is-it)
-- [한의원에서 혀를 보는 설진은 무엇을 살피는 검사인가요?](tongue-diagnosis-what-we-look-at)
+- [설진은 어떻게 보고, 집에서 본 내 혀와 무엇이 다른가요?](tongue-diagnosis-what-we-look-at)
 - [맥을 짚기 전에 운동이나 카페인은 어떻게 하면 되나요?](before-pulse-check-preparation)
 
 ::: faq
@@ -2372,7 +2372,7 @@ summary: 침 맞은 날 가벼운 샤워와 걷기는 대개 괜찮지만, 침 �
 
 부항을 받은 자리에는 둥근 자국이 남을 수 있고, 대개 날이 지나며 옅어집니다. 그날은 그 자리를 때수건으로 밀거나 뜨거운 물에 오래 담그지 마세요.
 
-전자뜸을 받은 자리가 따갑거나 붉은 기가 오래가면 긁지 말고 알려 주세요. 부항이든 뜸이든 물집이 생겼다면 터뜨리지 말고 한의원에 연락해 주시면 됩니다.
+전자뜸을 받은 자리가 따갑거나 붉은 기가 오래가면 긁지 말고 알려 주세요. 부항이든 전자뜸이든 물집이 생겼다면 터뜨리지 말고 한의원에 연락해 주시면 됩니다.
 
 ## 계절에 따라 신경 쓸 점도 있나요?
 

@@ -180,7 +180,7 @@ summary: 설진은 혀 전체의 색과 모양을 먼저 보고, 갈라짐의 �
 
 ## 함께 읽으면 좋은 글
 
-- [한의원에서 혀를 보는 설진은 무엇을 살피는 검사인가요?](tongue-diagnosis-what-we-look-at)
+- [설진은 어떻게 보고, 집에서 본 내 혀와 무엇이 다른가요?](tongue-diagnosis-what-we-look-at)
 - [혀에 하얗거나 노란 막이 끼는 설태는 무엇을 뜻하나요?](tongue-coating-white-yellow-meaning)
 - [혀의 색과 모양으로 몸 상태를 읽는 방법에는 어떤 한계가 있나요?](tongue-color-shape-limits-of-reading)
 - [한의원에서 손목 맥을 짚는 진맥은 무엇인가요?](pulse-diagnosis-what-is-it)
@@ -1177,7 +1177,7 @@ summary: 혀 가장자리 어깨선 부분이 거칠고 울퉁불퉁하면 피�
 
 - [설진에서는 혀의 어느 부분을 어떤 순서로 보나요?](seoljin-reading-order-whole-to-detail)
 - [체중이 늘고 피곤하고 추위를 많이 탈 때 갑상선 검사는 언제 필요한가요?](thyroid-weight-fatigue)
-- [한의원에서 혀를 보는 설진은 무엇을 살피는 검사인가요?](tongue-diagnosis-what-we-look-at)
+- [설진은 어떻게 보고, 집에서 본 내 혀와 무엇이 다른가요?](tongue-diagnosis-what-we-look-at)
 - [갑상선 기능 저하나 항진이 있을 때 한의원 진료는 어떻게 함께 살피나요?](thyroid-hypo-hyper-care)
 - [하시모토 갑상선염이라는 진단을 받았을 때, 피로와 붓기는 생활에서 어떻게 살피나요?](hashimoto-thyroiditis-daily-care)
 

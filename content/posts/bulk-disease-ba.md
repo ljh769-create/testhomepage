@@ -367,7 +367,7 @@ summary: 혈허는 몸을 적시고 기르는 힘이 모자란 모습을 한의�
 - [빈혈이 있다는 말을 듣고 어지럽고 쉽게 지칠 때, 철분과 생활은 어떻게 살피나요?](iron-deficiency-anemia-dizziness)
 - [피곤함이 오래가면 혈액검사가 필요한가요?](fatigue-check-blood-test-when)
 - [큰 스트레스나 몸살 뒤 몇 달 지나 머리카락이 한 움큼씩 빠질 때는 어떻게 살피나요?](hair-shedding-after-stress)
-- [한의원에서 혀를 보는 설진은 무엇을 살피는 검사인가요?](tongue-diagnosis-what-we-look-at)
+- [설진은 어떻게 보고, 집에서 본 내 혀와 무엇이 다른가요?](tongue-diagnosis-what-we-look-at)
 - [눈이 뻑뻑하고 모래가 들어간 듯 따갑거나 쉽게 피로한 안구건조증은 어떻게 살피나요?](dry-eye-syndrome-eye-fatigue)
 
 ::: faq

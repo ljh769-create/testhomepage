@@ -662,7 +662,7 @@ summary: 잠이 얕고 마음이 지친 시기에는 맥의 빠르기와 힘, �
 - [같은 생각이 머릿속에서 계속 맴돌 때는 어떻게 하나요?](overthinking-loop)
 - [수면 일기는 어떻게 쓰면 진료에 도움이 되나요?](how-to-keep-sleep-diary)
 - [코를 크게 골고 자다가 숨이 멎는 것 같을 때는 어떻게 하나요?](snoring-sleep-apnea)
-- [한의원에서 혀를 보는 설진은 무엇을 살피는 검사인가요?](tongue-diagnosis-what-we-look-at)
+- [설진은 어떻게 보고, 집에서 본 내 혀와 무엇이 다른가요?](tongue-diagnosis-what-we-look-at)
 
 ::: faq
 Q: 잠 때문에 왔는데 왜 진맥을 하나요?

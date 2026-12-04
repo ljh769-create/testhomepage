@@ -848,7 +848,7 @@ summary: 겉으로는 멀쩡해 보이는데 혀끝과 입천장이 데인 듯 �
 - [혀 가장자리의 이 자국과 혀의 갈라짐은 무엇을 살피는 단서인가요?](../first-visit/tongue-teeth-marks-cracks-meaning.html)
 - [양치를 해도 입냄새가 신경 쓰일 때, 입·코·속의 원인은 어떻게 나눠 살피나요?](../digestion/halitosis-bad-breath-guide.html)
 - [혀에 하얗거나 노란 막이 끼는 설태는 무엇을 뜻하나요?](../first-visit/tongue-coating-white-yellow-meaning.html)
-- [한의원에서 혀를 보는 설진은 무엇을 살피는 검사인가요?](../first-visit/tongue-diagnosis-what-we-look-at.html)
+- [설진은 어떻게 보고, 집에서 본 내 혀와 무엇이 다른가요?](../first-visit/tongue-diagnosis-what-we-look-at.html)
 - [속쓰림과 신물이 오래 갈 때 어떤 점을 살펴보고, 언제 검사를 받아야 하나요?](../digestion/heartburn-acid-reflux.html)
 
 ::: faq

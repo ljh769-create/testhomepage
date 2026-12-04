@@ -54,13 +54,13 @@ if [ ! -f .claude/settings.local.json ]; then
 EOF
 fi
 
-# 원장님 허용(2026-11-25): 티로 '읽기' 도구 4개만 추가(수정·공유 도구는 허용하지 않음). 규칙은 auto_prompt.md 4-0-1.
+# 원장님 허용(2026-11-25): 티로 '읽기' 도구만 추가(12/5 원장님 허용: auth_status·search·fetch 더함)(수정·공유 도구는 허용하지 않음). 규칙은 auto_prompt.md 4-0-1.
 python3 - <<'PY'
 import json
 p = ".claude/settings.local.json"
 d = json.load(open(p, encoding="utf-8"))
 allow = d.setdefault("permissions", {}).setdefault("allow", [])
-new = ["mcp__claude_ai_tiro__" + n for n in ("list_notes", "search_notes", "get_note", "get_note_transcript")]
+new = ["mcp__claude_ai_tiro__" + n for n in ("list_notes", "search_notes", "get_note", "get_note_transcript", "auth_status", "search", "fetch")]
 add = [t for t in new if t not in allow]
 if add:
     allow.extend(add)

@@ -1297,7 +1297,7 @@ def build_sitemap(posts):
     if not BASE:
         print("[안내] site.json 의 base_url 이 비어 있어 sitemap.xml 은 만들지 않았습니다.")
         return
-    urls = [("index.html", TODAY, "1.0"), ("today.html", TODAY, "0.9"), ("sleep.html", TODAY, "0.9"), ("diet.html", TODAY, "0.9"), ("gallery.html", TODAY, "0.7"), ("videos.html", TODAY, "0.7"),
+    urls = [("", TODAY, "1.0"), ("today.html", TODAY, "0.9"), ("sleep.html", TODAY, "0.9"), ("diet.html", TODAY, "0.9"), ("gallery.html", TODAY, "0.7"), ("videos.html", TODAY, "0.7"),
             ("about.html", TODAY, "0.8"), ("first.html", TODAY, "0.8"), ("again.html", TODAY, "0.7"), ("faq.html", TODAY, "0.8"), ("visit.html", TODAY, "0.9"), ("network.html", TODAY, "0.6"), ("lectures.html", TODAY, "0.7"), ("herbal-room.html", TODAY, "0.7"), ("pulse.html", TODAY, "0.8"), ("column-pulse.html", TODAY, "0.7"), ("gongjindan.html", TODAY, "0.8"), ("inbody.html", TODAY, "0.7"), ("explain.html", TODAY, "0.7"), ("column-fall-walking.html", TODAY, "0.7"), ("column-keep-health.html", TODAY, "0.7"), ("acupuncture.html", TODAY, "0.8"), ("treatments.html", TODAY, "0.9"), ("doctor-lee.html", TODAY, "0.8"), ("doctor-jo.html", TODAY, "0.7"), ("doctor-jeong.html", TODAY, "0.6"), ("privacy.html", TODAY, "0.3"), ("terms.html", TODAY, "0.3"),
             ("guide/index.html", max([p["updated"] for p in posts] or [TODAY]), "0.9")]
     urls += [(f"guide/{c}/index.html", max(p["updated"] for p in posts if p["category"] == c), "0.7")
@@ -1433,6 +1433,12 @@ def build_gallery():
     write(ROOT / "gallery.html", shell(f"진료 공간 둘러보기 | {CFG['clinic_name']}", gdesc, 0, body, clinic_ld("gallery.html", "진료 공간 둘러보기", gdesc, "faq", {"mainEntity": faq_entities(body)}), "gallery.html", "website", hero=hero_html(0, "first-visit", "진료 공간 둘러보기", "오시기 전에 한의원의 모습을 미리 보세요", False)))
 
 
+def video_upload_date(d):
+    """uploadDate 는 시간대가 있는 형식으로(구글 동영상 구조화 데이터 권장). 날짜만 있으면 한국시간 0시로."""
+    d = str(d)
+    return d + "T00:00:00+09:00" if re.fullmatch(r"\d{4}-\d{2}-\d{2}", d) else d
+
+
 def build_videos():
     f = ROOT / "content" / "videos.json"
     if not f.exists():
@@ -1444,7 +1450,7 @@ def build_videos():
         cards += (f"<figure class='vid'><video controls preload='none' playsinline poster='{E(v['poster'])}'>"
                   f"<source src='{E(v['file'])}' type='video/mp4'></video><figcaption>{E(v['title'])}</figcaption></figure>")
         ld.append({"@type": "VideoObject", "name": v["title"], "description": "좋은꿈참사랑한의원 영상. 일반적인 건강 정보이며 진단·치료를 대신하지 않습니다.",
-                   "thumbnailUrl": f"{BASE}/{v['poster']}", "contentUrl": f"{BASE}/{v['file']}", "uploadDate": v.get("date", "2026-11-23"), "inLanguage": "ko"})
+                   "thumbnailUrl": f"{BASE}/{v['poster']}", "contentUrl": f"{BASE}/{v['file']}", "uploadDate": video_upload_date(v.get("date", "2026-11-23")), "inLanguage": "ko"})
     body = ("<nav class='crumbs'><a href='index.html'>홈</a> › 방송·영상 보기</nav>"
             "<p>방송 출연 영상과 한의원 소개 영상입니다. 일반적인 건강 정보이며 진단이나 치료를 대신하지 않습니다.</p>"
             f"<h2>영상 모아 보기</h2><div class='vidgrid'>{cards}</div>"

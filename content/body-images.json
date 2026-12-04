@@ -526,7 +526,7 @@
   },
   {
    "before": "가족에게는 어떻게",
-   "scene": "a family dining table set for dinner under warm lamp light with several bowls and plates, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "scene": "A dinner table set with a few empty plain white ceramic plates, bowls, spoons and chopsticks and two glasses of water under a warm pendant lamp, empty chairs, no food, no animals, no figurines, no text, no logos",
    "alt": "저녁 식탁",
    "still": true
   },
@@ -640,8 +640,8 @@
   },
   {
    "before": "초음파 유도 약침",
-   "scene": "A tidy tray with sealed sterile gauze pads and cotton balls on a clean white cloth in a calm treatment room, no instruments with screens, no people, no hands, no faces, no text, no letters, no numbers, no logos",
-   "alt": "깨끗한 천 위의 거즈와 솜",
+   "scene": "a few plain fluffy white cotton balls in a smooth white ceramic dish on a clean white cloth, smooth unprinted surfaces, calm room by a window, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "alt": "깨끗한 천 위의 솜",
    "still": true
   },
   {
@@ -804,7 +804,7 @@
   },
   {
    "before": "사진에서 닳았다는데",
-   "scene": "An old Korean mother-of-pearl inlaid wooden wardrobe with closed doors in a warm sunlit living room, polished and well kept, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "scene": "A closed antique black lacquered Korean wardrobe with iridescent shell inlay flowers, two shut doors with a round brass plate, full front view from a distance, standing in an empty sunlit room, untouched, no text, no logos",
    "alt": "오래된 자개장",
    "still": true
   },
@@ -822,7 +822,7 @@
   },
   {
    "before": "집 계단을 한 번",
-   "scene": "A bright apartment stairwell with yellow anti-slip strips on the steps and a sturdy handrail on one side, clean and quiet, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "scene": "Looking up a bright indoor apartment stairwell from the bottom landing, solid concrete steps each edged with a thin yellow anti-slip strip, one continuous metal handrail on the right wall, plain bare walls, no signs, no text, no logos",
    "alt": "난간과 미끄럼 방지 띠가 있는 계단",
    "still": true
   },
@@ -834,7 +834,7 @@
   },
   {
    "before": "이런 분들이 많",
-   "scene": "A hillside Korean neighborhood alley with concrete steps, a wheeled shopping cart parked at the foot of the steps, late afternoon light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "scene": "A quiet hillside path of old concrete steps with a metal handrail between plain bare stone walls, a plain canvas shopping trolley at the foot of the steps, late afternoon light, no people, no hands, no signs, no boards, no text, no letters, no numbers, no logos",
    "alt": "언덕 골목 계단과 장바구니 카트",
    "still": true
   },
@@ -4333,7 +4333,7 @@
   },
   {
    "before": "처음 오시면",
-   "scene": "a calm Korean medicine consultation room with a wooden desk, a small rolled cloth pulse cushion and two chairs, soft light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "scene": "A calm quiet room with a wooden desk, a small rolled beige linen cushion on it and two wooden chairs facing each other, completely bare plain walls with no pictures and no frames, soft daylight, no people, no hands, no text, no letters, no numbers, no logos",
    "alt": "맥을 짚는 진료실",
    "still": true
   }
@@ -4681,11 +4681,13 @@
  "reading-checkup-results": [
   {
    "before": "결과지를 들고",
-   "scene": "an unopened white envelope on a kitchen table beside a cup of coffee, a hand resting near it, evening light, no visible writing, no people's faces, no text, no logos"
+   "scene": "a plain sealed blank white envelope on a wooden kitchen table beside a cup of coffee, evening window light, nothing else on the table, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true
   },
   {
    "before": "다섯 가지",
-   "scene": "a tape measure loosely coiled beside an apple, a glass of water and a small bowl of nuts on a clean white table, soft daylight, no people's faces, no text, no logos"
+   "scene": "one red apple, a clear glass of water and a small bowl of nuts on a clean white table with a folded linen napkin, soft daylight, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true
   },
   {
    "before": "작년과 숫자가",
@@ -4912,8 +4914,8 @@
   },
   {
    "before": "교대 근무",
-   "scene": "a bedroom in the daytime with thick blackout curtains drawn, a sliver of bright sunlight at the edge, a soft eye mask and a folded jacket on a chair, no people, no hands, no faces, no text, no letters, no numbers, no logos",
-   "alt": "낮에 자는 방의 암막 커튼",
+   "scene": "a bedroom in the daytime with thick dark curtains drawn, a thin sliver of sunlight at the edge, a plain soft sleep eye mask lying on a white pillow, empty room, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "alt": "낮에 자는 방의 커튼과 안대",
    "still": true
   },
   {
@@ -4954,11 +4956,13 @@
   },
   {
    "before": "숨을 따라가",
-   "scene": "close-up of a hand resting on a thick soft duvet over the belly, the person wearing long-sleeved modest flannel pajamas, seen from the chest down only, warm dim lamp light, no face, no text"
+   "scene": "a thick soft white duvet neatly turned down on a bed, a small linen pillow resting on top, warm dim bedside lamp light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true
   },
   {
    "before": "몸이 차거나",
-   "scene": "a person's feet in thick wool socks under a soft blanket at the foot of a bed, a warm water bottle beside them, warm lamp light, no people's faces, no text, no numbers, no logos"
+   "scene": "a knitted-cover hot water bottle lying on a soft cream blanket at the foot of a bed, warm lamp light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true
   },
   {
    "before": "낮에 해 둘 수",
@@ -4984,8 +4988,8 @@
   },
   {
    "before": "발끝부터",
-   "scene": "the foot end of a bed with a soft cream knitted blanket loosely folded and a pair of thick plain oatmeal wool socks resting on top, warm low lamp glow, shallow depth of field, no people, no hands, no faces, no text, no letters, no numbers, no logos",
-   "alt": "발끝에 놓인 포근한 담요와 양말",
+   "scene": "a soft cream knitted blanket loosely folded at the foot end of a bed beside a small woven basket holding rolled wool yarn blankets, warm low lamp glow, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "alt": "발끝 쪽에 놓인 포근한 담요",
    "still": true
   },
   {
@@ -4996,13 +5000,13 @@
   },
   {
    "before": "한밤중이나",
-   "scene": "a quiet dark living room in the middle of the night, a low night light on the floor casting a soft amber glow, a sofa with a folded blanket and a ceramic mug of warm water on a side table, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "scene": "a quiet dark living room at night, a small round frosted glass night lamp on a wooden side table glowing amber next to a plain glass of water, a sofa with a folded blanket, no people, no hands, no faces, no text, no letters, no numbers, no logos",
    "alt": "한밤중 조용한 거실의 작은 불빛",
    "still": true
   },
   {
    "before": "내일이 중요한",
-   "scene": "a tidy apartment entryway with a plain tote bag, a folded jacket and shoes lined up on a wooden bench, calm early evening light from a small window, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "scene": "a plain canvas tote bag and a neatly folded jacket resting on a wooden bench by an entryway wall, calm early evening light, no shoes, no people, no hands, no faces, no text, no letters, no numbers, no logos",
    "alt": "내일을 위해 미리 챙겨 둔 현관",
    "still": true
   },
@@ -5040,7 +5044,7 @@
  "night-urination-sleep": [
   {
    "before": "깨서 가는 걸까요",
-   "scene": "a dim hallway at night lit by a small low night-light near the floor leading to a bathroom door, no people, no people's faces, no text, no numbers, no logos"
+   "scene": "A dim home hallway at night with a small round low night light near the floor and a plain smooth wooden door left slightly open, completely bare door with no sign and no plate, no people, no hands, no text, no letters, no numbers, no logos"
   },
   {
    "before": "저녁의 물",
@@ -5142,7 +5146,7 @@
   },
   {
    "before": "이런 분들이 많",
-   "scene": "a desk by a window with a closed laptop, a mug and a stack of plain books, afternoon light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "scene": "A stack of two blank linen-covered books, a plain white mug and a folded pair of eyeglasses on a bare wooden desk by a curtained window, afternoon light, no electronics, no text, no letters, no logos",
    "alt": "오후의 책상",
    "still": true
   },
@@ -6411,7 +6415,8 @@
  "noryangjin-chuna-before-first-self-check": [
   {
    "before": "먼저 이렇게 여",
-   "scene": "a person sitting on a chair in a traditional Korean medicine clinic, looking at a list of questions on a clipboard, no people's faces, no text, no letters, no numbers, no logos"
+   "scene": "a wooden clipboard holding a completely blank white sheet with a pencil beside it on a light wooden table next to a cup of tea, a calm room by a window, no people, no hands, no faces, no text, no letters, no numbers, no logos",
+   "still": true
   },
   {
    "before": "일상에서 먼저 ",
@@ -28575,7 +28580,7 @@
  "facial-muscle-twitching": [
   {
    "before": "왜 이런 불편이",
-   "scene": "objects and setting only, absolutely no people and no body parts except possibly one hand: a close-up of a person's face showing slight muscle twitching around the eyes and mouth, with soft natural lighting, no people's faces, no text, no letters, no numbers, no logos"
+   "scene": "A small round plain hand mirror lying face down beside a folded soft towel and a cup of warm tea on a pale wooden table, morning window light, no people, no hands, no text, no letters, no numbers, no logos"
   },
   {
    "before": "먼저 이렇게 여",
@@ -28715,8 +28720,8 @@
   },
   {
    "before": "아플 수 있나요",
-   "scene": "the driver's seat of a parked car seen from the open door, seatbelt resting neatly beside the seat and the steering wheel, calm morning light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
-   "alt": "주차된 차의 운전석",
+   "scene": "Close-up of an empty beige leather front car seat cushion and backrest with a buckled-down seatbelt strap beside it, tightly framed so that only upholstery and the side window are visible, soft morning light, no emblem, no text, no logos",
+   "alt": "주차된 차의 뒷좌석",
    "still": true
   },
   {
@@ -28727,14 +28732,14 @@
   },
   {
    "before": "사고 모양에 따라",
-   "scene": "the back seat of a parked sedan with a hand grip strap hanging above the door, soft daylight, no people, no hands, no faces, no text, no letters, no numbers, no logos",
-   "alt": "차 뒷좌석과 손잡이",
+   "scene": "The empty beige leather back seat of a parked sedan with two plain headrests and the side window, soft daylight, nothing hanging, no people, no hands, no text, no letters, no numbers, no logos",
+   "alt": "차 뒷좌석",
    "still": true
   },
   {
    "before": "구간으로 나눠",
-   "scene": "a row of three wall hooks at increasing heights with a light cardigan hanging on the middle one, plain wall, soft light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
-   "alt": "높이가 다른 벽 고리 세 개",
+   "scene": "Straight front view of a bare white wall with exactly three round wooden knob hooks mounted at low, middle and high positions in a diagonal line, a soft beige scarf on the middle knob only, wide framing, no tags, no text, no logos",
+   "alt": "벽에 나란히 걸린 고리 세 개",
    "still": true
   },
   {
@@ -33324,7 +33329,7 @@
   },
   {
    "before": "먼저 이렇게 여쭙니다",
-   "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a bedroom with soft cotton pajamas folded on a bed of breathable cotton sheets and a humidifier nearby, morning light, soft white and pale peach palette",
+   "scene": "A neatly folded plain white cotton blanket and soft towel on a bed with breathable cotton sheets, a glass of water on a small wooden side table, pale peach curtain, morning light, no labels, no tags, no appliances, no text, no logos",
    "still": true
   }
  ],

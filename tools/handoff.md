@@ -6,7 +6,6 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
-- 12/05 06:3x 맥미니 자동 실행(Sonnet 5.5, 서브에이전트 2·Opus 0): 1/17~2/15 예정 글 본문 그림 점검(images/body·content/body-images.json). naver-blog/ 손대지 않음. 참고: 티로는 읽힘(list_notes·get_note_transcript 허용, auth_status 만 미허용 — 거절돼도 티로 전체가 막힌 것 아님).
 - 12/05 06:2x 자동 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 티로 권한 거절 13회째(정독 0, 원장님 승인 필요). pull 새 변경 0, build·링크 0·final·ad_check 0·400점 하락 없음. 푸시 관문 닫힘(2시간 3분 남음)이라 로컬 커밋만.
 - 12/05 06:1x 자동 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 티로 권한 거절 12회째(정독 0, 원장님 승인 필요). pull 새 변경 0, build 성공(발행 1,245·예정 814), 끊긴 링크 0, final·ad_check 통과, 400점 하락 없음. 푸시 관문 닫힘(2시간 9분 남음)이라 로컬 커밋만.
 - 12/05 06:06 자동 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 티로 권한 거절 11회째(정독 0, 원장님 승인 필요). build·링크 0·final·ad_check 0·400점 하락 없음. 푸시 관문 닫힘이라 로컬 커밋만.
@@ -22,7 +21,6 @@
 - 12/05 04:0x 자동 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 티로 auth_status 아직 권한 거절(정독·목록 0, 재시도 안 함 — 원장님 승인 필요). pull 새 변경 0, 미푸시 커밋 0, 푸시 관문 닫힘(1시간 23분). 메인 폴더 naver-blog/·tools/auto_state.json 미커밋 변경은 건드리지 않음. 이 공유판 기록만 커밋.
 - 12/05 03:5x 자동 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 티로 auth_status 권한 거절(정독·목록 0). pull 새 변경 0, 미푸시 커밋 0. 빌드 통과(발행 1,244·예정 815)·끊긴 링크 0(1,297쪽)·final 0·ad_check 차단 0·site_audit --local --compare 네이버·구글·AEO·GEO 전부 100, 하락 없음. 드립 앞쪽 검수 기록 전부 있음. 푸시 관문 닫힘(1시간 29분). 빌드로 바뀐 추적 파일 0. 메인 폴더 naver-blog/ 미커밋 변경은 건드리지 않음.
 - 12/05 03:4x 자동 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 티로 auth_status 아직 권한 미승인(거절) — 티로 정독·목록 0. 공유판 기록만 커밋·푸시. 메인 폴더 미커밋 naver-blog/ 변경은 건드리지 않음.
-- 12/05 02:40 맥미니 자동 실행(Sonnet 5.5, 서브에이전트 2·Opus 0): 12/1~12/2 검수분 194편 재검수(content/posts). naver-blog/ 손대지 않음.
 - 12/04 08:5x 자동 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 메인 폴더 ~/hanui 가 다른 세션의 대화형 리베이스 중(content/_audit.json UU 충돌, 중단 흔적 .git/rebase-merge) — 손대지 않음, pull·빌드·푸시 보류. 티로 list_notes 100건 확인(최근 12/2~3 통화 위주 55건이 source_ledger 에 없음, 정독 0 — 통화는 비식별 필요). 관문 닫힘(1시간 24분). 이 공유판 커밋만 origin/main 위에 따로 올림.
 - (이전 실행 기록) 12/04 04:3x 자동 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 티로 auth_status '권한 미승인' 거절, 정독·목록 0. progress.md 에 기록만 함(공유 작업 트리 미커밋 변경은 건드리지 않음).
 - (이전 실행 기록) 12/04 04:0x 자동 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 티로 list_notes 11월 2페이지까지 확인(200건, 3페이지 이후 남음), 정독 0. 푸시 보류(미푸시 74커밋에 교차 검수 안 된 Haiku 수정분 포함, HEAD:main 누출 방지). 공유판·progress 기록만 로컬 커밋.
@@ -30,6 +28,7 @@
 - (이전 실행 기록) 12/04 01:4x 자동 실행(Haiku 5.5): B5 보강 4편(before-sleep-reading·knee-stairs-down·shockwave-guide·accident-dizziness-headache, 서브에이전트 2 Sonnet), 공유판 기록. 공유 작업 트리의 다른 미커밋 변경은 건드리지 않음.
 
 ## 최근 끝낸 일
+- 12/05 06:25~06:39 맥미니 자동 실행(Sonnet 5.5, 서브에이전트 동시 2·Opus 0): 1/17~4/16 예정 글 450편 본문 그림 점검, 49장 교체. 티로는 읽힘(허용: list_notes·search_notes·get_note·get_note_transcript, auth_status 만 미허용 — 새벽 Haiku 실행의 '권한 거절'은 이것). 새 티로 반영 대상 0(기록된 통화 이후 새 노트 없음). 다음 그림 점검은 4/17 예정 글부터. 로컬 커밋(미배포) — 관문 열리면 pull --rebase→빌드·점검→push→push_gate done→indexnow. naver-blog/ 손대지 않음.
 - 12/05 05:4x 자동 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 티로 auth_status 권한 거절 6회째(정독 0, 원장님 승인 필요). pull(autostash) 새 변경 0. build 성공(발행 1,245·예정 814), 끊긴 링크 0(1,298쪽), final 0, ad_check 차단 0, site_audit --local --compare 네이버·구글·AEO·GEO 100 하락 없음. '노량진점'은 legalName·llms.txt 정식 명칭 설명만(허용 예외). 푸시 관문 닫힘(2시간 46분 남음)이라 푸시 안 함, 로컬 커밋만. naver-blog/ 미커밋 변경은 건드리지 않음.
 - 12/05 05:0x 자동 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 티로 auth_status 권한 거절 유지(재시도 1회, 정독 0, 원장님 승인 필요). pull 새 변경 0(로컬 미푸시 10커밋). build 성공(발행 1,245·예정 814), 끊긴 링크 0(1,298쪽), final 0, ad_check 차단 0, site_audit --local --compare 네이버·구글·AEO·GEO 100 하락 없음. 빌드 산출물 변경 없음(추적 파일 변경 0). 푸시 관문 닫힘(약 18분 남음)이라 로컬 커밋만. naver-blog/ 미커밋 변경은 건드리지 않음.
 - 12/05 04:5x 자동 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 점검만. pull 새 변경 0(로컬 미푸시 7커밋), build 성공(발행 1,245·예정 814), 끊긴 링크 0(1,298쪽), final 0, ad_check 차단 0, site_audit --local --compare 네이버·구글·AEO·GEO 100 하락 없음. 다음 2일 예정 글(drip 앞 12편) 검수 기록 있음. 티로 auth_status 아직 권한 거절(재시도 1회, 정독 0 — 원장님 승인 필요). 푸시 관문 닫힘(0시간 37분 뒤) — 공유판·상태 기록만 로컬 커밋, 푸시 안 함(HEAD:main 누출 방지).

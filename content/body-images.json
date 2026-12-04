@@ -8917,7 +8917,8 @@
   },
   {
    "before": "먹고 마시는 것",
-   "scene": "a ceramic teapot pouring setup with two empty cups on a wooden tray, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers"
+   "scene": "a plain white ceramic teapot standing at rest beside two cups of warm tea on a wooden tray, objects and setting only, no people, no hands, no arms, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
   }
  ],
  "why-low-back-pain-keeps-coming-back": [
@@ -9489,7 +9490,8 @@
   },
   {
    "before": "몸 상태를",
-   "scene": "a blank open notebook and fountain pen on a pale oak table, still life, objects only, no people, no hands, no feet, plain unbranded items, no text, no numbers, no logos, no signs"
+   "scene": "a closed linen covered notebook and a fountain pen lying on a pale oak table, top view, objects and setting only, no people, no hands, no arms, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
   }
  ],
  "same-pain-different-body-signals": [
@@ -12332,7 +12334,7 @@
   },
   {
    "before": "화면을 끄고",
-   "scene": "a closed plain hardcover book with a blank cover and a cup of warm herbal tea on a bedside table under amber lamp light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+   "scene": "an open blank-page book and a cup of warm tea resting on a soft duvet beside a glowing bedside lamp. Only objects, empty room, nobody present, plain unbranded surfaces."
   }
  ],
  "wrist-numbness-pain": [
@@ -12830,7 +12832,7 @@
   },
   {
    "before": "초음파로 볼",
-   "scene": "a clean examination room with a plain ultrasound monitor turned off beside a padded bed and folded towel, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+   "scene": "a quiet examination room with an empty padded bed, a folded white towel and a small wooden stool by a window. Only objects, empty room, nobody present, plain unbranded surfaces."
   },
   {
    "before": "엉덩이 근육을",
@@ -12904,7 +12906,8 @@
   },
   {
    "before": "아침 입맛을",
-   "scene": "a dim evening kitchen with clean stacked bowls and a covered pot on the stove under warm light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+   "scene": "a dim evening kitchen counter with a neat stack of clean bowls and one lidded pot under warm lamp light, objects and setting only, no people, no hands, no arms, plain unbranded items, no text, no writing, no numbers, no logos",
+   "still": true
   }
  ],
  "restless-legs-sleep": [
@@ -14862,7 +14865,7 @@
   },
   {
    "before": "기록은 이런 모양으",
-   "scene": "an open blank notebook with empty pages beside a cup on a dining table, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+   "scene": "an open notebook with blank pages, a pencil and a cup of tea on a linen tablecloth. Only objects, empty room, nobody present, plain unbranded surfaces."
   }
  ],
  "lonely-holiday-comfort": [
@@ -16398,7 +16401,7 @@
   },
   {
    "before": "점심과 잠은 어떻게",
-   "scene": "a simple balanced lunch of rice, vegetables and tofu on a wooden tray by a window, completely empty scene, plain unbranded items, no text, no numbers, no logos, no people, no hands, no faces"
+   "scene": "a simple balanced lunch of a bowl of rice, steamed vegetables and tofu on a wooden tray by a bright window, wooden chopsticks resting flat beside the bowl, completely deserted scene, still life, plain unbranded items with blank surfaces"
   },
   {
    "before": "커피는 언제, 얼마",
@@ -17002,7 +17005,7 @@
  "winter-heating-sleep": [
   {
    "before": "겨울밤, 이런 모습",
-   "scene": "a dim bedroom on a winter night with a thick duvet and frost on the window, completely empty scene, plain unbranded items, no text, no numbers, no logos, no people, no hands, no faces"
+   "scene": "a quiet winter bedroom at night with a rumpled blue duvet, a small bedside lamp, a white radiator under a frosty window, no decorations, no people"
   },
   {
    "before": "우리 집 침실, 이",
@@ -19553,7 +19556,7 @@
   },
   {
    "before": "## 사무실 환경",
-   "scene": "a tilted open office window letting in fresh air above a tidy desk with a small green plant and a glass of water, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+   "scene": "a tilted open window letting fresh air in above a tidy desk, a small green potted plant and a full glass of water, a closed plain notebook, completely deserted room, still life, plain unbranded items with blank surfaces"
   }
  ],
  "drinking-water-during-meals-digestion": [
@@ -20117,7 +20120,7 @@
   },
   {
    "before": "## 일상에서 먼저 해 볼 수 있는 것",
-   "scene": "a simple nourishing meal of porridge, soft tofu, an egg and vegetables on a wooden tray, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+   "scene": "a bowl of soft rice porridge with a wooden spoon, a halved boiled egg and cherry tomatoes on a round wooden tray. Only objects, empty room, nobody present, plain unbranded surfaces."
   },
   {
    "before": "## 한의원에서 함께 살필 수 있는 경우",
@@ -20197,11 +20200,11 @@
  "cooking-fumes-cough-throat": [
   {
    "before": "## 왜 이런 불편이 생길 수 있나요",
-   "scene": "a home kitchen stove with a frying pan releasing light steam under soft window light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+   "scene": "a frying pan with light steam on a gas stove beneath a range hood, kitchen window slightly open. Only objects, empty room, nobody present, plain unbranded surfaces."
   },
   {
    "before": "## 왜 굽기와 튀기기가 더 불편할까요",
-   "scene": "a cast iron pan with grilled vegetables and rising smoke on a stove top, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+   "scene": "a single-handled black pan of sauteed vegetables with rising steam on a lit stove burner. Only objects, empty room, nobody present, plain unbranded surfaces."
   },
   {
    "before": "## 주방 환기는 어떤 순서로 하면 좋을까요?",
@@ -20249,7 +20252,7 @@
   },
   {
    "before": "## 건강검진 결과지도 함께 꺼내 보세요",
-   "scene": "a plain paper folder and blank white sheets clipped together on a desk with reading glasses, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+   "scene": "a clipboard with blank white paper, a pen and folded eyeglasses on a linen tablecloth by a window. Only objects, empty room, nobody present, plain unbranded surfaces."
   },
   {
    "before": "## 가족의 한 해도 함께 돌아봐 주세요",
@@ -20275,7 +20278,7 @@
   },
   {
    "before": "## 화면 앞에서 이렇게 해 보세요",
-   "scene": "a bright window view of distant green trees seen from a desk with the laptop closed, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+   "scene": "a closed laptop, a ceramic mug and folded eyeglasses on a desk facing a window with green trees. Only objects, empty room, nobody present, plain unbranded surfaces."
   },
   {
    "before": "## 따뜻한 수건, 이렇게 써 보세요",
@@ -20377,7 +20380,7 @@
   },
   {
    "before": "## 일주일 계획은 이렇게 세워 보세요",
-   "scene": "a blank open notebook with empty pages and several colored pencils on a small desk, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+   "scene": "an open blank notebook and three wooden colored pencils on a clean empty white desk by a window, nothing else on the desk, no people"
   },
   {
    "before": "## 아침은 이렇게 시작해 보세요",
@@ -20443,7 +20446,7 @@
   },
   {
    "before": "## 왜 혼자 먹는 끼니가 기분까지 흔들까요",
-   "scene": "a small table set for one with a warm bowl of soup and rice near a window, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+   "scene": "a single bowl of warm soup with one spoon and a small teapot on a linen placemat by a window. Only objects, empty room, nobody present, plain unbranded surfaces."
   },
   {
    "before": "## 새 동네에 마음을 붙이는 데는 어떤 방법이 도움이 되나요",
@@ -20817,7 +20820,7 @@
   },
   {
    "before": "## 아침마다 해 볼 손가락 풀기 순서",
-   "scene": "a white basin of warm water with a folded towel on a wooden stool, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+   "scene": "a white ceramic basin of warm water with gentle steam and a folded towel on a wooden stool. Only objects, empty room, nobody present, plain unbranded surfaces."
   },
   {
    "before": "## 어떤 운동이 관절에 부담이 덜할까요?",
@@ -20939,7 +20942,7 @@
   },
   {
    "before": "## 드시는 약과 잠은 어떤 관계가 있을까요?",
-   "scene": "still life of a plain white pill organizer box and a glass of water alone on a wooden table, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+   "scene": "a glass of water, a small teapot and a folded knit blanket on a wooden side table in afternoon light. Only objects, empty room, nobody present, plain unbranded surfaces."
   }
  ],
  "handwriting-wrist-thumb-ache": [
@@ -21137,7 +21140,7 @@
   },
   {
    "before": "## 다음 날 아침은 어떻게 하면 좋을까요?",
-   "scene": "bright morning sunlight through open curtains onto a tidy desk and bed, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+   "scene": "an open blank-page book left on a rumpled white duvet in soft morning light. Only objects, empty room, nobody present, plain unbranded surfaces."
   }
  ],
  "study-between-shoulder-blades-ache": [
@@ -22595,11 +22598,11 @@
  "graduation-entrance-prep-child-sleep": [
   {
    "before": "## 왜 기대되는 일인데도 잠을 설칠까요",
-   "scene": "a small plain backpack and a blank desk lamp on a study table, no children, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+   "scene": "a wooden study desk by a window with a white desk lamp, a closed plain notebook and a neatly folded soft scarf, blurred bare winter trees outside, nothing else, no people"
   },
   {
    "before": "## 이 시기에 흔히 보이는 모습",
-   "scene": "an empty child-size bed with a soft blanket in dim lamp light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+   "scene": "a neatly turned down bed with a soft white blanket and pillow, a small warm night lamp on a wooden bedside table, quiet evening, no people"
   },
   {
    "before": "## 들뜸, 불안, 잠 리듬 문제는 어떻게 다른가요?",
@@ -22621,7 +22624,7 @@
   },
   {
    "before": "## 잠이 부족한 것과 아침에 약한 것은 다른 얘기예요",
-   "scene": "morning sunlight through curtains onto an empty bed, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
+   "scene": "a freshly made empty bed with a smooth white duvet and one pillow, sheer curtains glowing with early morning sunlight, no people"
   },
   {
    "before": "## 한의학에서는 아이의 잠과 아침을 어떻게 볼까요",
@@ -23492,7 +23495,7 @@
   },
   {
    "before": "자리에서 할",
-   "scene": "a tidy office desk with a small cushion on a chair, a water bottle and a closed laptop in bright calm light, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos",
+   "scene": "a tidy wooden desk by a bright window with a clear glass water bottle, a small lidded plain lunch container and a cushioned empty chair, no computer, completely deserted scene, still life, plain unbranded items with blank surfaces",
    "still": true
   },
   {
@@ -23531,7 +23534,7 @@
  "long-drive-eye-strain-heavy-head": [
   {
    "before": "왜 밤길과",
-   "scene": "a quiet empty two-lane road at dusk with soft amber sky, trees on both sides and a single road reflector, landscape only, no vehicles, no car interior, no people, objects and setting only, plain unbranded items, no text, no numbers, no logos",
+   "scene": "a quiet empty country road at dusk seen from above the roadside, full frame, no vehicles, no signs. Only objects, empty room, nobody present, plain unbranded surfaces.",
    "still": true
   },
   {
@@ -23551,7 +23554,7 @@
   },
   {
    "before": "매일 운전하는",
-   "scene": "a parked car at a quiet roadside rest area beneath trees with soft afternoon light, no people, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos",
+   "scene": "an empty wooden bench under leafy trees at a quiet rest area path, no vehicles, no signs. Only objects, empty room, nobody present, plain unbranded surfaces.",
    "still": true
   }
  ],
@@ -23649,7 +23652,7 @@
   },
   {
    "before": "간식은 이렇게",
-   "scene": "a wooden tray holding a small boiled egg, banana and a rice ball in plain cloth wrap on a kitchen counter, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos",
+   "scene": "a wooden tray holding one brown boiled egg, one ripe banana and a small glass of milk on a kitchen counter, objects and setting only, no people, no hands, no arms, plain unbranded items, no text, no writing, no numbers, no logos",
    "still": true
   },
   {
@@ -23708,7 +23711,7 @@
   },
   {
    "before": "해가 짧은",
-   "scene": "a window at late afternoon with low golden sunlight stretching across a desk and a warm mug, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos",
+   "scene": "low golden late afternoon sunlight stretching across an empty wooden desk with a plain warm mug beside the window, objects and setting only, no people, no hands, no arms, plain unbranded items, no text, no writing, no numbers, no logos",
    "still": true
   },
   {
@@ -23924,7 +23927,7 @@
   },
   {
    "before": "퇴근길을 깨어서",
-   "scene": "a pair of simple earbuds in a case and a closed paperback book on a window sill in soft light, objects and setting only, no people, no hands, no arms, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "scene": "a plain canvas tote bag and a rolled soft scarf resting on a wooden bench by a window in evening light, objects and setting only, no people, no hands, no arms, plain unbranded items, no text, no writing, no numbers, no logos",
    "still": true
   },
   {
@@ -24167,7 +24170,7 @@
   },
   {
    "before": "쉬는 시간 5분",
-   "scene": "a quiet staircase landing with a large window and a metal handrail, empty, soft daylight, objects and setting only, no people, no hands, no arms, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "scene": "a bare quiet staircase landing with a large window and a single metal handrail, nothing on the floor or steps, objects and setting only, no people, no hands, no arms, plain unbranded items, no text, no writing, no numbers, no logos",
    "still": true
   },
   {
@@ -24265,7 +24268,7 @@
   },
   {
    "before": "왜 하필 정상에서",
-   "scene": "a worn trail marker post without any markings on a rocky summit ridge, thin cool air, pale sky, objects and setting only, no people, no hands, no arms, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "scene": "a smooth stack of natural stones on a rocky mountain summit ridge, pale misty sky and distant ridges, objects and setting only, no people, no hands, no arms, plain unbranded items, no text, no writing, no numbers, no logos",
    "still": true
   },
   {
@@ -24405,12 +24408,12 @@
   },
   {
    "before": "준비운동과",
-   "scene": "a rolled exercise mat and a pair of light dumbbell-free stretch bands on a gym floor, soft light, objects and setting only, no people, no hands, no arms, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "scene": "a rolled turquoise exercise mat and a folded white towel on a wooden gym floor in soft light, objects and setting only, no people, no hands, no arms, plain unbranded items, no text, no writing, no numbers, no logos",
    "still": true
   },
   {
    "before": "신발과 바닥",
-   "scene": "a close-up of a plain sports shoe sole on a clean indoor court floor, soft light, objects and setting only, no people, no hands, no arms, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "scene": "a pair of plain white sports shoes standing flat side by side on a clean wooden indoor court floor, side view, objects and setting only, no people, no hands, no arms, plain unbranded items, no text, no writing, no numbers, no logos",
    "still": true
   },
   {
@@ -24557,7 +24560,7 @@
  "pain-reaching-behind-back-shoulder": [
   {
    "before": "왜 이런 불편",
-   "scene": "a neatly folded cardigan and a plain coat hanging on a wooden wall hook in a quiet entryway, soft light, objects and setting only, no people, no hands, no arms, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "scene": "a plain knit scarf and a smooth canvas tote bag hanging on a wooden wall hook in a quiet entryway, objects and setting only, no people, no hands, no arms, plain unbranded items, no text, no writing, no numbers, no logos",
    "still": true
   },
   {
@@ -24891,7 +24894,7 @@
   },
   {
    "before": "빈속 커피",
-   "scene": "an empty ceramic cup on a bare kitchen counter in early morning light, objects and setting only, no people, no hands, no arms, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "scene": "a single empty white ceramic cup on a saucer on a bare kitchen counter in early morning light, nothing else, objects and setting only, no people, no hands, no arms, plain unbranded items, no text, no writing, no numbers, no logos",
    "still": true
   },
   {
@@ -24928,7 +24931,7 @@
   },
   {
    "before": "가족은",
-   "scene": "a glass container of cooked soft vegetables on a tray on a kitchen counter, warm light, objects and setting only, no people, no hands, no arms, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "scene": "a clear glass container of soft steamed pumpkin and carrot cubes on a tray on an otherwise empty kitchen counter, objects and setting only, no people, no hands, no arms, plain unbranded items, no text, no writing, no numbers, no logos",
    "still": true
   }
  ],
@@ -25026,7 +25029,7 @@
   },
   {
    "before": "감각이",
-   "scene": "a wooden table with a cup, a spoon and a button jar arranged neatly, soft window light, objects and setting only, no people, no hands, no arms, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "scene": "a ceramic cup, a metal teaspoon and a folded linen napkin arranged neatly on a bare wooden table in soft window light, objects and setting only, no people, no hands, no arms, plain unbranded items, no text, no writing, no numbers, no logos",
    "still": true
   },
   {
@@ -25232,7 +25235,7 @@
  "class-break-quick-meals-balance": [
   {
    "before": "왜 탄수화물",
-   "scene": "a plain triangle rice ball wrapped in clear film and a bottle of water on a desk, soft light, objects and setting only, no people, no hands, no arms, no faces, nobody present, plain unbranded items, no text, no writing, no numbers, no logos",
+   "scene": "a simple sandwich on a small white plate and a clear glass of water on a wooden school desk, objects and setting only, no people, no hands, no arms, plain unbranded items, no text, no writing, no numbers, no logos",
    "still": true
   },
   {

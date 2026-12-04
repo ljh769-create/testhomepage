@@ -6,6 +6,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
+- 12/04 22:30~ 맥미니 자동 실행(Sonnet 5.5, 서브에이전트 최대 3·Opus 0): 공개 글 본문 그림 점검 이어서(조회 상위 50 제외 최신순 511번째~) — images/body·content/body-images.json 사용 중. 교체분은 로컬 커밋, 관문(23:18 무렵) 뒤 배포.
 - 12/04 08:5x 자동 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 메인 폴더 ~/hanui 가 다른 세션의 대화형 리베이스 중(content/_audit.json UU 충돌, 중단 흔적 .git/rebase-merge) — 손대지 않음, pull·빌드·푸시 보류. 티로 list_notes 100건 확인(최근 12/2~3 통화 위주 55건이 source_ledger 에 없음, 정독 0 — 통화는 비식별 필요). 관문 닫힘(1시간 24분). 이 공유판 커밋만 origin/main 위에 따로 올림.
 - (이전 실행 기록) 12/04 04:3x 자동 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 티로 auth_status '권한 미승인' 거절, 정독·목록 0. progress.md 에 기록만 함(공유 작업 트리 미커밋 변경은 건드리지 않음).
 - (이전 실행 기록) 12/04 04:0x 자동 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 티로 list_notes 11월 2페이지까지 확인(200건, 3페이지 이후 남음), 정독 0. 푸시 보류(미푸시 74커밋에 교차 검수 안 된 Haiku 수정분 포함, HEAD:main 누출 방지). 공유판·progress 기록만 로컬 커밋.
@@ -19,6 +20,7 @@
 - 12/04 20:5x 자동 실행(Sonnet 5.5, 서브에이전트 1·Opus 0): 직전 '맥 먼저 짚어요' 치환분 교차 검수 — '맥부터 청해요' 10곳 고침. 새 티로 0건, 빌드·링크 0·final·ad·400점 통과, 로컬 커밋(미배포, 관문 23:18 무렵). 메인 폴더의 미커밋 그림·body-images.json 은 손대지 않음.
 - 12/04 20:4x 자동 실행(Sonnet 5.5, 서브에이전트 0·Opus 0): 새 티로는 1분 미만 통화 3건(미정독). 61번 반복되던 '맥 먼저 짚어요' 첫 문장을 여섯 꼴로 나눔(규칙 치환, 표본 diff 확인, 별도 교차 검수는 안 함). 빌드·링크 0·final·ad·400점 통과, 로컬 커밋(미배포, 관문 23:18 무렵).
 - 12/04 20:3x 자동 실행(Sonnet 5.5, 서브에이전트 0·Opus 0): 새 티로 반영 대상 0, '교차 검수 전' 3편(knee-pain-weight-loss-eating-first·yo-yo-rebound-diet-plateau-guide·menopause-transition) 오늘 추가 문단 검수 통과, 홈·today·사이트맵 200. 푸시 안 함(관문 23:18 무렵). 메인 폴더 미커밋 그림(삭제 8점 분 18파일 포함)·body-images.json 은 손대지 않음.
+- 12/04 22:34 클라우드 대화 세션(Sonnet 5.5): 검색 구조 정비 1~3단계 코드 완료, **브랜치 claude-seo-1204 (3f4084dc, 76891e3f) — main 에는 아직 안 합침(미배포)**. ① build_sitemap: 홈 주소를 '/index.html' → '/' (canonical 과 일치, 안내 글 허브 19곳은 원래 일치) ② build_videos: VideoObject uploadDate 에 시간대(+09:00) ③ tools/check_seo_consistency.py(사이트맵=canonical, VideoObject 필수 항목·시간대·파일) + daily.yml 에 검사 단계. 임시 worktree 에서 build.py(1,243편)→check_seo_consistency·check_links 모두 통과(끊긴 링크 0). **관문 열린 뒤 Mac 세션이 할 일:** pull → `git merge origin/claude-seo-1204`(충돌은 build.py 두 곳·daily.yml 한 곳뿐) → python3 build.py → tools/check_seo_consistency.py·check_links.py → push → push_gate done → indexnow. 배포 뒤 4단계(구글 재수집)는 서치콘솔 로그인이 필요해 원장님 확인 대기.
 - 12/04 19:5x~20:3x 자동 실행(Sonnet 5.5, 서브에이전트 0·Opus 0): 19:40 이후 새 티로는 47초 통화 1건(미정독). 관문이 열려 밀린 커밋 27건과 빌드 결과를 배포(bb2ae6f59), Actions 성공, indexnow 209개 주소, 실제 사이트 점검 4영역 100, 홈·새 페이지 200. 메인 폴더의 추적 안 되던 빌드 결과 1개(원격과 동일)는 지우고 맞춤. 미커밋 그림·body-images.json 은 손대지 않음.
 - 12/04 19:4x~19:5x 자동 실행(Sonnet 5.5, 서브에이전트 0·Opus 0): 19:30 이후 새 티로는 1분 미만 통화 3건(미정독), 홈 200·사이트맵 표본 32 개 중 오류 0. 글 변경·푸시 없음(관문 20:18 무렵 뒤 첫 실행이 배포).
 - 12/04 19:4x 자동 실행(Sonnet 5.5, 서브에이전트 0·Opus 0): 19:25 이후 새 티로 4건 — 1분 미만 통화 3건(미정독), 업체 정산 통화 1건(전문 확인, 업무 내용이라 반영 0). 네이버 12/12~18 예약·12월 AI 노출 점검·저녁 자체평가는 기록상 끝남, 홈 200. 글 변경·푸시 없음(관문 20:18 무렵 뒤 첫 실행이 배포).

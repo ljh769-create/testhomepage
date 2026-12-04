@@ -886,7 +886,7 @@ summary: 목 아래 가슴뼈와 쇄골이 만나는 자리가 시큰하고 볼�
 ## 함께 읽으면 좋은 글
 
 - [어깨에 담이 걸려 쇄골·목 주변까지 당길 때 첫 며칠은 어떻게 하나요?](shoulder-knot-collarbone-neck-first-days)
-- [숨을 크게 쉬거나 몸을 돌릴 때 갈비뼈가 찌릿한 늑간신경통·늑연골염은 어떻게 살피나요?](rib-pain-intercostal-neuralgia-costochondritis)
+- [갈비뼈 통증, 숨 쉴 때 찌릿한 늑간신경통과 늑연골염은 어떻게 다를까요?](rib-pain-intercostal-neuralgia-costochondritis)
 - [헬스장에서 어깨 운동을 한 뒤 어깨 앞쪽이 아플 때는 무엇을 먼저 확인하나요?](gym-weight-training-shoulder-front-ache)
 - [팔을 들 때 어깨가 걸리듯 아픈 충돌증후군·회전근개 문제는 어떻게 살피나요?](shoulder-impingement-rotator-cuff)
 - [무거운 가방을 한쪽 어깨로만 메고 다니면 어깨 높이가 달라 보일 때는?](heavy-bag-one-shoulder-uneven)
@@ -1246,7 +1246,7 @@ summary: 넘어지거나 부딪힌 뒤 갈비뼈가 아파 기침, 재채기, �
 
 ## 함께 읽으면 좋은 글
 
-- [숨을 크게 쉬거나 몸을 돌릴 때 갈비뼈가 찌릿한 늑간신경통·늑연골염은 어떻게 살피나요?](rib-pain-intercostal-neuralgia-costochondritis)
+- [갈비뼈 통증, 숨 쉴 때 찌릿한 늑간신경통과 늑연골염은 어떻게 다를까요?](rib-pain-intercostal-neuralgia-costochondritis)
 - [버스나 택시를 타고 가다 급정거로 몸이 쏠린 뒤 목과 허리가 아플 때는 어떻게 하나요?](bus-taxi-sudden-stop-passenger-neck-back)
 - [옆구리와 등 뒤쪽이 아플 때 근육 문제인지 어떻게 구분해서 보나요?](flank-back-pain-kidney-vs-muscle)
 - [교통사고 뒤 목과 허리가 아플 때 어떤 순서로 살피고 무엇을 준비하나요?](accident-neck-back-pain)

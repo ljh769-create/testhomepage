@@ -877,7 +877,7 @@ summary: 임신 후기에는 커진 자궁과 아기의 발길질, 벌어지는 
 ## 함께 읽으면 좋은 글
 
 - [임신 중 속쓰림과 신물이 올라오는 역류는 왜 생기고, 일상에서는 어떻게 줄이나요?](pregnancy-heartburn-reflux-care)
-- [숨을 크게 쉬거나 몸을 돌릴 때 갈비뼈가 찌릿한 늑간신경통·늑연골염은 어떻게 살피나요?](rib-pain-intercostal-neuralgia-costochondritis)
+- [갈비뼈 통증, 숨 쉴 때 찌릿한 늑간신경통과 늑연골염은 어떻게 다를까요?](rib-pain-intercostal-neuralgia-costochondritis)
 - [임신 중 허리와 골반, 치골이 아플 때는 무엇을 살피고 생활은 어떻게 하나요?](pregnancy-low-back-pelvic-girdle-pain)
 - [임신 중 밤에 잠이 오지 않거나 자주 깰 때는 무엇을 살피고 어떻게 지내나요?](pregnancy-insomnia-sleep-care)
 - [임신 중 두통이 잦아졌을 때는 무엇을 살피고, 약은 어떻게 상의하나요?](pregnancy-headache-care)

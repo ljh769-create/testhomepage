@@ -908,7 +908,7 @@ summary: 숨은 쉬어지는데 가슴 한가운데가 돌로 눌린 듯 답답�
 - [명치가 아프거나 꽉 막힌 듯 답답할 때는 무엇을 나눠 살피나요?](epigastric-pain-pressure-guide)
 - [일요일 저녁만 되면 출근 걱정에 가슴이 답답하고 잠이 안 올 때는 어떻게 하나요?](sunday-night-dread-before-work)
 - [갑자기 숨이 막히고 가슴이 뛰는 공황 같은 발작이 올 때는 어떻게 하나요?](panic-like-episodes)
-- [숨을 크게 쉬거나 몸을 돌릴 때 갈비뼈가 찌릿한 늑간신경통·늑연골염은 어떻게 살피나요?](rib-pain-intercostal-neuralgia-costochondritis)
+- [갈비뼈 통증, 숨 쉴 때 찌릿한 늑간신경통과 늑연골염은 어떻게 다를까요?](rib-pain-intercostal-neuralgia-costochondritis)
 
 ::: faq
 Q: 한숨을 자주 쉬는 것이 몸에 나쁜가요?

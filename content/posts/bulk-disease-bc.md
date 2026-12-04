@@ -922,7 +922,7 @@ summary: 날개뼈 사이 등 한가운데가 늘 묵직하고 결리면 하루�
 
 - [어깨와 등이 늘 뭉쳐 있고 담이 자주 걸리는 근막통증증후군은 어떻게 살피나요?](myofascial-pain-syndrome-chronic-knots)
 - [목 뒤가 볼록하게 솟고 등이 굽어 보이는 버섯목은 왜 생기고 어떻게 살피나요?](neck-hump-rounded-upper-back-guide)
-- [숨을 크게 쉬거나 몸을 돌릴 때 갈비뼈가 찌릿한 늑간신경통·늑연골염은 어떻게 살피나요?](rib-pain-intercostal-neuralgia-costochondritis)
+- [갈비뼈 통증, 숨 쉴 때 찌릿한 늑간신경통과 늑연골염은 어떻게 다를까요?](rib-pain-intercostal-neuralgia-costochondritis)
 - [척추측만증이 있는 사람이 목·어깨가 자주 피곤할 때는 생활에서 무엇을 점검하나요?](scoliosis-neck-shoulder-fatigue-daily-check)
 - [옆구리와 등 뒤쪽이 아플 때 근육 문제인지 어떻게 구분해서 보나요?](flank-back-pain-kidney-vs-muscle)
 
@@ -1111,7 +1111,7 @@ summary: 운동이나 무거운 짐을 든 뒤, 또는 웅크린 자세로 오�
 ## 함께 읽으면 좋은 글
 
 - [심장 검사는 정상이라는데 가슴이 자꾸 아플 때(비심장성 흉통)는 어떻게 살피나요?](non-cardiac-chest-pain-normal-heart-tests)
-- [숨을 크게 쉬거나 몸을 돌릴 때 갈비뼈가 찌릿한 늑간신경통·늑연골염은 어떻게 살피나요?](rib-pain-intercostal-neuralgia-costochondritis)
+- [갈비뼈 통증, 숨 쉴 때 찌릿한 늑간신경통과 늑연골염은 어떻게 다를까요?](rib-pain-intercostal-neuralgia-costochondritis)
 - [가슴이 꽉 막힌 듯 답답하고 한숨이 자꾸 나오는 흉민은 어떻게 살피나요?](chest-tightness-sighing-hyungmin)
 - [헬스장에서 어깨 운동을 한 뒤 어깨 앞쪽이 아플 때는 무엇을 먼저 확인하나요?](gym-weight-training-shoulder-front-ache)
 - [생리 전마다 가슴이 붓고 아픈 유방통은 어떻게 살피고, 언제 검사를 받아야 하나요?](cyclic-breast-pain-before-period)

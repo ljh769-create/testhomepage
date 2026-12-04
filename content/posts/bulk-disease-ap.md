@@ -167,7 +167,7 @@ summary: 심전도와 심장 초음파까지 괜찮다는데 가슴 통증이 �
 ## 함께 읽으면 좋은 글
 
 - [속쓰림과 신물이 오래 갈 때 어떤 점을 살펴보고, 언제 검사를 받아야 하나요?](heartburn-acid-reflux)
-- [숨을 크게 쉬거나 몸을 돌릴 때 갈비뼈가 찌릿한 늑간신경통·늑연골염은 어떻게 살피나요?](rib-pain-intercostal-neuralgia-costochondritis)
+- [갈비뼈 통증, 숨 쉴 때 찌릿한 늑간신경통과 늑연골염은 어떻게 다를까요?](rib-pain-intercostal-neuralgia-costochondritis)
 - [가슴이 꽉 막힌 듯 답답하고 한숨이 자꾸 나오는 흉민은 어떻게 살피나요?](chest-tightness-sighing-hyungmin)
 - [가슴이 두근거리고 불안할 때는 어떤 점을 먼저 확인하나요?](palpitations-anxiety)
 - [검사에서는 이상이 없다는데 두근거림, 어지럼, 소화불량, 손발 저림이 번갈아 찾아오는 자율신경실조는 어떻게 살피나요?](autonomic-imbalance-multiple-discomforts)
@@ -730,7 +730,7 @@ summary: 옆구리 결림은 근육이 놀란 경우가 많지만 갈비뼈, 등
 
 ## 함께 읽으면 좋은 글
 
-- [숨을 크게 쉬거나 몸을 돌릴 때 갈비뼈가 찌릿한 늑간신경통·늑연골염은 어떻게 살피나요?](rib-pain-intercostal-neuralgia-costochondritis)
+- [갈비뼈 통증, 숨 쉴 때 찌릿한 늑간신경통과 늑연골염은 어떻게 다를까요?](rib-pain-intercostal-neuralgia-costochondritis)
 - [옆구리와 등 뒤쪽이 아플 때 근육 문제인지 어떻게 구분해서 보나요?](flank-back-pain-kidney-vs-muscle)
 - [몸 한쪽에 띠처럼 물집이 생기는 대상포진, 한의원은 언제 함께 살피나요?](shingles-band-rash-care)
 - [어깨와 등이 늘 뭉쳐 있고 담이 자주 걸리는 근막통증증후군은 어떻게 살피나요?](myofascial-pain-syndrome-chronic-knots)

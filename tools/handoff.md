@@ -6,6 +6,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
+- 12/04 22:33~ 클라우드 대화 세션(Sonnet 5.5, 원장님 지시 "진행해"): 검색 구조 정비 1~3단계 — 홈 대표 주소(sitemap '/index.html' ↔ canonical '/') 맞춤, VideoObject uploadDate 시간대, 재발 방지 검사 tools/check_seo_consistency.py. 건드리는 파일: build.py(build_sitemap·build_videos), tools/check_seo_consistency.py(새), .github/workflows/daily.yml. **브랜치 claude-seo-1204 로만 올림 — main 병합·배포는 관문 때 Mac 세션이 함.**
 - 12/04 22:30~ 맥미니 자동 실행(Sonnet 5.5, 서브에이전트 최대 3·Opus 0): 공개 글 본문 그림 점검 이어서(조회 상위 50 제외 최신순 511번째~) — images/body·content/body-images.json 사용 중. 교체분은 로컬 커밋, 관문(23:18 무렵) 뒤 배포.
 - 12/04 08:5x 자동 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 메인 폴더 ~/hanui 가 다른 세션의 대화형 리베이스 중(content/_audit.json UU 충돌, 중단 흔적 .git/rebase-merge) — 손대지 않음, pull·빌드·푸시 보류. 티로 list_notes 100건 확인(최근 12/2~3 통화 위주 55건이 source_ledger 에 없음, 정독 0 — 통화는 비식별 필요). 관문 닫힘(1시간 24분). 이 공유판 커밋만 origin/main 위에 따로 올림.
 - (이전 실행 기록) 12/04 04:3x 자동 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 티로 auth_status '권한 미승인' 거절, 정독·목록 0. progress.md 에 기록만 함(공유 작업 트리 미커밋 변경은 건드리지 않음).

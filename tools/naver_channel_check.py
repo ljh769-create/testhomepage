@@ -25,11 +25,18 @@ def main():
     now = {c["nccBusinessChannelId"]: f'{c.get("status")}/{c.get("statusReason")}'
            for c in A.call(K, "GET", "/ncc/channels")}
     names = {c["nccBusinessChannelId"]: c.get("channelKey") for c in A.call(K, "GET", "/ncc/channels")}
+    # 12/5: 파워링크 소재 심사 결과도 함께 감시(노출제한 문자 받은 뒤)
+    for c in A.call(K, "GET", "/ncc/campaigns"):
+        if c.get("userLock"): continue
+        for g in A.call(K, "GET", "/ncc/adgroups", {"nccCampaignId": c["nccCampaignId"]}):
+            for a in A.call(K, "GET", "/ncc/ads", {"nccAdgroupId": g["nccAdgroupId"]}):
+                now[a["nccAdId"]] = f'{a.get("status")}/{a.get("statusReason")}'
+                names[a["nccAdId"]] = f'{c["name"]} 소재 "{(a.get("ad") or {}).get("description", "")[:20]}…"'
     old = json.loads(STATE.read_text()) if STATE.exists() else {}
     prev = old.get("status", {})
     msgs = [f"· {names[i]}: {prev.get(i, '없음')} → {s}" for i, s in now.items() if prev and prev.get(i) != s]
     today = datetime.date.today().isoformat()
-    bad = [names[i] for i, s in now.items() if "DISAPPROVED" in s or "UNDER_REVIEW" in s or "INSPECT" in s]
+    bad = [names[i] for i, s in now.items() if i.startswith("bsn") and "DISAPPROVED" in s or "UNDER_REVIEW" in s or "INSPECT" in s]
     remind = bad and old.get("reminded") != today and datetime.datetime.now().hour >= 9
     if msgs:
         tg("[네이버 비즈채널 상태 바뀜]\n" + "\n".join(msgs))

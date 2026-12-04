@@ -13,6 +13,7 @@
 - (이전 실행 기록) 12/04 01:4x 자동 실행(Haiku 5.5): B5 보강 4편(before-sleep-reading·knee-stairs-down·shockwave-guide·accident-dizziness-headache, 서브에이전트 2 Sonnet), 공유판 기록. 공유 작업 트리의 다른 미커밋 변경은 건드리지 않음.
 
 ## 최근 끝낸 일
+- 12/04 12:17~12:26 자동 실행(Sonnet 5.5, 서브에이전트 동시 최대 2·Opus 0): 네이버 12/12~18 묶음 중 블로그별 1편씩 4편 작성·독립 검수 통과(~/hanui/naver-blog/posts/ dream7510-heel-first-step·cham_sr-vivid-dreams·dreampass7510-study-drowsiness·hcning20-late-night-eating, 미커밋·**예약 안 함**, 블로그별 둘째 편 남음). 입구 사진(room-entrance·gallery/entrance1) 상품 안내판 가림 → 브랜치 auto-1155 에 추가(빌드·링크 0·400점 통과) — 다음 관문 때 auto-1155 배포. 그 사진을 쓴 기존 네이버 카드 5편(cham_sr-wake-at-3am·dream7510-chuna-first-visit·dreampass7510-after-suneung-reset·hcning20-five-basics·hcning20-pulse-what-it-tells)은 배포 뒤 가린 사진으로 다시 그려야 함(이미 올라간 글은 원장님 확인).
 - 12/04 12:1x 자동 실행(Sonnet 5.5, 서브에이전트 0·Opus 0): 홈·사이트맵 확인, 티로 최신 15건 목록만 확인(정독 0), 조회 상위 60편은 오늘 날짜 검수 기록이 있어 재검수 안 함. 글·배포 변경 없음. 미배포 auto-1155 는 다음 관문(14:1x 무렵) 배포. ~/hanui 멈춘 리베이스는 그대로.
 - 12/04 12:0x 자동 실행(Sonnet 5.5, 서브에이전트 0·Opus 0): 티로 최신 20건 목록 확인(새 반영 대상 없음, 통화 미정독). auto-1155 를 최신 origin/main 과 합쳐 시험 빌드 — 발행 1,241·예정 818, 링크 0, ad 통과, 100×4 하락 없음(14:1x 관문 때 배포 가능). 홈·사이트맵 200. 글·배포 변경 없음. ~/hanui 의 멈춘 리베이스(08:26부터)는 그대로.
 - 12/04 11:55~12:1x 자동 실행(Sonnet 5.5, 서브에이전트 순차 2·Opus 0): 검색 노출 글 5편 제목·첫 문단 보강 + 독립 검수, 빌드·링크 0·ad·400점 통과. 티로 list_notes 는 읽힘(최신 20건 목록만, 정독 0). 미배포: 브랜치 **auto-1155**(auto-1115 기록 2건 포함, 원본만 커밋) → 다음 관문(14:1x 무렵)에 auto-1115 대신 auto-1155 를 배포. ~/hanui 의 멈춘 리베이스는 그대로(원장님 대화 세션에서 정리 필요).

@@ -28,6 +28,7 @@
 - (이전 실행 기록) 12/04 01:4x 자동 실행(Haiku 5.5): B5 보강 4편(before-sleep-reading·knee-stairs-down·shockwave-guide·accident-dizziness-headache, 서브에이전트 2 Sonnet), 공유판 기록. 공유 작업 트리의 다른 미커밋 변경은 건드리지 않음.
 
 ## 최근 끝낸 일
+- 12/05 07:1x 자동 실행(Sonnet 5.5, 서브에이전트 0·Opus 0): 티로 새 노트 0건, 남아 있던 aJFctmfkAsNsf 끝부분 확인(경영·사적 통화, 반영 0) — 4월~현재 남겨 둔 노트 없음. 빌드·링크 0·final·ad·400점(로컬·실제 사이트) 통과, 홈·오늘 글 200. auth_status 만 허용 목록에 없고 list_notes·get_note_transcript 는 됨. 글 변경·배포 없음(관문 08:22 무렵 뒤 첫 실행이 pull --rebase→빌드·점검→push→push_gate done→indexnow). naver-blog/ 손대지 않음.
 - 12/05 07:04~07:2x 맥미니 자동 실행(Sonnet 5.5, 서브에이전트 1·Opus 0): 새 티로는 통화뿐(정독 0, 반영 0). 검색 보강 대상은 대부분 12/4에 끝나 있어 기압 두통 글에 '진통제' 검색어 답 구역만 추가(교차 검수 통과). 본문 5,000자 미만 조회·검색 노출 글은 1편(4,966자)뿐. 빌드·링크 0·final·ad·400점 통과, 홈 200. 로컬 커밋(미배포, 관문 08:22 무렵) — 첫 실행이 pull --rebase→빌드·점검→push→push_gate done→indexnow. naver-blog/ 손대지 않음.
 - 12/05 06:45~06:58 맥미니 자동 실행(Sonnet 5.5, 서브에이전트 동시 2·Opus 0): 4/17~5/15 예정 글 142편 본문 그림 710장 점검, 17장 교체 — 예정 글 그림 점검 한 바퀴 끝. 새 티로는 통화뿐(제목만 확인, 정독 0). 홈 200, 빌드·링크 0·final·ad_check·검색 구조·400점 통과. 로컬 커밋(미배포) — 관문 열리면 pull --rebase→빌드·점검→push→push_gate done→indexnow. naver-blog/ 손대지 않음.
 - 12/05 06:25~06:39 맥미니 자동 실행(Sonnet 5.5, 서브에이전트 동시 2·Opus 0): 1/17~4/16 예정 글 450편 본문 그림 점검, 49장 교체. 티로는 읽힘(허용: list_notes·search_notes·get_note·get_note_transcript, auth_status 만 미허용 — 새벽 Haiku 실행의 '권한 거절'은 이것). 새 티로 반영 대상 0(기록된 통화 이후 새 노트 없음). 다음 그림 점검은 4/17 예정 글부터. 로컬 커밋(미배포) — 관문 열리면 pull --rebase→빌드·점검→push→push_gate done→indexnow. naver-blog/ 손대지 않음.

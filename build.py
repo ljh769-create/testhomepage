@@ -902,7 +902,8 @@ REAL_HERO = {"first-visit": "real/room-hall1.jpg", "diagnosis": "real/explain-xr
              "insomnia": "real/room-therapy2.jpg", "metabolic": "real/exam-monitor.jpg", "digestion": "real/consult-tablet.jpg",
              "neuro": "real/explain-anatomy.jpg", "women": "real/room-consult2.jpg", "pediatric": "real/room-consult1.jpg",
              "respiratory": "real/nose-check.jpg", "skin": "real/room-consult3.jpg", "mental": "real/room-bed-hall.jpg",
-             "shockwave": "real/room-device2.jpg", "local": "real/room-entrance.jpg"}
+             "shockwave": "real/room-device2.jpg", "local": "real/room-entrance.jpg",
+             "home": "real/room-consult2.jpg"}   # 12/05: 한방가이드·영상 첫 화면의 AI 사람 그림 대신 실제 사진
 
 
 # 분류 페이지(guide/<분류>/) 맨 위 안내 그림 아래에 넣는 실제 사진 (content/photo_candidates.md 추천 위치)
@@ -1591,7 +1592,7 @@ def build_lectures():
           "performer": {"@type": "Person", "name": "이종호", "jobTitle": "대표원장 (한의사)"},
           "image": [f"{BASE}/images/real/lecture-intro.jpg"], "description": "생활 속 항노화의 네 기둥 식(食)·동(動)·심(心)·약(藥)을 주제로 한 어르신 건강 특강"}
     write(ROOT / "lectures.html", shell(f"지역 건강 강연 | {CFG['clinic_name']}", "좋은꿈참사랑한의원 이종호 대표원장의 복지관 건강 특강(양생법과 한의학적 항노화)과 강감찬관악종합사회복지관 업무협약 기록", 0, body,
-                                       jsonld(ld), "lectures.html", "website", hero=hero_html(0, "home", "지역 건강 강연", "진료실 밖에서도 어르신 곁에", False)))
+                                       jsonld(ld), "lectures.html", "website", hero=hero_html(0, "home", "지역 건강 강연", "진료실 밖에서도 어르신 곁에", False, img="real/lecture-room.jpg")))
 
 
 HERB_FAQ = [  # content/pages_draft.md 9번(맞춤 한약) 원고 + 이 페이지의 탕전 과정 설명

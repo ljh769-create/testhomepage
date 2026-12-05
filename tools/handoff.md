@@ -8,6 +8,7 @@
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
 
 ## 최근 끝낸 일
+- 12/06 06:2x 자동 실행 auto_prompt(Haiku 5.5, 서브에이전트 0·Opus 0): 점검만 — pull 원격 변경 없음(로컬 3커밋 미푸시), build 발행 1,251·예정 809, 끊긴 링크 0, final·ad_check 통과, site_audit --local --compare 전부 100·하락 없음, 홈·today 200, GA4·서치콘솔 갱신, 드립 앞 60편 검수 기록 있음. 푸시 관문 닫힘(2시간 38분 남음)이라 푸시 안 함 — 공유판 커밋도 미푸시 로컬 커밋과 섞여 나가므로 관문 뒤에 둠. 글 변경 없음.
 - 12/06 05:5x~06:0x 자동 실행 auto_prompt(Haiku 5.5, 서브에이전트 0·Opus 0): 점검 — pull 새 변경 없음(로컬 2커밋 미푸시), build 발행 1,251·예정 809, 끊긴 링크 0(1,304쪽), final 0, ad_check 차단 0, site_audit --local --compare·실사이트 전부 100·하락 없음, 홈·today 200, GSC·GA4 갱신. 티로 최근 노트 20건 확인: 통화 위주, 강의형 신규 없음(LvoyiZwToP4sG·CEajUYPshEDr8 은 source_ledger 에 있음). 푸시 관문 닫힘(2시간 45분 남음)이라 푸시 안 함 — 미푸시 로컬 커밋을 함께 내보내면 관문 우회이므로 공유판 커밋도 관문 뒤에 둠. 글 변경 없음.
 - 12/06 05:5x 자동 실행 auto_prompt(Haiku 5.5, 서브에이전트 0·Opus 0): pull 은 미추적 사본(원격과 같은 내용) 1개 때문에 한 번 막혀 옮긴 뒤 성공 → build·링크 0·final·ad_check 차단 0·site_audit --local --compare 전부 100·하락 없음. 티로 새 노트 12/5 통화·차·귀울림 강의 등 확인만, 반영 안 함. 푸시 관문 닫힘(2시간 51분)이라 푸시 안 함. 글 변경 없음.
 - 12/06 05:3x 수동 실행 auto_prompt(Haiku 5.5, 서브에이전트 0·Opus 0): 0단계 원격 변경 없음(0 behind, 로컬 31커밋 미푸시), 드립 앞 12편 검수 기록 전부 있음. build 발행 1,250·예정 809, 끊긴 링크 0(1,303쪽), final 0, ad_check 차단 0, site_audit --local --compare 네이버·구글·AEO·GEO 전부 100·하락 없음. 티로 목록 확인: 12/4~12/5 새 노트는 통화·차 이야기뿐(통화 제외), 강의 후보 'LvoyiZwToP4sG'·'CEajUYPshEDr8'은 source_ledger 에 이미 있음 → 새 반영 없음. 푸시 관문 닫힘(9분 남음)이라 푸시 안 함. 글 변경 없음.

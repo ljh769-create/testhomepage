@@ -8,6 +8,7 @@
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
 
 ## 최근 끝낸 일
+- 12/06 07:04 자동 실행 auto_prompt(Haiku 5.5, 서브에이전트 0·Opus 0): 점검만 — fetch 원격 변경 없음(로컬 13커밋 미푸시), build 발행 1,251·예정 809, 끊긴 링크 0·final 0·ad_check 0·site_audit --local --compare 전부 100·하락 없음, 홈·today 200. 푸시 관문 닫힘(1시간 33분 남음)이라 푸시 안 함(공유판 커밋도 미푸시 — HEAD 전체가 나가므로). 글·그림 변경 없음.
 - 12/06 06:58 자동 실행 auto_prompt(Haiku 5.5, 서브에이전트 0·Opus 0): 점검만 — pull 원격 변경 없음(로컬 12커밋 미푸시), build 발행 1,251·예정 809, 끊긴 링크 0(1,304쪽)·final 0·ad_check 차단 0·site_audit --local --compare 전부 100·하락 없음. 푸시 관문 닫힘(1시간 40분 남음)이라 푸시 안 함. Haiku 실행이라 글·그림 대량 수정 없음(haiku-bulk-edit 규칙). 텔레그램 보고 없음.
 - 12/06 06:5x 자동 실행 auto_prompt(Haiku 5.5, 서브에이전트 0·Opus 0, 실행 지시: 서브에이전트 최대 1·Opus 금지): 점검만 — fetch 후 원격 변경 없음(로컬 11커밋 미푸시), build 발행 1,251·예정 809, 끊긴 링크 0(1,304쪽)·final 0·ad_check 차단 0·site_audit --local --compare 네이버·구글·AEO·GEO 전부 100·하락 없음, 홈·today 200. 푸시 관문 닫힘(1시간 46분 남음)이라 푸시 안 함(공유판 커밋도 미푸시 — HEAD 전체가 나가므로). 글·그림 변경 없음.
 - 12/06 06:4x 자동 실행 auto_prompt(Haiku 5.5, 서브에이전트 0·Opus 0): 점검만 — pull 원격 변경 없음, build 발행 1,251·예정 809, 끊긴 링크 0·final 0·ad_check 차단 0·site_audit --local --compare 전부 100·하락 없음, 홈·today 200. 푸시 관문 닫힘(1시간 53분 남음)이라 푸시 안 함. 글 변경 없음.

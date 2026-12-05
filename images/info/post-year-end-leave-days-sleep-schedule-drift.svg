@@ -40,7 +40,7 @@
 <circle cx="820" cy="234" r="4.5" fill="#E8A33D"/>
 <text x="834" y="240" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">몇 달째 잠들기 어려울 때</tspan></text>
 <circle cx="820" cy="271" r="4.5" fill="#E8A33D"/>
-<text x="834" y="277" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">자주 깨거나 새벽에 일찍 깰 때</tspan></text>
+<text x="834" y="277" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">자주·일찍 깨는 날이 이어질 때</tspan></text>
 <circle cx="820" cy="308" r="4.5" fill="#E8A33D"/>
 <text x="834" y="314" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">운전·일할 때 못 참는 졸음</tspan></text>
 <circle cx="820" cy="345" r="4.5" fill="#E8A33D"/>

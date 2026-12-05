@@ -47,6 +47,8 @@
 <text x="834" y="393" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">체중을 실을 때마다 통증이 커질 때</tspan></text>
 <circle cx="820" cy="424" r="4.5" fill="#E8A33D"/>
 <text x="834" y="430" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">허리 통증이 다리로 저리게</tspan><tspan x="834" dy="21">내려갈 때</tspan></text>
+<circle cx="820" cy="482" r="4.5" fill="#E8A33D"/>
+<text x="834" y="488" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">가슴 통증·심한 숨참이</tspan><tspan x="834" dy="21">나타날 때(바로 응급실)</tspan></text>
 <rect x="812" y="534" width="306" height="2" fill="#E8A33D" opacity="0.5"/>
 <text x="816" y="560" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="500" fill="#8A5A12" text-anchor="start"><tspan x="816" dy="0">일반 건강 정보이며 진단·치료를 대신하지</tspan><tspan x="816" dy="20">않습니다. 이런 경우 운동을 멈추고 상담을</tspan><tspan x="816" dy="20">받으세요.</tspan></text>
 <text x="600" y="652" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="400" fill="#5B6E86" text-anchor="middle"><tspan x="600" dy="0">좋은꿈참사랑한의원 · 02-815-7510 · 일반 건강 정보이며 진단·치료를 대신하지 않습니다</tspan></text>

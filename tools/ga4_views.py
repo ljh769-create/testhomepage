@@ -77,12 +77,19 @@ def main():
                                    "limit": 5000}):
         path, ev = (x["value"] for x in row["dimensionValues"])
         pages.setdefault(path, {"views": 0, "users": 0, "engage_sec_per_view": 0})[ev] = int(row["metricValues"][0]["value"])
+    if "/index.html" in pages:   # 홈은 '/' 와 '/index.html' 두 주소로 잡히므로 합친다(users 는 겹칠 수 있어 근삿값)
+        a, b = pages.setdefault("/", {"views": 0, "users": 0, "engage_sec_per_view": 0}), pages.pop("/index.html")
+        sec = a["engage_sec_per_view"] * a["views"] + b["engage_sec_per_view"] * b["views"]
+        for k in ("views", "users", *CTA_EVENTS):
+            if k in a or k in b:
+                a[k] = a.get(k, 0) + b.get(k, 0)
+        a["engage_sec_per_view"] = round(sec / a["views"], 1) if a["views"] else 0
     for p in pages.values():
         p["cta"] = sum(p.get(e, 0) for e in CTA_EVENTS)
     order = sorted(pages, key=lambda k: (-pages[k]["views"], k))
     out = {"generated": time.strftime("%Y-%m-%d %H:%M"), "days": days, "property": prop,
            "note": "GA4 최근 N일. views=조회, cta=카톡+예약+전화 클릭. 보강 순서는 views 순(auto_prompt 4-2-1), 문의 개선은 cta/views 비율로.",
-           "by_views": [slug_of(k) for k in order if "/guide/" in k],
+           "by_views": [slug_of(k) for k in order if "/guide/" in k and slug_of(k) != "index"],   # 글만(분류 대표 페이지 제외)
            "pages": {k: pages[k] for k in order}}
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     tv = sum(p["views"] for p in pages.values()); tc = sum(p["cta"] for p in pages.values())

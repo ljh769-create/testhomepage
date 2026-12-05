@@ -8,6 +8,7 @@
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
 
 ## 최근 끝낸 일
+- 12/06 09시 자동 실행(Sonnet 5.5, 서브에이전트 1: 독립 검수, Opus 0): diagnosis-tongue-after-coffee-food 1편 보강(양치액·위장약 혀 착색) → 검수 84점 지적 반영, build·점검 통과. 푸시 관문 닫힘이라 로컬 커밋만. 티로 12/4~5 새 노트는 이미 장부에 있거나 통화.
 - 12/06 09시 전후 자동 실행(Sonnet 5.5, 서브에이전트 순차 2: NHS 읽기·독립 검수, Opus 0): post-period-fatigue-dizziness 1편 보강(월경과다 가늠, 철분제 불편·변 색) → 검수 88점 지적 반영, build·링크 0·final·ad_check·400점 통과, 쌓인 커밋과 함께 배포.
 - 12/06 08:4x 자동 실행(Sonnet 5.5, 서브에이전트 순차 2: 식약처 관련 보도 읽기·독립 검수, Opus 0): new-semester-child-sleep 1편 보강(해외직구 수면 젤리·멜라토닌) → 검수 86점 지적 반영, build·링크 0·final·ad_check·400점 통과.
 - 12/06 08:2x 자동 실행(Sonnet 5.5, 서브에이전트 순차 2: MHRA 안내 읽기·독립 검수, Opus 0): cold-medicine-daytime-foggy-night-light-sleep 1편 보강(코막힘 스프레이 연속 사용) → 검수 91점 지적 반영, build·링크 0·final·ad_check·400점 통과. 티로 '감기약' 검색 제목상 새 설명 없음.

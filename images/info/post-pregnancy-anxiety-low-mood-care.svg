@@ -42,7 +42,7 @@
 <circle cx="820" cy="292" r="4.5" fill="#E8A33D"/>
 <text x="834" y="298" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">가슴 통증이나</tspan><tspan x="834" dy="21">심한 숨참이 있을 때</tspan></text>
 <circle cx="820" cy="350" r="4.5" fill="#E8A33D"/>
-<text x="834" y="356" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">출혈·태동 감소와</tspan><tspan x="834" dy="21">불안이 커질 때</tspan></text>
+<text x="834" y="356" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">출혈이 있거나</tspan><tspan x="834" dy="21">태동이 줄 때</tspan></text>
 <circle cx="820" cy="408" r="4.5" fill="#E8A33D"/>
 <text x="834" y="414" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">스스로를 해칠 생각이</tspan><tspan x="834" dy="21">들면 109로 연락</tspan></text>
 <rect x="812" y="554" width="306" height="2" fill="#E8A33D" opacity="0.5"/>

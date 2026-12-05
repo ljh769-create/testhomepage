@@ -1358,7 +1358,7 @@ TODAY_DESC = ("상도동 좋은꿈참사랑한의원 대표원장이 전하는 �
 
 
 def build_today(posts):
-    tc = lambda ico, title, inner, cls="": (f"<div class='tcard {cls}'><h2 class='h2ico'>{icon_img(ico, '', 'ico sm')}{title}</h2>{inner}</div>")
+    tc = lambda ico, title, inner, cls="": (f"<div class='tcard {cls}'><h2 class='h2ico'>{icon_img(ico, '', 'ico sm')}<span>{title}</span></h2>{inner}</div>")
     guide_href = add_utm('guide/index.html', 'button', '한방가이드-전체-보기')
     pop = [("guide/insomnia/before-sleep-reading.html", "오늘 밤은 잘 자려고 하지 않으셔도 됩니다", "잠자리에 들기 전에 천천히 읽는 글"),
            ("guide/digestion/bloating-after-meals.html", "식사 뒤 더부룩함, 속쓰림과는 어떻게 다른가요?", "식후 불편함을 나눠 살피는 법"),

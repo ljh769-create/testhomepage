@@ -787,7 +787,7 @@ summary: 모니터 두 대 가운데 한쪽을 주로 보며 일하면 고개가
 
 - [추나요법은 처음 받을 때 어떤 순서로 진행되나요?](chuna-first-session-flow)
 - [거북목과 일자목은 추나로 어떻게 살피나요?](chuna-forward-head)
-- [모니터를 오래 보고 나면 눈이 뻑뻑하고 이마와 관자놀이가 아플 때는 어떻게 살피나요?](eye-strain-headache-screen-work)
+- [모니터를 오래 보고 나면 눈이 뻑뻑하고 이마와 관자놀이가 아플 때는 어떻게 하나요?](eye-strain-headache-screen-work)
 
 ::: faq
 Q: 모니터를 두 대 쓰는 것 자체가 목에 안 좋은가요?

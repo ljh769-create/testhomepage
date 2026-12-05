@@ -325,7 +325,7 @@ summary: 밤잠이 충분한데도 낮에 견디기 힘든 졸음이 몇 달 이
 ## 함께 읽으면 좋은 글
 
 - [코를 크게 골고 자다가 숨이 멎는 것 같을 때는 어떻게 하나요?](snoring-sleep-apnea)
-- [피곤한 것과 졸린 것은 어떻게 구분해서 말하면 좋을까요?](tired-vs-sleepy-how-to-tell)
+- [졸린 것과 피곤한 것, 어떻게 구분해서 말하면 좋을까요?](tired-vs-sleepy-how-to-tell)
 - [충분히 쉬어도 몸이 늘 피곤한 만성피로는 어떤 점을 살펴보나요?](chronic-fatigue)
 - [공부하다 오후에 졸음이 몰려올 때는 어떻게 살펴보나요?](exam-study-afternoon-slump)
 

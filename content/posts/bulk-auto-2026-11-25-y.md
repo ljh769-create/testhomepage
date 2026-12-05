@@ -301,9 +301,9 @@ summary: 기름진 고기를 오래 구워 먹은 뒤 찬 냉면이나 아이스
 
 ## 관련 글
 
-- [찬 음식이나 찬 음료를 먹으면 배가 아플 때는 어떻게 하나요?](cold-drinks-stomach-upset)
-- [모임 자리에서 술안주는 어떻게 고르면 좋을까요?](drinking-snack-choices-gathering)
-- [연말 술자리 다음 날 변이 묽고 배가 살살 아플 때는 어떻게 살피나요?](year-end-drinking-next-day-loose-stool-belly-ache)
+- [찬 음료나 찬 음식을 먹고 배가 아프고 설사할 때는 어떻게 하나요?](cold-drinks-stomach-upset)
+- [술자리에서 안주는 어떻게 고르면 몸 부담을 줄일 수 있나요?](drinking-snack-choices-gathering)
+- [연말 술자리 다음 날마다 변이 묽어지고 배가 살살 아플 때는 어떻게 살피나요?](year-end-drinking-next-day-loose-stool-belly-ache)
 
 ::: faq
 Q: 고기를 먹고 냉면을 먹으면 소화에 도움이 된다고 하던데요?
@@ -459,8 +459,8 @@ summary: 생리 첫날이나 둘째 날에 쪼그려 앉아 김장을 하거나 
 
 ## 관련 글
 
-- [생리 중 아랫배가 차가울 때는 어떻게 살피나요?](cold-lower-belly-during-period)
-- [생리 중 허리와 꼬리뼈 쪽이 아플 때는 어떻게 살피나요?](period-low-back-tailbone-ache)
+- [생리 때마다 아랫배가 차고 묵직할 때는 무엇을 먼저 살피나요?](cold-lower-belly-during-period)
+- [생리 때 허리와 꼬리뼈 쪽이 묵직하게 아플 때는 무엇을 살피나요?](period-low-back-tailbone-ache)
 - [김장 때 바닥에 쪼그려 앉아 일한 뒤 허리와 무릎이 아프면 어떻게 살피나요?](kimjang-squat-floor-work-low-back-knee)
 
 ::: faq
@@ -625,8 +625,8 @@ summary: 날이 추워지며 놀이터와 학교 운동장 놀이가 줄면 아�
 
 ## 관련 글
 
-- [저녁 늦게까지 화면을 보는 아이의 잠은 어떻게 살피나요?](child-screen-time-sleep-late)
-- [아이의 간식 습관과 입맛은 어떻게 살피나요?](child-snack-habits-appetite)
+- [아이가 휴대폰을 보다가 밤늦게 잠들 때는 어떻게 바꿔 갈 수 있을까요?](child-screen-time-sleep-late)
+- [아이가 간식만 먹고 밥을 안 먹을 때는 어떻게 하나요?](child-snack-habits-appetite)
 - [겨울방학을 앞두고 아이 키 성장 상담을 받아 보려면 무엇을 준비하고 어떻게 살피나요?](child-growth-consult-prep-before-winter-break)
 
 ::: faq
@@ -783,9 +783,9 @@ summary: 진료실에 앉으면 머리가 하얘져 집에서 생각해 둔 증�
 
 ## 관련 글
 
-- [처음 방문할 때 문진표는 어떻게 작성하면 되나요?](first-visit-intake-form-guide)
-- [진맥으로는 무엇을 살피나요?](pulse-diagnosis-what-we-check)
-- [서둘러 오신 날 바로 맥을 짚지 않고 먼저 쉬게 하는 이유는 무엇인가요?](diagnosis-pulse-after-hurrying-rest-first)
+- [처음 접수할 때 적는 문진표에는 무엇을 쓰면 되나요?](first-visit-intake-form-guide)
+- [맥진은 어떻게 하고 손목에서 무엇을 살피나요?](pulse-diagnosis-what-we-check)
+- [뛰어서 도착했는데 바로 진맥을 해도 괜찮나요?](diagnosis-pulse-after-hurrying-rest-first)
 
 ::: faq
 Q: 진료실에서 메모를 보면서 말해도 되나요?

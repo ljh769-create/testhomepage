@@ -1420,7 +1420,7 @@ summary: 맥은 운동 직후나 카페인, 긴장에 따라 빨라질 수 있�
 
 ## 함께 읽으면 좋은 글
 
-- [한의원에서 손목 맥을 짚는 진맥은 무엇인가요?](pulse-diagnosis-what-is-it)
+- [진맥이란 무엇인가요? 한의원에서 손목 맥을 짚어 살피는 것](pulse-diagnosis-what-is-it)
 - [뛰어서 도착했는데 바로 진맥을 해도 괜찮나요?](diagnosis-pulse-after-hurrying-rest-first)
 - [진맥은 혈압계나 스마트워치로 재는 맥박과 무엇이 다른가요?](pulse-diagnosis-vs-smartwatch-heart-rate)
 
@@ -1625,7 +1625,7 @@ summary: 한의원 문진은 아픈 곳 하나만 묻지 않고 몸의 온기, �
 
 ## 함께 읽으면 좋은 글
 
-- [한의원에서 손목 맥을 짚는 진맥은 무엇인가요?](pulse-diagnosis-what-is-it)
+- [진맥이란 무엇인가요? 한의원에서 손목 맥을 짚어 살피는 것](pulse-diagnosis-what-is-it)
 - [설진은 어떻게 보고, 집에서 본 내 혀와 무엇이 다른가요?](tongue-diagnosis-what-we-look-at)
 - [맥을 짚기 전에 운동이나 카페인은 어떻게 하면 되나요?](before-pulse-check-preparation)
 

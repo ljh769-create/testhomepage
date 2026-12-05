@@ -922,7 +922,7 @@ summary: 다른 곳은 괜찮은데 아랫배만 늘 서늘하고, 찬 것을 �
 
 ## 함께 읽으면 좋은 글
 
-- [찬 음식이나 찬 음료를 먹으면 배가 아플 때는 어떻게 하나요?](cold-drinks-stomach-upset)
+- [찬 음료나 찬 음식을 먹고 배가 아프고 설사할 때는 어떻게 하나요?](cold-drinks-stomach-upset)
 - [손발이 찬 수족냉증, 레이노·갑상선·빈혈과 어떻게 구분하나요?](cold-hands-feet)
 - [생리 때마다 아랫배가 차고 묵직할 때는 무엇을 먼저 살피나요?](cold-lower-belly-during-period)
 - [아침마다 배가 꾸르륵거리고 급하게 화장실을 찾게 되는 설사형 과민성 장은 어떻게 살피나요?](ibs-diarrhea-morning-urgency)

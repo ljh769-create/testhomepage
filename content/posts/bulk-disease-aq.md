@@ -160,9 +160,9 @@ summary: 에어컨 아래에서 오래 지낸 날 머리가 띵하고 어깨가 
 ## 함께 읽으면 좋은 글
 
 - [스트레스를 받으면 뒷목이 당기고 머리가 아픈 긴장성 두통은 어떻게 살피나요?](tension-headache)
-- [찬 음식이나 찬 음료를 먹으면 배가 아플 때는 어떻게 하나요?](cold-drinks-stomach-upset)
+- [찬 음료나 찬 음식을 먹고 배가 아프고 설사할 때는 어떻게 하나요?](cold-drinks-stomach-upset)
 - [손발이 찬 수족냉증, 레이노·갑상선·빈혈과 어떻게 구분하나요?](cold-hands-feet)
-- [환절기에 목이 건조하고 칼칼할 때는 어떻게 관리하나요?](dry-throat-seasonal)
+- [목이 건조하고 칼칼할 때, 환절기에는 어떻게 관리하나요?](dry-throat-seasonal)
 - [검사에서는 이상이 없다는데 두근거림, 어지럼, 소화불량, 손발 저림이 번갈아 찾아오는 자율신경실조는 어떻게 살피나요?](autonomic-imbalance-multiple-discomforts)
 
 ::: faq
@@ -340,7 +340,7 @@ summary: 한여름에 땀을 많이 흘린 뒤 기운이 쭉 빠지고 머리가
 - [충분히 쉬어도 몸이 늘 피곤한 만성피로는 어떤 점을 살펴보나요?](chronic-fatigue)
 - [밤마다 종아리에 쥐가 나서 깨는 근육 경련은 왜 생기고 무엇을 살피나요?](night-calf-cramp-guide)
 - [어르신이 기운이 없고 자꾸 눕고만 싶어 하실 때는 무엇을 살피나요?](older-adult-low-energy-lying-down)
-- [찬 음식이나 찬 음료를 먹으면 배가 아플 때는 어떻게 하나요?](cold-drinks-stomach-upset)
+- [찬 음료나 찬 음식을 먹고 배가 아프고 설사할 때는 어떻게 하나요?](cold-drinks-stomach-upset)
 
 ::: faq
 Q: 더위를 먹었을 때 이온 음료를 마셔도 되나요?
@@ -525,7 +525,7 @@ summary: 냉면·빙수·찬 음료를 먹고 배가 아프고 설사한다면 �
 
 ## 함께 읽으면 좋은 글
 
-- [찬 음식이나 찬 음료를 먹으면 배가 아플 때는 어떻게 하나요?](cold-drinks-stomach-upset)
+- [찬 음료나 찬 음식을 먹고 배가 아프고 설사할 때는 어떻게 하나요?](cold-drinks-stomach-upset)
 - [장염을 앓고 난 뒤 장이 예전 같지 않을 때, 회복기에는 무엇을 살피나요?](post-enteritis-gut-recovery)
 - [배가 자주 아프고 설사·변비가 반복되는 과민성 장 증후군은 어떻게 살피나요?](irritable-bowel)
 - [아침마다 배가 꾸르륵거리고 급하게 화장실을 찾게 되는 설사형 과민성 장은 어떻게 살피나요?](ibs-diarrhea-morning-urgency)
@@ -1076,7 +1076,7 @@ summary: 선선한 바람이 불기 시작하면 목이 칼칼하고 간질거�
 
 ## 함께 읽으면 좋은 글
 
-- [환절기에 목이 건조하고 칼칼할 때는 어떻게 관리하나요?](dry-throat-seasonal)
+- [목이 건조하고 칼칼할 때, 환절기에는 어떻게 관리하나요?](dry-throat-seasonal)
 - [마른기침과 가래 섞인 기침은 어떻게 구분해서 기록하나요?](dry-or-wet-cough-record)
 - [콧물이 목 뒤로 넘어가 자꾸 헛기침이 나는 후비루는 왜 생기고 어떻게 살피나요?](postnasal-drip-chronic-guide)
 - [속쓰림은 별로 없는데 목이 칼칼하고 헛기침이 이어지는 역류성 후두염은 어떻게 살피나요?](laryngopharyngeal-reflux-throat-clearing)
@@ -1255,7 +1255,7 @@ summary: 미세먼지 '나쁨' 예보가 뜬 날이면 목이 칼칼하고 따�
 
 - [미세먼지 많은 날 목이 따갑고 기침이 날 때는 어떻게 지내면 좋을까요?](fine-dust-day-throat-cough)
 - [환절기 아침에 공원을 걷고 나면 재채기와 맑은 콧물이 쏟아질 때는 어떻게 살피나요?](park-walk-sneezing-runny-nose-season)
-- [환절기에 목이 건조하고 칼칼할 때는 어떻게 관리하나요?](dry-throat-seasonal)
+- [목이 건조하고 칼칼할 때, 환절기에는 어떻게 관리하나요?](dry-throat-seasonal)
 - [아침마다 재채기와 콧물이 심할 때는 어떤 점을 살펴보나요?](morning-sneezing-runny-nose)
 - [콧물이 목 뒤로 넘어가 자꾸 헛기침이 나는 후비루는 왜 생기고 어떻게 살피나요?](postnasal-drip-chronic-guide)
 

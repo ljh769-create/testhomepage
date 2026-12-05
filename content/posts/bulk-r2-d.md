@@ -374,7 +374,7 @@ summary: 찬 음료를 마시고 배가 아프거나 설사가 반복되면 먹�
 
 ## 함께 읽으면 좋은 글
 
-- [여름에 냉면·빙수·찬 음료를 먹고 나면 배가 아프고 설사할 때는 어떻게 살피나요?](summer-cold-food-diarrhea-stomach-upset)
+- [찬 음식 먹고 배 아프고 설사할 때, 냉면·빙수 뒤 여름 배탈은 어떻게 살피나요?](summer-cold-food-diarrhea-stomach-upset)
 - [먹으면 배 아프고 설사를 자주 할 때, 무엇을 살펴보나요?](diarrhea-after-meals)
 - [배가 자주 아프고 설사·변비가 반복되는 과민성 장 증후군은 어떻게 살피나요?](irritable-bowel)
 
@@ -1140,7 +1140,7 @@ summary: 우유나 유제품 뒤에 배가 더부룩하고 가스가 차거나 �
 
 - [배에 가스가 차고 풍선처럼 부푸는 복부 팽만은 어떻게 나눠 살피나요?](abdominal-bloating-gas-guide)
 - [배가 자주 아프고 설사·변비가 반복되는 과민성 장 증후군은 어떻게 살피나요?](irritable-bowel)
-- [찬 음식이나 찬 음료를 먹으면 배가 아플 때는 어떻게 하나요?](cold-drinks-stomach-upset)
+- [찬 음료나 찬 음식을 먹고 배가 아프고 설사할 때는 어떻게 하나요?](cold-drinks-stomach-upset)
 
 ::: faq
 Q: 유당불내증인가요?

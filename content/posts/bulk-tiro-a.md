@@ -183,7 +183,7 @@ summary: 설진은 혀 전체의 색과 모양을 먼저 보고, 갈라짐의 �
 - [설진은 어떻게 보고, 집에서 본 내 혀와 무엇이 다른가요?](tongue-diagnosis-what-we-look-at)
 - [혀에 하얗거나 노란 막이 끼는 설태는 무엇을 뜻하나요?](tongue-coating-white-yellow-meaning)
 - [혀의 색과 모양으로 몸 상태를 읽는 방법에는 어떤 한계가 있나요?](tongue-color-shape-limits-of-reading)
-- [한의원에서 손목 맥을 짚는 진맥은 무엇인가요?](pulse-diagnosis-what-is-it)
+- [진맥이란 무엇인가요? 한의원에서 손목 맥을 짚어 살피는 것](pulse-diagnosis-what-is-it)
 
 ::: faq
 Q: 혀만 보고 몸 상태를 알 수 있나요?
@@ -775,7 +775,7 @@ summary: 혀 앞쪽에 붉은 점이 빽빽해지는 모습은 목이 칼칼하�
 ## 함께 읽으면 좋은 글
 
 - [설진에서는 혀의 어느 부분을 어떤 순서로 보나요?](seoljin-reading-order-whole-to-detail)
-- [환절기에 목이 건조하고 칼칼할 때는 어떻게 관리하나요?](dry-throat-seasonal)
+- [목이 건조하고 칼칼할 때, 환절기에는 어떻게 관리하나요?](dry-throat-seasonal)
 - [설진 전에 커피나 사탕을 먹으면 혀 색이 달라지나요?](diagnosis-tongue-after-coffee-food)
 - [목이 늘 칼칼하고 뭔가 걸린 듯한 만성 인후염·매핵기는 어떻게 살피나요?](chronic-pharyngitis-globus-throat)
 

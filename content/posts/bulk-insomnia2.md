@@ -371,7 +371,7 @@ summary: 큰 코골이와 자다가 숨이 멎는 듯한 모습, 아침 두통�
 
 - [꿈이 많고 자도 개운하지 않을 때는 어떤 점을 살펴보나요?](vivid-dreams-unrefreshed)
 - [저녁 식사와 술은 잠에 어떤 영향을 주나요?](dinner-alcohol-sleep)
-- [자다가 소변 때문에 깨면 잠과 어떤 관련이 있나요?](night-urination-sleep)
+- [자다가 소변 때문에 깨면 잠과 어떤 관련이 있고, 무엇을 살펴보나요?](night-urination-sleep)
 
 ::: faq
 Q: 코골이는 한의원에서 해결할 수 있나요?

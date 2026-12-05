@@ -134,7 +134,7 @@ summary: 처음 오시면 접수, 상담, 진찰, 치료, 귀가 전 안내 순�
 
 - [한의원 초진 때는 어떤 질문을 받나요?](initial-visit-questions-we-ask)
 - [한의원 가기 전에 복용 약 목록은 어떻게 정리하면 좋나요?](prepare-medication-list)
-- [한의원에서 손목 맥을 짚는 진맥은 무엇인가요?](pulse-diagnosis-what-is-it)
+- [진맥이란 무엇인가요? 한의원에서 손목 맥을 짚어 살피는 것](pulse-diagnosis-what-is-it)
 
 ::: faq
 Q: 처음 가면 어떤 순서로 진료하나요?

@@ -145,7 +145,7 @@ summary: 송년회 뒤 노래방에서 소리를 높여 부른 다음 날 목이
 
 ## 관련 글
 
-- [목이 쉬고 목소리가 잘 안 나올 때는 어떻게 살피나요?](hoarse-voice-overuse)
+- [목이 쉬고 목소리가 잘 안 나올 때, 강사·교사는 무엇부터 살피나요?](hoarse-voice-overuse)
 - [연말 모임에서 담배 연기가 자욱한 곳에 다녀온 뒤 목이 따갑고 기침이 날 때는 어떻게 하나요?](year-end-gathering-smoky-room-throat)
 - [연말 모임 뒤에 잠이 얕아질 때는 어떻게 하나요?](year-end-party-sleep)
 

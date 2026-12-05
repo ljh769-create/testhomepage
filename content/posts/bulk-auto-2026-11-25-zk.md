@@ -356,7 +356,7 @@ summary: 흔들리는 좌석에서 고개를 떨군 채 잠들었다 깨면 다�
 ## 관련 글
 
 - [자고 일어나면 목이 아픈 것은 베개 때문일까요?](neck-pain-after-sleeping)
-- [버스나 택시를 타고 가다 급정거로 몸이 쏠린 뒤 목과 허리가 아플 때는 어떻게 하나요?](bus-taxi-sudden-stop-passenger-neck-back)
+- [버스·택시 급정거 후 목과 허리가 아플 때는 어떻게 하나요?](bus-taxi-sudden-stop-passenger-neck-back)
 - [거북목과 일자목은 추나로 어떻게 살피나요?](chuna-forward-head)
 
 ::: faq

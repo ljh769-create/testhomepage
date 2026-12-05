@@ -1547,7 +1547,7 @@ summary: 해외에서 돌아오면 한밤중에 눈이 말똥말똥하고 낮에
 
 - [잦은 해외 출장과 야근으로 잠과 뒷목 뻐근함이 함께 무너질 때, 생활 리듬은 어떻게 정리하나요?](overseas-trips-overtime-sleep-stiff-neck-rhythm)
 - [해외 출장 전후에 한의원 방문은 어떻게 계획하면 되나요?](business-trip-before-after-visit-plan)
-- [출장이나 여행지 숙소에서 낯선 침대 때문에 잠을 설칠 때는 어떻게 하나요?](hotel-unfamiliar-bed-sleep)
+- [여행·출장 숙소에서 잠자리가 바뀌어 잠이 안 올 때는 어떻게 하나요?](hotel-unfamiliar-bed-sleep)
 - [교대근무로 잠드는 시각이 계속 바뀌어 낮에도 밤에도 깊이 못 자는 교대근무 수면 장애는 어떻게 살피나요?](shift-work-sleep-disorder-guide)
 - [밤에 충분히 자도 낮에 졸음이 쏟아지는 과다수면·기면증 의심은 어떻게 살피나요?](excessive-daytime-sleepiness)
 

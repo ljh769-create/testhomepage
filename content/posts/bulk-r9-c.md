@@ -1910,7 +1910,7 @@ summary: 식사와 잠자리 사이의 간격이 너무 짧으면 속이 불편�
 
 ## 함께 읽으면 좋은 글
 
-- [퇴근이 늦어 밤 10시 넘어 배달 음식으로 저녁을 먹으면 속이 쓰리고 잠이 얕을 때는 어떻게 살피나요?](late-delivery-dinner-heartburn-night)
+- [야식 배달 뒤 속쓰림, 밤 10시 넘은 저녁에 잠까지 얕을 때는 어떻게 살피나요?](late-delivery-dinner-heartburn-night)
 - [저녁 식사와 술은 잠에 어떤 영향을 주나요?](dinner-alcohol-sleep)
 - [퇴근한 뒤에도 일 생각이 계속 이어져 쉬지 못할 때는 어떻게 하나요?](leaving-work-mind-switch-off)
 

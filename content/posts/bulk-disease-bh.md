@@ -703,7 +703,7 @@ summary: 봄가을 일교차가 커질 때마다 으슬으슬 춥고 온몸이 �
 
 - [어른인데 감기를 달고 살 때, 면역력이 떨어진 건지 무엇부터 살피나요?](adult-frequent-colds-low-immunity)
 - [감기나 독감은 지나갔는데 기운이 돌아오지 않고 몸이 처질 때는 어떻게 살피나요?](post-flu-low-energy-recovery)
-- [환절기에 목이 건조하고 칼칼할 때는 어떻게 관리하나요?](dry-throat-seasonal)
+- [목이 건조하고 칼칼할 때, 환절기에는 어떻게 관리하나요?](dry-throat-seasonal)
 - [환절기 아침에 공원을 걷고 나면 재채기와 맑은 콧물이 쏟아질 때는 어떻게 살피나요?](park-walk-sneezing-runny-nose-season)
 - [여름에 에어컨 바람을 오래 쐬면 머리가 아프고 몸살처럼 쑤시는 냉방병은 어떻게 살피나요?](air-conditioning-sickness-headache-body-ache)
 

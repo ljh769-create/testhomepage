@@ -669,7 +669,7 @@ summary: 흔히 치질이라 부르는 불편은 치핵, 항문이 찢어지는 
 - [배가 자주 아프고 설사·변비가 반복되는 과민성 장 증후군은 어떻게 살피나요?](irritable-bowel)
 - [버스·택시 기사가 화장실 때문에 물을 참다가 변비가 생길 때는 어떻게 살피나요?](driver-holding-urine-low-water-constipation)
 - [소화가 오래 불편할 때 한의원에서는 무엇을 먼저 묻나요?](digestion-guide)
-- [찬 음식이나 찬 음료를 먹으면 배가 아플 때는 어떻게 하나요?](cold-drinks-stomach-upset)
+- [찬 음료나 찬 음식을 먹고 배가 아프고 설사할 때는 어떻게 하나요?](cold-drinks-stomach-upset)
 
 ::: faq
 Q: 치질은 수술해야만 하나요?
@@ -998,7 +998,7 @@ summary: 흔히 '체했다'고 하는 말은 명치가 꽉 막히고 답답하�
 - [조금만 먹어도 금방 배가 부를 때는 무엇을 살펴보나요?](early-fullness-small-meals)
 - [소화가 오래 불편할 때 한의원에서는 무엇을 먼저 묻나요?](digestion-guide)
 - [속쓰림인지 더부룩함인지 헷갈릴 때는 어떤 말로 설명하면 좋을까요?](heartburn-or-fullness-words-to-describe)
-- [찬 음식이나 찬 음료를 먹으면 배가 아플 때는 어떻게 하나요?](cold-drinks-stomach-upset)
+- [찬 음료나 찬 음식을 먹고 배가 아프고 설사할 때는 어떻게 하나요?](cold-drinks-stomach-upset)
 
 ::: faq
 Q: '체했다'는 것은 병명인가요?

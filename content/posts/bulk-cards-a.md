@@ -178,7 +178,7 @@ summary: 잠은 쉬는 시간이기 전에 몸이 회복을 거치는 과정이�
 
 - [수면 일기는 어떻게 쓰면 진료에 도움이 되나요?](how-to-keep-sleep-diary)
 - [밤에 자꾸 시계를 보게 될 때는 어떻게 하나요?](clock-watching-at-night)
-- [피곤한 것과 졸린 것은 어떻게 구분해서 말하면 좋을까요?](tired-vs-sleepy-how-to-tell)
+- [졸린 것과 피곤한 것, 어떻게 구분해서 말하면 좋을까요?](tired-vs-sleepy-how-to-tell)
 
 ::: faq
 Q: 몇 시간을 자야 충분한가요?

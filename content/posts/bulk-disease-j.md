@@ -478,7 +478,7 @@ summary: 열과 기침은 가라앉았는데 몇 주째 기운이 없고 입맛�
 - [감기는 나았는데 기침만 몇 주째 남아 있을 때는 어떻게 살피나요?](post-cold-cough-lingering-weeks)
 - [충분히 쉬어도 몸이 늘 피곤한 만성피로는 어떤 점을 살펴보나요?](chronic-fatigue)
 - [한약을 먹는 중에 감기에 걸리면 계속 먹어도 되나요?](herbal-medicine-during-cold)
-- [피곤한 것과 졸린 것은 어떻게 구분해서 말하면 좋을까요?](tired-vs-sleepy-how-to-tell)
+- [졸린 것과 피곤한 것, 어떻게 구분해서 말하면 좋을까요?](tired-vs-sleepy-how-to-tell)
 
 ::: faq
 Q: 독감을 앓고 나서 한 달째 기운이 없는데 정상인가요?

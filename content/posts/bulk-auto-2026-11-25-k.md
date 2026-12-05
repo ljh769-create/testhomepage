@@ -663,7 +663,7 @@ summary: 국에 밥을 말면 덜 씹고 빨리 넘기게 되어, 위에 많은 
 
 - [식사 뒤에 속이 더부룩한 것은 무엇 때문이고, 속쓰림과는 어떻게 다른가요?](bloating-after-meals)
 - [소화가 오래 불편할 때 한의원에서는 무엇을 먼저 묻나요?](digestion-guide)
-- [편의점 식사와 컵라면으로 끼니를 때우다 속이 더부룩할 때는?](convenience-store-meals-bloating)
+- [편의점 식사 뒤 속이 더부룩할 때, 음료와 음식은 어떻게 고를까요?](convenience-store-meals-bloating)
 
 ::: faq
 Q: 국에 밥을 말아 먹는 것 자체가 나쁜가요?

@@ -306,7 +306,7 @@ summary: 교통사고 뒤 한동안은 찬 공기 속에서 몸을 움츠리는 
 ## 관련 글
 
 - [접촉사고였는데 괜찮다고 했다가 며칠 뒤 아프기 시작하면 어떻게 하나요?](accident-minor-collision-delayed-symptoms)
-- [교통사고 치료 중에는 무엇을 기록해 두면 좋을까요?](accident-records-to-keep)
+- [교통사고 뒤 진료를 받을 때 기록해 두면 좋은 것은 무엇인가요?](accident-records-to-keep)
 - [눈길에서 살짝 미끄러져 부딪힌 다음 날 목이 뻣뻣하면 어떻게 살피나요?](snowy-road-low-speed-collision-next-day-neck)
 
 ::: faq

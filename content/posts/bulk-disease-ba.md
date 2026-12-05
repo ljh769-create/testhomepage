@@ -168,10 +168,10 @@ summary: 기허는 기운이 모자라 쉽게 지치는 몸의 모습을 한의�
 ## 함께 읽으면 좋은 글
 
 - [충분히 쉬어도 몸이 늘 피곤한 만성피로는 어떤 점을 살펴보나요?](chronic-fatigue)
-- [한의원에서 손목 맥을 짚는 진맥은 무엇인가요?](pulse-diagnosis-what-is-it)
+- [진맥이란 무엇인가요? 한의원에서 손목 맥을 짚어 살피는 것](pulse-diagnosis-what-is-it)
 - [혀 가장자리의 이 자국과 혀의 갈라짐은 무엇을 살피는 단서인가요?](tongue-teeth-marks-cracks-meaning)
 - [감기나 독감은 지나갔는데 기운이 돌아오지 않고 몸이 처질 때는 어떻게 살피나요?](post-flu-low-energy-recovery)
-- [피곤한 것과 졸린 것은 어떻게 구분해서 말하면 좋을까요?](tired-vs-sleepy-how-to-tell)
+- [졸린 것과 피곤한 것, 어떻게 구분해서 말하면 좋을까요?](tired-vs-sleepy-how-to-tell)
 
 ::: faq
 Q: 기허라고 하면 큰 병이 있다는 뜻인가요?
@@ -769,7 +769,7 @@ summary: 양허는 몸을 데우고 움직이는 힘이 모자라 추위를 많�
 - [손발이 찬 수족냉증, 레이노·갑상선·빈혈과 어떻게 구분하나요?](cold-hands-feet)
 - [손을 얹으면 아랫배만 유난히 차가운 하복냉은 왜 생기고 어떻게 살피나요?](cold-lower-abdomen-habok-naeng-guide)
 - [손발이 차다고 하면 진료실에서 어떤 것을 함께 묻나요?](diagnosis-cold-hands-feet-questions)
-- [여름에 냉면·빙수·찬 음료를 먹고 나면 배가 아프고 설사할 때는 어떻게 살피나요?](summer-cold-food-diarrhea-stomach-upset)
+- [찬 음식 먹고 배 아프고 설사할 때, 냉면·빙수 뒤 여름 배탈은 어떻게 살피나요?](summer-cold-food-diarrhea-stomach-upset)
 - [하시모토 갑상선염이라는 진단을 받았을 때, 피로와 붓기는 생활에서 어떻게 살피나요?](hashimoto-thyroiditis-daily-care)
 
 ::: faq

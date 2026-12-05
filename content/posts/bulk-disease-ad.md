@@ -164,7 +164,7 @@ summary: 출근길 지하철에서 배가 꾸르륵거려 내릴 역보다 화�
 
 - [배가 자주 아프고 설사·변비가 반복되는 과민성 장 증후군은 어떻게 살피나요?](irritable-bowel)
 - [장염을 앓고 난 뒤 장이 예전 같지 않을 때, 회복기에는 무엇을 살피나요?](post-enteritis-gut-recovery)
-- [찬 음식이나 찬 음료를 먹으면 배가 아플 때는 어떻게 하나요?](cold-drinks-stomach-upset)
+- [찬 음료나 찬 음식을 먹고 배가 아프고 설사할 때는 어떻게 하나요?](cold-drinks-stomach-upset)
 - [변을 보고 나도 개운하지 않은 잔변감, 하루에 여러 번 화장실에 갈 때는 어떻게 살피나요?](incomplete-evacuation-frequent-stools-guide)
 - [배에 가스가 차고 풍선처럼 부푸는 복부 팽만은 어떻게 나눠 살피나요?](abdominal-bloating-gas-guide)
 

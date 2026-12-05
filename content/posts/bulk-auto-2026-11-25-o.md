@@ -611,7 +611,7 @@ summary: 겨울에 날것이나 덜 익힌 굴·조개를 먹고 하루 이틀 �
 
 - [김장 뒤 며칠 겉절이와 수육, 생굴을 이어 먹고 속이 쓰리고 변이 묽어질 때는 어떻게 살피나요?](after-kimjang-fresh-kimchi-boiled-pork-stomach-loose-stool)
 - [여름에 장염을 앓고 난 뒤 식사는 어떤 순서로 되돌리면 좋을까요?](summer-stomach-bug-recovery-meals)
-- [먹고 나면 배가 아프고 설사를 자주 할 때는 어떤 점을 살펴보나요?](diarrhea-after-meals)
+- [먹으면 배 아프고 설사를 자주 할 때, 무엇을 살펴보나요?](diarrhea-after-meals)
 
 ::: faq
 Q: 굴을 먹고 몇 시간 만에 토하면 굴 때문인가요?

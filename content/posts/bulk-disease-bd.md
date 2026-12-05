@@ -503,7 +503,7 @@ summary: 심한 설사는 아닌데 변이 몇 달째 형태 없이 무르고, �
 
 - [배가 자주 아프고 설사·변비가 반복되는 과민성 장 증후군은 어떻게 살피나요?](irritable-bowel)
 - [장염을 앓고 난 뒤 장이 예전 같지 않을 때, 회복기에는 무엇을 살피나요?](post-enteritis-gut-recovery)
-- [여름에 냉면·빙수·찬 음료를 먹고 나면 배가 아프고 설사할 때는 어떻게 살피나요?](summer-cold-food-diarrhea-stomach-upset)
+- [찬 음식 먹고 배 아프고 설사할 때, 냉면·빙수 뒤 여름 배탈은 어떻게 살피나요?](summer-cold-food-diarrhea-stomach-upset)
 - [손을 얹으면 아랫배만 유난히 차가운 하복냉은 왜 생기고 어떻게 살피나요?](cold-lower-abdomen-habok-naeng-guide)
 - [소화가 오래 불편할 때 한의원에서는 무엇을 먼저 묻나요?](digestion-guide)
 

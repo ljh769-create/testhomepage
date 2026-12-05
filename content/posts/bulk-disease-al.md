@@ -172,7 +172,7 @@ summary: 위산이 목 위쪽까지 올라와 목이 칼칼하고 헛기침, 쉰
 - [목이 늘 칼칼하고 뭔가 걸린 듯한 만성 인후염·매핵기는 어떻게 살피나요?](chronic-pharyngitis-globus-throat)
 - [콧물이 목 뒤로 넘어가 자꾸 헛기침이 나는 후비루는 왜 생기고 어떻게 살피나요?](postnasal-drip-chronic-guide)
 - [목이 쉬고 목소리가 잘 안 나올 때, 강사·교사는 무엇부터 살피나요?](hoarse-voice-overuse)
-- [퇴근이 늦어 밤 10시 넘어 배달 음식으로 저녁을 먹으면 속이 쓰리고 잠이 얕을 때는 어떻게 살피나요?](late-delivery-dinner-heartburn-night)
+- [야식 배달 뒤 속쓰림, 밤 10시 넘은 저녁에 잠까지 얕을 때는 어떻게 살피나요?](late-delivery-dinner-heartburn-night)
 
 ::: faq
 Q: 속쓰림이 없어도 역류일 수 있나요?

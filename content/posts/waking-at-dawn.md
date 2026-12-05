@@ -159,7 +159,7 @@ summary: 새벽에 깨는 이유는 수면 후반의 얕아진 잠, 카페인과
 
 ## 함께 읽으면 좋은 글
 
-- [자다가 소변 때문에 깨면 잠과 어떤 관련이 있나요?](night-urination-sleep)
+- [자다가 소변 때문에 깨면 잠과 어떤 관련이 있고, 무엇을 살펴보나요?](night-urination-sleep)
 - [밤에 자꾸 시계를 보게 될 때는 어떻게 하나요?](clock-watching-at-night)
 - [겨울 어르신 밤잠이 짧아지고 새벽에 일찍 깰 때](sangdo-senior-winter-indoor-days-short-sleep)
 - [난방으로 건조해진 방에서 새벽마다 입과 목이 바짝 말라 깨고 다시 잠들기 어려울 때는 어떻게 하나요?](winter-dry-room-dawn-dry-mouth-waking)

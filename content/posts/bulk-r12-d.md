@@ -3860,7 +3860,7 @@ summary: 여름철 냉방이 강한 사무실에서는 찬 바람과 건조한 �
 
 ## 관련 글
 
-- [환절기에 목이 건조하고 칼칼할 때는 어떻게 관리하나요?](dry-throat-seasonal)
+- [목이 건조하고 칼칼할 때, 환절기에는 어떻게 관리하나요?](dry-throat-seasonal)
 - [노량진 학원 강의실 냉난방 속에서 목이 칼칼하고 코가 마를 때는 어떻게 하나요?](noryangjin-lecture-room-dry-throat)
 - [자고 일어나면 입이 바짝 마르고 목이 칼칼할 때는 어떻게 살피나요?](mouth-breathing-dry-throat-morning)
 
@@ -4080,7 +4080,7 @@ summary: 장마철에는 습하고 후텁지근한 날씨에 찬 음료와 활�
 ## 관련 글
 
 - [식사 뒤에 속이 더부룩한 것은 무엇 때문이고, 속쓰림과는 어떻게 다른가요?](bloating-after-meals)
-- [찬 음식이나 찬 음료를 먹으면 배가 아플 때는 어떻게 하나요?](cold-drinks-stomach-upset)
+- [찬 음료나 찬 음식을 먹고 배가 아프고 설사할 때는 어떻게 하나요?](cold-drinks-stomach-upset)
 - [소화가 오래 불편할 때 한의원에서는 무엇을 먼저 묻나요?](digestion-guide)
 
 ::: faq
@@ -4270,7 +4270,7 @@ summary: 장염을 앓고 난 뒤에는 물과 전해질을 조금씩 자주 보
 
 ## 관련 글
 
-- [찬 음식이나 찬 음료를 먹으면 배가 아플 때는 어떻게 하나요?](cold-drinks-stomach-upset)
+- [찬 음료나 찬 음식을 먹고 배가 아프고 설사할 때는 어떻게 하나요?](cold-drinks-stomach-upset)
 - [소화가 오래 불편할 때 한의원에서는 무엇을 먼저 묻나요?](digestion-guide)
 - [장마철에 몸이 무겁고 입맛이 없으며 속이 더부룩할 때는 어떻게 살피나요?](monsoon-heavy-body-sluggish-digestion)
 

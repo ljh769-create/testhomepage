@@ -332,7 +332,7 @@ summary: 배꼽 둘레가 쿡쿡 쑤시거나 꼬이듯 아플 때는 식사, �
 - [명치가 아프거나 꽉 막힌 듯 답답할 때는 무엇을 나눠 살피나요?](epigastric-pain-pressure-guide)
 - [장염을 앓고 난 뒤 장이 예전 같지 않을 때, 회복기에는 무엇을 살피나요?](post-enteritis-gut-recovery)
 - [스트레스를 받으면 속이 아프고 설사나 변비가 반복될 때는 어떻게 살피나요?](stress-gut-symptoms)
-- [찬 음식이나 찬 음료를 먹으면 배가 아플 때는 어떻게 하나요?](cold-drinks-stomach-upset)
+- [찬 음료나 찬 음식을 먹고 배가 아프고 설사할 때는 어떻게 하나요?](cold-drinks-stomach-upset)
 
 ::: faq
 Q: 가스 때문에 아픈 것과 다른 통증은 어떻게 나눠 보나요?

@@ -162,7 +162,7 @@ summary: 장염의 큰 고비는 지났는데 묽은 변과 더부룩함, 기운
 ## 함께 읽으면 좋은 글
 
 - [배가 자주 아프고 설사·변비가 반복되는 과민성 장 증후군은 어떻게 살피나요?](irritable-bowel)
-- [찬 음식이나 찬 음료를 먹으면 배가 아플 때는 어떻게 하나요?](cold-drinks-stomach-upset)
+- [찬 음료나 찬 음식을 먹고 배가 아프고 설사할 때는 어떻게 하나요?](cold-drinks-stomach-upset)
 - [소화가 오래 불편할 때 한의원에서는 무엇을 먼저 묻나요?](digestion-guide)
 - [자주 체한다는 느낌, 식체나 담적이라는 말은 무엇을 뜻하고 어떻게 살피나요?](frequent-indigestion-sikche)
 - [복진은 무엇이고 한의원에서 배를 만져 보는 이유는 무엇인가요?](abdominal-diagnosis-what-we-check)

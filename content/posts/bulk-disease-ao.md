@@ -386,7 +386,7 @@ summary: 아침 커피 없이는 눈이 안 떠지고 오후에도 한두 잔을
 - [마감을 앞둔 개발자·디자이너가 커피에 기대며 밤을 새울 때 잠은 어떻게 정리하나요?](developer-deadline-caffeine-night-sleep)
 - [커피와 에너지 음료로 버티다 밤에 잠이 안 올 때는 어떻게 하나요?](energy-drink-coffee-cant-sleep-student)
 - [충분히 쉬어도 몸이 늘 피곤한 만성피로는 어떤 점을 살펴보나요?](chronic-fatigue)
-- [피곤한 것과 졸린 것은 어떻게 구분해서 말하면 좋을까요?](tired-vs-sleepy-how-to-tell)
+- [졸린 것과 피곤한 것, 어떻게 구분해서 말하면 좋을까요?](tired-vs-sleepy-how-to-tell)
 
 ::: faq
 Q: 하루에 몇 잔까지 마셔도 괜찮나요?

@@ -844,7 +844,7 @@ summary: 바깥은 춥고 실내는 더운 겨울에 발열 내의와 니트, �
 ## 관련 글
 
 - [울이나 합성섬유 옷을 입으면 피부가 따갑고 가려울 때는 어떻게 살피나요?](wool-synthetic-clothes-skin-itch)
-- [얼굴에 여드름이 반복될 때는 생활에서 무엇을 확인하나요?](recurrent-acne)
+- [얼굴에 여드름이 자꾸 반복될 때는 잠·식사·주기 중 무엇부터 살피나요?](recurrent-acne)
 - [보일러를 세게 틀고 자면 등과 종아리가 가려운 것은 어떻게 살피나요?](ondol-floor-heating-sleep-back-itch-dry)
 
 ::: faq

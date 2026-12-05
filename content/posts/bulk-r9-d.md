@@ -3295,7 +3295,7 @@ summary: 난방을 켜고 닫아 둔 침실은 공기가 탁해지고 건조해�
 ## 함께 읽으면 좋은 글
 
 - [자고 일어나면 입이 바짝 마르고 목이 칼칼할 때는 어떻게 살피나요?](mouth-breathing-dry-throat-morning)
-- [환절기에 목이 건조하고 칼칼할 때는 어떻게 관리하나요?](dry-throat-seasonal)
+- [목이 건조하고 칼칼할 때, 환절기에는 어떻게 관리하나요?](dry-throat-seasonal)
 - [코가 번갈아 한쪽씩 막힐 때는 베개 높이와 누운 자세를 어떻게 살피면 좋을까요?](alternating-nostril-blockage-pillow-position)
 
 ::: faq

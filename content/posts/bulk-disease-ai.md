@@ -1139,7 +1139,7 @@ summary: 임신 중에는 호르몬과 늘어난 혈액량 때문에 코 점막�
 - [임신 중 감기에 걸려 기침과 콧물이 이어질 때는 어떻게 지내고, 약은 어떻게 상의하나요?](pregnancy-cold-cough-care)
 - [코막힘과 누런 콧물이 오래가는 만성 부비동염(축농증)은 어떻게 살피나요?](chronic-sinusitis)
 - [임신 중 밤에 잠이 오지 않거나 자주 깰 때는 무엇을 살피고 어떻게 지내나요?](pregnancy-insomnia-sleep-care)
-- [환절기에 목이 건조하고 칼칼할 때는 어떻게 관리하나요?](dry-throat-seasonal)
+- [목이 건조하고 칼칼할 때, 환절기에는 어떻게 관리하나요?](dry-throat-seasonal)
 - [임신 중이거나 임신 가능성이 있을 때는 한의원에 무엇을 알려야 하나요?](pregnancy-possibility-tell-clinic-first)
 
 ::: faq

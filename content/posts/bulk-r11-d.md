@@ -1591,7 +1591,7 @@ summary: 잠과 식사를 챙겨도 피곤함이 몇 주 넘게 이어지거나 
 
 - [건강검진 결과가 모두 정상인데도 몸이 계속 피곤할 때는 무엇을 더 살피나요?](normal-results-still-tired)
 - [체중이 늘고 피곤하고 추위를 많이 탈 때 갑상선 검사는 언제 필요한가요?](thyroid-weight-fatigue)
-- [피곤한 것과 졸린 것은 어떻게 구분해서 말하면 좋을까요?](tired-vs-sleepy-how-to-tell)
+- [졸린 것과 피곤한 것, 어떻게 구분해서 말하면 좋을까요?](tired-vs-sleepy-how-to-tell)
 
 ::: faq
 Q: 피곤할 때 영양제를 먹으면 되나요?
@@ -3216,7 +3216,7 @@ summary: 뒷좌석 탑승자도 안전벨트 착용 여부와 앉은 자세에 �
 ## 함께 읽으면 좋은 글
 
 - [교통사고 다음 날부터 뻐근해지기 시작했어요](accident-day-after-stiffness-start)
-- [버스나 택시를 타고 가다 급정거로 몸이 쏠린 뒤 목과 허리가 아플 때는 어떻게 하나요?](bus-taxi-sudden-stop-passenger-neck-back)
+- [버스·택시 급정거 후 목과 허리가 아플 때는 어떻게 하나요?](bus-taxi-sudden-stop-passenger-neck-back)
 - [교통사고 뒤 자동차보험으로 한의원 치료를 받으려면 어떻게 진행되나요?](accident-insurance-treatment-flow)
 
 ::: faq

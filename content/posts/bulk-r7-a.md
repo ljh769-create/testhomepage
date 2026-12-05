@@ -2091,7 +2091,7 @@ summary: 추운 곳에서 식사하면 몸이 움츠러들고 빨리 먹게 되�
 ## 함께 읽으면 좋은 글
 
 - [어른이 되어서도 툭하면 체하고 급체가 되풀이될 때는 무엇을 살피나요?](frequent-chehae-adult-indigestion-guide)
-- [편의점 식사와 컵라면으로 끼니를 때우다 속이 더부룩할 때는?](convenience-store-meals-bloating)
+- [편의점 식사 뒤 속이 더부룩할 때, 음료와 음식은 어떻게 고를까요?](convenience-store-meals-bloating)
 - [몸을 데우려고 생강차·유자차·꿀차를 하루에 여러 잔 마신 뒤 속이 쓰리거나 더부룩할 때는 어떻게 살피나요?](winter-ginger-yuja-honey-tea-many-cups-stomach)
 
 ::: faq

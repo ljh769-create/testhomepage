@@ -1764,7 +1764,7 @@ summary: 변비가 있다면 아침에 물 한 잔과 가벼운 식사, 화장�
 ## 함께 읽으면 좋은 글
 
 - [변비가 오래 이어질 때 한의원에서는 무엇을 먼저 묻나요?](chronic-constipation)
-- [배가 더부룩하게 아프고 변을 봐도 시원하지 않은 변비형 과민성 장은 어떻게 살피나요?](ibs-constipation-type)
+- [변비형 과민성 장증후군, 배가 아프고 변을 봐도 시원하지 않을 때는 어떻게 살피나요?](ibs-constipation-type)
 - [나이 들며 변이 굳고 며칠씩 화장실에 가지 못하는 어르신 변비는 어떻게 살피나요?](older-adult-constipation-guide)
 
 ::: faq
@@ -2886,7 +2886,7 @@ summary: 출산 뒤 마음이 가라앉고 눈물이 나는 것은 흔한 반응
 
 - [출산 뒤 아기를 안다가 손목과 손가락이 아플 때는 어떻게 하나요?](postpartum-wrist-pain-holding-baby)
 - [잠이 잘 오지 않을 때 한의원에서는 무엇을 먼저 살피나요?](insomnia-guide)
-- [한의원에서 손목 맥을 짚는 진맥은 무엇인가요?](pulse-diagnosis-what-is-it)
+- [진맥이란 무엇인가요? 한의원에서 손목 맥을 짚어 살피는 것](pulse-diagnosis-what-is-it)
 
 ::: faq
 Q: 산후 우울은 한의원에서도 보나요?

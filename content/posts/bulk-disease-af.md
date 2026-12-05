@@ -1247,7 +1247,7 @@ summary: 넘어지거나 부딪힌 뒤 갈비뼈가 아파 기침, 재채기, �
 ## 함께 읽으면 좋은 글
 
 - [갈비뼈 통증, 숨 쉴 때 찌릿한 늑간신경통과 늑연골염은 어떻게 다를까요?](rib-pain-intercostal-neuralgia-costochondritis)
-- [버스나 택시를 타고 가다 급정거로 몸이 쏠린 뒤 목과 허리가 아플 때는 어떻게 하나요?](bus-taxi-sudden-stop-passenger-neck-back)
+- [버스·택시 급정거 후 목과 허리가 아플 때는 어떻게 하나요?](bus-taxi-sudden-stop-passenger-neck-back)
 - [옆구리와 등 뒤쪽이 아플 때 근육 문제인지 어떻게 구분해서 보나요?](flank-back-pain-kidney-vs-muscle)
 - [교통사고 뒤 목과 허리가 아플 때 어떤 순서로 살피고 무엇을 준비하나요?](accident-neck-back-pain)
 - [골다공증으로 허리뼈 압박골절이 생긴 뒤 회복기에는 무엇을 살피나요?](osteoporotic-compression-fracture-recovery)

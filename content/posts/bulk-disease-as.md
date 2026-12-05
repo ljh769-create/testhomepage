@@ -511,7 +511,7 @@ summary: 임신 초기에는 호르몬 변화와 혈액량 증가, 입덧, 마�
 - [임신 중 빈혈이라는 말을 듣고 어지럽고 숨이 찰 때, 철분제와 식사는 어떻게 챙기나요?](pregnancy-anemia-iron-care)
 - [임신 중 밤에 잠이 오지 않거나 자주 깰 때는 무엇을 살피고 어떻게 지내나요?](pregnancy-insomnia-sleep-care)
 - [임신 중이거나 임신 가능성이 있을 때는 한의원에 무엇을 알려야 하나요?](pregnancy-possibility-tell-clinic-first)
-- [피곤한 것과 졸린 것은 어떻게 구분해서 말하면 좋을까요?](tired-vs-sleepy-how-to-tell)
+- [졸린 것과 피곤한 것, 어떻게 구분해서 말하면 좋을까요?](tired-vs-sleepy-how-to-tell)
 
 ::: faq
 Q: 임신 초기 피로는 언제쯤 나아지나요?

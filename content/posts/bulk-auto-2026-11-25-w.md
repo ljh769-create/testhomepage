@@ -657,7 +657,7 @@ summary: 잠이 얕고 마음이 지친 시기에는 맥의 빠르기와 힘, �
 
 ## 관련 글
 
-- [한의원에서 손목 맥을 짚는 진맥은 무엇인가요?](pulse-diagnosis-what-is-it)
+- [진맥이란 무엇인가요? 한의원에서 손목 맥을 짚어 살피는 것](pulse-diagnosis-what-is-it)
 - [진맥과 설진을 함께 보는 이유는 무엇인가요?](pulse-and-tongue-together)
 - [같은 생각이 머릿속에서 계속 맴돌 때는 어떻게 하나요?](overthinking-loop)
 - [수면 일기는 어떻게 쓰면 진료에 도움이 되나요?](how-to-keep-sleep-diary)

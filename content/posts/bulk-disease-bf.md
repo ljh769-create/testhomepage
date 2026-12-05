@@ -739,7 +739,7 @@ summary: 장염도 아닌데 아이 변이 자주 묽고 하루에도 몇 번씩
 - [아이가 배가 아프다고 할 때 위치와 시간은 어떻게 적어 두면 좋을까요?](child-tummy-ache-where-when-notes)
 - [아이가 며칠씩 변을 못 보거나 화장실 가기를 무서워하는 소아 변비는 어떻게 살피나요?](child-constipation-guide)
 - [아이가 입이 짧고 편식이 심할 때는 어떻게 살피나요?](child-picky-eating)
-- [찬 음식이나 찬 음료를 먹으면 배가 아플 때는 어떻게 하나요?](cold-drinks-stomach-upset)
+- [찬 음료나 찬 음식을 먹고 배가 아프고 설사할 때는 어떻게 하나요?](cold-drinks-stomach-upset)
 
 ::: faq
 Q: 아이가 잘 놀고 잘 먹는데 변만 묽으면 괜찮은 건가요?

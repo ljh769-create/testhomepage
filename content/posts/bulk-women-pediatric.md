@@ -1536,7 +1536,7 @@ summary: 어지럼과 피로, 숨참, 창백함은 월경량이 많은 여성에
 
 - [빈혈이 있다는 말을 듣고 어지럽고 쉽게 지칠 때, 철분과 생활은 어떻게 살피나요?](iron-deficiency-anemia-dizziness)
 - [앉았다 일어설 때 어지러운 것은 어떤 점을 살펴보나요?](dizziness-on-standing)
-- [생리가 끝난 뒤에도 며칠씩 피곤하고 어지러울 때는 무엇을 살피나요?](post-period-fatigue-dizziness)
+- [생리 끝난 뒤 피로와 어지러움이 며칠씩 이어질 때 무엇을 살피나요?](post-period-fatigue-dizziness)
 
 늘 피곤한 게 내 체질인 줄 알고 지내 오셨다면, 한번 확인해 보는 것만으로도 마음이 가벼워질 수 있어요. 오시면 같이 살펴봐요.
 

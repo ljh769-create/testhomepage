@@ -2824,7 +2824,7 @@ summary: 귀 뒤와 귓바퀴는 헹굼이 덜 되고 물기가 남기 쉬워 �
 
 ## 함께 읽으면 좋은 글
 
-- [머리를 감아도 두피가 금방 기름지고 가려울 때는 무엇을 살피나요?](scalp-oily-washing-habit)
+- [두피가 금방 기름지고 가려울 때, 지루성 두피염까지 어떻게 살피나요?](scalp-oily-washing-habit)
 - [샤워하고 나면 피부가 바로 당기고 건조할 때는 어떻게 하나요?](post-shower-skin-tightness)
 - [눈 주위 피부가 건조하고 가려울 때는 어떻게 살피나요?](eyelid-skin-dry-itch)
 - [두피에 비듬이 많고 가렵고 붉을 때는 어떻게 살피나요?](seborrheic-scalp-flakes-itch)

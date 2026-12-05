@@ -4030,7 +4030,7 @@ summary: 한약 파우치는 받을 때 안내받은 보관법과 복용 기간�
 
 ## 관련 글
 
-- [받아 온 한약은 어떻게 보관하고 데워서 먹으면 되나요?](herbal-medicine-storage-warming)
+- [한약 보관 방법과 데우는 법, 받아 온 한약은 어떻게 먹나요?](herbal-medicine-storage-warming)
 - [야근이 잦아 한약 먹는 시간을 자꾸 놓칠 때는 어떻게 하나요?](herbal-missed-doses-irregular-schedule)
 - [원내에서 달인 한약을 받는 날 어떻게 보관하면 좋을까요?](decoction-pickup-day-storage)
 
@@ -4455,7 +4455,7 @@ summary: 한약 맛이 써서 먹기 힘들다면 무리하게 참기보다 한�
 
 ## 관련 글
 
-- [환(丸)과 탕약은 무엇이 다르고 어떻게 고르나요?](herbal-pill-vs-decoction)
+- [탕약과 환(丸)은 무엇이 다르고 어떻게 고르나요?](herbal-pill-vs-decoction)
 - [한약은 식전과 식후 중 언제 먹는지, 일반적으로 어떻게 안내하나요?](herbal-medicine-how-to-take-general)
 - [한약을 먹는 동안 커피나 차는 마셔도 되나요?](coffee-tea-during-herbal-medicine)
 

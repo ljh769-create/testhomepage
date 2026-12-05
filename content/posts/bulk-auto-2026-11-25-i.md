@@ -476,7 +476,7 @@ summary: 저녁에 소파에서 잠깐 졸고 나면 밤에 써야 할 졸음이
 ## 관련 글
 
 - [잠들기까지 한 시간 넘게 걸릴 때 한의원에서는 무엇을 먼저 묻나요?](sleep-onset-difficulty)
-- [피곤한 것과 졸린 것은 어떻게 구분해서 말하면 좋을까요?](tired-vs-sleepy-how-to-tell)
+- [졸린 것과 피곤한 것, 어떻게 구분해서 말하면 좋을까요?](tired-vs-sleepy-how-to-tell)
 - [수면 일기는 어떻게 쓰면 진료에 도움이 되나요?](how-to-keep-sleep-diary)
 
 ::: faq

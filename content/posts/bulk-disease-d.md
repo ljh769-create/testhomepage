@@ -360,7 +360,7 @@ summary: 목이 몇 달째 칼칼하고 무언가 걸린 듯한 느낌은 만성
 
 - [목 뒤로 콧물이 넘어가서 자꾸 헛기침을 하게 될 때는 어떻게 살피나요?](postnasal-drip-habitual-throat-clearing)
 - [속쓰림과 신물이 오래 갈 때 어떤 점을 살펴보고, 언제 검사를 받아야 하나요?](heartburn-acid-reflux)
-- [환절기에 목이 건조하고 칼칼할 때는 어떻게 관리하나요?](dry-throat-seasonal)
+- [목이 건조하고 칼칼할 때, 환절기에는 어떻게 관리하나요?](dry-throat-seasonal)
 - [목이 쉬고 목소리가 잘 안 나올 때, 강사·교사는 무엇부터 살피나요?](hoarse-voice-overuse)
 
 ::: faq

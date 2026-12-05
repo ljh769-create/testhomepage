@@ -42,7 +42,7 @@
 <circle cx="820" cy="292" r="4.5" fill="#E8A33D"/>
 <text x="834" y="298" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">검고 끈적한 변을 볼 때</tspan></text>
 <circle cx="820" cy="329" r="4.5" fill="#E8A33D"/>
-<text x="834" y="335" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">심한 두통이 생기거나</tspan><tspan x="834" dy="21">구토가 멎지 않을 때</tspan></text>
+<text x="834" y="335" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">갑자기 심한 두통이 있거나</tspan><tspan x="834" dy="21">구토가 멎지 않을 때</tspan></text>
 <circle cx="820" cy="387" r="4.5" fill="#E8A33D"/>
 <text x="834" y="393" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">갑자기 가슴 통증이</tspan><tspan x="834" dy="21">생길 때</tspan></text>
 <rect x="812" y="554" width="306" height="2" fill="#E8A33D" opacity="0.5"/>

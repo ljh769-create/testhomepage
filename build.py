@@ -919,6 +919,13 @@ HUB_REAL = {
 }
 
 
+def r5_figs(names, up=""):
+    """2026-12-05 원장님 제공 실사진(content/real_photos.json)을 이름으로 골라 그림 묶음으로 만든다(설명은 목록의 alt 그대로)."""
+    f = ROOT / "content" / "real_photos.json"
+    by = {x["name"]: x for x in json.loads(f.read_text(encoding="utf-8"))["photos"]} if f.exists() else {}
+    return real_figs([(f"{n}.webp", by[n]["alt"], by[n]["w"], by[n]["h"]) for n in names if n in by], up)
+
+
 def real_figs(items, up):
     return "".join(f"<figure><img src='{up}images/real/{E(f)}' alt='{E(a)}' width='{w}' height='{h}' loading='lazy'><figcaption>{E(a)}</figcaption></figure>"
                    for f, a, w, h in items if (ROOT / "images" / "real" / f).exists())
@@ -984,6 +991,25 @@ REAL_BY_CAT = {"pain": _P + ["explain-xray", "explain-spine"], "chuna": _P + ["d
                "neuro": ["consult", "exam-monitor", "treat-director1", "explain-anatomy", "chuna-neck1", "explain-monitor2"],
                "women": ["consult", "room-consult2", "room-therapy2", "herbs", "consult-tablet", "room-bed1"], "pediatric": ["consult", "nose-check", "room-consult1", "consult-tablet"],
                "skin": ["consult", "nose-check", "room-consult2", "consult-tablet"], "local": _T + ["room-entrance", "room-hall1"]}
+
+# 2026-12-05 원장님 제공 실사진(tools/prep_real3.py, content/real_photos.json) — 가로 사진만 분류별로 더한다(대표 그림 자리가 가로라서)
+_R5 = {"pain": ["r5-director-spine-model", "r6-spine-chart-sm", "r6-consult-ultra2-sm", "r6-wst-table-sm"],
+       "chuna": ["r6-wst-table-sm", "r5-director-spine-model", "r6-spine-chart-sm", "r6-chuna-blue-sm", "r6-consult-ultra2-sm"],
+       "accident": ["r5-director-spine-model", "r5-consult-room-d", "r5-director-consult"],
+       "shockwave": ["r6-rehab-chairs-sm", "r6-heat-beds-sm", "r5-bed-room-curtain"],
+       "ultrasound": ["r6-consult-ultra1-sm", "r5-consult-room-d", "r5-consult-room-f"],
+       "diagnosis": ["r5-director-consult", "r5-director-office-pc", "r5-consult-room-f"],
+       "first-visit": ["r6-reception-sm", "r5-front-desk", "r5-new-hall", "r6-consult-gray-sm", "r5-director-consult", "r6-bed-row-sm"],
+       "herbal": ["r6-decoction1-sm", "r6-herb-fridge1-sm", "r5-herb-prep-3", "r5-director-herb-room", "r5-gongjin-check", "r5-gongjin-wrap-2"],
+       "digestion": ["r5-director-consult", "r5-director-herb-room", "r6-decoction1-sm"],
+       "metabolic": ["r5-director-consult", "r5-director-office-pc", "r6-herb-fridge1-sm"],
+       "respiratory": ["r5-director-consult", "r5-new-consult"], "insomnia": ["r6-bed-row-sm", "r5-curtain-beds-2", "r5-new-bed-hall", "r5-director-consult"],
+       "mental": ["r5-director-consult", "r5-curtain-beds-2", "r5-new-consult"], "neuro": ["r6-spine-chart-sm", "r5-director-spine-model", "r5-director-office-pc"],
+       "women": ["r5-director-consult", "r5-new-bed-hall", "r6-bed-row-sm"], "pediatric": ["r5-director-consult", "r5-new-consult"],
+       "skin": ["r5-director-consult", "r5-new-consult"], "local": ["r5-street-snow", "r6-sign-alley-sm", "r6-sign-night-sm", "r6-reception-sm", "r5-front-desk"]}
+for _k, _v in _R5.items():
+    REAL_BY_CAT[_k] = list(dict.fromkeys(REAL_BY_CAT.get(_k, []) + _v))
+REAL_EXTRA += [n for n in ["r6-reception-sm", "r5-front-desk", "r5-new-hall", "r6-bed-row-sm", "r5-new-bed-hall", "r5-consult-room-d", "r5-director-consult", "r5-director-office-smile"] if n not in REAL_EXTRA]
 
 
 try:
@@ -1479,6 +1505,14 @@ SUBPAGES = [  # (파일, 제목, 설명, 대표그림 분류, 부제, 홈에서 
 ]
 
 
+R5_SUB = {  # 2026-12-05 원장님 제공 실사진: 단독 페이지 아래에 붙이는 사진 묶음 (제목, 한 줄, 사진)
+    "visit.html": [("오시는 길에 보이는 안내판", "한의원 앞 골목에 '3F' 안내판과 간판이 있습니다. 낮과 밤, 눈 온 날의 실제 모습입니다.",
+                    ["r5-sign-street", "r6-sign-alley", "r6-sign-night", "r5-sign-night-2", "r5-street-snow", "r6-sign-snow"])],
+    "first.html": [("처음 오시면 보게 되는 공간", "접수 공간과 진료실, 치료실, 화장실까지 실제 원내 사진입니다. 오시기 전에 분위기를 미리 살펴보세요.",
+                    ["r6-reception", "r5-front-desk", "r5-new-hall", "r5-consult-room-d", "r6-bed-row", "r6-therapy-twin", "r6-rehab-chairs", "r6-restroom"])],
+}
+
+
 def build_subpages():
     """홈(index.html)의 구역을 메뉴별 단독 페이지로도 만든다(앵커 스크롤 대신 페이지 이동)."""
     src = (ROOT / "index.html").read_text(encoding="utf-8")
@@ -1497,6 +1531,8 @@ def build_subpages():
         if html.count("<h2") < 2:  # 구역 하나뿐인 단독 페이지(예약·오시는 길): 소제목을 H2로 올린다(모양은 h2.subh 로 h3와 같게)
             html = re.sub(r'<h3 class="([^"]*)">', r'<h2 class="\1 subh">', html)
             html = html.replace("<h3>", '<h2 class="subh">').replace("</h3>", "</h2>")
+        if fn in R5_SUB:
+            html += "".join(f"<section class='r5gal'><h2>{E(h)}</h2><p>{E(t)}</p><div class='gallery'>{r5_figs(ns)}</div></section>" for h, t, ns in R5_SUB[fn])
         body = f"<nav class='crumbs'><a href='index.html'>홈</a> › {E(title)}</nav>\n{html}"
         kind = {"faq.html": "faq", "visit.html": "visit"}.get(fn, "WebPage")
         ld = clinic_ld(fn, f"{title} | {CFG['clinic_name']}", desc, kind, {"mainEntity": faq_entities(html)} if kind == "faq" else None)
@@ -1647,6 +1683,8 @@ def build_herbroom():
                 ("r3-herb-gift-box-1.webp", "한의원 로고가 찍힌 한약 상자", 1600, 1235),
                 ("r3-herb-gift-wrap-1.webp", "금색 보자기로 싼 한약 꾸러미", 1600, 993),
                 ("r3-herb-gift-wrap-2.webp", "보자기로 싼 한약 꾸러미", 1600, 1200)], "") + "</div>"
+            "<h2>탕전실과 약재 냉장고</h2><p>약재는 냉장고에 나누어 보관하고, 처방이 정해지면 원내 탕전실에서 달입니다.</p><div class='gallery'>"
+            + r5_figs(["r6-decoction1", "r6-decoction2", "r6-decoction-scale", "r6-herb-fridge1", "r5-herb-prep", "r5-herb-prep-3", "r5-herb-pouch"]) + "</div>"
             "<p>한약은 진단과 상담을 거친 뒤에 처방합니다. 복용 중인 약이 있으면 꼭 알려 주세요. 문의 02-815-7510</p>"
             "<h2>한약에 대해 더 읽어 보기</h2><ul>"
             "<li><a data-link-location='herbroom_more' href='gongjindan.html'>공진단 이야기 — 대표원장이 설명하는 공진단</a></li>"
@@ -1810,7 +1848,8 @@ def build_gongjindan():
                 ("r6-gjd-pile.webp", "금박을 입힌 환을 하나씩 확인하는 작업대", 1200, 1600),
                 ("r6-gjd-leaf.webp", "금박을 입히기 전의 환과 금박", 1200, 1600),
                 ("r6-gjd-cut.webp", "금박을 잘라 준비하는 모습", 1200, 1600),
-                ("r6-gjd-done.webp", "위생복을 입고 완성된 환을 살피는 대표원장", 1200, 1600)], "") + "</div>"
+                ("r6-gjd-done.webp", "위생복을 입고 완성된 환을 살피는 대표원장", 1200, 1600)], "")
+            + r5_figs(["r5-gongjin-clean-1", "r5-gongjin-clean-2", "r5-gongjin-check", "r5-gongjin-check-2", "r5-gongjin-wrap-2", "r5-gongjin-wrap-4", "r5-antler-seal"]) + "</div>"
             "<p class='morecol'><a href='guide/herbal/index.html'>한약·공진단 글 모두 보기 →</a></p>"
             f"<p class='note'>글: {E(CFG['clinic_name'])} 대표원장 이종호(한의사) · 2026-11-25 · 일반적인 건강 정보이며 진단·치료를 대신하지 않습니다. 공진단은 진찰과 상담 뒤 체질과 상태에 맞을 때 처방합니다. 문의 02-815-7510</p>"
             "</article>")
@@ -2081,6 +2120,10 @@ def build_doctors(posts):
                      "<li>아픈 곳 하나보다 잠·식욕·소화·마음까지 몸 전체의 리듬을 함께 봅니다.</li>"
                      "<li>치료로 할 수 있는 것과 할 수 없는 것을 솔직하게 말씀드립니다.</li>"
                      "<li>한약은 매주 들어오는 약재를 대표원장이 직접 확인하고 원내에서 달입니다. <a href='herbal-room.html'>원내 탕전 기록 →</a></li></ul>"
+                     "<h2 data-mo>진료실의 이종호 대표원장</h2><div class='gallery'>"
+                     + r5_figs(["r5-director-office-smile", "r5-director-consult", "r5-director-spine-model", "r5-director-desk-spine", "r5-director-herb-room", "r5-chuna-table"]) + "</div>"
+                     "<h2 data-mo>방송·영상 활동</h2><p>건강 정보 프로그램과 영상에서 척추·소화·보약 이야기를 나눠 왔습니다. 방송 속 설명은 일반적인 건강 정보입니다.</p><div class='gallery'>"
+                     + r5_figs(["r5-tv-reflux", "r5-tv-solo", "r5-tv-studio", "r5-tv-studio-3", "r5-video-gongjin", "r5-magazine"]) + "</div>"
                      "<h2 data-mo>직접 쓴 글</h2>" + cards(f"<li><a href='{f}'>{E(t)}</a></li>" for f, t in LEE_WRITINGS)
                      + "<h2 data-mo>감수한 한방가이드</h2>"
                      f"<p class='dp-total' data-mo><b data-n='{total}'>{total}</b><span>편, 모두 이종호 대표원장이 읽고 감수했습니다.</span></p>"

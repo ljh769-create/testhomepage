@@ -453,5 +453,90 @@
   "alt": "골목 입구의 한의원 3층 안내 간판",
   "cat": "오시는 길",
   "kb": 370
+ },
+ {
+  "src": "images/real/r5-front-desk.webp",
+  "alt": "접수 데스크 안쪽에서 본 원내",
+  "cat": "진료 공간"
+ },
+ {
+  "src": "images/real/r5-new-hall.webp",
+  "alt": "유리 칸막이 복도와 대기 공간",
+  "cat": "진료 공간"
+ },
+ {
+  "src": "images/real/r5-new-bed-hall.webp",
+  "alt": "침상이 놓인 밝은 치료실",
+  "cat": "진료 공간"
+ },
+ {
+  "src": "images/real/r5-consult-room-d.webp",
+  "alt": "진료 책상·초음파·추나대가 있는 진료실 전경",
+  "cat": "진료 공간"
+ },
+ {
+  "src": "images/real/r5-new-consult.webp",
+  "alt": "책장이 있는 새 상담실",
+  "cat": "진료 공간"
+ },
+ {
+  "src": "images/real/r5-curtain-beds-2.webp",
+  "alt": "조용한 커튼 침상 구역",
+  "cat": "진료 공간"
+ },
+ {
+  "src": "images/real/r5-herb-prep-3.webp",
+  "alt": "약제실 전경",
+  "cat": "약제실"
+ },
+ {
+  "src": "images/real/r5-herb-prep.webp",
+  "alt": "약재 냉장고와 달임 솥이 있는 약제실",
+  "cat": "약제실"
+ },
+ {
+  "src": "images/real/r5-street-snow.webp",
+  "alt": "눈 덮인 한의원 앞 거리",
+  "cat": "오시는 길"
+ },
+ {
+  "src": "images/real/r5-sign-night-2.webp",
+  "alt": "밤에 불이 켜진 입구 안내판",
+  "cat": "오시는 길"
+ },
+ {
+  "src": "images/real/r5-sign-street.webp",
+  "alt": "골목 입구의 3층 안내 입간판",
+  "cat": "오시는 길"
+ },
+ {
+  "src": "images/real/r5-director-office-smile.webp",
+  "alt": "원장실 책상 앞에서 웃는 대표원장",
+  "cat": "의료진"
+ },
+ {
+  "src": "images/real/r5-director-consult.webp",
+  "alt": "원장실에서 마주 앉아 상담하는 대표원장",
+  "cat": "의료진"
+ },
+ {
+  "src": "images/real/r5-director-spine-model.webp",
+  "alt": "척추·골반 모형으로 설명하는 대표원장",
+  "cat": "의료진"
+ },
+ {
+  "src": "images/real/r5-chuna-table.webp",
+  "alt": "추나 치료대에서 자세를 잡아 주는 대표원장",
+  "cat": "진료 모습"
+ },
+ {
+  "src": "images/real/r5-gongjin-check.webp",
+  "alt": "공진단을 하나씩 살펴보는 원장들",
+  "cat": "약제실"
+ },
+ {
+  "src": "images/real/r5-gongjin-clean-1.webp",
+  "alt": "위생복을 입고 공진단을 빚는 대표원장",
+  "cat": "약제실"
  }
 ]

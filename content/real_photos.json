@@ -1,0 +1,1115 @@
+{
+ "_설명": "실제 한의원 사진 목록(2026-12-05 원장님 제공분, tools/prep_real3.py). 글에 넣을 때 alt 를 그대로 쓰고, 사진에 없는 내용을 설명에 덧붙이지 않는다. doctor 의 '대표원장'은 이종호 원장. 'r5-doctor-*'·공진단 사진의 다른 원장은 이름을 쓰지 않는다. media 는 방송·영상 화면이라 작게, 출처(방송)를 밝혀 쓴다.",
+ "photos": [
+  {
+   "name": "r5-director-scrubs-hall",
+   "src": "images/real/r5-director-scrubs-hall.webp",
+   "cat": "doctor",
+   "cat_ko": "의료진",
+   "alt": "진료복 차림으로 원내 복도에 선 대표원장",
+   "w": 1048,
+   "h": 1600,
+   "masked": false
+  },
+  {
+   "name": "r5-director-reception",
+   "src": "images/real/r5-director-reception.webp",
+   "cat": "doctor",
+   "cat_ko": "의료진",
+   "alt": "접수대 옆에 선 대표원장",
+   "w": 1021,
+   "h": 1600,
+   "masked": true
+  },
+  {
+   "name": "r5-director-office-seated",
+   "src": "images/real/r5-director-office-seated.webp",
+   "cat": "doctor",
+   "cat_ko": "의료진",
+   "alt": "책장 앞 원장실 책상에 앉은 대표원장",
+   "w": 1067,
+   "h": 1600,
+   "masked": true
+  },
+  {
+   "name": "r5-director-office-pc",
+   "src": "images/real/r5-director-office-pc.webp",
+   "cat": "doctor",
+   "cat_ko": "의료진",
+   "alt": "원장실에서 진료 기록을 살피는 대표원장",
+   "w": 1600,
+   "h": 1028,
+   "masked": true
+  },
+  {
+   "name": "r5-director-office-smile",
+   "src": "images/real/r5-director-office-smile.webp",
+   "cat": "doctor",
+   "cat_ko": "의료진",
+   "alt": "원장실 책상 앞에서 웃는 대표원장",
+   "w": 1600,
+   "h": 1067,
+   "masked": true
+  },
+  {
+   "name": "r5-director-consult",
+   "src": "images/real/r5-director-consult.webp",
+   "cat": "doctor",
+   "cat_ko": "의료진",
+   "alt": "원장실에서 마주 앉아 상담하는 대표원장",
+   "w": 1600,
+   "h": 1096,
+   "masked": true
+  },
+  {
+   "name": "r5-director-spine-model",
+   "src": "images/real/r5-director-spine-model.webp",
+   "cat": "doctor",
+   "cat_ko": "의료진",
+   "alt": "척추·골반 모형으로 설명하는 대표원장",
+   "w": 1600,
+   "h": 1088,
+   "masked": true
+  },
+  {
+   "name": "r5-director-explain-hands",
+   "src": "images/real/r5-director-explain-hands.webp",
+   "cat": "doctor",
+   "cat_ko": "의료진",
+   "alt": "손짓으로 설명하는 대표원장",
+   "w": 968,
+   "h": 1600,
+   "masked": false
+  },
+  {
+   "name": "r5-doctor-entrance",
+   "src": "images/real/r5-doctor-entrance.webp",
+   "cat": "doctor",
+   "cat_ko": "의료진",
+   "alt": "원내 입구 쪽에 선 원장",
+   "w": 1067,
+   "h": 1600,
+   "masked": true
+  },
+  {
+   "name": "r5-doctor-seated",
+   "src": "images/real/r5-doctor-seated.webp",
+   "cat": "doctor",
+   "cat_ko": "의료진",
+   "alt": "원내 입구 의자에 앉은 원장",
+   "w": 1600,
+   "h": 1067,
+   "masked": true
+  },
+  {
+   "name": "r5-director-desk-spine",
+   "src": "images/real/r5-director-desk-spine.webp",
+   "cat": "doctor",
+   "cat_ko": "의료진",
+   "alt": "척추 모형이 놓인 진료실 책상 앞의 대표원장",
+   "w": 1600,
+   "h": 1200,
+   "masked": false
+  },
+  {
+   "name": "r5-director-desk-spine-2",
+   "src": "images/real/r5-director-desk-spine-2.webp",
+   "cat": "doctor",
+   "cat_ko": "의료진",
+   "alt": "척추 모형 옆 진료실 책상에 앉은 대표원장",
+   "w": 1600,
+   "h": 1200,
+   "masked": false
+  },
+  {
+   "name": "r5-director-herb-room",
+   "src": "images/real/r5-director-herb-room.webp",
+   "cat": "doctor",
+   "cat_ko": "의료진",
+   "alt": "약재장 앞의 대표원장",
+   "w": 1600,
+   "h": 1200,
+   "masked": false
+  },
+  {
+   "name": "r5-director-herb-room-2",
+   "src": "images/real/r5-director-herb-room-2.webp",
+   "cat": "doctor",
+   "cat_ko": "의료진",
+   "alt": "약재 병이 놓인 약제실의 대표원장",
+   "w": 1200,
+   "h": 1600,
+   "masked": false
+  },
+  {
+   "name": "r5-director-study",
+   "src": "images/real/r5-director-study.webp",
+   "cat": "doctor",
+   "cat_ko": "의료진",
+   "alt": "책장 앞 원장실의 대표원장",
+   "w": 1200,
+   "h": 1600,
+   "masked": false
+  },
+  {
+   "name": "r5-chuna-table",
+   "src": "images/real/r5-chuna-table.webp",
+   "cat": "chuna",
+   "cat_ko": "추나·진료",
+   "alt": "추나 치료대에서 자세를 잡아 주는 대표원장",
+   "w": 1067,
+   "h": 1600,
+   "masked": true
+  },
+  {
+   "name": "r5-chuna-practice-1",
+   "src": "images/real/r5-chuna-practice-1.webp",
+   "cat": "chuna",
+   "cat_ko": "추나·진료",
+   "alt": "의료진이 서로 추나 자세를 맞춰 보는 연습 시간",
+   "w": 1200,
+   "h": 1600,
+   "masked": false
+  },
+  {
+   "name": "r5-chuna-practice-3",
+   "src": "images/real/r5-chuna-practice-3.webp",
+   "cat": "chuna",
+   "cat_ko": "추나·진료",
+   "alt": "추나 치료대에서 자세를 잡는 연습",
+   "w": 1200,
+   "h": 1600,
+   "masked": false
+  },
+  {
+   "name": "r5-chuna-practice-4",
+   "src": "images/real/r5-chuna-practice-4.webp",
+   "cat": "chuna",
+   "cat_ko": "추나·진료",
+   "alt": "의료진끼리 추나 동작을 맞춰 보는 모습",
+   "w": 1200,
+   "h": 1600,
+   "masked": false
+  },
+  {
+   "name": "r5-bed-room-curtain",
+   "src": "images/real/r5-bed-room-curtain.webp",
+   "cat": "space",
+   "cat_ko": "원내 공간",
+   "alt": "커튼을 걷은 치료 침상과 장비",
+   "w": 1600,
+   "h": 1200,
+   "masked": false
+  },
+  {
+   "name": "r5-bed-room-device",
+   "src": "images/real/r5-bed-room-device.webp",
+   "cat": "space",
+   "cat_ko": "원내 공간",
+   "alt": "침상 옆 치료 장비와 커튼",
+   "w": 1200,
+   "h": 1600,
+   "masked": false
+  },
+  {
+   "name": "r5-front-desk",
+   "src": "images/real/r5-front-desk.webp",
+   "cat": "space",
+   "cat_ko": "원내 공간",
+   "alt": "접수 데스크 안쪽에서 본 원내",
+   "w": 1600,
+   "h": 1200,
+   "masked": false
+  },
+  {
+   "name": "r5-shockwave-bed",
+   "src": "images/real/r5-shockwave-bed.webp",
+   "cat": "space",
+   "cat_ko": "원내 공간",
+   "alt": "침상과 치료 장비가 있는 처치실",
+   "w": 1200,
+   "h": 1600,
+   "masked": true
+  },
+  {
+   "name": "r5-treat-room-dark",
+   "src": "images/real/r5-treat-room-dark.webp",
+   "cat": "space",
+   "cat_ko": "원내 공간",
+   "alt": "장비가 놓인 1인 처치 공간",
+   "w": 1200,
+   "h": 1600,
+   "masked": false
+  },
+  {
+   "name": "r5-treat-room-curtain",
+   "src": "images/real/r5-treat-room-curtain.webp",
+   "cat": "space",
+   "cat_ko": "원내 공간",
+   "alt": "회색 커튼으로 나뉜 침상 공간",
+   "w": 1200,
+   "h": 1600,
+   "masked": false
+  },
+  {
+   "name": "r5-consult-room-d",
+   "src": "images/real/r5-consult-room-d.webp",
+   "cat": "space",
+   "cat_ko": "원내 공간",
+   "alt": "진료 책상·초음파·추나대가 있는 진료실 전경",
+   "w": 1600,
+   "h": 1200,
+   "masked": false
+  },
+  {
+   "name": "r5-consult-room-e",
+   "src": "images/real/r5-consult-room-e.webp",
+   "cat": "space",
+   "cat_ko": "원내 공간",
+   "alt": "진료 책상과 장비가 놓인 진료실",
+   "w": 1200,
+   "h": 1600,
+   "masked": false
+  },
+  {
+   "name": "r5-consult-room-f",
+   "src": "images/real/r5-consult-room-f.webp",
+   "cat": "space",
+   "cat_ko": "원내 공간",
+   "alt": "모니터 여러 대와 초음파가 있는 진료실",
+   "w": 1600,
+   "h": 1200,
+   "masked": true
+  },
+  {
+   "name": "r5-staff-room-prep",
+   "src": "images/real/r5-staff-room-prep.webp",
+   "cat": "space",
+   "cat_ko": "원내 공간",
+   "alt": "진료 준비 중인 의료진",
+   "w": 1600,
+   "h": 1200,
+   "masked": false
+  },
+  {
+   "name": "r5-new-room-glass",
+   "src": "images/real/r5-new-room-glass.webp",
+   "cat": "space",
+   "cat_ko": "원내 공간",
+   "alt": "유리문 너머의 진료실",
+   "w": 1600,
+   "h": 1200,
+   "masked": false
+  },
+  {
+   "name": "r5-new-bed-room-2",
+   "src": "images/real/r5-new-bed-room-2.webp",
+   "cat": "space",
+   "cat_ko": "원내 공간",
+   "alt": "커튼과 침상이 있는 새 치료실",
+   "w": 1600,
+   "h": 1200,
+   "masked": false
+  },
+  {
+   "name": "r5-new-hall",
+   "src": "images/real/r5-new-hall.webp",
+   "cat": "space",
+   "cat_ko": "원내 공간",
+   "alt": "유리 칸막이 복도와 대기 공간",
+   "w": 1600,
+   "h": 1200,
+   "masked": false
+  },
+  {
+   "name": "r5-new-consult",
+   "src": "images/real/r5-new-consult.webp",
+   "cat": "space",
+   "cat_ko": "원내 공간",
+   "alt": "책장이 있는 새 상담실",
+   "w": 1600,
+   "h": 1200,
+   "masked": false
+  },
+  {
+   "name": "r5-new-consult-door",
+   "src": "images/real/r5-new-consult-door.webp",
+   "cat": "space",
+   "cat_ko": "원내 공간",
+   "alt": "유리문 너머 상담실",
+   "w": 1600,
+   "h": 1200,
+   "masked": false
+  },
+  {
+   "name": "r5-new-hall-2",
+   "src": "images/real/r5-new-hall-2.webp",
+   "cat": "space",
+   "cat_ko": "원내 공간",
+   "alt": "유리 칸막이로 나뉜 진료 공간",
+   "w": 1600,
+   "h": 1200,
+   "masked": false
+  },
+  {
+   "name": "r5-new-bed-hall",
+   "src": "images/real/r5-new-bed-hall.webp",
+   "cat": "space",
+   "cat_ko": "원내 공간",
+   "alt": "침상이 놓인 밝은 치료실",
+   "w": 1600,
+   "h": 1200,
+   "masked": false
+  },
+  {
+   "name": "r5-curtain-beds-2",
+   "src": "images/real/r5-curtain-beds-2.webp",
+   "cat": "space",
+   "cat_ko": "원내 공간",
+   "alt": "조용한 커튼 침상 구역",
+   "w": 1600,
+   "h": 1200,
+   "masked": false
+  },
+  {
+   "name": "r5-new-exam-device",
+   "src": "images/real/r5-new-exam-device.webp",
+   "cat": "space",
+   "cat_ko": "원내 공간",
+   "alt": "검사 장비가 놓인 작은 방",
+   "w": 1600,
+   "h": 1200,
+   "masked": false
+  },
+  {
+   "name": "r5-restroom-1",
+   "src": "images/real/r5-restroom-1.webp",
+   "cat": "space",
+   "cat_ko": "원내 공간",
+   "alt": "새로 고친 원내 화장실",
+   "w": 1200,
+   "h": 1600,
+   "masked": false
+  },
+  {
+   "name": "r5-restroom-3",
+   "src": "images/real/r5-restroom-3.webp",
+   "cat": "space",
+   "cat_ko": "원내 공간",
+   "alt": "원내 화장실 입구",
+   "w": 1200,
+   "h": 1600,
+   "masked": false
+  },
+  {
+   "name": "r5-herb-fridge-2",
+   "src": "images/real/r5-herb-fridge-2.webp",
+   "cat": "herb",
+   "cat_ko": "약제실·탕전",
+   "alt": "약재 냉장고와 조리대",
+   "w": 1600,
+   "h": 1200,
+   "masked": false
+  },
+  {
+   "name": "r5-herb-prep",
+   "src": "images/real/r5-herb-prep.webp",
+   "cat": "herb",
+   "cat_ko": "약제실·탕전",
+   "alt": "약재 냉장고와 달임 솥이 있는 약제실",
+   "w": 1200,
+   "h": 1600,
+   "masked": false
+  },
+  {
+   "name": "r5-herb-prep-2",
+   "src": "images/real/r5-herb-prep-2.webp",
+   "cat": "herb",
+   "cat_ko": "약제실·탕전",
+   "alt": "약재 냉장고 앞 달임 준비대",
+   "w": 1200,
+   "h": 1600,
+   "masked": false
+  },
+  {
+   "name": "r5-herb-prep-3",
+   "src": "images/real/r5-herb-prep-3.webp",
+   "cat": "herb",
+   "cat_ko": "약제실·탕전",
+   "alt": "약제실 전경",
+   "w": 1600,
+   "h": 1200,
+   "masked": false
+  },
+  {
+   "name": "r5-herb-pouch",
+   "src": "images/real/r5-herb-pouch.webp",
+   "cat": "herb",
+   "cat_ko": "약제실·탕전",
+   "alt": "'따뜻하게 하루 2번' 복용 안내가 적힌 한약 봉투",
+   "w": 1200,
+   "h": 1600,
+   "masked": false
+  },
+  {
+   "name": "r5-gongjin-check",
+   "src": "images/real/r5-gongjin-check.webp",
+   "cat": "gongjin",
+   "cat_ko": "공진단 만들기",
+   "alt": "공진단을 하나씩 살펴보는 원장들",
+   "w": 1600,
+   "h": 1067,
+   "masked": true
+  },
+  {
+   "name": "r5-gongjin-check-2",
+   "src": "images/real/r5-gongjin-check-2.webp",
+   "cat": "gongjin",
+   "cat_ko": "공진단 만들기",
+   "alt": "장갑을 끼고 공진단 재료를 다루는 원장",
+   "w": 1600,
+   "h": 1067,
+   "masked": true
+  },
+  {
+   "name": "r5-gongjin-wrap-2",
+   "src": "images/real/r5-gongjin-wrap-2.webp",
+   "cat": "gongjin",
+   "cat_ko": "공진단 만들기",
+   "alt": "쟁반에 줄지어 놓인 공진단",
+   "w": 1600,
+   "h": 1200,
+   "masked": false
+  },
+  {
+   "name": "r5-gongjin-wrap-4",
+   "src": "images/real/r5-gongjin-wrap-4.webp",
+   "cat": "gongjin",
+   "cat_ko": "공진단 만들기",
+   "alt": "의료진이 함께하는 공진단 포장",
+   "w": 1200,
+   "h": 1600,
+   "masked": false
+  },
+  {
+   "name": "r5-herb-boxes",
+   "src": "images/real/r5-herb-boxes.webp",
+   "cat": "gongjin",
+   "cat_ko": "공진단 만들기",
+   "alt": "포장을 마친 한약 상자",
+   "w": 1200,
+   "h": 1600,
+   "masked": false
+  },
+  {
+   "name": "r5-gongjin-clean-1",
+   "src": "images/real/r5-gongjin-clean-1.webp",
+   "cat": "gongjin",
+   "cat_ko": "공진단 만들기",
+   "alt": "위생복을 입고 공진단을 빚는 대표원장",
+   "w": 1200,
+   "h": 1600,
+   "masked": false
+  },
+  {
+   "name": "r5-gongjin-clean-2",
+   "src": "images/real/r5-gongjin-clean-2.webp",
+   "cat": "gongjin",
+   "cat_ko": "공진단 만들기",
+   "alt": "위생복 차림으로 공진단 쟁반을 든 대표원장",
+   "w": 1200,
+   "h": 1600,
+   "masked": false
+  },
+  {
+   "name": "r5-gongjin-clean-4",
+   "src": "images/real/r5-gongjin-clean-4.webp",
+   "cat": "gongjin",
+   "cat_ko": "공진단 만들기",
+   "alt": "위생모를 쓴 대표원장",
+   "w": 1200,
+   "h": 1600,
+   "masked": false
+  },
+  {
+   "name": "r5-antler-seal",
+   "src": "images/real/r5-antler-seal.webp",
+   "cat": "gongjin",
+   "cat_ko": "공진단 만들기",
+   "alt": "녹용 원산지 표시 인증 스티커",
+   "w": 900,
+   "h": 1600,
+   "masked": false
+  },
+  {
+   "name": "r5-sign-street",
+   "src": "images/real/r5-sign-street.webp",
+   "cat": "exterior",
+   "cat_ko": "찾아오는 길",
+   "alt": "골목 입구의 3층 안내 입간판",
+   "w": 1200,
+   "h": 1600,
+   "masked": false
+  },
+  {
+   "name": "r5-sign-street-2",
+   "src": "images/real/r5-sign-street-2.webp",
+   "cat": "exterior",
+   "cat_ko": "찾아오는 길",
+   "alt": "건물 앞 안내 입간판",
+   "w": 1200,
+   "h": 1600,
+   "masked": false
+  },
+  {
+   "name": "r5-street-snow",
+   "src": "images/real/r5-street-snow.webp",
+   "cat": "exterior",
+   "cat_ko": "찾아오는 길",
+   "alt": "눈 덮인 한의원 앞 거리",
+   "w": 1600,
+   "h": 1200,
+   "masked": false
+  },
+  {
+   "name": "r5-sign-snow-2",
+   "src": "images/real/r5-sign-snow-2.webp",
+   "cat": "exterior",
+   "cat_ko": "찾아오는 길",
+   "alt": "눈 내린 골목의 한의원 안내판",
+   "w": 1200,
+   "h": 1600,
+   "masked": false
+  },
+  {
+   "name": "r5-sign-night-2",
+   "src": "images/real/r5-sign-night-2.webp",
+   "cat": "exterior",
+   "cat_ko": "찾아오는 길",
+   "alt": "밤에 불이 켜진 입구 안내판",
+   "w": 1600,
+   "h": 1200,
+   "masked": false
+  },
+  {
+   "name": "r5-tv-panel",
+   "src": "images/real/r5-tv-panel.webp",
+   "cat": "media",
+   "cat_ko": "방송·언론",
+   "alt": "건강 프로그램 패널로 출연한 대표원장",
+   "w": 1600,
+   "h": 885,
+   "masked": false
+  },
+  {
+   "name": "r5-tv-solo",
+   "src": "images/real/r5-tv-solo.webp",
+   "cat": "media",
+   "cat_ko": "방송·언론",
+   "alt": "방송에서 보약을 설명하는 대표원장",
+   "w": 1600,
+   "h": 869,
+   "masked": false
+  },
+  {
+   "name": "r5-tv-spine-exam",
+   "src": "images/real/r5-tv-spine-exam.webp",
+   "cat": "media",
+   "cat_ko": "방송·언론",
+   "alt": "방송에서 척추 질환 진단 도구를 설명하는 장면",
+   "w": 1600,
+   "h": 901,
+   "masked": false
+  },
+  {
+   "name": "r5-tv-musk",
+   "src": "images/real/r5-tv-musk.webp",
+   "cat": "media",
+   "cat_ko": "방송·언론",
+   "alt": "방송에서 사향을 설명하는 장면",
+   "w": 1600,
+   "h": 705,
+   "masked": false
+  },
+  {
+   "name": "r5-video-gongjin",
+   "src": "images/real/r5-video-gongjin.webp",
+   "cat": "media",
+   "cat_ko": "방송·언론",
+   "alt": "영상에서 공진단을 설명하는 대표원장",
+   "w": 1600,
+   "h": 854,
+   "masked": false
+  },
+  {
+   "name": "r5-video-gongjin-2",
+   "src": "images/real/r5-video-gongjin-2.webp",
+   "cat": "media",
+   "cat_ko": "방송·언론",
+   "alt": "영상 강의 중인 대표원장",
+   "w": 1600,
+   "h": 854,
+   "masked": false
+  },
+  {
+   "name": "r5-video-qa",
+   "src": "images/real/r5-video-qa.webp",
+   "cat": "media",
+   "cat_ko": "방송·언론",
+   "alt": "영상 질문에 답하는 대표원장",
+   "w": 1600,
+   "h": 885,
+   "masked": false
+  },
+  {
+   "name": "r5-tv-studio",
+   "src": "images/real/r5-tv-studio.webp",
+   "cat": "media",
+   "cat_ko": "방송·언론",
+   "alt": "방송 스튜디오에서 출연진과 함께",
+   "w": 1600,
+   "h": 1200,
+   "masked": false
+  },
+  {
+   "name": "r5-tv-reflux",
+   "src": "images/real/r5-tv-reflux.webp",
+   "cat": "media",
+   "cat_ko": "방송·언론",
+   "alt": "방송에서 역류성 식도염과 추나를 설명하는 장면",
+   "w": 1600,
+   "h": 1200,
+   "masked": false
+  },
+  {
+   "name": "r5-tv-studio-2",
+   "src": "images/real/r5-tv-studio-2.webp",
+   "cat": "media",
+   "cat_ko": "방송·언론",
+   "alt": "방송 스튜디오에서 함께 출연한 의료진",
+   "w": 1440,
+   "h": 1080,
+   "masked": false
+  },
+  {
+   "name": "r5-tv-tmj",
+   "src": "images/real/r5-tv-tmj.webp",
+   "cat": "media",
+   "cat_ko": "방송·언론",
+   "alt": "방송에서 턱관절 이야기를 하는 장면",
+   "w": 946,
+   "h": 551,
+   "masked": false
+  },
+  {
+   "name": "r5-tv-accident",
+   "src": "images/real/r5-tv-accident.webp",
+   "cat": "media",
+   "cat_ko": "방송·언론",
+   "alt": "방송에서 교통사고 후유증을 설명하는 장면",
+   "w": 998,
+   "h": 603,
+   "masked": false
+  },
+  {
+   "name": "r5-tv-closeup",
+   "src": "images/real/r5-tv-closeup.webp",
+   "cat": "media",
+   "cat_ko": "방송·언론",
+   "alt": "방송 화면 속 대표원장",
+   "w": 1080,
+   "h": 1440,
+   "masked": false
+  },
+  {
+   "name": "r5-tv-studio-3",
+   "src": "images/real/r5-tv-studio-3.webp",
+   "cat": "media",
+   "cat_ko": "방송·언론",
+   "alt": "방송 녹화를 마치고 출연진과 함께",
+   "w": 1600,
+   "h": 1200,
+   "masked": false
+  },
+  {
+   "name": "r5-magazine",
+   "src": "images/real/r5-magazine.webp",
+   "cat": "media",
+   "cat_ko": "방송·언론",
+   "alt": "잡지에 실린 대표원장 인터뷰",
+   "w": 720,
+   "h": 960,
+   "masked": false
+  },
+  {
+   "name": "r5-show-card",
+   "src": "images/real/r5-show-card.webp",
+   "cat": "media",
+   "cat_ko": "방송·언론",
+   "alt": "'한방이 답이다' 출연 카드를 든 대표원장",
+   "w": 1600,
+   "h": 1600,
+   "masked": false
+  },
+  {
+   "name": "r5-show-card-2",
+   "src": "images/real/r5-show-card-2.webp",
+   "cat": "media",
+   "cat_ko": "방송·언론",
+   "alt": "'한방이 답이다' 녹화 날의 대표원장",
+   "w": 1600,
+   "h": 1600,
+   "masked": false
+  },
+  {
+   "name": "r5-farm-peony",
+   "src": "images/real/r5-farm-peony.webp",
+   "cat": "farm",
+   "cat_ko": "약초밭",
+   "alt": "작약이 핀 약초밭의 대표원장",
+   "w": 1200,
+   "h": 1600,
+   "masked": false
+  },
+  {
+   "name": "r5-farm-peony-2",
+   "src": "images/real/r5-farm-peony-2.webp",
+   "cat": "farm",
+   "cat_ko": "약초밭",
+   "alt": "작약꽃 사이에 선 대표원장",
+   "w": 1200,
+   "h": 1600,
+   "masked": false
+  },
+  {
+   "name": "r5-farm-peony-3",
+   "src": "images/real/r5-farm-peony-3.webp",
+   "cat": "farm",
+   "cat_ko": "약초밭",
+   "alt": "약초밭에서 작약을 살피는 대표원장",
+   "w": 1200,
+   "h": 1600,
+   "masked": false
+  },
+  {
+   "name": "r5-farm-herb",
+   "src": "images/real/r5-farm-herb.webp",
+   "cat": "farm",
+   "cat_ko": "약초밭",
+   "alt": "약초밭 이랑 사이의 대표원장",
+   "w": 1200,
+   "h": 1600,
+   "masked": false
+  },
+  {
+   "name": "r5-farm-wide",
+   "src": "images/real/r5-farm-wide.webp",
+   "cat": "farm",
+   "cat_ko": "약초밭",
+   "alt": "약초밭 전경과 대표원장",
+   "w": 1600,
+   "h": 1200,
+   "masked": false
+  },
+  {
+   "name": "r6-reception",
+   "src": "images/real/r6-reception.webp",
+   "cat": "space",
+   "cat_ko": "진료 공간",
+   "alt": "나무 바닥의 접수 데스크와 대기 공간",
+   "w": 1600,
+   "h": 1122,
+   "masked": false
+  },
+  {
+   "name": "r6-consult-ultra1",
+   "src": "images/real/r6-consult-ultra1.webp",
+   "cat": "space",
+   "cat_ko": "진료 공간",
+   "alt": "초음파 장비와 책상이 있는 진료실",
+   "w": 1600,
+   "h": 1200,
+   "masked": false
+  },
+  {
+   "name": "r6-consult-desk",
+   "src": "images/real/r6-consult-desk.webp",
+   "cat": "space",
+   "cat_ko": "진료 공간",
+   "alt": "책상과 모니터가 놓인 진료실",
+   "w": 1200,
+   "h": 1600,
+   "masked": false
+  },
+  {
+   "name": "r6-consult-ultra2",
+   "src": "images/real/r6-consult-ultra2.webp",
+   "cat": "space",
+   "cat_ko": "진료 공간",
+   "alt": "초음파 장비와 추나 테이블이 함께 있는 진료실",
+   "w": 1600,
+   "h": 1200,
+   "masked": false
+  },
+  {
+   "name": "r6-spine-chart",
+   "src": "images/real/r6-spine-chart.webp",
+   "cat": "space",
+   "cat_ko": "진료 공간",
+   "alt": "진료실에 걸린 척추·신경 해부도",
+   "w": 1600,
+   "h": 1200,
+   "masked": false
+  },
+  {
+   "name": "r6-consult-gray",
+   "src": "images/real/r6-consult-gray.webp",
+   "cat": "space",
+   "cat_ko": "진료 공간",
+   "alt": "해부도와 초음파 장비가 있는 진료실",
+   "w": 1600,
+   "h": 1200,
+   "masked": false
+  },
+  {
+   "name": "r6-hall-glass",
+   "src": "images/real/r6-hall-glass.webp",
+   "cat": "space",
+   "cat_ko": "진료 공간",
+   "alt": "유리 칸막이 진료실이 이어진 복도",
+   "w": 1600,
+   "h": 1200,
+   "masked": false
+  },
+  {
+   "name": "r6-exam-room",
+   "src": "images/real/r6-exam-room.webp",
+   "cat": "space",
+   "cat_ko": "진료 공간",
+   "alt": "검사 장비가 놓인 검사실",
+   "w": 1600,
+   "h": 1200,
+   "masked": false
+  },
+  {
+   "name": "r6-wst-table",
+   "src": "images/real/r6-wst-table.webp",
+   "cat": "space",
+   "cat_ko": "치료실",
+   "alt": "추나 테이블과 치료 장비",
+   "w": 1600,
+   "h": 1089,
+   "masked": false
+  },
+  {
+   "name": "r6-therapy-pair",
+   "src": "images/real/r6-therapy-pair.webp",
+   "cat": "space",
+   "cat_ko": "치료실",
+   "alt": "침상 두 개와 치료 장비가 놓인 치료실",
+   "w": 1028,
+   "h": 1600,
+   "masked": false
+  },
+  {
+   "name": "r6-therapy-twin",
+   "src": "images/real/r6-therapy-twin.webp",
+   "cat": "space",
+   "cat_ko": "치료실",
+   "alt": "커튼으로 나뉜 두 침상과 장비",
+   "w": 1600,
+   "h": 1200,
+   "masked": false
+  },
+  {
+   "name": "r6-wst-room",
+   "src": "images/real/r6-wst-room.webp",
+   "cat": "space",
+   "cat_ko": "치료실",
+   "alt": "추나 테이블이 놓인 치료실",
+   "w": 1200,
+   "h": 1600,
+   "masked": false
+  },
+  {
+   "name": "r6-chuna-ultra",
+   "src": "images/real/r6-chuna-ultra.webp",
+   "cat": "space",
+   "cat_ko": "치료실",
+   "alt": "추나 테이블 옆에 초음파 장비를 둔 진료실",
+   "w": 1440,
+   "h": 1080,
+   "masked": false
+  },
+  {
+   "name": "r6-rehab-chairs",
+   "src": "images/real/r6-rehab-chairs.webp",
+   "cat": "space",
+   "cat_ko": "치료실",
+   "alt": "안마의자와 재활 기구가 있는 공간",
+   "w": 1600,
+   "h": 1200,
+   "masked": false
+  },
+  {
+   "name": "r6-chuna-blue",
+   "src": "images/real/r6-chuna-blue.webp",
+   "cat": "space",
+   "cat_ko": "치료실",
+   "alt": "추나 테이블이 놓인 작은 치료실",
+   "w": 1600,
+   "h": 1200,
+   "masked": false
+  },
+  {
+   "name": "r6-heat-beds",
+   "src": "images/real/r6-heat-beds.webp",
+   "cat": "space",
+   "cat_ko": "치료실",
+   "alt": "온열 치료 장비와 침상",
+   "w": 1600,
+   "h": 1200,
+   "masked": false
+  },
+  {
+   "name": "r6-bed-curtain",
+   "src": "images/real/r6-bed-curtain.webp",
+   "cat": "space",
+   "cat_ko": "치료실",
+   "alt": "커튼으로 나뉜 침상과 치료 장비",
+   "w": 1600,
+   "h": 1200,
+   "masked": false
+  },
+  {
+   "name": "r6-bed-row",
+   "src": "images/real/r6-bed-row.webp",
+   "cat": "space",
+   "cat_ko": "치료실",
+   "alt": "커튼으로 나뉜 침상이 이어진 치료실",
+   "w": 1600,
+   "h": 1200,
+   "masked": false
+  },
+  {
+   "name": "r6-decoction1",
+   "src": "images/real/r6-decoction1.webp",
+   "cat": "herb",
+   "cat_ko": "약제실",
+   "alt": "탕전기가 놓인 원내 탕전실",
+   "w": 1600,
+   "h": 1200,
+   "masked": false
+  },
+  {
+   "name": "r6-herb-fridge1",
+   "src": "images/real/r6-herb-fridge1.webp",
+   "cat": "herb",
+   "cat_ko": "약제실",
+   "alt": "약재 냉장고와 탕전 솥",
+   "w": 1600,
+   "h": 1200,
+   "masked": false
+  },
+  {
+   "name": "r6-herb-fridge2",
+   "src": "images/real/r6-herb-fridge2.webp",
+   "cat": "herb",
+   "cat_ko": "약제실",
+   "alt": "약재 냉장 보관장과 탕전 솥",
+   "w": 1200,
+   "h": 1600,
+   "masked": false
+  },
+  {
+   "name": "r6-decoction2",
+   "src": "images/real/r6-decoction2.webp",
+   "cat": "herb",
+   "cat_ko": "약제실",
+   "alt": "유리 추출기와 탕전 장비",
+   "w": 1200,
+   "h": 1600,
+   "masked": false
+  },
+  {
+   "name": "r6-decoction-scale",
+   "src": "images/real/r6-decoction-scale.webp",
+   "cat": "herb",
+   "cat_ko": "약제실",
+   "alt": "눈금이 새겨진 탕전 용기와 저울",
+   "w": 1200,
+   "h": 1600,
+   "masked": false
+  },
+  {
+   "name": "r6-director-early",
+   "src": "images/real/r6-director-early.webp",
+   "cat": "doctor",
+   "cat_ko": "의료진",
+   "alt": "개원 무렵의 이종호 대표원장",
+   "w": 1067,
+   "h": 1600,
+   "masked": false
+  },
+  {
+   "name": "r6-director-desk-early",
+   "src": "images/real/r6-director-desk-early.webp",
+   "cat": "doctor",
+   "cat_ko": "의료진",
+   "alt": "접수대 옆에 선 이종호 대표원장",
+   "w": 1014,
+   "h": 1600,
+   "masked": false
+  },
+  {
+   "name": "r6-restroom",
+   "src": "images/real/r6-restroom.webp",
+   "cat": "space",
+   "cat_ko": "편의 시설",
+   "alt": "거울과 세면대가 있는 화장실",
+   "w": 1200,
+   "h": 1600,
+   "masked": false
+  },
+  {
+   "name": "r6-entrance-glass",
+   "src": "images/real/r6-entrance-glass.webp",
+   "cat": "exterior",
+   "cat_ko": "오시는 길",
+   "alt": "유리문 너머로 보이는 한의원 입구",
+   "w": 1600,
+   "h": 1200,
+   "masked": false
+  },
+  {
+   "name": "r6-sign-snow",
+   "src": "images/real/r6-sign-snow.webp",
+   "cat": "exterior",
+   "cat_ko": "오시는 길",
+   "alt": "눈 덮인 길가의 한의원 3층 안내 간판",
+   "w": 1200,
+   "h": 1600,
+   "masked": false
+  },
+  {
+   "name": "r6-sign-night",
+   "src": "images/real/r6-sign-night.webp",
+   "cat": "exterior",
+   "cat_ko": "오시는 길",
+   "alt": "밤에 불이 켜진 한의원 간판",
+   "w": 1600,
+   "h": 1200,
+   "masked": false
+  },
+  {
+   "name": "r6-sign-alley",
+   "src": "images/real/r6-sign-alley.webp",
+   "cat": "exterior",
+   "cat_ko": "오시는 길",
+   "alt": "골목 입구의 한의원 3층 안내 간판",
+   "w": 1600,
+   "h": 1200,
+   "masked": false
+  }
+ ]
+}

@@ -1,8 +1,8 @@
 {
- "last_run": "12/05 22:58 Haiku(티로 권한 확인·목록 점검만, 서브에이전트 0, Opus 0)",
- "last_task": "티로 auth 정상, 12/04 이후 노트 20건 목록 점검: 통화·업무 무관 외 '귀 울림 치료와 직장 스트레스 논의'(98분 live-voice)는 상담 여부 확인 후 비식별 정독 대상. 글 변경 없음",
+ "last_run": "12/05 23:10 Haiku 5.5(서브에이전트 1·Sonnet 읽기 검수, Opus 0): 재검수 대상 6편 처음부터 끝까지 검수",
+ "last_task": "공개된 글 중 12/05 수정 뒤 검수 기록이 12/04 인 6편(winter-less-activity…, year-end-dress-shoes…, sleep-is-the-best-tonic-meaning, older-adult-early-waking-naps, december-early-evening-drowsy-dawn-waking, spine-joint-pain-structure-and-function) 재검수: 문제 없음, review_ledger 12/05 기록. ad_check 6편 차단 0. 글 본문 변경 없음",
  "run_1055": "12/1 10:53~11:32 Sonnet 5.5, 서브에이전트 동시 최대 2개, Opus 0: 공개 글 교차 검수 366편(묶음 A~K, 고친 글 346), 교차 검수 남은 공개 글 274편(batch-L~U 목록 /tmp/hanui-auto-1055). 2/9~2/12 예정 글 20편 본문 그림 100장(눈 검수, 11장 다시 만들고 1장 잘라 냄). 합칠 때 일산화탄소 중독·기도 막힘의 119 안내가 약해진 두 곳을 되돌림. 티로 새 노트는 통화·회의뿐(제외 기록). 텔레그램 질문 17~21. build·링크 0·final·ad_check·400점 통과. 푸시 관문 닫힘(12:57 무렵) → 로컬 main 커밋만. 다음: 관문 열리면 pull --rebase → 빌드·점검 → push → push_gate done → IndexNow, 교차 검수 계속(남은 274), 그림 2/13부터, 18시 이후 F.",
- "last_note": "다음 푸시: 관문 통과 뒤 첫 실행(pull --rebase → 빌드·점검 → push → push_gate done → IndexNow). 미푸시 로컬 커밋 누적 중 — 공유판만 따로 푸시하지 말 것(HEAD:main 누출 사고).",
+ "last_note": "다음 푸시: 관문 통과 뒤 첫 실행(pull --rebase → 빌드·점검 → push → push_gate done → IndexNow). 미푸시 로컬 커밋 누적 중(main 이 origin 보다 앞섬) — 공유판만 따로 푸시하지 말 것(HEAD:main 누출 사고). 다음 실행 첫 일: 티로 귀 울림 98분 노트 비식별 정독(상담 여부 확인 뒤)",
  "run_0404": "12/2 04:04 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 점검만 — pull 새 변경 없음·build 0(발행 1,230·예정 829)·끊긴 링크 0(1,283쪽)·final 0·ad_check 차단 0·site_audit --local --compare 네이버·구글·AEO·GEO 전부 100, 하락 없음. 홈·today 200. 드립 앞 60편 검수 기록 전부 있음. 월간 AI 노출 12월 기록 이미 있음. 푸시 관문 닫힘(약 2시간 14분 남음)이라 푸시 안 함, 상태 기록·공유판만 로컬 커밋. 글 보강·그림·새 글 없음(Haiku 실행은 점검만 — 대량 수정은 재검수 필요, 메모리 지시).",
  "run_0212": "완료(점검, Haiku 5.5): 02:12 빌드·끊긴 링크 0·final·ad_check 통과·400점 하락 없음, 산출물 로컬 커밋 0c159548e, 푸시 관문 대기(1시간 52분).",
  "days": {
@@ -197,7 +197,8 @@
   "2026-12-05": {
    "A": "확인(00:1x) - 홈 200. 12/05 첫 글(leftover-herbal-pouches-share-or-take-later)은 로컬 빌드에 있고 라이브는 아직 404(06:00 매일 빌드 또는 02:20 뒤 배포 때 공개). 06시 이후 다시 확인할 것",
    "B": "완료 - 실제 사이트 네이버·구글·AEO·GEO 100, 개선필요 0",
-   "점검·검수": "완료 - 교차 검수 4편(2편 수정), 빌드·링크·final·ad·400점 통과. 푸시는 관문 대기 / 22:5x 인기 글 5편 독립 재검수(문제 없음, 기록 갱신). 빌드·링크·final·ad·400점(로컬) 통과. 푸시 관문 대기"
+   "점검·검수": "완료 - 교차 검수 4편(2편 수정), 빌드·링크·final·ad·400점 통과. 푸시는 관문 대기 / 22:5x 인기 글 5편 독립 재검수(문제 없음, 기록 갱신). 빌드·링크·final·ad·400점(로컬) 통과. 푸시 관문 대기",
+   "재검수": "완료 - 6편 처음부터 끝까지 독립 검수(Sonnet), 문제 없음, review_ledger 12/05 기록"
   }
  },
  "pages_draft_done": [

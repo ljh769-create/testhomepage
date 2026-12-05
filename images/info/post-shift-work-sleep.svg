@@ -21,7 +21,7 @@
 <rect x="546" y="218" width="200" height="62" rx="14" fill="#2C4568"/>
 <text x="562" y="244" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="start"><tspan x="562" dy="0">퇴근길 선글라스</tspan><tspan x="562" dy="20">침실은 암막 커튼</tspan></text>
 <rect x="546" y="288" width="200" height="62" rx="14" fill="#2C4568"/>
-<text x="562" y="314" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="start"><tspan x="562" dy="0">근무 끝나기 4~5시간</tspan><tspan x="562" dy="20">전부터 카페인 줄이기</tspan></text>
+<text x="562" y="314" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="start"><tspan x="562" dy="0">근무 후반에는</tspan><tspan x="562" dy="20">카페인 줄이기</tspan></text>
 <rect x="546" y="358" width="200" height="62" rx="14" fill="#2C4568"/>
 <text x="562" y="384" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="start"><tspan x="562" dy="0">야식은 가볍게</tspan><tspan x="562" dy="20">퇴근 직후 과식 피하기</tspan></text>
 <rect x="546" y="428" width="200" height="62" rx="14" fill="#2C4568"/>
@@ -33,15 +33,11 @@
 <text x="820" y="200" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle"><tspan x="820" dy="0">!</tspan></text>
 <text x="842" y="201" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="19" font-weight="800" fill="#8A5A12" text-anchor="start"><tspan x="842" dy="0">먼저 확인이 필요한 신호</tspan></text>
 <circle cx="820" cy="234" r="4.5" fill="#E8A33D"/>
-<text x="834" y="240" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">운전 중 졸음을</tspan><tspan x="834" dy="21">참기 어려울 때</tspan></text>
-<circle cx="820" cy="289" r="4.5" fill="#E8A33D"/>
-<text x="834" y="295" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">작업 중 졸음을</tspan><tspan x="834" dy="21">참기 어려울 때</tspan></text>
-<circle cx="820" cy="344" r="4.5" fill="#E8A33D"/>
-<text x="834" y="350" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">우울감이 깊어</tspan><tspan x="834" dy="21">일상이 흔들릴 때</tspan></text>
-<circle cx="820" cy="399" r="4.5" fill="#E8A33D"/>
-<text x="834" y="405" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">불안이 깊어</tspan><tspan x="834" dy="21">일상이 흔들릴 때</tspan></text>
-<circle cx="820" cy="454" r="4.5" fill="#E8A33D"/>
-<text x="834" y="460" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">코골이와 호흡 멎음이</tspan><tspan x="834" dy="21">의심될 때</tspan></text>
+<text x="834" y="240" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">운전·작업 중 졸음을</tspan><tspan x="834" dy="21">참기 어려울 때</tspan></text>
+<circle cx="820" cy="298" r="4.5" fill="#E8A33D"/>
+<text x="834" y="304" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">자다 숨이 멎는 듯하거나</tspan><tspan x="834" dy="21">코골이가 심해질 때</tspan></text>
+<circle cx="820" cy="362" r="4.5" fill="#E8A33D"/>
+<text x="834" y="368" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">우울·불안이 깊어</tspan><tspan x="834" dy="21">일상이 흔들릴 때</tspan></text>
 <text x="816" y="587" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="13" font-weight="700" fill="#8A5A12" text-anchor="start"><tspan x="816" dy="0">혈압·혈당·지질은</tspan><tspan x="816" dy="19">정기 검진 챙기기</tspan></text>
 <text x="600" y="652" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="400" fill="#5B6E86" text-anchor="middle"><tspan x="600" dy="0">좋은꿈참사랑한의원 · 02-815-7510 · 일반 건강 정보이며 진단·치료를 대신하지 않습니다</tspan></text>
 </svg>

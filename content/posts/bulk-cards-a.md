@@ -2017,7 +2017,7 @@ title: 같은 병인데 한약 처방이 사람마다 다른 이유는 무엇인
 category: herbal
 slug: same-illness-different-herbal-prescriptions
 date: 2026-11-25
-updated: 2026-11-30
+updated: 2026-12-05
 summary: 한약은 병의 이름만이 아니라 약을 드실 분의 소화, 잠, 체온, 대소변과 복용 중인 약을 함께 보고 정합니다. 그래서 같은 진단명이어도 처방이 달라질 수 있습니다
 ---
 
@@ -2203,7 +2203,7 @@ summary: 한약은 병의 이름만이 아니라 약을 드실 분의 소화, �
 ## 이런 증상은 먼저 확인이 필요합니다
 
 - 한약을 먹는 중 피부나 눈이 노래지는 경우
-- 두드러기, 숨참이 생긴 경우
+- 두드러기가 번지거나 숨이 차는 경우
 
 이런 신호가 있으면 한의원보다 가까운 병원이나 응급실을 먼저 찾으세요.
 
@@ -2223,7 +2223,7 @@ title: 보약을 먹기 전에 살펴야 할 것은 무엇인가요?
 category: herbal
 slug: what-to-check-before-taking-tonic-herbs
 date: 2026-11-25
-updated: 2026-12-04
+updated: 2026-12-05
 summary: 기운이 없다고 바로 채우기보다 왜 기운이 떨어졌는지부터 살펴야 합니다. 잠, 과로, 식사, 다른 질환 가능성을 확인한 뒤 보약이 필요한지 함께 정합니다
 ---
 
@@ -2425,7 +2425,7 @@ title: 체중보다 식욕을 먼저 살피는 이유는 무엇인가요?
 category: metabolic
 slug: why-look-at-appetite-before-weight
 date: 2026-11-25
-updated: 2026-12-02
+updated: 2026-12-05
 summary: 체중계의 숫자는 결과이고, 그 숫자를 만드는 것은 하루의 식욕과 잠, 생활 리듬입니다. 식욕을 의지의 문제로만 보지 않고 지속할 수 있는 생활을 함께 찾습니다
 ---
 
@@ -2627,7 +2627,7 @@ title: 매일 대변을 보지 않으면 변비일까요?
 category: digestion
 slug: not-daily-bowel-movement-is-it-constipation
 date: 2026-11-25
-updated: 2026-11-30
+updated: 2026-12-05
 summary: 대변 횟수만으로 변비를 정하지는 않습니다. 굳기, 힘주는 정도, 잔변감과 함께 수분과 활동량, 복용 약을 살피고 새로 생긴 변화나 혈변은 검사를 먼저 권합니다.
 ---
 
@@ -2826,7 +2826,7 @@ title: 뇌 건강을 위해 생활에서 챙길 습관은 무엇인가요?
 category: neuro
 slug: daily-habits-for-brain-health
 date: 2026-11-25
-updated: 2026-11-30
+updated: 2026-12-05
 summary: 뇌 건강을 위해서는 잠, 꾸준한 움직임, 혈압과 혈당 관리, 잘 듣기, 사람들과의 교류를 함께 챙기는 것이 중요합니다. 일상에 지장이 있을 만큼 기억이 흔들리면 인지기능 평가가 먼저입니다.
 ---
 
@@ -3223,7 +3223,7 @@ title: 건강하다는 것은 통증이 없는 것만을 뜻할까요?
 category: first-visit
 slug: health-is-more-than-no-pain
 date: 2026-11-25
-updated: 2026-12-04
+updated: 2026-12-05
 summary: 통증이 없는 것도 중요하지만 잘 자고, 잘 소화하고, 잘 배설하고, 잘 움직이는 하루의 리듬도 건강의 모습입니다. 진료 중에도 이런 생활의 변화를 함께 살핍니다.
 ---
 
@@ -4411,7 +4411,7 @@ title: 부모님이 아프다며 바깥 활동을 줄이실 때는 무엇을 살
 category: pain
 slug: parents-moving-less-because-of-pain
 date: 2026-11-25
-updated: 2026-11-30
+updated: 2026-12-05
 summary: 통증 때문에 활동이 줄면 근력과 균형이 함께 떨어져 넘어질 위험이 커질 수 있습니다. 통증을 살피면서 근력과 균형을 지키는 움직임을 함께 계획하는 것이 중요합니다
 ---
 

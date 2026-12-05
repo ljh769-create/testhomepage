@@ -8,6 +8,7 @@
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
 
 ## 최근 끝낸 일
+- 12/06 01:4x Sonnet 5.5(서브에이전트 0·Opus 0): 점검만 — 새 티로 0건, 실제 사이트·로컬 400점, 빌드(발행 1,249·예정 810)·끊긴 링크 0. 글 변경 없음, 푸시 관문 닫힘(02:35 무렵 뒤 첫 실행이 push→push_gate done→indexnow).
 - 12/06 01:32 맥미니 자동 실행 Sonnet 5.5(서브에이전트 0·Opus 0): 12/05 23:38부터 멈춘 리베이스 해소(대체된 사진 17장 커밋 47a696c36 만 건너뜀, 백업 backup/rebase-stop-20261206·rebased-before-skip-1206·autostash-1206). 빌드(발행 1,249·예정 810)·링크 0·final·ad·400점 로컬 통과. 새 티로 4건은 통화·자동차(제목만, 반영 0). 로컬 커밋, 푸시 관문 뒤 배포. 남은 것: naver-blog/PREMIUM_BRIEF.md 의 12/4~5 원장님 지침이 미커밋 상태(작성 세션 확인 필요). 02:35 무렵 뒤 첫 실행이 push→push_gate done→indexnow.
 - 12/05 23:2x Haiku 5.5(서브에이전트 1·Sonnet 읽기 검수, Opus 0): 조회 상위 5편(palpitations-anxiety·salty-food-blood-pressure·sleep-onset-difficulty·facial-muscle-twitching·ultrasound-guide) 처음부터 끝까지 재검수, 문제 없음, review_ledger 12/05 기록. 빌드·링크 0·final·ad 차단 0·400점(로컬) 하락 없음. 로컬 커밋만(푸시 관문 대기, 공유판 단독 푸시 안 함).
 - 12/05 23:10 Haiku 5.5(서브에이전트 1·Sonnet 읽기 검수, Opus 0): 12/05 수정 뒤 검수 기록이 12/04인 공개 글 6편을 처음부터 끝까지 재검수 — 문제 없음(체형·족저 검사기는 원장님 11/29 확인 사항). 본문 변경 없음, review_ledger 12/05 기록, ad_check 차단 0. 로컬 커밋만(푸시 관문 닫힘 0시간 27분 남음 시점 — 공유판 단독 푸시 안 함).

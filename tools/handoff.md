@@ -8,6 +8,7 @@
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
 
 ## 최근 끝낸 일
+- 12/06 07:30 자동 실행 auto_prompt(Haiku 5.5, 서브에이전트 0·Opus 0, 사용자 지시: 동시 1·Opus 금지): 점검만. fetch 원격 변경 없음(로컬 17커밋 미푸시), build 발행 1,251·예정 809, 끊긴 링크 0(1,304쪽)·final 0·ad_check 차단 0, site_audit --local --compare 네이버·구글·AEO·GEO 전부 100·하락 없음. 푸시 관문 닫힘(1시간 8분 남음)이라 푸시 안 함 (이 공유판 커밋만 푸시하면 HEAD 전체 미푸시분이 나가므로 보류). 추적 파일 변경 0(naver-blog/PREMIUM_BRIEF.md 는 다른 세션의 미커밋 변경). 글·그림·블로그 예약 변경 없음(Haiku 점검 전용).
 - 12/06 07:24 자동 실행 auto_prompt(Haiku 5.5, 서브에이전트 0·Opus 0, 사용자 지시: 동시 1·Opus 금지): 점검만 — fetch 원격 변경 없음(로컬 16커밋 미푸시), build 발행 1,251·예정 809, 끊긴 링크 0(1,304쪽)·final 0·ad_check 차단 0, site_audit --local --compare 전부 100·하락 없음, 라이브 site_audit 전부 100, 홈·today 200. 푸시 관문 닫힘(1시간 14분 남음)이라 푸시 안 함. 글·그림 변경 없음.
 - 12/06 07:17 자동 실행 auto_prompt(Haiku 5.5, 서브에이전트 0·Opus 0, 사용자 지시: 동시 1·Opus 금지): 점검만. pull 원격 변경 없음(로컬 15커밋 미푸시), 푸시 관문 닫힘(1시간 21분 남음)이라 푸시 안 함. build 발행 1,251·예정 809, 끊긴 링크 0(1,304쪽), final 0, ad_check 차단 0, site_audit --local --compare 네이버·구글·AEO·GEO 전부 100·하락 없음, 홈 200·today.html 200. 추적 파일 변경 0(naver-blog/PREMIUM_BRIEF.md 는 이전부터 있던 미커밋 변경). 글·그림·블로그 예약 변경 없음(Haiku 점검 전용).
 - 12/06 07:10 자동 실행 auto_prompt(Haiku 5.5, 서브에이전트 0·Opus 0, 사용자 지시: 동시 1·Opus 금지): 점검만. pull 원격 변경 없음(로컬 14커밋 미푸시), 푸시 관문 닫힘(1시간 27분 남음)이라 푸시 안 함. build 발행 1,251·예정 809, 끊긴 링크 0(1,304쪽), final 0, ad_check 차단 0, site_audit --local --compare 전부 100·하락 없음, 홈·today 200. 추적 파일 변경 0. 글·그림·블로그 예약 변경 없음(Haiku 점검 전용, 대량 수정은 재검수 필요 규칙).

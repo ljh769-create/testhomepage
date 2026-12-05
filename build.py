@@ -1625,7 +1625,7 @@ def build_herbroom():
             "<p>저는 식품의약품안전처장이 위촉한 한약 관능검사 전문가로도 활동하고 있습니다. 약재의 품질을 살피는 일을 가볍게 여기지 않으려 합니다. "
             "아래 사진은 2026년 7월부터 11월까지 실제 조제 과정에서 찍은 기록입니다.</p>"
             "<p class='byline'>— 대표원장 이종호(한의사)</p></div>"
-            "<figure><img src='images/real/r4-herb-cabinet.webp' alt='지실·감초·소목·우슬·황금 등 한약재를 담아 둔 원내 약재 진열장' " + img_wh('images/real/r4-herb-cabinet.webp') + " loading='lazy'>"
+            "<figure><img src='images/real/r4-herb-cabinet.webp' alt='지실·산사·감초·소목 등 한약재를 담아 둔 원내 약재 진열장' " + img_wh('images/real/r4-herb-cabinet.webp') + " loading='lazy'>"
             "<figcaption>원내 약재 진열장</figcaption></figure></div>"
             "<figure class='hubinfo'><img src='images/info/herbal-room-flow.svg' alt='진단·상담, 처방, 약재 계량·검수, 원내 탕전 4단계 안내 그림' width='1200' height='675' loading='lazy'></figure>"
             "<p class='note'>사진 속 약재 구성은 환자분마다 다르며, 같은 처방을 권하는 것이 아닙니다. 환자분의 이름과 조제일이 적힌 이름표는 보이지 않도록 잘라 냈습니다.</p>"

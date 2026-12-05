@@ -67,8 +67,8 @@
   var MSG={
     sleep:{t:"잠이 오지 않는 밤은 누구에게나 있습니다.",b:"잠이 안 오는 것은 의지가 약해서가 아닙니다. 오늘은 억지로 자려고 하기보다 눈을 감고 숨만 따라가 보세요.",h:"sleep.html",l:"불면·수면 안내 보기"},
     appetite:{t:"먹는 것으로 마음을 달래는 날도 있습니다.",b:"자신을 탓하지 않으셔도 됩니다. 언제, 어떤 마음일 때 입이 당기는지만 알아도 시작입니다.",h:"diet.html",l:"대사·식욕 안내 보기"},
-    pain:{t:"아픈 몸으로 하루를 버티셨군요.",b:"어떤 동작에서 가장 불편한지만 기억해 오세요. 이야기는 이어서 듣겠습니다.",h:"#chuna",l:"추나·통증 안내 보기"},
-    tired:{t:"많이 지치셨군요.",b:"쉬지 못하고 달려오신 것 같습니다. 오늘은 잘하려고 하지 않으셔도 됩니다. 마음이 많이 힘드시면 혼자 견디지 마시고 정신건강 위기상담 전화 109(24시간)에 연락하세요.",h:"guide/mental/burnout-exhaustion.html",l:"지칠 때 읽는 글"},
+    pain:{t:"아픈 몸으로 하루를 버티셨군요.",b:"어떤 동작에서 가장 불편한지만 기억해 오세요. 이야기는 이어서 듣겠습니다.",h:"index.html#chuna",l:"추나·통증 안내 보기"},
+    tired:{t:"많이 지치셨군요.",b:"쉬지 못하고 달려오신 것 같습니다. 오늘은 잘하려고 하지 않으셔도 됩니다. 마음이 많이 힘드시면 혼자 견디지 마시고 109로 바로 연락하세요.",h:"guide/mental/burnout-exhaustion.html",l:"지칠 때 읽는 글"},
     ok:{t:"다행입니다.",b:"오늘 편안했던 순간을 하나만 기억해 두세요. 그 순간이 내일의 리듬이 됩니다.",h:null,l:null}
   };
   document.querySelectorAll("[data-mood]").forEach(function(btn){
@@ -79,7 +79,7 @@
       var p1=document.createElement("p");p1.className="moodtitle";p1.textContent=m.t;
       var p2=document.createElement("p");p2.textContent=m.b;
       out.appendChild(p1);out.appendChild(p2);
-      if(m.h){var a=document.createElement("a");a.className="btn";a.href=m.h;a.textContent=m.l;out.appendChild(a);}
+      if(m.h){var a=document.createElement("a");a.className="btn";a.href=(m.h==="index.html#chuna"&&document.getElementById("chuna"))?"#chuna":m.h;a.textContent=m.l;out.appendChild(a);}
       out.hidden=false;
     });
   });

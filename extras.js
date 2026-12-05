@@ -1,9 +1,9 @@
 /* 좋은꿈참사랑한의원 — 작은 편의 기능(2026-11-26, 원장님: 백록담한의원 참고)
    1) 머리글 '지금 진료 중' 표시  2) 홈 증상 검색  3) PC 오른쪽 고정 버튼(전화·예약·길찾기·카톡상담)
-   진료시간: 평일 09:30~20:00(점심 13:00~14:00), 토·일·공휴일 09:30~15:00 — 공휴일은 따로 알 수 없어 주말 기준으로만 표시 */
+   진료시간: 평일 09:30~20:00(점심 13:00~14:00), 토·일·공휴일 09:30~15:00 — 날짜가 고정된 공휴일만 주말 시간으로 표시 */
 (function () {
   var TEL = "tel:028157510", BOOK = "https://booking.naver.com/booking/13/bizes/311933",
-      MAP = "https://map.naver.com/p/entry/place/13157244", KAKAO = "https://pf.kakao.com/_UWxnvb";
+      MAP = "https://map.naver.com/p/entry/place/13157244", KAKAO = "https://pf.kakao.com/_UWxnvb/chat";
   var root = (document.querySelector('script[src$="extras.js"]') || {}).getAttribute ? document.querySelector('script[src$="extras.js"]').getAttribute("src").replace(/extras\.js$/, "") : "";
 
   /* 진료실 설명 모드: 주소에 ?big 이 있으면 큰 글씨, 예약 버튼 숨김(explain.html 에서 연 글) */
@@ -42,6 +42,9 @@
     var now = new Date();
     var k = new Date(now.getTime() + (now.getTimezoneOffset() + 540) * 60000); // 한국 시간
     var d = k.getDay(), m = k.getHours() * 60 + k.getMinutes(), weekend = (d === 0 || d === 6);
+    // 날짜가 고정된 공휴일은 주말 진료시간으로 표시(설·추석 등 음력·대체공휴일은 여기 없음)
+    var md = (k.getMonth() + 1) * 100 + k.getDate();
+    if ([101, 301, 505, 606, 815, 1003, 1009, 1225].indexOf(md) >= 0) weekend = true;
     var open = 570, close = weekend ? 900 : 1200;
     if (m < open) return ["", "진료 전 · 09:30 시작"];
     if (!weekend && m >= 780 && m < 840) return ["lunch", "점심시간 · 14:00 다시 진료"];

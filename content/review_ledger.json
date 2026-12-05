@@ -4946,31 +4946,31 @@
    "fix": "재검수: 문제 없음"
   },
   "accident-knee-ankle-sprain": {
-   "date": "2026-12-05",
-   "fix": "재검수: 위험 신호·본문과 안내 그림 맞춤·계절 문장 손봄"
+   "date": "2026-12-06",
+   "fix": "재검수: 문제 없음"
   },
   "accident-seatbelt-chest-pain": {
    "date": "2026-12-05",
    "fix": "위험 신호 줄 점검(하나만 있어도 병원으로·과잉 안내 정리)·기침 2주 기준, 교차 검수"
   },
   "accident-sleep-position-neck": {
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "fix": "재검수: 문제 없음"
   },
   "anemia-dizziness-women": {
-   "date": "2026-12-05",
-   "fix": "재검수: 위험 신호·본문과 안내 그림 맞춤·계절 문장 손봄"
+   "date": "2026-12-06",
+   "fix": "재검수: 문장·응급 안내 수정"
   },
   "ask-again-unfamiliar-terms": {
-   "date": "2026-12-05",
-   "fix": "재검수: 위험 신호·본문과 안내 그림 맞춤·계절 문장 손봄"
+   "date": "2026-12-06",
+   "fix": "재검수: 문제 없음"
   },
   "brain-fog-concentration": {
-   "date": "2026-12-05",
-   "fix": "재검수: 위험 신호·본문과 안내 그림 맞춤·계절 문장 손봄"
+   "date": "2026-12-06",
+   "fix": "재검수: 문제 없음"
   },
   "caregiver-fatigue": {
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "fix": "재검수: 문제 없음"
   },
   "child-fear-of-acupuncture": {
@@ -4986,64 +4986,64 @@
    "fix": "재검수: 어색한 문장 2곳"
   },
   "chuna-desk-worker-posture": {
-   "date": "2026-12-05",
-   "fix": "재검수: 위험 신호·본문과 안내 그림 맞춤·계절 문장 손봄"
+   "date": "2026-12-06",
+   "fix": "재검수: 문제 없음"
   },
   "chuna-visit-interval": {
-   "date": "2026-12-05",
-   "fix": "재검수: 위험 신호·본문과 안내 그림 맞춤·계절 문장 손봄"
+   "date": "2026-12-06",
+   "fix": "재검수: 문제 없음"
   },
   "chuna-who-should-tell-first": {
    "date": "2026-12-06",
    "fix": "재검수: 문제 없음"
   },
   "cracked-heels-winter": {
-   "date": "2026-12-05",
-   "fix": "재검수: 위험 신호·본문과 안내 그림 맞춤·계절 문장 손봄"
+   "date": "2026-12-06",
+   "fix": "재검수: 문제 없음"
   },
   "crying-easily": {
-   "date": "2026-12-05",
-   "fix": "재검수: 문제 없음"
+   "date": "2026-12-06",
+   "fix": "재검수: 문장·응급 안내 수정"
   },
   "dry-nose-winter": {
-   "date": "2026-12-05",
-   "fix": "재검수: 위험 신호·본문과 안내 그림 맞춤·계절 문장 손봄"
-  },
-  "eating-fast-indigestion": {
-   "date": "2026-12-05",
-   "fix": "재검수: 위험 신호·본문과 안내 그림 맞춤·계절 문장 손봄"
-  },
-  "epigastric-fullness": {
-   "date": "2026-12-05",
-   "fix": "재검수: 위험 신호·본문과 안내 그림 맞춤·계절 문장 손봄"
-  },
-  "face-redness-flushing": {
-   "date": "2026-12-05",
-   "fix": "재검수: 위험 신호·본문과 안내 그림 맞춤·계절 문장 손봄"
-  },
-  "foot-tingling-night": {
-   "date": "2026-12-05",
-   "fix": "재검수: 위험 신호·본문과 안내 그림 맞춤·계절 문장 손봄"
-  },
-  "forgetfulness-worry": {
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "fix": "재검수: 문제 없음"
   },
+  "eating-fast-indigestion": {
+   "date": "2026-12-06",
+   "fix": "재검수: 문제 없음"
+  },
+  "epigastric-fullness": {
+   "date": "2026-12-06",
+   "fix": "재검수: 문제 없음"
+  },
+  "face-redness-flushing": {
+   "date": "2026-12-06",
+   "fix": "재검수: 문제 없음"
+  },
+  "foot-tingling-night": {
+   "date": "2026-12-06",
+   "fix": "재검수: 문제 없음"
+  },
+  "forgetfulness-worry": {
+   "date": "2026-12-06",
+   "fix": "재검수: 문장·응급 안내 수정"
+  },
   "growing-pains": {
-   "date": "2026-12-05",
-   "fix": "재검수: 위험 신호·본문과 안내 그림 맞춤·계절 문장 손봄"
+   "date": "2026-12-06",
+   "fix": "재검수: 문제 없음"
   },
   "health-checkup-sheet-which-parts-show": {
    "date": "2026-12-06",
    "fix": "재검수: 과한 응급 안내 완화"
   },
   "heavy-period-fatigue": {
-   "date": "2026-12-05",
-   "fix": "재검수: 위험 신호·본문과 안내 그림 맞춤·계절 문장 손봄"
+   "date": "2026-12-06",
+   "fix": "재검수: 문제 없음"
   },
   "late-night-snack-alternatives": {
-   "date": "2026-12-05",
-   "fix": "재검수: 위험 신호·본문과 안내 그림 맞춤·계절 문장 손봄"
+   "date": "2026-12-06",
+   "fix": "재검수: 문제 없음"
   },
   "lateral-elbow-pain": {
    "date": "2026-12-04",
@@ -5054,12 +5054,12 @@
    "fix": "재검수: 소제목 어긋남 수정"
   },
   "morning-nausea": {
-   "date": "2026-12-05",
-   "fix": "재검수: 위험 신호·본문과 안내 그림 맞춤·계절 문장 손봄"
+   "date": "2026-12-06",
+   "fix": "재검수: 문제 없음"
   },
   "night-heavy-eating": {
-   "date": "2026-12-05",
-   "fix": "재검수: 위험 신호·본문과 안내 그림 맞춤·계절 문장 손봄"
+   "date": "2026-12-06",
+   "fix": "재검수: 문제 없음"
   },
   "on-blood-pressure-medication": {
    "date": "2026-12-06",
@@ -5070,7 +5070,7 @@
    "fix": "12/04 공개 전 재검수: 어긋난 접속어(반대로) 수정"
   },
   "pain-scale-0-to-10-how-to-say": {
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "fix": "재검수: 문제 없음"
   },
   "phone-before-bed": {
@@ -5094,8 +5094,8 @@
    "fix": "재검수: 문제 없음"
   },
   "restless-legs-sleep": {
-   "date": "2026-12-05",
-   "fix": "재검수: 위험 신호·본문과 안내 그림 맞춤·계절 문장 손봄"
+   "date": "2026-12-06",
+   "fix": "재검수: 문제 없음"
   },
   "shockwave-achilles-calf": {
    "date": "2026-12-06",
@@ -5106,12 +5106,12 @@
    "fix": "12/04 공개 전 재검수: 혈당 약을 쓰는 분의 저혈당 때 당분부터 드시라는 안전 문장 더함"
   },
   "sleepy-day-awake-night": {
-   "date": "2026-12-05",
-   "fix": "재검수: 위험 신호·본문과 안내 그림 맞춤·계절 문장 손봄"
+   "date": "2026-12-06",
+   "fix": "재검수: 문제 없음"
   },
   "teeth-grinding-sleep": {
-   "date": "2026-12-05",
-   "fix": "재검수: 위험 신호·본문과 안내 그림 맞춤·계절 문장 손봄"
+   "date": "2026-12-06",
+   "fix": "재검수: 문장·응급 안내 수정"
   },
   "ultrasound-achilles-heel-pain": {
    "date": "2026-12-04",
@@ -5146,8 +5146,8 @@
    "fix": "재검수: 위험 신호·본문과 안내 그림 맞춤·계절 문장 손봄"
   },
   "cold-air-cough-winter": {
-   "date": "2026-12-05",
-   "fix": "재검수: 위험 신호·본문과 안내 그림 맞춤·계절 문장 손봄"
+   "date": "2026-12-06",
+   "fix": "재검수: 문제 없음"
   },
   "crash-diet-rebound": {
    "date": "2026-12-05",
@@ -5190,15 +5190,15 @@
    "fix": "재검수: 위험 신호·본문과 안내 그림 맞춤·계절 문장 손봄"
   },
   "accident-return-to-work-posture": {
-   "date": "2026-12-05",
-   "fix": "재검수: 위험 신호·본문과 안내 그림 맞춤·계절 문장 손봄"
+   "date": "2026-12-06",
+   "fix": "재검수: 문장·응급 안내 수정"
   },
   "bed-becomes-stressful": {
    "date": "2026-12-05",
    "fix": "재검수: 위험 신호·본문과 안내 그림 맞춤·계절 문장 손봄"
   },
   "breast-tenderness-cycle": {
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "fix": "재검수: 문제 없음"
   },
   "breathing-practice-daily": {
@@ -5210,12 +5210,12 @@
    "fix": "재검수: 문제 없음"
   },
   "buttock-leg-numbness": {
-   "date": "2026-12-05",
-   "fix": "재검수: 문제 없음"
+   "date": "2026-12-06",
+   "fix": "재검수: 문장·응급 안내 수정"
   },
   "child-constipation-toilet-habit": {
-   "date": "2026-12-05",
-   "fix": "재검수: 문제 없음"
+   "date": "2026-12-06",
+   "fix": "재검수: 문장·응급 안내 수정"
   },
   "child-night-sweating": {
    "date": "2026-12-05",
@@ -5230,8 +5230,8 @@
    "fix": "재검수: 위험 신호·본문과 안내 그림 맞춤·계절 문장 손봄"
   },
   "chuna-senior-gentle-approach": {
-   "date": "2026-12-05",
-   "fix": "재검수: 위험 신호·본문과 안내 그림 맞춤·계절 문장 손봄"
+   "date": "2026-12-06",
+   "fix": "재검수: 문제 없음"
   },
   "accident-child-passenger-check": {
    "date": "2026-12-05",
@@ -5306,7 +5306,7 @@
    "fix": "재검수: 문제 없음"
   },
   "lip-chapped-peeling": {
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "fix": "재검수: 문제 없음"
   },
   "morning-phlegm-clearing": {
@@ -5334,8 +5334,8 @@
    "fix": "재검수: 위험 신호·본문과 안내 그림 맞춤·계절 문장 손봄"
   },
   "remember-consultation-notes-method": {
-   "date": "2026-12-05",
-   "fix": "재검수: 위험 신호·본문과 안내 그림 맞춤·계절 문장 손봄"
+   "date": "2026-12-06",
+   "fix": "재검수: 문제 없음"
   },
   "seasonal-hair-shedding": {
    "date": "2026-12-05",
@@ -5346,7 +5346,7 @@
    "fix": "재검수: 위험 신호·본문과 안내 그림 맞춤·계절 문장 손봄"
   },
   "ultrasound-ask-about-results": {
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "fix": "재검수: 문제 없음"
   },
   "ultrasound-compare-both-sides": {
@@ -5366,8 +5366,8 @@
    "fix": "재검수: 위험 신호·본문과 안내 그림 맞춤·계절 문장 손봄"
   },
   "winter-low-mood": {
-   "date": "2026-12-05",
-   "fix": "재검수: 위험 신호·본문과 안내 그림 맞춤·계절 문장 손봄"
+   "date": "2026-12-06",
+   "fix": "재검수: 문제 없음"
   },
   "work-stress-chest-tightness": {
    "date": "2026-12-05",
@@ -6266,7 +6266,7 @@
    "fix": "12/04 공개 전 재검수: '약보다 먼저' 표현을 '먼저'로 다듬음"
   },
   "child-cold-hands-feet-winter": {
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "fix": "재검수: 문제 없음"
   },
   "child-homework-restless-focus": {
@@ -6290,8 +6290,8 @@
    "fix": "12/05 제목·검색 설명 점검: 응급 안내·표현 바로잡기 / 12/04 공개 전 재검수: 문제 없음"
   },
   "icy-road-fall-hip-pain": {
-   "date": "2026-12-05",
-   "fix": "재검수: 위험 신호·본문과 안내 그림 맞춤·계절 문장 손봄"
+   "date": "2026-12-06",
+   "fix": "재검수: 문장·응급 안내 수정"
   },
   "indoor-mold-smell-cough-stuffy-nose": {
    "date": "2026-12-04",
@@ -6802,8 +6802,8 @@
    "fix": "12/04 공개 전 재검수: 반복 틀 문장·소제목 솎기"
   },
   "winter-walking-cold-weather": {
-   "date": "2026-12-05",
-   "fix": "재검수: 위험 신호·본문과 안내 그림 맞춤·계절 문장 손봄"
+   "date": "2026-12-06",
+   "fix": "재검수: 문장·응급 안내 수정"
   },
   "women-winter-shower-chill-legs": {
    "date": "2026-12-06",
@@ -6834,8 +6834,8 @@
    "fix": "12/04 공개 전 재검수: 문제 없음"
   },
   "period-bath-shower-temperature-winter": {
-   "date": "2026-12-05",
-   "fix": "재검수: 문제 없음"
+   "date": "2026-12-06",
+   "fix": "재검수: 문장·응급 안내 수정"
   },
   "period-pain-timing-onset-peak-notes": {
    "date": "2026-12-04",
@@ -7106,8 +7106,8 @@
    "fix": "위험 신호 줄 점검(하나만 있어도 병원으로·과잉 안내 정리)·기침 2주 기준, 교차 검수"
   },
   "electric-mat-sleeping-low-back-stiff-morning": {
-   "date": "2026-12-05",
-   "fix": "재검수: 문제 없음"
+   "date": "2026-12-06",
+   "fix": "재검수: 문장·응급 안내 수정"
   },
   "elevated-liver-enzymes-checkup-lifestyle": {
    "date": "2026-12-04",

@@ -42,7 +42,7 @@
 <circle cx="820" cy="292" r="4.5" fill="#E8A33D"/>
 <text x="834" y="298" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">가슴 통증이나</tspan><tspan x="834" dy="21">심한 숨참이 있을 때</tspan></text>
 <circle cx="820" cy="350" r="4.5" fill="#E8A33D"/>
-<text x="834" y="356" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">심한 두통과</tspan><tspan x="834" dy="21">눈앞이 흐려질 때</tspan></text>
+<text x="834" y="356" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">심한 두통·눈앞 흐림이나</tspan><tspan x="834" dy="21">얼굴·손이 갑자기 부을 때</tspan></text>
 <circle cx="820" cy="408" r="4.5" fill="#E8A33D"/>
 <text x="834" y="414" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">질 출혈이나</tspan><tspan x="834" dy="21">심한 배 통증이 있을 때</tspan></text>
 <rect x="812" y="554" width="306" height="2" fill="#E8A33D" opacity="0.5"/>

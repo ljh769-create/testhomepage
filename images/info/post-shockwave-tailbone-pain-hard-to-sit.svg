@@ -38,7 +38,7 @@
 <text x="820" y="200" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle"><tspan x="820" dy="0">!</tspan></text>
 <text x="842" y="201" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="19" font-weight="800" fill="#8A5A12" text-anchor="start"><tspan x="842" dy="0">먼저 확인이 필요한 신호</tspan></text>
 <circle cx="820" cy="234" r="4.5" fill="#E8A33D"/>
-<text x="834" y="240" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">다리 힘이 빠지거나</tspan><tspan x="834" dy="21">엉덩이 감각이 둔해지고</tspan><tspan x="834" dy="21">대소변 조절이 어려울 때</tspan></text>
+<text x="834" y="240" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">다리 힘이 빠지거나</tspan><tspan x="834" dy="21">엉덩이 감각이 둔해지거나</tspan><tspan x="834" dy="21">대소변 조절이 어려울 때</tspan></text>
 <circle cx="820" cy="313" r="4.5" fill="#E8A33D"/>
 <text x="834" y="319" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">넘어진 직후</tspan><tspan x="834" dy="21">체중을 싣기 어려울 때</tspan></text>
 <circle cx="820" cy="371" r="4.5" fill="#E8A33D"/>

@@ -3971,7 +3971,7 @@
   },
   "yang-deficiency-cold-body-meaning": {
    "date": "2026-12-05",
-   "fix": "숫자 기준 전수 점검(기침 2주·위험 신호·저혈당·발열·혈압 휴식 등) 수정·교차 검수"
+   "fix": "뇌졸중 신호를 하나만 있어도로 정리(글·안내 그림)"
   },
   "phlegm-dampness-damum-meaning": {
    "date": "2026-12-05",
@@ -3983,7 +3983,7 @@
   },
   "upper-heat-lower-cold-sangyeol-haham-meaning": {
    "date": "2026-12-05",
-   "fix": "숫자 기준 전수 점검(기침 2주·위험 신호·저혈당·발열·혈압 휴식 등) 수정·교차 검수"
+   "fix": "뇌졸중 신호를 하나만 있어도로 정리(글·안내 그림)"
   },
   "shoulder-joint-clicking-pain": {
    "date": "2026-12-05",

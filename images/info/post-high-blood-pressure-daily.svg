@@ -38,13 +38,13 @@
 <text x="820" y="200" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle"><tspan x="820" dy="0">!</tspan></text>
 <text x="842" y="201" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="19" font-weight="800" fill="#8A5A12" text-anchor="start"><tspan x="842" dy="0">먼저 확인이 필요한 신호</tspan></text>
 <circle cx="820" cy="234" r="4.5" fill="#E8A33D"/>
-<text x="834" y="240" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">가슴이 조이거나 짓누르듯 아프고</tspan><tspan x="834" dy="21">식은땀이 나거나 숨이 찰 때</tspan></text>
+<text x="834" y="240" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">가슴이 조이거나 짓누르듯 아프거나</tspan><tspan x="834" dy="21">식은땀이 나거나 숨이 찰 때</tspan></text>
 <circle cx="820" cy="292" r="4.5" fill="#E8A33D"/>
 <text x="834" y="298" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">갑자기 시작된 극심한 두통</tspan><tspan x="834" dy="21">지금까지 겪어 보지 못한 두통</tspan></text>
 <circle cx="820" cy="350" r="4.5" fill="#E8A33D"/>
-<text x="834" y="356" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">말이 어눌하거나 얼굴 한쪽이 처지고</tspan><tspan x="834" dy="21">한쪽 팔다리에 힘이 빠질 때</tspan></text>
+<text x="834" y="356" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">말이 어눌하거나 얼굴 한쪽이 처지거나</tspan><tspan x="834" dy="21">한쪽 팔다리에 힘이 빠질 때</tspan></text>
 <circle cx="820" cy="408" r="4.5" fill="#E8A33D"/>
-<text x="834" y="414" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">앞이 갑자기 흐려지고 겹쳐 보이거나</tspan><tspan x="834" dy="21">정신이 흐려질 때</tspan></text>
+<text x="834" y="414" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">앞이 갑자기 흐려지거나 겹쳐 보이거나</tspan><tspan x="834" dy="21">정신이 흐려질 때</tspan></text>
 <circle cx="820" cy="466" r="4.5" fill="#E8A33D"/>
 <text x="834" y="472" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">쉬고 다시 재도</tspan><tspan x="834" dy="21">180/120mmHg 안팎일 때</tspan></text>
 <rect x="812" y="514" width="306" height="2" fill="#E8A33D" opacity="0.5"/>

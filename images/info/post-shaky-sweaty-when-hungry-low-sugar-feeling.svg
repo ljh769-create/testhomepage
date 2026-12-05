@@ -44,6 +44,6 @@
 <circle cx="820" cy="308" r="4.5" fill="#E8A33D"/>
 <text x="834" y="314" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">당뇨약을 복용 중인데 이런</tspan><tspan x="834" dy="21">증상이 반복되는 경우</tspan></text>
 <rect x="812" y="554" width="306" height="2" fill="#E8A33D" opacity="0.5"/>
-<text x="816" y="580" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="500" fill="#8A5A12" text-anchor="start"><tspan x="816" dy="0">이런 신호가 있으면 가까운 병원이나</tspan><tspan x="816" dy="20">응급실을 먼저 찾으세요.</tspan></text>
+<text x="816" y="580" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="500" fill="#8A5A12" text-anchor="start"><tspan x="816" dy="0">저혈당은 의식 있으면 당 먼저, 그리고 병원·응급실로</tspan></text>
 <text x="600" y="652" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="400" fill="#5B6E86" text-anchor="middle"><tspan x="600" dy="0">좋은꿈참사랑한의원 · 02-815-7510 · 일반 건강 정보이며 진단·치료를 대신하지 않습니다</tspan></text>
 </svg>

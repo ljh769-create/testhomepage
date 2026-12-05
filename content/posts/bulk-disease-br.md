@@ -189,7 +189,7 @@ title: 졸리지 않은데 하품이 자꾸 나오는 이유, 무엇을 살필�
 category: insomnia
 slug: frequent-yawning-guide
 date: 2026-11-26
-updated: 2026-12-05
+updated: 2026-12-06
 summary: 졸리지 않은데 하품이 자주 나오는 이유로는 얕은 잠, 얕은 호흡, 긴장, 드시는 약 등이 있습니다. 구분해서 볼 증상과 일상에서 해 볼 것, 한의원에서 살피는 점을 정리했습니다.
 ---
 

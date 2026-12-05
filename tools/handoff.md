@@ -8,6 +8,7 @@
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
 
 ## 최근 끝낸 일
+- 12/06 08:2x 자동 실행(Sonnet 5.5, 서브에이전트 순차 2: MHRA 안내 읽기·독립 검수, Opus 0): cold-medicine-daytime-foggy-night-light-sleep 1편 보강(코막힘 스프레이 연속 사용) → 검수 91점 지적 반영, build·링크 0·final·ad_check·400점 통과. 티로 '감기약' 검색 제목상 새 설명 없음.
 - 12/06 08:3x 자동 실행(Sonnet 5.5, 서브에이전트 순차 2: 식약처 안내 보도 읽기·독립 검수, Opus 0): morning-empty-stomach-nausea-retching-guide 1편 보강(비만치료 주사·당뇨약 뒤 메스꺼움) → 검수 84점 지적 반영, build·링크 0·final·ad_check·400점 통과. 푸시 관문 닫힘(약 26분)이라 로컬 커밋만.
 - 12/06 08:0x 자동 실행(Sonnet 5.5, 서브에이전트 순차 2: 허가사항 읽기·독립 검수, Opus 0): herbal-medicine-during-cold 1편 보강(약국 한방 감기약 마황·감초 중복) → 검수 88점 지적 8건 반영, build·링크 0·final·ad_check·400점 통과. 푸시 관문 닫힘(약 34분)이라 로컬 커밋만.
 - 12/06 08:0x 자동 실행(Sonnet 5.5, 서브에이전트 순차 2: NHS 페이지 읽기·독립 검수, Opus 0): hoarse-voice-overuse 1편 보강(흡입기 뒤 목쉼, 목에 걸린 느낌) → 검수 91점 지적 반영, build·링크 0·final·ad_check·400점 통과. 푸시 관문 닫힘(약 40분)이라 로컬 커밋만(HEAD 전체가 나가므로 공유판도 미푸시).

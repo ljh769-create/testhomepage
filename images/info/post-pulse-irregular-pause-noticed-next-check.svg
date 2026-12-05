@@ -33,15 +33,11 @@
 <text x="820" y="200" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle"><tspan x="820" dy="0">!</tspan></text>
 <text x="842" y="201" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="19" font-weight="800" fill="#8A5A12" text-anchor="start"><tspan x="842" dy="0">먼저 확인이 필요한 신호</tspan></text>
 <circle cx="820" cy="234" r="4.5" fill="#E8A33D"/>
-<text x="834" y="240" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">가슴 통증이 몇 분 넘게</tspan><tspan x="834" dy="21">이어지고 식은땀이 날 때</tspan></text>
-<circle cx="820" cy="289" r="4.5" fill="#E8A33D"/>
-<text x="834" y="295" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">쓰러질 것 같은 어지럼,</tspan><tspan x="834" dy="21">눈앞이 캄캄해질 때</tspan></text>
-<circle cx="820" cy="344" r="4.5" fill="#E8A33D"/>
-<text x="834" y="350" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">쉬어도 맥이 1분 120회 넘게</tspan><tspan x="834" dy="21">빠르고 불규칙할 때</tspan></text>
-<circle cx="820" cy="399" r="4.5" fill="#E8A33D"/>
-<text x="834" y="405" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">맥이 1분 40회 밑으로 느리고</tspan><tspan x="834" dy="21">어지럽고 기운이 없을 때</tspan></text>
-<circle cx="820" cy="454" r="4.5" fill="#E8A33D"/>
-<text x="834" y="460" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">한쪽 팔다리 힘이 빠지고</tspan><tspan x="834" dy="21">말이 어눌해질 때</tspan></text>
+<text x="834" y="240" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">가슴을 조이는 통증이 몇 분</tspan><tspan x="834" dy="21">넘게 가고 식은땀이 날 때</tspan></text>
+<circle cx="820" cy="294" r="4.5" fill="#E8A33D"/>
+<text x="834" y="300" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">쓰러졌거나 쓰러질 듯 어지럽고</tspan><tspan x="834" dy="21">눈앞이 캄캄해질 때</tspan></text>
+<circle cx="820" cy="354" r="4.5" fill="#E8A33D"/>
+<text x="834" y="360" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">한쪽 팔다리 힘이 빠지거나</tspan><tspan x="834" dy="21">말이 어눌해질 때</tspan></text>
 <text x="816" y="587" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="13" font-weight="700" fill="#8A5A12" text-anchor="start"><tspan x="816" dy="0">가슴 통증·숨참·의식 저하는</tspan><tspan x="816" dy="19">가까운 응급실</tspan></text>
 <text x="600" y="652" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="400" fill="#5B6E86" text-anchor="middle"><tspan x="600" dy="0">좋은꿈참사랑한의원 · 02-815-7510 · 일반 건강 정보이며 진단·치료를 대신하지 않습니다</tspan></text>
 </svg>

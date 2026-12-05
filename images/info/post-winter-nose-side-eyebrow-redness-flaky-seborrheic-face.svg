@@ -36,16 +36,12 @@
 <rect x="790" y="160" width="350" height="466" rx="22" fill="#FFF4EA" stroke="#E8833A" stroke-width="2" filter="url(#sh)"/><circle cx="820" cy="194" r="12" fill="#E8833A"/>
 <text x="820" y="200" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle"><tspan x="820" dy="0">!</tspan></text>
 <text x="842" y="201" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="19" font-weight="800" fill="#B4541A" text-anchor="start"><tspan x="842" dy="0">먼저 확인이 필요한 신호</tspan></text>
-<circle cx="820" cy="234" r="4.5" fill="#E8833A"/>
-<text x="834" y="240" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E3A1E" text-anchor="start"><tspan x="834" dy="0">눈꺼풀이 붓고</tspan><tspan x="834" dy="21">진물이 날 때</tspan></text>
-<circle cx="820" cy="289" r="4.5" fill="#E8833A"/>
-<text x="834" y="295" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E3A1E" text-anchor="start"><tspan x="834" dy="0">노란 딱지·고름이</tspan><tspan x="834" dy="21">생기거나 열이 날 때</tspan></text>
-<circle cx="820" cy="344" r="4.5" fill="#E8833A"/>
-<text x="834" y="350" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E3A1E" text-anchor="start"><tspan x="834" dy="0">붉은 기가 며칠 사이</tspan><tspan x="834" dy="21">빠르게 번질 때</tspan></text>
-<circle cx="820" cy="399" r="4.5" fill="#E8833A"/>
-<text x="834" y="405" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E3A1E" text-anchor="start"><tspan x="834" dy="0">고리 모양으로</tspan><tspan x="834" dy="21">점점 커질 때</tspan></text>
-<circle cx="820" cy="454" r="4.5" fill="#E8833A"/>
-<text x="834" y="460" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E3A1E" text-anchor="start"><tspan x="834" dy="0">연고를 끊으면</tspan><tspan x="834" dy="21">더 심해질 때</tspan></text>
+<circle cx="820" cy="234" r="4.5" fill="#E8A33D"/>
+<text x="834" y="240" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">눈꺼풀 붓고 진물, 노란</tspan><tspan x="834" dy="21">딱지·고름, 열이 있을 때</tspan></text>
+<circle cx="820" cy="294" r="4.5" fill="#E8A33D"/>
+<text x="834" y="300" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">붉은 기가 며칠 사이 얼굴</tspan><tspan x="834" dy="21">전체나 몸으로 번질 때</tspan></text>
+<circle cx="820" cy="354" r="4.5" fill="#E8A33D"/>
+<text x="834" y="360" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">얼굴·입술·혀가 갑자기 붓고</tspan><tspan x="834" dy="21">숨쉬기 답답할 때</tspan></text>
 <text x="816" y="587" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="13" font-weight="700" fill="#B4541A" text-anchor="start"><tspan x="816" dy="0">얼굴·입술이 붓고 숨차면 가까운 응급실</tspan><tspan x="816" dy="19">번지거나 진물 나면 피부과 먼저</tspan></text>
 <text x="600" y="652" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="400" fill="#5B6E86" text-anchor="middle"><tspan x="600" dy="0">좋은꿈참사랑한의원 · 02-815-7510 · 일반 건강 정보이며 진단·치료를 대신하지 않습니다</tspan></text>
 </svg>

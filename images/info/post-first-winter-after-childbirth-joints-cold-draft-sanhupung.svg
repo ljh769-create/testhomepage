@@ -36,16 +36,12 @@
 <rect x="790" y="160" width="350" height="466" rx="22" fill="#FFF4EA" stroke="#E8833A" stroke-width="2" filter="url(#sh)"/><circle cx="820" cy="194" r="12" fill="#E8833A"/>
 <text x="820" y="200" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle"><tspan x="820" dy="0">!</tspan></text>
 <text x="842" y="201" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="19" font-weight="800" fill="#B4541A" text-anchor="start"><tspan x="842" dy="0">먼저 확인이 필요한 신호</tspan></text>
-<circle cx="820" cy="234" r="4.5" fill="#E8833A"/>
-<text x="834" y="240" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E3A1E" text-anchor="start"><tspan x="834" dy="0">한쪽 다리가 붓고</tspan><tspan x="834" dy="21">아프거나 붉을 때</tspan></text>
-<circle cx="820" cy="289" r="4.5" fill="#E8833A"/>
-<text x="834" y="295" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E3A1E" text-anchor="start"><tspan x="834" dy="0">가슴이 아프거나</tspan><tspan x="834" dy="21">갑자기 숨이 찰 때</tspan></text>
-<circle cx="820" cy="344" r="4.5" fill="#E8833A"/>
-<text x="834" y="350" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E3A1E" text-anchor="start"><tspan x="834" dy="0">관절·가슴이 붉게 붓고</tspan><tspan x="834" dy="21">열이 날 때</tspan></text>
-<circle cx="820" cy="399" r="4.5" fill="#E8833A"/>
-<text x="834" y="405" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E3A1E" text-anchor="start"><tspan x="834" dy="0">심한 두통·시야 이상이나</tspan><tspan x="834" dy="21">출혈이 많을 때</tspan></text>
-<circle cx="820" cy="454" r="4.5" fill="#E8833A"/>
-<text x="834" y="460" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E3A1E" text-anchor="start"><tspan x="834" dy="0">기분이 크게 가라앉아</tspan><tspan x="834" dy="21">아기 돌보기 힘들 때</tspan></text>
+<circle cx="820" cy="234" r="4.5" fill="#E8A33D"/>
+<text x="834" y="240" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">한쪽 다리가 붓고 아프거나,</tspan><tspan x="834" dy="21">가슴 통증, 갑작스러운 숨참,</tspan><tspan x="834" dy="21">심한 두통과 시야 이상</tspan></text>
+<circle cx="820" cy="315" r="4.5" fill="#E8A33D"/>
+<text x="834" y="321" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">관절·가슴이 붉게 붓고 열이</tspan><tspan x="834" dy="21">나거나, 출혈이 많을 때</tspan></text>
+<circle cx="820" cy="375" r="4.5" fill="#E8A33D"/>
+<text x="834" y="381" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">나쁜 생각이 들면</tspan><tspan x="834" dy="21">109로 바로 전화</tspan></text>
 <text x="816" y="587" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="13" font-weight="700" fill="#B4541A" text-anchor="start"><tspan x="816" dy="0">다리 붓기·숨참·심한 두통은 응급실</tspan><tspan x="816" dy="19">마음이 많이 힘들면 109</tspan></text>
 <text x="600" y="652" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="400" fill="#5B6E86" text-anchor="middle"><tspan x="600" dy="0">좋은꿈참사랑한의원 · 02-815-7510 · 일반 건강 정보이며 진단·치료를 대신하지 않습니다</tspan></text>
 </svg>

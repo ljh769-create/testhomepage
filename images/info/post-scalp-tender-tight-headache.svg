@@ -40,7 +40,7 @@
 <circle cx="820" cy="234" r="4.5" fill="#E8A33D"/>
 <text x="834" y="240" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">두피에 물집이나 띠 모양의 발진이 생기고</tspan><tspan x="834" dy="21">타는 듯 아픈 경우</tspan></text>
 <circle cx="820" cy="292" r="4.5" fill="#E8A33D"/>
-<text x="834" y="298" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">갑자기 시작된 극심한 두통이나 열, 목</tspan><tspan x="834" dy="21">뻣뻣함이 함께 있는 경우</tspan></text>
+<text x="834" y="298" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">갑자기 극심한 두통이 있거나,</tspan><tspan x="834" dy="21">두통에 열·목 뻣뻣함이 함께할 때</tspan></text>
 <circle cx="820" cy="350" r="4.5" fill="#E8A33D"/>
 <text x="834" y="356" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">가까운 병원이나 응급실을 먼저 찾으세요</tspan></text>
 <rect x="812" y="554" width="306" height="2" fill="#E8A33D" opacity="0.5"/>

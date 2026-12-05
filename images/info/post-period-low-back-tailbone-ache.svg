@@ -38,14 +38,11 @@
 <text x="820" y="200" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle"><tspan x="820" dy="0">!</tspan></text>
 <text x="842" y="201" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="19" font-weight="800" fill="#8A5A12" text-anchor="start"><tspan x="842" dy="0">먼저 확인이 필요한 신호</tspan></text>
 <circle cx="820" cy="234" r="4.5" fill="#E8A33D"/>
-<text x="834" y="240" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">일상이 어려울 만큼 아파요.</tspan></text>
-<circle cx="820" cy="271" r="4.5" fill="#E8A33D"/>
-<text x="834" y="277" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">해마다 점점 더 심해져요.</tspan></text>
-<circle cx="820" cy="308" r="4.5" fill="#E8A33D"/>
-<text x="834" y="314" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">다리로 저림이 내려가요.</tspan></text>
-<circle cx="820" cy="345" r="4.5" fill="#E8A33D"/>
-<text x="834" y="351" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">이전과 통증 양상이 크게 달라졌어요.</tspan></text>
-<rect x="812" y="574" width="306" height="2" fill="#E8A33D" opacity="0.5"/>
-<text x="816" y="600" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="500" fill="#8A5A12" text-anchor="start"><tspan x="816" dy="0">드시는 약은 약사나 의사와 상의해 보세요.</tspan></text>
+<text x="834" y="240" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">진통제로도 가라앉지 않거나</tspan><tspan x="834" dy="20">일상이 어려울 만큼 아파요</tspan></text>
+<circle cx="820" cy="291" r="4.5" fill="#E8A33D"/>
+<text x="834" y="297" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">열이 나고 소변 볼 때 아파요</tspan></text>
+<text x="816" y="420" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="816" dy="0">생리량이 갑자기 늘거나, 통증이</tspan><tspan x="816" dy="20">해마다 심해지거나 크게 달라지면</tspan><tspan x="816" dy="20">산부인과 검사를 받아 보세요.</tspan></text>
+<rect x="812" y="554" width="306" height="2" fill="#E8A33D" opacity="0.5"/>
+<text x="816" y="580" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="500" fill="#8A5A12" text-anchor="start"><tspan x="816" dy="0">이런 신호가 있으면 한의원보다 가까운</tspan><tspan x="816" dy="20">병원이나 응급실을 먼저 찾으세요.</tspan></text>
 <text x="600" y="652" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="400" fill="#5B6E86" text-anchor="middle"><tspan x="600" dy="0">좋은꿈참사랑한의원 · 02-815-7510 · 일반 건강 정보이며 진단·치료를 대신하지 않습니다</tspan></text>
 </svg>

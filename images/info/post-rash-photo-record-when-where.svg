@@ -20,10 +20,15 @@
 <rect x="660" y="160" width="480" height="410" rx="24" fill="#fff4e5" stroke="#f59a23" stroke-width="4"/>
 <rect x="660" y="160" width="480" height="76" rx="24" fill="#f59a23"/><rect x="660" y="200" width="480" height="36" fill="#f59a23"/>
 <text x="900" y="210" font-size="30" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">먼저 확인이 필요한 신호</text>
-<circle cx="700" cy="291" r="10" fill="#f59a23"/>
-<text x="726" y="300" font-size="28" font-weight="600" fill="#6b3d00" text-anchor="start" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">물집이 띠 모양, 한쪽에만</text>
-<circle cx="700" cy="401" r="10" fill="#f59a23"/>
-<text x="726" y="410" font-size="28" font-weight="600" fill="#6b3d00" text-anchor="start" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">생기면 바로 진료 받기</text>
+<circle cx="700" cy="274" r="9" fill="#f59a23"/>
+<text x="726" y="282" font-size="26" font-weight="600" fill="#6b3d00" text-anchor="start" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">물집이 띠 모양, 한쪽에만</text>
+<text x="726" y="316" font-size="26" font-weight="600" fill="#6b3d00" text-anchor="start" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">생기면 바로 진료 받기</text>
+<circle cx="700" cy="372" r="9" fill="#f59a23"/>
+<text x="726" y="380" font-size="26" font-weight="600" fill="#6b3d00" text-anchor="start" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">입술·눈이 붓거나</text>
+<text x="726" y="414" font-size="26" font-weight="600" fill="#6b3d00" text-anchor="start" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">숨쉬기 어려우면 응급실</text>
+<circle cx="700" cy="470" r="9" fill="#f59a23"/>
+<text x="726" y="478" font-size="26" font-weight="600" fill="#6b3d00" text-anchor="start" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">고열과 함께 발진이</text>
+<text x="726" y="512" font-size="26" font-weight="600" fill="#6b3d00" text-anchor="start" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">빠르게 번지면 바로 병원</text>
 <rect x="0" y="600" width="1200" height="75" fill="#2f80d0"/>
 <text x="600" y="646" font-size="23" font-weight="500" fill="#ffffff" text-anchor="middle" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">좋은꿈참사랑한의원 · 02-815-7510 · 일반 건강 정보이며 진단·치료를 대신하지 않습니다</text>
 </svg>

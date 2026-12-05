@@ -162,8 +162,8 @@
    "fix": "12/04 바뀐 부분 교차 검수: 문제 없음"
   },
   "postmenopause-bone-health": {
-   "date": "2026-12-04",
-   "fix": "12/04 바뀐 부분 교차 검수: 문제 없음"
+   "date": "2026-12-05",
+   "fix": "숫자 기준 전수 점검(기침 2주·위험 신호·저혈당·발열·혈압 휴식 등) 수정·교차 검수"
   },
   "time-in-bed-too-long": {
    "date": "2026-12-05",
@@ -1086,8 +1086,8 @@
    "fix": "재검수: '술은 드시지 않아요' 어색한 문장을 '술을 쉬어 주시길 권해요'로 수정"
   },
   "herbal-medicine-during-cold": {
-   "date": "2026-12-04",
-   "fix": "말투 다듬기(11/30): 도입·상자 말투, 맺음말 추가(전화 문의 유지) / 교차 검수: 빠진 집수리·지붕 비유 복원, 맺음 어색한 말 수정 / 12/4 08시 독립 검수: 어색한 문장"
+   "date": "2026-12-05",
+   "fix": "숫자 기준 전수 점검(기침 2주·위험 신호·저혈당·발열·혈압 휴식 등) 수정·교차 검수"
   },
   "how-visit-interval-is-decided": {
    "date": "2026-12-05",
@@ -1379,7 +1379,7 @@
   },
   "chronic-cough": {
    "date": "2026-12-05",
-   "fix": "재검수: 문제 없음"
+   "fix": "숫자 기준 전수 점검(기침 2주·위험 신호·저혈당·발열·혈압 휴식 등) 수정·교차 검수"
   },
   "sudden-hives": {
    "date": "2026-12-05",
@@ -1899,7 +1899,7 @@
   },
   "after-miscarriage-recovery-next-pregnancy": {
    "date": "2026-12-05",
-   "fix": "재검수: '땡기거나'를 '당기거나'로"
+   "fix": "숫자 기준 전수 점검(기침 2주·위험 신호·저혈당·발열·혈압 휴식 등) 수정·교차 검수"
   },
   "child-recurrent-headache": {
    "date": "2026-12-05",
@@ -2279,11 +2279,11 @@
   },
   "chronic-phlegm-guide": {
    "date": "2026-12-05",
-   "fix": "재검수: 문제 없음"
+   "fix": "숫자 기준 전수 점검(기침 2주·위험 신호·저혈당·발열·혈압 휴식 등) 수정·교차 검수"
   },
   "adult-frequent-colds-low-immunity": {
-   "date": "2026-12-04",
-   "fix": "12/04 바뀐 부분 교차 검수: 문제 없음"
+   "date": "2026-12-05",
+   "fix": "숫자 기준 전수 점검(기침 2주·위험 신호·저혈당·발열·혈압 휴식 등) 수정·교차 검수"
   },
   "long-covid-lingering-symptoms": {
    "date": "2026-12-05",
@@ -2554,8 +2554,8 @@
    "fix": "12/04 공개 전 재검수: 문제 없음"
   },
   "after-year-end-dinner-next-morning-fasting-glucose-high": {
-   "date": "2026-12-04",
-   "fix": "12/04 공개 전 재검수: 문제 없음"
+   "date": "2026-12-05",
+   "fix": "숫자 기준 전수 점검(기침 2주·위험 신호·저혈당·발열·혈압 휴식 등) 수정·교차 검수"
   },
   "angular-cheilitis-mouth-corner-cracks": {
    "date": "2026-12-05",
@@ -2586,8 +2586,8 @@
    "fix": "재검수: 문제 없음"
   },
   "diagnosis-complexion-voice-breath-observation": {
-   "date": "2026-12-04",
-   "fix": "뜻이 흐린 문장 1곳(잠·불편 구분 설명) 다듬음"
+   "date": "2026-12-05",
+   "fix": "숫자 기준 전수 점검(기침 2주·위험 신호·저혈당·발열·혈압 휴식 등) 수정·교차 검수"
   },
   "feeling-unwell-on-appointment-day": {
    "date": "2026-12-05",
@@ -2607,7 +2607,7 @@
   },
   "winter-cough-fits-ending-in-gagging": {
    "date": "2026-12-05",
-   "fix": "재검수: 고칠 것 없음"
+   "fix": "숫자 기준 전수 점검(기침 2주·위험 신호·저혈당·발열·혈압 휴식 등) 수정·교차 검수"
   },
   "winter-bathhouse-hot-cold-tub-blood-pressure-check": {
    "date": "2026-12-05",
@@ -2639,7 +2639,7 @@
   },
   "winter-outdoor-running-cough-chest-tight": {
    "date": "2026-12-05",
-   "fix": "재검수: 문제 없음"
+   "fix": "숫자 기준 전수 점검(기침 2주·위험 신호·저혈당·발열·혈압 휴식 등) 수정·교차 검수"
   },
   "after-kimjang-cold-water-finger-joints-morning-stiff": {
    "date": "2026-12-04",
@@ -2751,7 +2751,7 @@
   },
   "heartbeat-sound-in-ear-whooshing": {
    "date": "2026-12-05",
-   "fix": "재검수: 문제 없음"
+   "fix": "숫자 기준 전수 점검(기침 2주·위험 신호·저혈당·발열·혈압 휴식 등) 수정·교차 검수"
   },
   "heated-room-dry-mouth-night-waking": {
    "date": "2026-12-04",
@@ -2883,7 +2883,7 @@
   },
   "winter-car-heater-commute-stuffy-nose-dry-throat": {
    "date": "2026-12-05",
-   "fix": "재검수: 응급 안내 반복 삭제"
+   "fix": "숫자 기준 전수 점검(기침 2주·위험 신호·저혈당·발열·혈압 휴식 등) 수정·교차 검수"
   },
   "icy-hill-short-steps-outer-hip-thigh-ache": {
    "date": "2026-12-05",
@@ -2919,7 +2919,7 @@
   },
   "winter-pulse-tongue-cold-dryness-overeating": {
    "date": "2026-12-05",
-   "fix": "재검수: 응급 안내 반복 삭제"
+   "fix": "숫자 기준 전수 점검(기침 2주·위험 신호·저혈당·발열·혈압 휴식 등) 수정·교차 검수"
   },
   "snowy-road-chain-collision-hit-twice-neck-back-chest": {
    "date": "2026-12-05",
@@ -2951,7 +2951,7 @@
   },
   "december-indoor-outdoor-temperature-gap-stuffy-nose-morning-cough": {
    "date": "2026-12-05",
-   "fix": "재검수: 응급 안내 반복 삭제"
+   "fix": "숫자 기준 전수 점검(기침 2주·위험 신호·저혈당·발열·혈압 휴식 등) 수정·교차 검수"
   },
   "long-stay-heated-room-headache-dizziness-fresh-air-check": {
    "date": "2026-12-05",
@@ -3027,7 +3027,7 @@
   },
   "shockwave-above-kneecap-tendon-downhill-stairs": {
    "date": "2026-12-05",
-   "fix": "재검수: 문제 없음"
+   "fix": "숫자 기준 전수 점검(기침 2주·위험 신호·저혈당·발열·혈압 휴식 등) 수정·교차 검수"
   },
   "ultrasound-back-of-elbow-soft-swelling-desk-leaning": {
    "date": "2026-12-05",
@@ -3043,7 +3043,7 @@
   },
   "cold-gym-badminton-calf-sudden-pop-pain": {
    "date": "2026-12-05",
-   "fix": "재검수: 문제 없음"
+   "fix": "숫자 기준 전수 점검(기침 2주·위험 신호·저혈당·발열·혈압 휴식 등) 수정·교차 검수"
   },
   "year-end-digestive-aid-almost-daily": {
    "date": "2026-12-05",
@@ -3375,7 +3375,7 @@
   },
   "pregnancy-headache-care": {
    "date": "2026-12-05",
-   "fix": "재검수: 수정 없음"
+   "fix": "숫자 기준 전수 점검(기침 2주·위험 신호·저혈당·발열·혈압 휴식 등) 수정·교차 검수"
   },
   "pregnancy-hand-numbness-wrist-carpal-tunnel": {
    "date": "2026-12-05",
@@ -3555,7 +3555,7 @@
   },
   "lingering-low-grade-fever": {
    "date": "2026-12-05",
-   "fix": "재검수: 문제 없음"
+   "fix": "숫자 기준 전수 점검(기침 2주·위험 신호·저혈당·발열·혈압 휴식 등) 수정·교차 검수"
   },
   "adult-adhd-attention-worry": {
    "date": "2026-12-04",
@@ -3583,7 +3583,7 @@
   },
   "postpartum-night-sweats-care": {
    "date": "2026-12-05",
-   "fix": "재검수: 수정 없음"
+   "fix": "숫자 기준 전수 점검(기침 2주·위험 신호·저혈당·발열·혈압 휴식 등) 수정·교차 검수"
   },
   "child-frequent-vomiting-guide": {
    "date": "2026-12-05",
@@ -3639,11 +3639,11 @@
   },
   "autumn-dry-cough-dry-throat-guide": {
    "date": "2026-12-05",
-   "fix": "재검수: 문제 없음"
+   "fix": "숫자 기준 전수 점검(기침 2주·위험 신호·저혈당·발열·혈압 휴식 등) 수정·교차 검수"
   },
   "fine-dust-throat-irritation-cough-guide": {
    "date": "2026-12-05",
-   "fix": "재검수: 수정 없음"
+   "fix": "숫자 기준 전수 점검(기침 2주·위험 신호·저혈당·발열·혈압 휴식 등) 수정·교차 검수"
   },
   "holiday-syndrome-body-ache-wrist-back": {
    "date": "2026-12-05",
@@ -3867,7 +3867,7 @@
   },
   "morning-hand-stiffness-swelling-guide": {
    "date": "2026-12-05",
-   "fix": "재검수: 반지가 안 빠질 때 '가까운 곳' → '가까운 병원'"
+   "fix": "숫자 기준 전수 점검(기침 2주·위험 신호·저혈당·발열·혈압 휴식 등) 수정·교차 검수"
   },
   "musician-hand-arm-pain-guide": {
    "date": "2026-12-05",
@@ -3971,7 +3971,7 @@
   },
   "yang-deficiency-cold-body-meaning": {
    "date": "2026-12-05",
-   "fix": "재검수: 문제 없음"
+   "fix": "숫자 기준 전수 점검(기침 2주·위험 신호·저혈당·발열·혈압 휴식 등) 수정·교차 검수"
   },
   "phlegm-dampness-damum-meaning": {
    "date": "2026-12-05",
@@ -3983,7 +3983,7 @@
   },
   "upper-heat-lower-cold-sangyeol-haham-meaning": {
    "date": "2026-12-05",
-   "fix": "재검수: 문제 없음"
+   "fix": "숫자 기준 전수 점검(기침 2주·위험 신호·저혈당·발열·혈압 휴식 등) 수정·교차 검수"
   },
   "shoulder-joint-clicking-pain": {
    "date": "2026-12-05",
@@ -5146,8 +5146,8 @@
    "fix": "12/04 공개 전 재검수: 문제 없음"
   },
   "cold-air-cough-winter": {
-   "date": "2026-12-04",
-   "fix": "반복 틀 '치료는 제가 맡을게요, 대신 하나만' 문장 바꿈"
+   "date": "2026-12-05",
+   "fix": "숫자 기준 전수 점검(기침 2주·위험 신호·저혈당·발열·혈압 휴식 등) 수정·교차 검수"
   },
   "crash-diet-rebound": {
    "date": "2026-12-04",
@@ -5702,8 +5702,8 @@
    "fix": "갑상선 확인은 산부인과·내과 검사로 안내 추가"
   },
   "women-pregnancy-leg-cramps-swelling": {
-   "date": "2026-12-04",
-   "fix": "12/04 공개 전 재검수: 문제 없음"
+   "date": "2026-12-05",
+   "fix": "숫자 기준 전수 점검(기침 2주·위험 신호·저혈당·발열·혈압 휴식 등) 수정·교차 검수"
   },
   "workplace-criticism-aftermath": {
    "date": "2026-12-04",
@@ -5778,8 +5778,8 @@
    "fix": "12/04 공개 전 재검수: 문제 없음"
   },
   "cough-rib-side-pain": {
-   "date": "2026-12-04",
-   "fix": "12/04 공개 전 재검수: 문제 없음"
+   "date": "2026-12-05",
+   "fix": "숫자 기준 전수 점검(기침 2주·위험 신호·저혈당·발열·혈압 휴식 등) 수정·교차 검수"
   },
   "crowded-subway-dizzy-nausea": {
    "date": "2026-12-04",
@@ -6246,8 +6246,8 @@
    "fix": "12/04 공개 전 재검수: 길게 이어진 세제 문장 나눔(안전 내용 그대로)"
   },
   "after-cold-night-cough-lying-down": {
-   "date": "2026-12-04",
-   "fix": "12/04 공개 전 재검수: 2주 넘는 기침은 병원에서 폐 확인을 권하는 안내 더함"
+   "date": "2026-12-05",
+   "fix": "숫자 기준 전수 점검(기침 2주·위험 신호·저혈당·발열·혈압 휴식 등) 수정·교차 검수"
   },
   "after-resignation-empty-days": {
    "date": "2026-12-04",
@@ -6634,8 +6634,8 @@
    "fix": "12/04 공개 전 재검수: 문제 없음"
   },
   "pregnancy-constipation-heartburn-daily": {
-   "date": "2026-12-04",
-   "fix": "12/04 공개 전 재검수: 문제 없음"
+   "date": "2026-12-05",
+   "fix": "숫자 기준 전수 점검(기침 2주·위험 신호·저혈당·발열·혈압 휴식 등) 수정·교차 검수"
   },
   "reading-lying-down-arm-neck-numb": {
    "date": "2026-12-04",
@@ -6870,8 +6870,8 @@
    "fix": "12/04 공개 전 재검수: 반복되는 소제목·맺음 틀 다듬음"
   },
   "bedroom-humidity-ventilation-sleep": {
-   "date": "2026-12-04",
-   "fix": "12/04 공개 전 재검수: 문제 없음"
+   "date": "2026-12-05",
+   "fix": "숫자 기준 전수 점검(기침 2주·위험 신호·저혈당·발열·혈압 휴식 등) 수정·교차 검수"
   },
   "biopsy-waiting-period-daily-life": {
    "date": "2026-12-04",
@@ -7971,7 +7971,7 @@
   },
   "cold-morning-sneeze-low-back-twinge": {
    "date": "2026-12-05",
-   "fix": "'먼저 확인 구역' 표현을 쉬운 말로 다듬음"
+   "fix": "숫자 기준 전수 점검(기침 2주·위험 신호·저혈당·발열·혈압 휴식 등) 수정·교차 검수"
   },
   "snow-shoveling-low-back-shoulder": {
    "date": "2026-12-05",

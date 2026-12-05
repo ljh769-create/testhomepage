@@ -40,7 +40,7 @@
 <circle cx="820" cy="234" r="4.5" fill="#E8A33D"/>
 <text x="834" y="240" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">머리를 부딪힌 뒤</tspan><tspan x="834" dy="21">구토를 반복할 때</tspan></text>
 <circle cx="820" cy="292" r="4.5" fill="#E8A33D"/>
-<text x="834" y="298" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">축 처지고</tspan><tspan x="834" dy="21">깨우기 어려울 때</tspan></text>
+<text x="834" y="298" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">축 처지거나</tspan><tspan x="834" dy="21">깨우기 어려울 때</tspan></text>
 <circle cx="820" cy="350" r="4.5" fill="#E8A33D"/>
 <text x="834" y="356" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">배가 점점 아프거나 단단,</tspan><tspan x="834" dy="21">소변·대변에 피</tspan></text>
 <rect x="812" y="554" width="306" height="2" fill="#E8A33D" opacity="0.5"/>

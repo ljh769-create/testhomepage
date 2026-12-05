@@ -33,15 +33,11 @@
 <text x="820" y="200" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle"><tspan x="820" dy="0">!</tspan></text>
 <text x="842" y="201" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="19" font-weight="800" fill="#8A5A12" text-anchor="start"><tspan x="842" dy="0">먼저 확인이 필요한 신호</tspan></text>
 <circle cx="820" cy="234" r="4.5" fill="#E8A33D"/>
-<text x="834" y="240" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">시큼하거나 쉰 냄새,</tspan><tspan x="834" dy="21">톡 쏘는 맛이 날 때</tspan></text>
-<circle cx="820" cy="289" r="4.5" fill="#E8A33D"/>
-<text x="834" y="295" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">파우치가 부풀었거나</tspan><tspan x="834" dy="21">새는 곳이 있을 때</tspan></text>
-<circle cx="820" cy="344" r="4.5" fill="#E8A33D"/>
-<text x="834" y="350" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">두드러기·입술 붓기,</tspan><tspan x="834" dy="21">숨쉬기 힘들 때</tspan></text>
-<circle cx="820" cy="399" r="4.5" fill="#E8A33D"/>
-<text x="834" y="405" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">심한 복통·설사·</tspan><tspan x="834" dy="21">구토가 이어질 때</tspan></text>
-<circle cx="820" cy="454" r="4.5" fill="#E8A33D"/>
-<text x="834" y="460" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">눈 흰자가 노랗거나</tspan><tspan x="834" dy="21">소변이 진해질 때</tspan></text>
+<text x="834" y="240" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">시큼·쉰 냄새, 톡 쏘는</tspan><tspan x="834" dy="21">맛이 나거나 파우치가</tspan><tspan x="834" dy="21">부풀거나 샐 때</tspan></text>
+<circle cx="820" cy="315" r="4.5" fill="#E8A33D"/>
+<text x="834" y="321" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">두드러기·입술 붓기,</tspan><tspan x="834" dy="21">숨쉬기 힘들 때</tspan></text>
+<circle cx="820" cy="375" r="4.5" fill="#E8A33D"/>
+<text x="834" y="381" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">심한 복통·설사·구토 지속,</tspan><tspan x="834" dy="21">눈 흰자가 노랗거나</tspan><tspan x="834" dy="21">소변이 진해질 때</tspan></text>
 <text x="816" y="587" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="13" font-weight="700" fill="#8A5A12" text-anchor="start"><tspan x="816" dy="0">숨쉬기 힘들거나 얼굴이 부으면</tspan><tspan x="816" dy="19">복용을 멈추고 가까운 응급실로</tspan></text>
 <text x="600" y="652" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="400" fill="#5B6E86" text-anchor="middle"><tspan x="600" dy="0">좋은꿈참사랑한의원 · 02-815-7510 · 일반 건강 정보이며 진단·치료를 대신하지 않습니다</tspan></text>
 </svg>

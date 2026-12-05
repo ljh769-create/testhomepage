@@ -38,15 +38,11 @@
 <text x="820" y="200" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle"><tspan x="820" dy="0">!</tspan></text>
 <text x="842" y="201" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="19" font-weight="800" fill="#8A5A12" text-anchor="start"><tspan x="842" dy="0">먼저 확인이 필요한 신호</tspan></text>
 <circle cx="820" cy="234" r="4.5" fill="#E8A33D"/>
-<text x="834" y="240" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">물을 마셔도 갈증이 이어지고</tspan><tspan x="834" dy="21">소변이 부쩍 늘 때</tspan></text>
-<circle cx="820" cy="292" r="4.5" fill="#E8A33D"/>
-<text x="834" y="298" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">먹는데도 이유 없이</tspan><tspan x="834" dy="21">체중이 빠질 때</tspan></text>
-<circle cx="820" cy="350" r="4.5" fill="#E8A33D"/>
-<text x="834" y="356" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">시야 흐림·손발 저림,</tspan><tspan x="834" dy="21">잘 낫지 않는 상처가 생길 때</tspan></text>
-<circle cx="820" cy="408" r="4.5" fill="#E8A33D"/>
-<text x="834" y="414" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">공복혈당 126mg/dL 이상이나</tspan><tspan x="834" dy="21">당화혈색소 6.5% 이상이라고 들었을 때</tspan></text>
-<circle cx="820" cy="466" r="4.5" fill="#E8A33D"/>
-<text x="834" y="472" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">식은땀·손 떨림·어지럼이</tspan><tspan x="834" dy="21">자주 반복될 때</tspan></text>
+<text x="834" y="240" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">갈증 지속·소변 급증,</tspan><tspan x="834" dy="21">먹는데도 체중이 빠지거나</tspan><tspan x="834" dy="21">식은땀·떨림·어지럼 반복</tspan></text>
+<circle cx="820" cy="315" r="4.5" fill="#E8A33D"/>
+<text x="834" y="321" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">시야 흐림·손발 저림,</tspan><tspan x="834" dy="21">잘 낫지 않는 상처가</tspan><tspan x="834" dy="21">생길 때</tspan></text>
+<circle cx="820" cy="396" r="4.5" fill="#E8A33D"/>
+<text x="834" y="402" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">공복혈당 126mg/dL</tspan><tspan x="834" dy="21">이상이나 당화혈색소</tspan><tspan x="834" dy="21">6.5% 이상 들음</tspan></text>
 <rect x="812" y="534" width="306" height="2" fill="#E8A33D" opacity="0.5"/>
 <text x="816" y="560" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="500" fill="#8A5A12" text-anchor="start"><tspan x="816" dy="0">이런 신호는 내과에서 먼저 확인,</tspan><tspan x="816" dy="20">의식이 흐려지면 가까운 응급실,</tspan><tspan x="816" dy="20">혈당약은 의사와 상의 없이 끊지 않기</tspan></text>
 <text x="600" y="652" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="400" fill="#5B6E86" text-anchor="middle"><tspan x="600" dy="0">좋은꿈참사랑한의원 · 02-815-7510 · 일반 건강 정보이며 진단·치료를 대신하지 않습니다</tspan></text>

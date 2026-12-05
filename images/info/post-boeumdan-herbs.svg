@@ -33,15 +33,11 @@
 <text x="820" y="200" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle"><tspan x="820" dy="0">!</tspan></text>
 <text x="842" y="201" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="19" font-weight="800" fill="#8A5A12" text-anchor="start"><tspan x="842" dy="0">먼저 확인이 필요한 신호</tspan></text>
 <circle cx="820" cy="234" r="4.5" fill="#E8A33D"/>
-<text x="834" y="240" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">갑자기 심한 갈증, 소변량</tspan><tspan x="834" dy="21">증가, 체중 감소(혈당 검사)</tspan></text>
-<circle cx="820" cy="289" r="4.5" fill="#E8A33D"/>
-<text x="834" y="295" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">눈이 심하게 건조하고</tspan><tspan x="834" dy="21">통증이 있을 때(안과)</tspan></text>
-<circle cx="820" cy="344" r="4.5" fill="#E8A33D"/>
-<text x="834" y="350" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">갱년기 증상이 일상을</tspan><tspan x="834" dy="21">크게 방해할 때</tspan></text>
-<circle cx="820" cy="399" r="4.5" fill="#E8A33D"/>
-<text x="834" y="405" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">임신·수유 중이거나</tspan><tspan x="834" dy="21">간 기능 이상을 들었을 때</tspan></text>
-<circle cx="820" cy="454" r="4.5" fill="#E8A33D"/>
-<text x="834" y="460" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">드신 뒤 두드러기·숨참·</tspan><tspan x="834" dy="21">얼굴 부기가 생길 때</tspan></text>
+<text x="834" y="240" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">갑작스런 갈증·다뇨·</tspan><tspan x="834" dy="21">체중 감소(혈당 검사),</tspan><tspan x="834" dy="21">심한 눈 건조·통증(안과)</tspan></text>
+<circle cx="820" cy="315" r="4.5" fill="#E8A33D"/>
+<text x="834" y="321" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">갱년기 증상이 일상을</tspan><tspan x="834" dy="21">크게 방해하거나</tspan><tspan x="834" dy="21">임신·수유 중일 때,</tspan><tspan x="834" dy="21">간 이상을 들었을 때</tspan></text>
+<circle cx="820" cy="417" r="4.5" fill="#E8A33D"/>
+<text x="834" y="423" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">드신 뒤 두드러기·</tspan><tspan x="834" dy="21">숨참·얼굴 부기</tspan></text>
 <text x="816" y="587" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="13" font-weight="700" fill="#8A5A12" text-anchor="start"><tspan x="816" dy="0">손발이 많이 차거나 소화가 약하면</tspan><tspan x="816" dy="19">진찰 때 꼭 말씀해 주세요</tspan></text>
 <text x="600" y="652" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="400" fill="#5B6E86" text-anchor="middle"><tspan x="600" dy="0">좋은꿈참사랑한의원 · 02-815-7510 · 일반 건강 정보이며 진단·치료를 대신하지 않습니다</tspan></text>
 </svg>

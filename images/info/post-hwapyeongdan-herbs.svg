@@ -33,15 +33,11 @@
 <text x="820" y="200" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle"><tspan x="820" dy="0">!</tspan></text>
 <text x="842" y="201" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="19" font-weight="800" fill="#8A5A12" text-anchor="start"><tspan x="842" dy="0">먼저 확인이 필요한 신호</tspan></text>
 <circle cx="820" cy="234" r="4.5" fill="#E8A33D"/>
-<text x="834" y="240" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">가슴이 조이는 통증·식은땀·</tspan><tspan x="834" dy="21">숨참(바로 가까운 응급실)</tspan></text>
-<circle cx="820" cy="289" r="4.5" fill="#E8A33D"/>
-<text x="834" y="295" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">두근거림이 반복되고</tspan><tspan x="834" dy="21">어지럼이 함께 올 때</tspan></text>
-<circle cx="820" cy="344" r="4.5" fill="#E8A33D"/>
-<text x="834" y="350" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">한쪽 팔다리 힘이 빠지거나</tspan><tspan x="834" dy="21">말이 어눌할 때(바로 가까운 응급실)</tspan></text>
-<circle cx="820" cy="399" r="4.5" fill="#E8A33D"/>
-<text x="834" y="405" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">간 기능 이상을 들었거나</tspan><tspan x="834" dy="21">임신·수유 중일 때</tspan></text>
-<circle cx="820" cy="454" r="4.5" fill="#E8A33D"/>
-<text x="834" y="460" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">드신 뒤 숨쉬기 힘들거나</tspan><tspan x="834" dy="21">얼굴·입술이 부을 때</tspan></text>
+<text x="834" y="240" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">가슴 조이는 통증·</tspan><tspan x="834" dy="21">식은땀·숨참</tspan><tspan x="834" dy="21">(바로 가까운 응급실)</tspan></text>
+<circle cx="820" cy="315" r="4.5" fill="#E8A33D"/>
+<text x="834" y="321" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">한쪽 팔다리 힘 빠짐·</tspan><tspan x="834" dy="21">말 어눌(바로 응급실),</tspan><tspan x="834" dy="21">반복 두근거림에 어지럼</tspan></text>
+<circle cx="820" cy="396" r="4.5" fill="#E8A33D"/>
+<text x="834" y="402" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">간 이상 들음·임신·수유,</tspan><tspan x="834" dy="21">드신 뒤 숨쉬기 힘들거나</tspan><tspan x="834" dy="21">얼굴·입술이 부을 때</tspan></text>
 <text x="816" y="587" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="13" font-weight="700" fill="#8A5A12" text-anchor="start"><tspan x="816" dy="0">혈액을 묽게 하는 약·수술 예정은</tspan><tspan x="816" dy="19">상담 전에 꼭 알려 주세요</tspan></text>
 <text x="600" y="652" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="400" fill="#5B6E86" text-anchor="middle"><tspan x="600" dy="0">좋은꿈참사랑한의원 · 02-815-7510 · 일반 건강 정보이며 진단·치료를 대신하지 않습니다</tspan></text>
 </svg>

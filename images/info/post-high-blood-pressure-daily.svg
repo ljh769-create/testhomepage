@@ -38,15 +38,11 @@
 <text x="820" y="200" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle"><tspan x="820" dy="0">!</tspan></text>
 <text x="842" y="201" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="19" font-weight="800" fill="#8A5A12" text-anchor="start"><tspan x="842" dy="0">먼저 확인이 필요한 신호</tspan></text>
 <circle cx="820" cy="234" r="4.5" fill="#E8A33D"/>
-<text x="834" y="240" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">가슴이 조이거나 짓누르듯 아프거나</tspan><tspan x="834" dy="21">식은땀이 나거나 숨이 찰 때</tspan></text>
-<circle cx="820" cy="292" r="4.5" fill="#E8A33D"/>
-<text x="834" y="298" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">갑자기 시작된 극심한 두통</tspan><tspan x="834" dy="21">지금까지 겪어 보지 못한 두통</tspan></text>
-<circle cx="820" cy="350" r="4.5" fill="#E8A33D"/>
-<text x="834" y="356" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">말이 어눌하거나 얼굴 한쪽이 처지거나</tspan><tspan x="834" dy="21">한쪽 팔다리에 힘이 빠질 때</tspan></text>
-<circle cx="820" cy="408" r="4.5" fill="#E8A33D"/>
-<text x="834" y="414" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">앞이 갑자기 흐려지거나 겹쳐 보이거나</tspan><tspan x="834" dy="21">정신이 흐려질 때</tspan></text>
-<circle cx="820" cy="466" r="4.5" fill="#E8A33D"/>
-<text x="834" y="472" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">쉬고 다시 재도</tspan><tspan x="834" dy="21">180/120mmHg 안팎일 때</tspan></text>
+<text x="834" y="240" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">가슴 조임·통증, 식은땀,</tspan><tspan x="834" dy="21">숨참, 겪어 본 적 없는</tspan><tspan x="834" dy="21">갑작스런 극심한 두통</tspan></text>
+<circle cx="820" cy="315" r="4.5" fill="#E8A33D"/>
+<text x="834" y="321" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">말 어눌·한쪽 얼굴 처짐,</tspan><tspan x="834" dy="21">한쪽 팔다리 힘 빠짐,</tspan><tspan x="834" dy="21">시야가 흐리거나 겹쳐</tspan><tspan x="834" dy="21">보임, 정신이 흐려질 때</tspan></text>
+<circle cx="820" cy="417" r="4.5" fill="#E8A33D"/>
+<text x="834" y="423" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">쉬고 다시 재도</tspan><tspan x="834" dy="21">180/120mmHg</tspan><tspan x="834" dy="21">안팎일 때</tspan></text>
 <rect x="812" y="514" width="306" height="2" fill="#E8A33D" opacity="0.5"/>
 <text x="816" y="540" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="500" fill="#8A5A12" text-anchor="start"><tspan x="816" dy="0">혈압을 다시 재며 기다리지 말고</tspan><tspan x="816" dy="20">바로 가까운 응급실로 가세요.</tspan><tspan x="816" dy="20">혈압약은 처방한 의사와 상의 없이</tspan><tspan x="816" dy="20">줄이거나 끊지 않습니다</tspan></text>
 <text x="600" y="652" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="400" fill="#5B6E86" text-anchor="middle"><tspan x="600" dy="0">좋은꿈참사랑한의원 · 02-815-7510 · 일반 건강 정보이며 진단·치료를 대신하지 않습니다</tspan></text>

@@ -8,6 +8,7 @@
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
 
 ## 최근 끝낸 일
+- 12/06 06:4x 자동 실행 auto_prompt(Haiku 5.5, 서브에이전트 0·Opus 0): 점검만 — pull 원격 변경 없음, build 발행 1,251·예정 809, 끊긴 링크 0·final 0·ad_check 차단 0·site_audit --local --compare 전부 100·하락 없음, 홈·today 200. 푸시 관문 닫힘(1시간 53분 남음)이라 푸시 안 함. 글 변경 없음.
 - 12/06 06:4x 자동 실행 auto_prompt(Haiku 5.5, 서브에이전트 0·Opus 0): 점검만 — build 발행 1,251·예정 809, 끊긴 링크 0·final 0·ad_check 차단 0·site_audit --local --compare 전부 100·하락 없음, 홈·today 200. 푸시 관문 닫힘(1시간 59분 남음)이라 푸시 안 함. 글 변경 없음.
 - 12/06 06:3x 자동 실행 auto_prompt(Haiku 5.5, 서브에이전트 0·Opus 0): 점검만 — build 발행 1,251·예정 809, 끊긴 링크 0·final 0·ad_check 0·site_audit --local --compare 전부 100·하락 없음. 티로 신규 강의 없음. 푸시 관문 닫힘(약 2시간 남음), 미푸시 8커밋 있어 푸시 안 함. 글·그림 변경 없음.
 - 12/06 06:2x 자동 실행 auto_prompt(Haiku 5.5, 서브에이전트 0·Opus 0): 점검만 — pull 원격 변경 없음(로컬 7커밋 미푸시), build 발행 1,251·예정 809, 끊긴 링크 0·final 0·ad_check 차단 0·site_audit --local --compare 전부 100·하락 없음, 드립 앞 60편 검수 기록 있음, 티로 신규 강의 없음. 푸시 관문 닫힘(약 2시간 12분 남음)이라 푸시 안 함. 글 변경 없음.

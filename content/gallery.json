@@ -12,192 +12,6 @@
   "kb": 165
  },
  {
-  "src": "images/clinic-therapy1.jpg",
-  "alt": "추나 치료대와 초음파 진단 장비가 있는 치료실",
-  "cat": "치료실",
-  "kb": 201
- },
- {
-  "src": "images/clinic-therapy2.jpg",
-  "alt": "책장이 있는 치료실과 추나 치료대",
-  "cat": "치료실",
-  "kb": 208
- },
- {
-  "src": "images/real/r3-treatment-room-beds-1.webp",
-  "alt": "침상이 놓인 밝은 치료실과 안쪽 복도",
-  "cat": "치료실"
- },
- {
-  "src": "images/real/r3-treatment-room-beds-2.webp",
-  "alt": "냉난방기가 설치된 치료실 침상",
-  "cat": "치료실"
- },
- {
-  "src": "images/real/r3-ultrasound-logiq-1.webp",
-  "alt": "진료실 한쪽에 놓인 초음파 진단기 본체",
-  "cat": "치료실"
- },
- {
-  "src": "images/real/r3-ultrasound-console-1.webp",
-  "alt": "초음파 진단기 조작판과 여러 종류의 탐촉자",
-  "cat": "치료실"
- },
- {
-  "src": "images/clinic-herbroom.jpg",
-  "alt": "한약재를 보관하고 준비하는 약제실",
-  "cat": "약제실",
-  "kb": 133
- },
- {
-  "src": "images/clinic-herbs.jpg",
-  "alt": "한약재를 달아 보는 약제 준비 모습",
-  "cat": "약제실",
-  "kb": 131
- },
- {
-  "src": "images/real/r3-herb-storage-trays-1.webp",
-  "alt": "약재 이름표를 붙여 정리한 약재 보관함",
-  "cat": "약제실"
- },
- {
-  "src": "images/real/r3-herbs-in-cloth-1.webp",
-  "alt": "면포에 담아 달이기 전 준비한 약재",
-  "cat": "약제실"
- },
- {
-  "src": "images/real/r3-herb-weighing-1.webp",
-  "alt": "약재를 저울에 달아 정량을 확인하는 모습",
-  "cat": "약제실"
- },
- {
-  "src": "images/real/r3-herb-pouch-box-1.webp",
-  "alt": "상자에 가지런히 담긴 한약 파우치",
-  "cat": "약제실"
- },
- {
-  "src": "images/real/team-smile-sm.jpg",
-  "alt": "왼쪽부터 정원영 진료원장, 이종호 대표원장, 조영기 수석진료원장",
-  "cat": "의료진"
- },
- {
-  "src": "images/real/team-herbset-sm.jpg",
-  "alt": "한약재를 앞에 두고 함께 앉은 세 원장",
-  "cat": "의료진"
- },
- {
-  "src": "images/real/team-talk-herb-sm.jpg",
-  "alt": "한약 상자를 두고 이야기하는 이종호 대표원장과 조영기 수석진료원장",
-  "cat": "의료진"
- },
- {
-  "src": "images/real/doc-library-sm.jpg",
-  "alt": "책장 앞의 이종호 대표원장",
-  "cat": "의료진"
- },
- {
-  "src": "images/real/doc-stand-sm.jpg",
-  "alt": "진료실의 조영기 수석진료원장",
-  "cat": "의료진"
- },
- {
-  "src": "images/real/doc-room-sm.jpg",
-  "alt": "치료실의 정원영 진료원장",
-  "cat": "의료진"
- },
- {
-  "src": "images/real/explain-monitor2-sm.jpg",
-  "alt": "영상 자료를 보며 설명하는 이종호 대표원장",
-  "cat": "의료진"
- },
- {
-  "src": "images/gallery/entrance1.jpg",
-  "alt": "한의원이 있는 건물 입구와 계단",
-  "cat": "오시는 길",
-  "kb": 232
- },
- {
-  "src": "images/gallery/entrance2.jpg",
-  "alt": "유리문으로 들어오는 3층 입구",
-  "cat": "오시는 길",
-  "kb": 232
- },
- {
-  "src": "images/real/team-arms.jpg",
-  "alt": "팔짱을 낀 정원영 진료원장, 이종호 대표원장, 조영기 수석진료원장",
-  "cat": "의료진",
-  "kb": 131
- },
- {
-  "src": "images/real/team-tray.jpg",
-  "alt": "한약재 쟁반을 들고 선 세 원장",
-  "cat": "의료진",
-  "kb": 149
- },
- {
-  "src": "images/real/doc-wst.jpg",
-  "alt": "치료실의 정원영 진료원장",
-  "cat": "의료진",
-  "kb": 130
- },
- {
-  "src": "images/real/yoon-director-seated-1.webp",
-  "alt": "원장실 앞에 앉아 미소 짓는 대표원장",
-  "cat": "의료진"
- },
- {
-  "src": "images/real/yoon-duo-laugh-1.webp",
-  "alt": "서로 어깨동무하고 웃는 두 한의사",
-  "cat": "의료진"
- },
- {
-  "src": "images/real/yoon-vice-standing-1.webp",
-  "alt": "환자복 소독장 앞에 팔짱 끼고 선 원장",
-  "cat": "의료진"
- },
- {
-  "src": "images/real/chuna-neck1.jpg",
-  "alt": "목과 어깨를 살피는 정원영 진료원장의 추나 진료",
-  "cat": "진료 모습",
-  "kb": 123
- },
- {
-  "src": "images/real/chuna-hip.jpg",
-  "alt": "골반과 다리를 살피는 추나 진료",
-  "cat": "진료 모습",
-  "kb": 122
- },
- {
-  "src": "images/real/chuna-press.jpg",
-  "alt": "허리를 살피는 진료",
-  "cat": "진료 모습",
-  "kb": 144
- },
- {
-  "src": "images/real/explain-xray.jpg",
-  "alt": "영상을 보며 설명하는 조영기 수석진료원장",
-  "cat": "진료 모습",
-  "kb": 158
- },
- {
-  "src": "images/real/explain-model.jpg",
-  "alt": "척추 모형으로 설명하는 조영기 수석진료원장",
-  "cat": "진료 모습",
-  "kb": 116
- },
- {
-  "src": "images/real/consult-tablet.jpg",
-  "alt": "태블릿으로 설명하며 상담하는 정원영 진료원장",
-  "cat": "진료 모습",
-  "kb": 144
- },
- {
-  "src": "images/real/explain-anatomy.jpg",
-  "alt": "인체 모형으로 설명하는 이종호 대표원장",
-  "cat": "진료 모습",
-  "kb": 185
- },
- {
   "src": "images/real/room-chuna-table.jpg",
   "alt": "추나 치료 테이블",
   "cat": "진료 공간",
@@ -245,6 +59,86 @@
   "cat": "진료 공간"
  },
  {
+  "src": "images/real/r6-reception.webp",
+  "alt": "나무 바닥의 접수 데스크와 대기 공간",
+  "cat": "진료 공간",
+  "kb": 80
+ },
+ {
+  "src": "images/real/r6-consult-ultra1.webp",
+  "alt": "초음파 장비와 책상이 있는 진료실",
+  "cat": "진료 공간",
+  "kb": 122
+ },
+ {
+  "src": "images/real/r6-consult-desk.webp",
+  "alt": "책상과 모니터가 놓인 진료실",
+  "cat": "진료 공간",
+  "kb": 104
+ },
+ {
+  "src": "images/real/r6-consult-ultra2.webp",
+  "alt": "초음파 장비와 추나 테이블이 함께 있는 진료실",
+  "cat": "진료 공간",
+  "kb": 133
+ },
+ {
+  "src": "images/real/r6-spine-chart.webp",
+  "alt": "진료실에 걸린 척추·신경 해부도",
+  "cat": "진료 공간",
+  "kb": 174
+ },
+ {
+  "src": "images/real/r6-consult-gray.webp",
+  "alt": "해부도와 초음파 장비가 있는 진료실",
+  "cat": "진료 공간",
+  "kb": 102
+ },
+ {
+  "src": "images/real/r6-hall-glass.webp",
+  "alt": "유리 칸막이 진료실이 이어진 복도",
+  "cat": "진료 공간",
+  "kb": 128
+ },
+ {
+  "src": "images/real/r6-exam-room.webp",
+  "alt": "검사 장비가 놓인 검사실",
+  "cat": "진료 공간",
+  "kb": 93
+ },
+ {
+  "src": "images/clinic-therapy1.jpg",
+  "alt": "추나 치료대와 초음파 진단 장비가 있는 치료실",
+  "cat": "치료실",
+  "kb": 201
+ },
+ {
+  "src": "images/clinic-therapy2.jpg",
+  "alt": "책장이 있는 치료실과 추나 치료대",
+  "cat": "치료실",
+  "kb": 208
+ },
+ {
+  "src": "images/real/r3-treatment-room-beds-1.webp",
+  "alt": "침상이 놓인 밝은 치료실과 안쪽 복도",
+  "cat": "치료실"
+ },
+ {
+  "src": "images/real/r3-treatment-room-beds-2.webp",
+  "alt": "냉난방기가 설치된 치료실 침상",
+  "cat": "치료실"
+ },
+ {
+  "src": "images/real/r3-ultrasound-logiq-1.webp",
+  "alt": "진료실 한쪽에 놓인 초음파 진단기 본체",
+  "cat": "치료실"
+ },
+ {
+  "src": "images/real/r3-ultrasound-console-1.webp",
+  "alt": "초음파 진단기 조작판과 여러 종류의 탐촉자",
+  "cat": "치료실"
+ },
+ {
   "src": "images/real/r4-ultrasound-books.webp",
   "alt": "한의학 대계 서적이 꽂힌 책장 앞의 초음파 진단 장비와 척추 모형",
   "cat": "치료실"
@@ -255,9 +149,241 @@
   "cat": "치료실"
  },
  {
+  "src": "images/real/r6-wst-table.webp",
+  "alt": "추나 테이블과 치료 장비",
+  "cat": "치료실",
+  "kb": 83
+ },
+ {
+  "src": "images/real/r6-therapy-pair.webp",
+  "alt": "침상 두 개와 치료 장비가 놓인 치료실",
+  "cat": "치료실",
+  "kb": 86
+ },
+ {
+  "src": "images/real/r6-therapy-twin.webp",
+  "alt": "커튼으로 나뉜 두 침상과 장비",
+  "cat": "치료실",
+  "kb": 156
+ },
+ {
+  "src": "images/real/r6-wst-room.webp",
+  "alt": "추나 테이블이 놓인 치료실",
+  "cat": "치료실",
+  "kb": 119
+ },
+ {
+  "src": "images/real/r6-chuna-ultra.webp",
+  "alt": "추나 테이블 옆에 초음파 장비를 둔 진료실",
+  "cat": "치료실",
+  "kb": 139
+ },
+ {
+  "src": "images/real/r6-rehab-chairs.webp",
+  "alt": "안마의자와 재활 기구가 있는 공간",
+  "cat": "치료실",
+  "kb": 107
+ },
+ {
+  "src": "images/real/r6-chuna-blue.webp",
+  "alt": "추나 테이블이 놓인 작은 치료실",
+  "cat": "치료실",
+  "kb": 52
+ },
+ {
+  "src": "images/real/r6-heat-beds.webp",
+  "alt": "온열 치료 장비와 침상",
+  "cat": "치료실",
+  "kb": 128
+ },
+ {
+  "src": "images/real/r6-bed-curtain.webp",
+  "alt": "커튼으로 나뉜 침상과 치료 장비",
+  "cat": "치료실",
+  "kb": 130
+ },
+ {
+  "src": "images/real/r6-bed-row.webp",
+  "alt": "커튼으로 나뉜 침상이 이어진 치료실",
+  "cat": "치료실",
+  "kb": 124
+ },
+ {
+  "src": "images/clinic-herbroom.jpg",
+  "alt": "한약재를 보관하고 준비하는 약제실",
+  "cat": "약제실",
+  "kb": 133
+ },
+ {
+  "src": "images/clinic-herbs.jpg",
+  "alt": "한약재를 달아 보는 약제 준비 모습",
+  "cat": "약제실",
+  "kb": 131
+ },
+ {
+  "src": "images/real/r3-herb-storage-trays-1.webp",
+  "alt": "약재 이름표를 붙여 정리한 약재 보관함",
+  "cat": "약제실"
+ },
+ {
+  "src": "images/real/r3-herbs-in-cloth-1.webp",
+  "alt": "면포에 담아 달이기 전 준비한 약재",
+  "cat": "약제실"
+ },
+ {
+  "src": "images/real/r3-herb-weighing-1.webp",
+  "alt": "약재를 저울에 달아 정량을 확인하는 모습",
+  "cat": "약제실"
+ },
+ {
+  "src": "images/real/r3-herb-pouch-box-1.webp",
+  "alt": "상자에 가지런히 담긴 한약 파우치",
+  "cat": "약제실"
+ },
+ {
   "src": "images/real/r4-herb-cabinet.webp",
   "alt": "지실·산사·감초·소목 등 한약재를 담아 둔 진열장",
   "cat": "약제실"
+ },
+ {
+  "src": "images/real/r6-decoction1.webp",
+  "alt": "탕전기가 놓인 원내 탕전실",
+  "cat": "약제실",
+  "kb": 108
+ },
+ {
+  "src": "images/real/r6-herb-fridge1.webp",
+  "alt": "약재 냉장고와 탕전 솥",
+  "cat": "약제실",
+  "kb": 87
+ },
+ {
+  "src": "images/real/r6-herb-fridge2.webp",
+  "alt": "약재 냉장 보관장과 탕전 솥",
+  "cat": "약제실",
+  "kb": 95
+ },
+ {
+  "src": "images/real/r6-decoction2.webp",
+  "alt": "유리 추출기와 탕전 장비",
+  "cat": "약제실",
+  "kb": 150
+ },
+ {
+  "src": "images/real/r6-decoction-scale.webp",
+  "alt": "눈금이 새겨진 탕전 용기와 저울",
+  "cat": "약제실",
+  "kb": 234
+ },
+ {
+  "src": "images/real/chuna-neck1.jpg",
+  "alt": "목과 어깨를 살피는 정원영 진료원장의 추나 진료",
+  "cat": "진료 모습",
+  "kb": 123
+ },
+ {
+  "src": "images/real/chuna-hip.jpg",
+  "alt": "골반과 다리를 살피는 추나 진료",
+  "cat": "진료 모습",
+  "kb": 122
+ },
+ {
+  "src": "images/real/chuna-press.jpg",
+  "alt": "허리를 살피는 진료",
+  "cat": "진료 모습",
+  "kb": 144
+ },
+ {
+  "src": "images/real/explain-xray.jpg",
+  "alt": "영상을 보며 설명하는 조영기 수석진료원장",
+  "cat": "진료 모습",
+  "kb": 158
+ },
+ {
+  "src": "images/real/explain-model.jpg",
+  "alt": "척추 모형으로 설명하는 조영기 수석진료원장",
+  "cat": "진료 모습",
+  "kb": 116
+ },
+ {
+  "src": "images/real/consult-tablet.jpg",
+  "alt": "태블릿으로 설명하며 상담하는 정원영 진료원장",
+  "cat": "진료 모습",
+  "kb": 144
+ },
+ {
+  "src": "images/real/explain-anatomy.jpg",
+  "alt": "인체 모형으로 설명하는 이종호 대표원장",
+  "cat": "진료 모습",
+  "kb": 185
+ },
+ {
+  "src": "images/real/team-smile-sm.jpg",
+  "alt": "왼쪽부터 정원영 진료원장, 이종호 대표원장, 조영기 수석진료원장",
+  "cat": "의료진"
+ },
+ {
+  "src": "images/real/team-herbset-sm.jpg",
+  "alt": "한약재를 앞에 두고 함께 앉은 세 원장",
+  "cat": "의료진"
+ },
+ {
+  "src": "images/real/team-talk-herb-sm.jpg",
+  "alt": "한약 상자를 두고 이야기하는 이종호 대표원장과 조영기 수석진료원장",
+  "cat": "의료진"
+ },
+ {
+  "src": "images/real/doc-library-sm.jpg",
+  "alt": "책장 앞의 이종호 대표원장",
+  "cat": "의료진"
+ },
+ {
+  "src": "images/real/doc-stand-sm.jpg",
+  "alt": "진료실의 조영기 수석진료원장",
+  "cat": "의료진"
+ },
+ {
+  "src": "images/real/doc-room-sm.jpg",
+  "alt": "치료실의 정원영 진료원장",
+  "cat": "의료진"
+ },
+ {
+  "src": "images/real/explain-monitor2-sm.jpg",
+  "alt": "영상 자료를 보며 설명하는 이종호 대표원장",
+  "cat": "의료진"
+ },
+ {
+  "src": "images/real/team-arms.jpg",
+  "alt": "팔짱을 낀 정원영 진료원장, 이종호 대표원장, 조영기 수석진료원장",
+  "cat": "의료진",
+  "kb": 131
+ },
+ {
+  "src": "images/real/team-tray.jpg",
+  "alt": "한약재 쟁반을 들고 선 세 원장",
+  "cat": "의료진",
+  "kb": 149
+ },
+ {
+  "src": "images/real/doc-wst.jpg",
+  "alt": "치료실의 정원영 진료원장",
+  "cat": "의료진",
+  "kb": 130
+ },
+ {
+  "src": "images/real/yoon-director-seated-1.webp",
+  "alt": "원장실 앞에 앉아 미소 짓는 대표원장",
+  "cat": "의료진"
+ },
+ {
+  "src": "images/real/yoon-duo-laugh-1.webp",
+  "alt": "서로 어깨동무하고 웃는 두 한의사",
+  "cat": "의료진"
+ },
+ {
+  "src": "images/real/yoon-vice-standing-1.webp",
+  "alt": "환자복 소독장 앞에 팔짱 끼고 선 원장",
+  "cat": "의료진"
  },
  {
   "src": "images/real/r4-restroom-1.webp",
@@ -273,5 +399,47 @@
   "src": "images/real/r4-restroom-3.webp",
   "alt": "칸막이와 조명 거울이 있는 화장실",
   "cat": "편의 시설"
+ },
+ {
+  "src": "images/real/r6-restroom.webp",
+  "alt": "거울과 세면대가 있는 화장실",
+  "cat": "편의 시설",
+  "kb": 55
+ },
+ {
+  "src": "images/gallery/entrance1.jpg",
+  "alt": "한의원이 있는 건물 입구와 계단",
+  "cat": "오시는 길",
+  "kb": 232
+ },
+ {
+  "src": "images/gallery/entrance2.jpg",
+  "alt": "유리문으로 들어오는 3층 입구",
+  "cat": "오시는 길",
+  "kb": 232
+ },
+ {
+  "src": "images/real/r6-entrance-glass.webp",
+  "alt": "유리문 너머로 보이는 한의원 입구",
+  "cat": "오시는 길",
+  "kb": 79
+ },
+ {
+  "src": "images/real/r6-sign-snow.webp",
+  "alt": "눈 덮인 길가의 한의원 3층 안내 간판",
+  "cat": "오시는 길",
+  "kb": 498
+ },
+ {
+  "src": "images/real/r6-sign-night.webp",
+  "alt": "밤에 불이 켜진 한의원 간판",
+  "cat": "오시는 길",
+  "kb": 82
+ },
+ {
+  "src": "images/real/r6-sign-alley.webp",
+  "alt": "골목 입구의 한의원 3층 안내 간판",
+  "cat": "오시는 길",
+  "kb": 370
  }
 ]

@@ -814,7 +814,8 @@ HERB_ASSIGN = {}
 REAL_ASSIGN = {}
 # 분류 사진이 적을 때 함께 돌려 쓰는 한의원 공간·상담 사진(실제 사진)
 REAL_EXTRA = ["room-hall1", "room-hall2", "room-bed-hall", "room-therapy1", "room-therapy2", "room-consult1", "room-consult2",
-              "room-consult3", "room-desk", "consult", "consult-tablet", "explain-model", "doc-library", "doc-room"]
+              "room-consult3", "room-desk", "consult", "consult-tablet", "explain-model", "doc-library", "doc-room",
+              "r6-consult-ultra2-sm", "r6-chuna-ultra-sm", "r6-therapy-pair-sm", "r6-bed-row-sm", "r6-heat-beds-sm", "r6-hall-glass-sm"]  # 12/05 원장님 사진
 
 
 def real_pool(cat):
@@ -1804,6 +1805,12 @@ def build_gongjindan():
             "<article class='pulsepage column'>"
             "<p class='byline'>좋은꿈참사랑한의원 대표원장 이종호</p>"
             + render_doc((ROOT / "content" / "director" / "gongjindan.md").read_text(encoding="utf-8")) +
+            "<h2>공진단을 빚는 모습</h2><div class='gallery'>" + real_figs([  # 12/05 원장님 사진(원내·원외 제조 모두)
+                ("r6-gjd-tray.webp", "금박을 입힌 공진단을 쟁반에 정리하는 모습", 1200, 1600),
+                ("r6-gjd-pile.webp", "금박을 입힌 환을 하나씩 확인하는 작업대", 1200, 1600),
+                ("r6-gjd-leaf.webp", "금박을 입히기 전의 환과 금박", 1200, 1600),
+                ("r6-gjd-cut.webp", "금박을 잘라 준비하는 모습", 1200, 1600),
+                ("r6-gjd-done.webp", "위생복을 입고 완성된 환을 살피는 대표원장", 1200, 1600)], "") + "</div>"
             "<p class='morecol'><a href='guide/herbal/index.html'>한약·공진단 글 모두 보기 →</a></p>"
             f"<p class='note'>글: {E(CFG['clinic_name'])} 대표원장 이종호(한의사) · 2026-11-25 · 일반적인 건강 정보이며 진단·치료를 대신하지 않습니다. 공진단은 진찰과 상담 뒤 체질과 상태에 맞을 때 처방합니다. 문의 02-815-7510</p>"
             "</article>")

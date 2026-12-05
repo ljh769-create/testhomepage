@@ -1367,14 +1367,14 @@ def build_today(posts):
            ("guide/neuro/index.html", "두통·어지럼·저림 안내", "먼저 확인이 필요한 신호와 진료 흐름")]
     pop_li = "".join(f"<li><a data-link-location='today_popular' href='{u}'>{E(t)}</a> <span class='note'>— {E(d)}</span></li>"
                      for u, t, d in pop if (ROOT / u).exists())
-    popular = f"<section class='todaypop'><h2>오늘 많이 읽는 글</h2><ol>{pop_li}</ol></section>" if pop_li else ""
+    popular = f"<section class='todaypop'><h2>함께 많이 찾는 글</h2><ol>{pop_li}</ol></section>" if pop_li else ""
     body = f"""<nav class='crumbs'><a href='index.html'>홈</a> › 오늘의 리듬</nav>
 <h1 class='atitle'>오늘의 리듬</h1>
 <!--quick-->
 <div class='todayintro'>
 <p>안녕하세요, 상도동 좋은꿈참사랑한의원 대표원장 이종호입니다. 진료실에서 맥을 짚다 보면 같은 분이라도 날마다 몸의 리듬이 조금씩 다르다는 걸 느낍니다. 잠을 설친 다음 날, 끼니를 거른 날, 계절이 바뀌는 무렵에는 몸도 마음도 평소와 다르게 움직이지요.</p>
 <p>'오늘의 리듬'은 그런 하루를 잠깐 돌아보시라고 만든 페이지입니다. 매일 자정(한국 시간)에 오늘의 달 모양, 서울의 해 뜨고 지는 시각, 지금 절기, 그리고 잠·식욕·마음에 건네는 한 줄이 바뀝니다. 한방가이드에 새로 올라온 글도 이곳에 모입니다.</p>
-<p>아침 출근길에 한 번, 잠들기 전에 한 번 들러 보세요. 오늘의 한 줄을 읽다가 마음에 걸리는 것이 있으면 아래 '오늘 많이 읽는 글'로 이어서 읽으시면 됩니다. 불편함이 며칠씩 이어진다면 혼자 견디지 마시고, 진료실에서 지난 이야기부터 차근차근 여쭙겠습니다.</p>
+<p>아침 출근길에 한 번, 잠들기 전에 한 번 들러 보세요. 오늘의 한 줄을 읽다가 마음에 걸리는 것이 있으면 아래 '함께 많이 찾는 글'로 이어서 읽으시면 됩니다. 불편함이 며칠씩 이어진다면 혼자 견디지 마시고, 진료실에서 지난 이야기부터 차근차근 여쭙겠습니다.</p>
 </div>
 {popular}
 <div class='todaygrid' data-today data-up=''>
@@ -1522,7 +1522,7 @@ def build_network():
     rows = ""
     for n, a, t, m in BRANCHES:
         tel = f"<br><a href='tel:{re.sub(r'[^0-9]', '', t)}'>{E(t)}</a>" if t else ""
-        addr = f"<br>{E(a)}" if a else "<br><span class='note'>주소는 해당 지점에 확인해 주세요</span>"
+        addr = f"<br>{E(a)}" if a else "<br><span class='note'>주소는 해당 지점에 확인해 주세요.</span>"
         rows += f"<div class='card pillar'><b>{E(n)}</b>{addr}{tel}" + (f"<br><span class='note'>{E(m)}</span>" if m else "") + "</div>"
     body = ("<nav class='crumbs'><a href='index.html'>홈</a> › 좋은꿈 네트워크 지점</nav>"
             "<h2>좋은꿈 네트워크</h2><p>좋은꿈참사랑한의원은 <b>좋은꿈 네트워크</b>의 한의원입니다. 네트워크 지점들은 불면, 추나, 본초, 처방, 심리요법 등 분야를 나누어 서로 공부하고 진료 경험을 나눕니다. "
@@ -1533,7 +1533,7 @@ def build_network():
             "<p class='note'>지점 정보는 각 지점 홈페이지와 공개된 의료기관 정보를 바탕으로 정리했으며, 바뀔 수 있습니다. 진료 문의: 02-815-7510</p>")
     ld = {"@context": "https://schema.org", "@type": "Organization", "name": "좋은꿈 네트워크",
           "member": [{"@type": "MedicalClinic", "name": n, **({"address": a} if a else {}), **({"telephone": t} if t else {})} for n, a, t, _m in BRANCHES]}
-    write(ROOT / "network.html", shell(f"좋은꿈 네트워크 지점 안내 | {CFG['clinic_name']}", "좋은꿈한의원·좋은꿈참사랑한의원 네트워크 지점(노량진·서초·DMC·광명·마들·분당·수지·인덕원 등) 주소와 연락처", 0, body,
+    write(ROOT / "network.html", shell(f"좋은꿈 네트워크 지점 안내 | {CFG['clinic_name']}", "좋은꿈한의원·좋은꿈참사랑한의원 네트워크 지점(상도·서초·DMC·광명·마들·분당·수지·인덕원 등) 주소와 연락처", 0, body,
                                       jsonld(ld), "network.html", "website", hero=hero_html(0, "local", "좋은꿈 네트워크 지점", "함께 공부하고 진료를 나누는 한의원들", False)))
 
 
@@ -1706,7 +1706,7 @@ def build_pulse():
             "</ul>"
             "<h2>진맥으로 할 수 없는 것</h2>"
             "<p>진맥은 몸 상태를 살피는 중요한 단서이지만, <b>진맥만으로 모든 질환을 진단하지는 않습니다.</b> 심전도, 혈액 검사, 영상 검사를 대신하지도 않습니다. "
-            "말씀과 다른 진찰, 필요할 때는 초음파나 검사 결과를 함께 모아 판단하며, 다른 의료기관의 검사나 진료가 필요하다고 판단되면 그 내용을 먼저 권해 드립니다.</p>"
+            "말씀해 주신 이야기와 다른 진찰 소견, 필요할 때는 초음파나 검사 결과를 함께 모아 판단하며, 다른 의료기관의 검사나 진료가 필요하다고 판단되면 그 내용을 먼저 권해 드립니다.</p>"
             "<p>맥이 매우 불규칙하면서 가슴 통증, 숨참, 어지럼, 실신이 함께 있다면 한의원보다 <b>응급실</b>이 먼저입니다. 복용 중인 약은 처방한 의사와 상의 없이 줄이거나 끊지 마세요.</p>"
             "<h2>진맥에 대해 더 읽어 보기</h2>"
             f"<ul>{more_html}<li><a href='guide/diagnosis/index.html'>진찰 방법 안내 전체 보기</a></li></ul>"

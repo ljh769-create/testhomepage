@@ -1052,7 +1052,8 @@ def own_body_images(body, slug):
     for n, it in items:
         for i, part in enumerate(parts):
             head = re.sub(r"<[^>]+>", "", part.split("</h2>")[0]) if part.startswith("<h2>") else ""
-            if i not in used and it.get("before") and it["before"] in head:
+            want = str(it.get("before") or "").lstrip("# ").strip()  # 주문서에 '## 소제목'으로 적힌 것도 맞춤(2026-12-07: 그림이 통째로 빠지고 있었음)
+            if i not in used and want and want in head:
                 f = body_file(slug, n); fsm = body_file(slug, n, sm=True) or f
                 parts[i] = (f"<figure class='bodyimg'><img src='../../images/{f}' srcset='../../images/{fsm} 1024w, ../../images/{f} 1600w' "
                             f"sizes='(min-width:900px) 860px, 100vw' alt='{E(it.get('alt') or head)} 관련 그림' width='1600' height='900' loading='lazy'>"

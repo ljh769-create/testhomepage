@@ -11,6 +11,7 @@
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
 
 ## 최근 끝낸 일
+- 12/07 07:50~08:45 자동 실행(맥미니, Sonnet 5.5, 서브에이전트 6·동시 최대 2, Opus 0): 허리둘레 글(abdominal-obesity-waist, 검수 82, **공개 12/30→12/08**: chuna-winter-sofa-side-lying-pelvis 와 자리 바꿈)·마른 비만 글(검수 84) 보강. **중요: 4/26 다이어트 강의, 11/07 설진·진료영상 강좌, 11/15 처방지도, 7/19 강의의 화자는 외부 강사** — 원장님 말·우리 진료 방식으로 쓰지 말 것(실렸던 문장 바로잡음, voice_guide 끝에 기록). 앞선 커밋까지 모두 배포(8a81997a2)·사이트 반영 확인·indexnow 68개·실사이트 100×4. 다음: 12/08 공개 뒤 diet.html 에서 허리둘레 글 링크, 화자 미확정 글(목 저림·협착·우울·과민성장·비염·배꼽 박동) 점검.
 - 12/07 07:2x 자동 실행(맥미니, Sonnet 5.5, 서브에이전트 7·동시 최대 3, Opus 0): 교통사고 합의 전 글(검수 76→90, 2026 자동차보험 기준 추가)·당뇨 전단계 식사 순서 글(74→90) 보강, 예약 글 132편 본문 그림 523장 눈 점검 → 9장 제외, 사고 글 57편 보험 설명 점검(확실한 오류 없음, 표현·안내 그림 3장 맞춤), 티로 12/4 이후 통화 8건 확인. 점검·400점 통과, **로컬 main 커밋만(미배포, 06시대 커밋 포함)** — 08:36 뒤 첫 실행이 배포(tools/wt_deploy.sh, COAUTHOR Sonnet) → push_gate done → indexnow. 원장님 질문 5개 텔레그램 보냄. 공유판 '지금 하는 일'은 미배포 커밋이 쌓여 있어 이번엔 푸시하지 않음.
 - 12/07 06:55 자동 실행(맥미니, Sonnet 5.5, 서브에이전트 4 순차, Opus 0): 수험생 몰아 먹기(검수 86)·갱년기 감정 기복(85) 보강, **본문 그림 누락 고침**(주문서 '## ' 표기 탓에 공개 34편·예약 168편이 0장 → build.py). 점검·400점 통과, **로컬 main 커밋만(미배포, 앞선 06시대 커밋 포함)** — 08:36 뒤 worktree 를 main 에서 만들어 tools/wt_deploy.sh(COAUTHOR 는 Sonnet) → push_gate done → indexnow → 그림 수 확인(sleep-and-metabolism 3장). 다음: accident-before-settlement-checklist 1편, 예약 글 그림 눈 점검(뒤쪽 132편). 글 길이는 원장님 답(텔레그램) 전까지 크게 줄이지 말 것.
 - 12/07 06:33 자동 실행(맥미니, Sonnet 5.5, 서브에이전트 4 순차, Opus 0): prepare-medication-list(검수 86)·how-to-keep-sleep-diary(85) 압축·보강. **주의: 글의 소제목을 바꾸면 content/body-images.json 의 before 가 안 맞아 본문 그림이 빠집니다** — 압축 글 3편(복용 약·초음파·추나)에서 10장 되살림. 빌드 뒤 `<figure class='bodyimg'` 수를 사이트와 비교할 것. 점검·400점 통과, **로컬 main 커밋만(미배포)** — 08:36 뒤 main 에서 worktree 만들어 tools/wt_deploy.sh(COAUTHOR 는 Sonnet) → push_gate done → indexnow.
@@ -25,8 +26,6 @@
 - 12/07 04시대(두 번째) 자동 실행(맥미니, Sonnet 5.5, 서브에이전트 0, Opus 0): 통증 대표 글 knee-osteoarthritis·frozen-shoulder-adhesive-capsulitis 에 대사증후군과 통증(metabolic-and-pain) 링크 추가(6ca49c45b). worktree 빌드(발행 1,259)·링크 0·final·ad_check·400점 통과. 푸시 관문 닫힘(1시간 17분 뒤)이라 로컬 커밋만, 메인 폴더 타 세션 미커밋 197건이라 pull·푸시 안 함. 다음: 홈 클릭 위치 데이터 쌓이면 상담 클릭 개선, 검색어 늘면 보강 대상 재선정.
 - 12/07 04시대 자동 실행(맥미니, Sonnet 5.5, 서브에이전트 0, Opus 0): 통증 대표 글 why-low-back-pain-keeps-coming-back(예정 글) 관련 글에 대사증후군과 통증(metabolic-and-pain) 링크 추가. worktree 빌드·링크 0·final·ad_check·400점 통과. 푸시 관문 닫힘이라 로컬 커밋만. 다음: 통증 쪽 공개 글(어깨·무릎)에서도 잇기, 홈 클릭 위치 데이터 쌓이면 상담 클릭 개선.
 - 12/07 03시대(두 번째) 자동 실행(맥미니, Sonnet 5.5, 서브에이전트 0, Opus 0): 점검만 — gsc 노출 상위 25개 전부 보강 메모 있음, 지점 링크 후보·플레이스 문구 초안 이미 있음. 새 보강 대상 없음, 푸시 관문 닫힘이라 로컬 커밋만.
-- 12/07 03시대 자동 실행(맥미니, Sonnet 5.5, 서브에이전트 0, Opus 0): 점검만 — 새 보강 대상 없음(월요일 표·GA4 원장님 할 일 기록 확인, 블로그 12/12~18 예약 완료 기록 확인). 데이터(홈 클릭 위치)가 쌓이면 홈 상담 클릭 개선 재개. 푸시 관문 닫힘이라 로컬 커밋만.
-- 12/07 03시대 자동 실행(맥미니, Sonnet 5.5, 서브에이전트 0, Opus 0): tools/ga4_views.py 에 클릭 위치별 집계(`_views.json` 의 cta_where) 추가 — cta_position 은 등록됨(자료 1건), link_location 은 GA4 맞춤 측정기준 등록 필요(원장님 할 일에 적음). 푸시 관문 닫힘이라 로컬 커밋만.
 - (12/07 정리) 이 구역은 최근 15건만 둡니다. 더 오래된 기록은 `git log -p -- tools/handoff.md` 로 봅니다(맥미니에는 content/research/handoff_archive_20261207.md 사본).
 
 ## 윈도우 PC만 할 수 있는 일

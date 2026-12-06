@@ -9,6 +9,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
+- 맥미니 자동 실행(Sonnet 5.5) · 조회 상위 글 1~2편 보강(ultrasound-guide → noryangjin-chuna-before-first-self-check)과 해당 조사 메모 · 시작 12/07 06:07
 
 ## 최근 끝낸 일
 - 12/07 06시대 자동 실행(맥미니, Sonnet 5.5, 서브에이전트 3 순차, Opus 0): 12/06 21시대에 검수 전 끊긴 사상체질 글(sasang-constitution-overview) 보강분을 마무리(검수 82→반영), 갱년기 글(menopause-transition) 보강(검수 85→반영). 점검·400점 통과. **메인 폴더를 origin 에 맞춤(갈라짐·미커밋 197건 해소, 남은 미추적은 naver-blog 원고 등)** — 글 커밋은 로컬 main 에 있고 푸시 관문(08:36 무렵) 열리면 배포(생성 html 은 커밋 안 함: worktree 를 main 에서 만들어 tools/wt_deploy.sh, 푸시 뒤 push_gate done·indexnow). 백업 refs/hanui-backup/*-20261207-0600. 다음: 조회 상위 중 메모 없는 ultrasound-guide, noryangjin-chuna-before-first-self-check 한 편씩.

@@ -6,6 +6,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
+- 맥미니 자동 실행 · 12/06 13:4x · herbal-medicine-discomfort-what-to-report 1편 보강(content/posts/bulk-r6-e.md 의 이 글 구역만, content/research/ref/herbal-medicine-discomfort-what-to-report.md)
 
 ## 최근 끝낸 일
 - 12/06 13:3x 자동 실행(Sonnet 5.5, 서브에이전트 순차 2: 자료 조사·독립 검수, Opus 0): phone-notifications-night-wake 1편 보강(반복 전화 허용 iPhone 3분·Pixel/Galaxy 15분, 무음만으론 유혹이 남는다는 수면재단 안내와 잠금 화면 옵션, 얕은 잠에서 소리에 더 깸·깨지 않아도 심박 반응(교통 소음 실험, 진동 아님 명시), 취침 폰 사용 연구는 관찰연구 위주라 인과 단정 불가) → 검수 82점 지적 8건 반영(재검수 없음), 조사 메모 content/research/ref/phone-notifications-night-wake.md. 티로는 이 주제 원장님 설명 노트 없음(통화뿐). build·링크 0·final·ad_check·400점 통과. 푸시 관문 닫힘(약 2시간)이라 로컬 커밋만, 공유판만 푸시하면 HEAD 전체가 나가므로 푸시 안 함.

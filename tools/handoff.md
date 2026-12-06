@@ -8,6 +8,7 @@
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
 
 ## 최근 끝낸 일
+- 12/06 12:4x 자동 실행(Sonnet 5.5, 서브에이전트 순차 2: 자료 조사·독립 검수, Opus 0): hotel-unfamiliar-bed-sleep 1편 보강(첫날 밤 효과 연구와 반대 결과, 동·서쪽 시차, 2~3일 짧은 출장은 한국 시각 유지, 멜라토닌은 한국 전문의약품·직구 주의) → 검수 91점 지적 반영(재검수 없음), 조사 메모 content/research/ref/hotel-unfamiliar-bed-sleep.md. 티로 확인 못 함. build·링크 0·final·ad_check·400점 통과. 푸시 관문 닫힘이라 로컬 커밋만.
 - 12/06 12:1x 자동 실행(Sonnet 5.5, 서브에이전트 순차 3: 법령 확인 1·독립 검수 2, Opus 0): 교통사고 글 2편 보강(accident-insurance-treatment-flow, accident-discharge-heavy-body-joint-pain-check) — 사이트에 빠져 있던 4주 진단서·2026-09-10 이후 사고의 8주 검토(7주 서류) 기한. 검수 93점·95점 통과, build·링크 0·final·ad_check·400점 통과. 푸시 관문 닫힘이라 로컬 커밋만(맥미니 로컬, 아직 배포 전).
 - 12/06 11:3x 자동 실행(Sonnet 5.5, 서브에이전트 순차 2: 공공자료 읽기·독립 검수, Opus 0): barometric-pressure-weather-headache 1편 보강(진통제 고를 때 주의, 기압·편두통 문헌 고찰의 한계, 진료실에서 갈라 묻는 것·원장 '손님과 주인' 비유), 검수 84→90 통과(통과 뒤 남은 지적도 반영, 재검수 없음). build·링크 0·final·ad_check·400점 통과. 11:39 쌓인 커밋과 함께 배포, 실사이트 반영 확인.
 - 12/06 11:1x 자동 실행(Sonnet 5.5, 서브에이전트 2: 외부 조사·독립 검수, 동시 1, Opus 0): child-herbal-medicine-age-start 1편 보강(녹용과 머리·간 이상 신호·먹이는 법·꿀·예방접종, 원장 '아이 맥은 빨리 바뀐다' 설명) + 안내 그림 정정, 검수 82→90 통과. 티로 12/5 12:51 이후 새 노트는 통화·사적 녹음. build·링크 0·final·ad_check·400점 통과. 푸시 관문 닫힘이라 로컬 커밋만.

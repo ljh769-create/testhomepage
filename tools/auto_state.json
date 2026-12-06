@@ -1979,8 +1979,11 @@
    ]
   },
   "rib-pain-intercostal-neuralgia-costochondritis": {
-   "date": "2026-12-06",
-   "note": "기침 골절·검사·진통제"
+   "count": 2,
+   "dates": [
+    "2026-12-02",
+    "2026-12-06"
+   ]
   },
   "spinal-stenosis": {
    "count": 1,

@@ -9,6 +9,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
+- 맥미니 자동(Sonnet 5.5) · 조회 상위 글 prepare-medication-list(content/posts/bulk-metabolic-accident-first.md 의 그 글만)·how-to-keep-sleep-diary(bulk-insomnia2.md 의 그 글만) 보강 · 12/07 06:36
 
 ## 최근 끝낸 일
 - 12/07 06:06 자동 실행(맥미니, Sonnet 5.5, 서브에이전트 4 순차, Opus 0): ultrasound-guide(겹친 말 압축·연구 추가, 검수 85→90)·noryangjin-chuna-before-first-self-check(압축·금기/위험 안내, 81→90) + 안내 그림 2장 수정, 대사 잇는 글 3편(혈액검사·소화·통증) 안내 그림 새로 추가(공개 글 안내 그림 빠짐 0). 빌드(발행 1,259)·링크 0·ad·400점 통과. **로컬 main 에 커밋만(미배포, 앞선 06시대 커밋 포함)** — 08:36 뒤 worktree 를 main 에서 만들어 tools/wt_deploy.sh(COAUTHOR 는 Sonnet), 푸시 뒤 push_gate done·indexnow, 메인 폴더 맞추기. 다음: prepare-medication-list, how-to-keep-sleep-diary 한 편씩. 이미 긴 글은 늘리지 말고 겹침부터 덜 것.

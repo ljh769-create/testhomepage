@@ -6,6 +6,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
+- 맥미니 자동 실행(Sonnet 5.5) · 교통사고 자동차보험 글에 4주·8주 기준 보강 · content/posts/bulk-r4-a.md(accident-insurance-treatment-flow), review_ledger · 12/06 12:10
 
 ## 최근 끝낸 일
 - 12/06 11:3x 자동 실행(Sonnet 5.5, 서브에이전트 순차 2: 공공자료 읽기·독립 검수, Opus 0): barometric-pressure-weather-headache 1편 보강(진통제 고를 때 주의, 기압·편두통 문헌 고찰의 한계, 진료실에서 갈라 묻는 것·원장 '손님과 주인' 비유), 검수 84→90 통과(통과 뒤 남은 지적도 반영, 재검수 없음). build·링크 0·final·ad_check·400점 통과. 11:39 쌓인 커밋과 함께 배포, 실사이트 반영 확인.

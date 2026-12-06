@@ -35,8 +35,8 @@ STATE = ROOT / ".pace.json"
 SCORE_TXT = pathlib.Path.home() / "Desktop" / "이용률_점수.txt"
 WINDOW = 5 * 3600
 WEEK = 7 * 86400
-TARGET = 1.00              # 원장님 12/3 "내일 3시에 100% 맞춰서": 리셋 2시간 전(금 03시)에 100%
-EARLY = 2 * 3600
+TARGET = 1.00              # 원장님 12/6 절대명령: 항상 속도를 조절해 '마지막 날(리셋 날) 밤 1시'에 100% 올인, 대신 쉬지 않음
+EARLY = 4 * 3600           # 리셋(금 04:59) 4시간 전 = 금 01시에 100%. 리셋 시각은 매주 /usage 에서 읽으므로 매주 자동 적용
 AHEAD_SLACK = 5            # 이상적 사용량보다 5%p 넘게 앞서면 쉼
 WEEK_SLACK = 3             # 주간은 3%p
 WEEK_GUARD = False         # 주간 한도 보호 끔(원장님 지시 2026-11-25). True 로 바꾸면 주간 사용량이 앞서갈 때 쉼

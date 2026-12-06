@@ -35,6 +35,16 @@ if [ "$REFILL" = 0 ] && [ ! -f "$FLAG" ] && [ -f "$PROJ/tools/.pace_rest" ] && !
   [ "$(date +%M)" -lt 15 ] && log "$PACE_MSG"   # 기록이 너무 많아지지 않게 한 시간에 한 번만
   exit 0
 fi
+# 원장님 12/6 "비효율 골라서 효율 올려": git 이 멈춘 상태(리베이스·병합 중, 분리 HEAD)면 Claude 가 띄워져도 '정리할 사람이 필요합니다' 하고 몇 분 만에 끝났다.
+# 그때마다 프롬프트(약 23k토큰) 읽기·도구 로딩 비용만 나가므로 Claude 를 띄우지 않고 알림만(1시간에 한 번). 풀리면 바로 다시 일한다.
+GITDIR="$(git rev-parse --git-dir 2>/dev/null)"
+if [ -d "$GITDIR/rebase-merge" ] || [ -d "$GITDIR/rebase-apply" ] || [ -f "$GITDIR/MERGE_HEAD" ] || ! git symbolic-ref -q HEAD >/dev/null 2>&1; then
+  if [ -z "$(find "$GITDIR/gooddream_autorun_skip" -mmin -60 2>/dev/null)" ]; then
+    date > "$GITDIR/gooddream_autorun_skip"; log "git 이 멈춘 상태라 Claude 를 띄우지 않음(토큰 낭비 방지)"
+    notify "자동 작업 대기: git 정리(리베이스/병합/분리 HEAD)가 필요합니다. 미니맥에서 Claude 에게 'hanui git 상태 봐줘' 라고 해 주세요."
+  fi
+  exit 0
+fi
 STAMP="$PROJ/tools/.last_run"
 # 원장님 지시(2026-11-25): "100% 쓸 때까지 작업을 찾아서" → 간격 제한 없음. 잠금만으로 겹침 방지, 끝나면 15분 안에 다음 실행.
 date > "$STAMP"

@@ -9,6 +9,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
+- 12/06 20:3x 자동 실행(맥미니): 노출 글 herbal-taste-difficult-tips 1편 보강 — content/posts/bulk-r11-c.md(해당 글 구간), content/research/ref/herbal-taste-difficult-tips.md (worktree /tmp/hanui-auto-2020/wt)
 
 ## 최근 끝낸 일
 - 12/06 20시대 자동 실행(맥미니, Sonnet 5.5, 서브에이전트 2: 공개자료 조사·독립 검수, Opus 0): 노출 검색어 '사암침'(24위) 페이지 acupuncture.html 보강(content/director/acupuncture-more.md 새 구역 + build.py ACU_FAQ 4개 추가: 사암침 짝짓기 원리, 침 느낌, 횟수 근거 한계, NCCIH 근거, 알릴 것). 독립 검수 78점 지적 21건 반영(깨진 상자·번호 목록, 지어낸 진료 사실, 비교 문장 삭제), 재검수 없음. 정격·승격 설명은 논문 요약 기준이라 원장님 확인 필요(메모 content/research/ref/acupuncture.md). worktree 빌드·링크 0·final·ad_check·400점 통과, 푸시 관문 닫힘이라 로컬 main 커밋만. 다음: cold-drinks-stomach-upset 등 노출 글.

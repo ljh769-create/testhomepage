@@ -587,7 +587,7 @@
    "scene": "a single plain spiral notebook with completely empty white pages and a pencil, no books, no printed pages, no people, no hands, beside a glass of water on a clean white table, soft light"
   },
   {
-   "before": "아프지 않은 쪽도",
+   "before": "어떤 검사인가요",
    "scene": "close-up of a person's two shoulders seen from behind in a plain light grey t-shirt, posture upright, soft neutral background, head out of frame, no logos"
   },
   {
@@ -597,7 +597,7 @@
    "done_still": true
   },
   {
-   "before": "말과 손만으로는",
+   "before": "마치며",
    "scene": "Two plain wooden stools facing each other beside a window in a quiet room, soft diffused daylight, no people, no hands, no faces, no text, no letters, no numbers, no logos",
    "alt": "마주 놓인 두 개의 나무 의자",
    "still": true
@@ -5187,7 +5187,7 @@
    "scene": "several pill bottles and blister packs with labels turned away arranged neatly on a white table, a smartphone above them as if taking a photo, no visible text, no people's faces, no text, no numbers, no logos"
   },
   {
-   "before": "이렇게 적어 오시면",
+   "before": "약 봉투가 없으면",
    "scene": "a plain blank index card and a pen beside a weekly pill organizer on a light wooden table, soft daylight, no people's faces, no text, no numbers, no logos"
   },
   {
@@ -5199,7 +5199,7 @@
    "scene": "an elderly person's hands sorting a pill organizer on a tablecloth, seen from the wrists down, warm home light, no people's faces, no text, no numbers, no logos"
   },
   {
-   "before": "만들고 끝이",
+   "before": "고쳐 쓰는",
    "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a divided wooden tray with small empty compartments on a table by a window, warm grey tones, gentle morning light",
    "still": true
   },
@@ -5210,7 +5210,7 @@
    "still": true
   },
   {
-   "before": "복약 안내문",
+   "before": "약 봉투에서는",
    "scene": "a plain unmarked white paper bag and a few blank sheets of paper on a wooden table, soft daylight, no people, no hands, no faces, no text, no letters, no numbers, no logos",
    "alt": "빈 종이와 약국 봉투 느낌의 종이봉투",
    "still": true
@@ -5222,13 +5222,13 @@
    "still": true
   },
   {
-   "before": "숫자와 병력",
+   "before": "수치와 병력",
    "scene": "a home blood pressure monitor with its display off and a folded cuff on a table, soft light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
    "alt": "집에서 쓰는 혈압계",
    "still": true
   },
   {
-   "before": "모아 보는 날",
+   "before": "집에 있는 약",
    "scene": "a wooden tray gathering small bottles and blister packs with blank labels on a living room table, a basket beside it, no people, no hands, no faces, no text, no letters, no numbers, no logos",
    "alt": "한자리에 모은 약과 영양제",
    "still": true
@@ -5240,7 +5240,7 @@
    "still": true
   },
   {
-   "before": "이런 분들이 많",
+   "before": "이런 분들은",
    "scene": "a kitchen with two cups of tea and a pill box on a small dining table, a cardigan draped over a chair, warm light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
    "alt": "부모님 댁 식탁",
    "still": true
@@ -5252,7 +5252,7 @@
    "still": true
   },
   {
-   "before": "꼭 부탁드립니다",
+   "before": "꼭 부탁드려요",
    "scene": "a neat desk with a closed plain folder, a glass of water and a pair of reading glasses in gentle light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
    "alt": "정돈된 책상",
    "still": true
@@ -6425,7 +6425,7 @@
    "done_still": true
   },
   {
-   "before": "스스로 점검해 ",
+   "before": "먼저 이렇게 여",
    "scene": "A rolled exercise mat and a soft round pillow on a wooden floor beside a sunny window in a small rented room, no people, no hands, no faces, no text, no letters, no numbers, no logos",
    "still": true,
    "done_still": true

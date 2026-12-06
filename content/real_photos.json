@@ -292,96 +292,6 @@
    "masked": false
   },
   {
-   "name": "r5-new-room-glass",
-   "src": "images/real/r5-new-room-glass.webp",
-   "cat": "space",
-   "cat_ko": "원내 공간",
-   "alt": "유리문 너머의 진료실",
-   "w": 1600,
-   "h": 1200,
-   "masked": false
-  },
-  {
-   "name": "r5-new-bed-room-2",
-   "src": "images/real/r5-new-bed-room-2.webp",
-   "cat": "space",
-   "cat_ko": "원내 공간",
-   "alt": "커튼과 침상이 있는 새 치료실",
-   "w": 1600,
-   "h": 1200,
-   "masked": false
-  },
-  {
-   "name": "r5-new-hall",
-   "src": "images/real/r5-new-hall.webp",
-   "cat": "space",
-   "cat_ko": "원내 공간",
-   "alt": "유리 칸막이 복도와 대기 공간",
-   "w": 1600,
-   "h": 1200,
-   "masked": false
-  },
-  {
-   "name": "r5-new-consult",
-   "src": "images/real/r5-new-consult.webp",
-   "cat": "space",
-   "cat_ko": "원내 공간",
-   "alt": "책장이 있는 새 상담실",
-   "w": 1600,
-   "h": 1200,
-   "masked": false
-  },
-  {
-   "name": "r5-new-consult-door",
-   "src": "images/real/r5-new-consult-door.webp",
-   "cat": "space",
-   "cat_ko": "원내 공간",
-   "alt": "유리문 너머 상담실",
-   "w": 1600,
-   "h": 1200,
-   "masked": false
-  },
-  {
-   "name": "r5-new-hall-2",
-   "src": "images/real/r5-new-hall-2.webp",
-   "cat": "space",
-   "cat_ko": "원내 공간",
-   "alt": "유리 칸막이로 나뉜 진료 공간",
-   "w": 1600,
-   "h": 1200,
-   "masked": false
-  },
-  {
-   "name": "r5-new-bed-hall",
-   "src": "images/real/r5-new-bed-hall.webp",
-   "cat": "space",
-   "cat_ko": "원내 공간",
-   "alt": "침상이 놓인 밝은 치료실",
-   "w": 1600,
-   "h": 1200,
-   "masked": false
-  },
-  {
-   "name": "r5-curtain-beds-2",
-   "src": "images/real/r5-curtain-beds-2.webp",
-   "cat": "space",
-   "cat_ko": "원내 공간",
-   "alt": "조용한 커튼 침상 구역",
-   "w": 1600,
-   "h": 1200,
-   "masked": false
-  },
-  {
-   "name": "r5-new-exam-device",
-   "src": "images/real/r5-new-exam-device.webp",
-   "cat": "space",
-   "cat_ko": "원내 공간",
-   "alt": "검사 장비가 놓인 작은 방",
-   "w": 1600,
-   "h": 1200,
-   "masked": false
-  },
-  {
    "name": "r5-restroom-1",
    "src": "images/real/r5-restroom-1.webp",
    "cat": "space",
@@ -399,46 +309,6 @@
    "alt": "원내 화장실 입구",
    "w": 1200,
    "h": 1600,
-   "masked": false
-  },
-  {
-   "name": "r5-herb-fridge-2",
-   "src": "images/real/r5-herb-fridge-2.webp",
-   "cat": "herb",
-   "cat_ko": "약제실·탕전",
-   "alt": "약재 냉장고와 조리대",
-   "w": 1600,
-   "h": 1200,
-   "masked": false
-  },
-  {
-   "name": "r5-herb-prep",
-   "src": "images/real/r5-herb-prep.webp",
-   "cat": "herb",
-   "cat_ko": "약제실·탕전",
-   "alt": "약재 냉장고와 달임 솥이 있는 약제실",
-   "w": 1200,
-   "h": 1600,
-   "masked": false
-  },
-  {
-   "name": "r5-herb-prep-2",
-   "src": "images/real/r5-herb-prep-2.webp",
-   "cat": "herb",
-   "cat_ko": "약제실·탕전",
-   "alt": "약재 냉장고 앞 달임 준비대",
-   "w": 1200,
-   "h": 1600,
-   "masked": false
-  },
-  {
-   "name": "r5-herb-prep-3",
-   "src": "images/real/r5-herb-prep-3.webp",
-   "cat": "herb",
-   "cat_ko": "약제실·탕전",
-   "alt": "약제실 전경",
-   "w": 1600,
-   "h": 1200,
    "masked": false
   },
   {
@@ -962,46 +832,6 @@
    "masked": false
   },
   {
-   "name": "r6-spine-chart",
-   "src": "images/real/r6-spine-chart.webp",
-   "cat": "space",
-   "cat_ko": "진료 공간",
-   "alt": "진료실에 걸린 척추·신경 해부도",
-   "w": 1600,
-   "h": 1200,
-   "masked": false
-  },
-  {
-   "name": "r6-consult-gray",
-   "src": "images/real/r6-consult-gray.webp",
-   "cat": "space",
-   "cat_ko": "진료 공간",
-   "alt": "해부도와 초음파 장비가 있는 진료실",
-   "w": 1600,
-   "h": 1200,
-   "masked": false
-  },
-  {
-   "name": "r6-hall-glass",
-   "src": "images/real/r6-hall-glass.webp",
-   "cat": "space",
-   "cat_ko": "진료 공간",
-   "alt": "유리 칸막이 진료실이 이어진 복도",
-   "w": 1600,
-   "h": 1200,
-   "masked": false
-  },
-  {
-   "name": "r6-exam-room",
-   "src": "images/real/r6-exam-room.webp",
-   "cat": "space",
-   "cat_ko": "진료 공간",
-   "alt": "검사 장비가 놓인 검사실",
-   "w": 1600,
-   "h": 1200,
-   "masked": false
-  },
-  {
    "name": "r6-wst-table",
    "src": "images/real/r6-wst-table.webp",
    "cat": "space",
@@ -1062,86 +892,6 @@
    "masked": false
   },
   {
-   "name": "r6-chuna-blue",
-   "src": "images/real/r6-chuna-blue.webp",
-   "cat": "space",
-   "cat_ko": "치료실",
-   "alt": "추나 테이블이 놓인 작은 치료실",
-   "w": 1600,
-   "h": 1200,
-   "masked": false
-  },
-  {
-   "name": "r6-heat-beds",
-   "src": "images/real/r6-heat-beds.webp",
-   "cat": "space",
-   "cat_ko": "치료실",
-   "alt": "온열 치료 장비와 침상",
-   "w": 1600,
-   "h": 1200,
-   "masked": false
-  },
-  {
-   "name": "r6-bed-curtain",
-   "src": "images/real/r6-bed-curtain.webp",
-   "cat": "space",
-   "cat_ko": "치료실",
-   "alt": "커튼으로 나뉜 침상과 치료 장비",
-   "w": 1600,
-   "h": 1200,
-   "masked": false
-  },
-  {
-   "name": "r6-bed-row",
-   "src": "images/real/r6-bed-row.webp",
-   "cat": "space",
-   "cat_ko": "치료실",
-   "alt": "커튼으로 나뉜 침상이 이어진 치료실",
-   "w": 1600,
-   "h": 1200,
-   "masked": false
-  },
-  {
-   "name": "r6-decoction1",
-   "src": "images/real/r6-decoction1.webp",
-   "cat": "herb",
-   "cat_ko": "약제실",
-   "alt": "탕전기가 놓인 원내 탕전실",
-   "w": 1600,
-   "h": 1200,
-   "masked": false
-  },
-  {
-   "name": "r6-herb-fridge1",
-   "src": "images/real/r6-herb-fridge1.webp",
-   "cat": "herb",
-   "cat_ko": "약제실",
-   "alt": "약재 냉장고와 탕전 솥",
-   "w": 1600,
-   "h": 1200,
-   "masked": false
-  },
-  {
-   "name": "r6-herb-fridge2",
-   "src": "images/real/r6-herb-fridge2.webp",
-   "cat": "herb",
-   "cat_ko": "약제실",
-   "alt": "약재 냉장 보관장과 탕전 솥",
-   "w": 1200,
-   "h": 1600,
-   "masked": false
-  },
-  {
-   "name": "r6-decoction2",
-   "src": "images/real/r6-decoction2.webp",
-   "cat": "herb",
-   "cat_ko": "약제실",
-   "alt": "유리 추출기와 탕전 장비",
-   "w": 1200,
-   "h": 1600,
-   "masked": false
-  },
-  {
    "name": "r6-decoction-scale",
    "src": "images/real/r6-decoction-scale.webp",
    "cat": "herb",
@@ -1182,16 +932,6 @@
    "masked": false
   },
   {
-   "name": "r6-entrance-glass",
-   "src": "images/real/r6-entrance-glass.webp",
-   "cat": "exterior",
-   "cat_ko": "오시는 길",
-   "alt": "유리문 너머로 보이는 한의원 입구",
-   "w": 1600,
-   "h": 1200,
-   "masked": false
-  },
-  {
    "name": "r6-sign-snow",
    "src": "images/real/r6-sign-snow.webp",
    "cat": "exterior",
@@ -1221,5 +961,36 @@
    "h": 1200,
    "masked": false
   }
- ]
+ ],
+ "_제외": {
+  "이유": "다우리한의원(다른 한의원) 사진 — 원장님 12/06 확인. 회색 바닥·유리 칸막이 실내, 금색 침상보, 회색 벽 탕전실. 다시 넣지 말 것",
+  "사진": [
+   "r5-new-room-glass",
+   "r5-new-bed-room-2",
+   "r5-new-hall",
+   "r5-new-consult",
+   "r5-new-consult-door",
+   "r5-new-hall-2",
+   "r5-new-bed-hall",
+   "r5-curtain-beds-2",
+   "r5-new-exam-device",
+   "r5-herb-fridge-2",
+   "r5-herb-prep",
+   "r5-herb-prep-2",
+   "r5-herb-prep-3",
+   "r6-spine-chart",
+   "r6-consult-gray",
+   "r6-hall-glass",
+   "r6-exam-room",
+   "r6-chuna-blue",
+   "r6-heat-beds",
+   "r6-bed-curtain",
+   "r6-bed-row",
+   "r6-decoction1",
+   "r6-herb-fridge1",
+   "r6-herb-fridge2",
+   "r6-decoction2",
+   "r6-entrance-glass"
+  ]
+ }
 }

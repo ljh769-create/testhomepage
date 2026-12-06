@@ -815,7 +815,7 @@ REAL_ASSIGN = {}
 # 분류 사진이 적을 때 함께 돌려 쓰는 한의원 공간·상담 사진(실제 사진)
 REAL_EXTRA = ["room-hall1", "room-hall2", "room-bed-hall", "room-therapy1", "room-therapy2", "room-consult1", "room-consult2",
               "room-consult3", "room-desk", "consult", "consult-tablet", "explain-model", "doc-library", "doc-room",
-              "r6-consult-ultra2-sm", "r6-chuna-ultra-sm", "r6-therapy-pair-sm", "r6-bed-row-sm", "r6-heat-beds-sm", "r6-hall-glass-sm"]  # 12/05 원장님 사진
+              "r6-consult-ultra2-sm", "r6-chuna-ultra-sm", "r6-therapy-pair-sm"]  # 12/05 원장님 사진
 
 
 def real_pool(cat):
@@ -993,23 +993,23 @@ REAL_BY_CAT = {"pain": _P + ["explain-xray", "explain-spine"], "chuna": _P + ["d
                "skin": ["consult", "nose-check", "room-consult2", "consult-tablet"], "local": _T + ["room-entrance", "room-hall1"]}
 
 # 2026-12-05 원장님 제공 실사진(tools/prep_real3.py, content/real_photos.json) — 가로 사진만 분류별로 더한다(대표 그림 자리가 가로라서)
-_R5 = {"pain": ["r5-director-spine-model", "r6-spine-chart-sm", "r6-consult-ultra2-sm", "r6-wst-table-sm"],
-       "chuna": ["r6-wst-table-sm", "r5-director-spine-model", "r6-spine-chart-sm", "r6-chuna-blue-sm", "r6-consult-ultra2-sm"],
+_R5 = {"pain": ["r5-director-spine-model", "r6-consult-ultra2-sm", "r6-wst-table-sm"],
+       "chuna": ["r6-wst-table-sm", "r5-director-spine-model", "r6-consult-ultra2-sm"],
        "accident": ["r5-director-spine-model", "r5-consult-room-d", "r5-director-consult"],
-       "shockwave": ["r6-rehab-chairs-sm", "r6-heat-beds-sm", "r5-bed-room-curtain"],
+       "shockwave": ["r6-rehab-chairs-sm", "r5-bed-room-curtain"],
        "ultrasound": ["r6-consult-ultra1-sm", "r5-consult-room-d", "r5-consult-room-f"],
        "diagnosis": ["r5-director-consult", "r5-director-office-pc", "r5-consult-room-f"],
-       "first-visit": ["r6-reception-sm", "r5-front-desk", "r5-new-hall", "r6-consult-gray-sm", "r5-director-consult", "r6-bed-row-sm"],
-       "herbal": ["r6-decoction1-sm", "r6-herb-fridge1-sm", "r5-herb-prep-3", "r5-director-herb-room", "r5-gongjin-check", "r5-gongjin-wrap-2"],
-       "digestion": ["r5-director-consult", "r5-director-herb-room", "r6-decoction1-sm"],
-       "metabolic": ["r5-director-consult", "r5-director-office-pc", "r6-herb-fridge1-sm"],
-       "respiratory": ["r5-director-consult", "r5-new-consult"], "insomnia": ["r6-bed-row-sm", "r5-curtain-beds-2", "r5-new-bed-hall", "r5-director-consult"],
-       "mental": ["r5-director-consult", "r5-curtain-beds-2", "r5-new-consult"], "neuro": ["r6-spine-chart-sm", "r5-director-spine-model", "r5-director-office-pc"],
-       "women": ["r5-director-consult", "r5-new-bed-hall", "r6-bed-row-sm"], "pediatric": ["r5-director-consult", "r5-new-consult"],
-       "skin": ["r5-director-consult", "r5-new-consult"], "local": ["r5-street-snow", "r6-sign-alley-sm", "r6-sign-night-sm", "r6-reception-sm", "r5-front-desk"]}
+       "first-visit": ["r6-reception-sm", "r5-front-desk", "r5-director-consult"],
+       "herbal": ["r5-director-herb-room", "r5-gongjin-check", "r5-gongjin-wrap-2"],
+       "digestion": ["r5-director-consult", "r5-director-herb-room"],
+       "metabolic": ["r5-director-consult", "r5-director-office-pc"],
+       "respiratory": ["r5-director-consult"], "insomnia": ["r5-director-consult"],
+       "mental": ["r5-director-consult"], "neuro": ["r5-director-spine-model", "r5-director-office-pc"],
+       "women": ["r5-director-consult"], "pediatric": ["r5-director-consult"],
+       "skin": ["r5-director-consult"], "local": ["r5-street-snow", "r6-sign-alley-sm", "r6-sign-night-sm", "r6-reception-sm", "r5-front-desk"]}
 for _k, _v in _R5.items():
     REAL_BY_CAT[_k] = list(dict.fromkeys(REAL_BY_CAT.get(_k, []) + _v))
-REAL_EXTRA += [n for n in ["r6-reception-sm", "r5-front-desk", "r5-new-hall", "r6-bed-row-sm", "r5-new-bed-hall", "r5-consult-room-d", "r5-director-consult", "r5-director-office-smile"] if n not in REAL_EXTRA]
+REAL_EXTRA += [n for n in ["r6-reception-sm", "r5-front-desk", "r5-consult-room-d", "r5-director-consult", "r5-director-office-smile"] if n not in REAL_EXTRA]
 
 
 try:
@@ -1509,7 +1509,7 @@ R5_SUB = {  # 2026-12-05 원장님 제공 실사진: 단독 페이지 아래에 
     "visit.html": [("오시는 길에 보이는 안내판", "한의원 앞 골목에 '3F' 안내판과 간판이 있습니다. 낮과 밤, 눈 온 날의 실제 모습입니다.",
                     ["r5-sign-street", "r6-sign-alley", "r6-sign-night", "r5-sign-night-2", "r5-street-snow", "r6-sign-snow"])],
     "first.html": [("처음 오시면 보게 되는 공간", "접수 공간과 진료실, 치료실, 화장실까지 실제 원내 사진입니다. 오시기 전에 분위기를 미리 살펴보세요.",
-                    ["r6-reception", "r5-front-desk", "r5-new-hall", "r5-consult-room-d", "r6-bed-row", "r6-therapy-twin", "r6-rehab-chairs", "r6-restroom"])],
+                    ["r6-reception", "r5-front-desk", "r5-consult-room-d", "r6-therapy-twin", "r6-rehab-chairs", "r6-restroom"])],
 }
 
 
@@ -1683,8 +1683,8 @@ def build_herbroom():
                 ("r3-herb-gift-box-1.webp", "한의원 로고가 찍힌 한약 상자", 1600, 1235),
                 ("r3-herb-gift-wrap-1.webp", "금색 보자기로 싼 한약 꾸러미", 1600, 993),
                 ("r3-herb-gift-wrap-2.webp", "보자기로 싼 한약 꾸러미", 1600, 1200)], "") + "</div>"
-            "<h2>탕전실과 약재 냉장고</h2><p>약재는 냉장고에 나누어 보관하고, 처방이 정해지면 원내 탕전실에서 달입니다.</p><div class='gallery'>"
-            + r5_figs(["r6-decoction1", "r6-decoction2", "r6-decoction-scale", "r6-herb-fridge1", "r5-herb-prep", "r5-herb-prep-3", "r5-herb-pouch"]) + "</div>"
+            "<h2>원내 탕전</h2><p>약재는 냉장고에 나누어 보관하고, 처방이 정해지면 원내 탕전실에서 달입니다.</p><div class='gallery'>"
+            + r5_figs(["r6-decoction-scale", "r5-herb-pouch"]) + "</div>"
             "<p>한약은 진단과 상담을 거친 뒤에 처방합니다. 복용 중인 약이 있으면 꼭 알려 주세요. 문의 02-815-7510</p>"
             "<h2>한약에 대해 더 읽어 보기</h2><ul>"
             "<li><a data-link-location='herbroom_more' href='gongjindan.html'>공진단 이야기 — 대표원장이 설명하는 공진단</a></li>"

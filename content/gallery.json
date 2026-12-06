@@ -83,30 +83,6 @@
   "kb": 133
  },
  {
-  "src": "images/real/r6-spine-chart.webp",
-  "alt": "진료실에 걸린 척추·신경 해부도",
-  "cat": "진료 공간",
-  "kb": 174
- },
- {
-  "src": "images/real/r6-consult-gray.webp",
-  "alt": "해부도와 초음파 장비가 있는 진료실",
-  "cat": "진료 공간",
-  "kb": 102
- },
- {
-  "src": "images/real/r6-hall-glass.webp",
-  "alt": "유리 칸막이 진료실이 이어진 복도",
-  "cat": "진료 공간",
-  "kb": 128
- },
- {
-  "src": "images/real/r6-exam-room.webp",
-  "alt": "검사 장비가 놓인 검사실",
-  "cat": "진료 공간",
-  "kb": 93
- },
- {
   "src": "images/clinic-therapy1.jpg",
   "alt": "추나 치료대와 초음파 진단 장비가 있는 치료실",
   "cat": "치료실",
@@ -185,30 +161,6 @@
   "kb": 107
  },
  {
-  "src": "images/real/r6-chuna-blue.webp",
-  "alt": "추나 테이블이 놓인 작은 치료실",
-  "cat": "치료실",
-  "kb": 52
- },
- {
-  "src": "images/real/r6-heat-beds.webp",
-  "alt": "온열 치료 장비와 침상",
-  "cat": "치료실",
-  "kb": 128
- },
- {
-  "src": "images/real/r6-bed-curtain.webp",
-  "alt": "커튼으로 나뉜 침상과 치료 장비",
-  "cat": "치료실",
-  "kb": 130
- },
- {
-  "src": "images/real/r6-bed-row.webp",
-  "alt": "커튼으로 나뉜 침상이 이어진 치료실",
-  "cat": "치료실",
-  "kb": 124
- },
- {
   "src": "images/clinic-herbroom.jpg",
   "alt": "한약재를 보관하고 준비하는 약제실",
   "cat": "약제실",
@@ -244,30 +196,6 @@
   "src": "images/real/r4-herb-cabinet.webp",
   "alt": "지실·산사·감초·소목 등 한약재를 담아 둔 진열장",
   "cat": "약제실"
- },
- {
-  "src": "images/real/r6-decoction1.webp",
-  "alt": "탕전기가 놓인 원내 탕전실",
-  "cat": "약제실",
-  "kb": 108
- },
- {
-  "src": "images/real/r6-herb-fridge1.webp",
-  "alt": "약재 냉장고와 탕전 솥",
-  "cat": "약제실",
-  "kb": 87
- },
- {
-  "src": "images/real/r6-herb-fridge2.webp",
-  "alt": "약재 냉장 보관장과 탕전 솥",
-  "cat": "약제실",
-  "kb": 95
- },
- {
-  "src": "images/real/r6-decoction2.webp",
-  "alt": "유리 추출기와 탕전 장비",
-  "cat": "약제실",
-  "kb": 150
  },
  {
   "src": "images/real/r6-decoction-scale.webp",
@@ -431,12 +359,6 @@
   "kb": 232
  },
  {
-  "src": "images/real/r6-entrance-glass.webp",
-  "alt": "유리문 너머로 보이는 한의원 입구",
-  "cat": "오시는 길",
-  "kb": 79
- },
- {
   "src": "images/real/r6-sign-snow.webp",
   "alt": "눈 덮인 길가의 한의원 3층 안내 간판",
   "cat": "오시는 길",
@@ -460,28 +382,8 @@
   "cat": "진료 공간"
  },
  {
-  "src": "images/real/r5-new-hall.webp",
-  "alt": "유리 칸막이 복도와 대기 공간",
-  "cat": "진료 공간"
- },
- {
-  "src": "images/real/r5-new-bed-hall.webp",
-  "alt": "침상이 놓인 밝은 치료실",
-  "cat": "진료 공간"
- },
- {
   "src": "images/real/r5-consult-room-d.webp",
   "alt": "진료 책상·초음파·추나대가 있는 진료실 전경",
-  "cat": "진료 공간"
- },
- {
-  "src": "images/real/r5-new-consult.webp",
-  "alt": "책장이 있는 새 상담실",
-  "cat": "진료 공간"
- },
- {
-  "src": "images/real/r5-curtain-beds-2.webp",
-  "alt": "조용한 커튼 침상 구역",
   "cat": "진료 공간"
  },
  {
@@ -489,16 +391,6 @@
   "alt": "원내 혈액 검사 장비(당화혈색소 검사기와 자동 혈구 분석기)",
   "cat": "진료 공간",
   "kb": 92
- },
- {
-  "src": "images/real/r5-herb-prep-3.webp",
-  "alt": "약제실 전경",
-  "cat": "약제실"
- },
- {
-  "src": "images/real/r5-herb-prep.webp",
-  "alt": "약재 냉장고와 달임 솥이 있는 약제실",
-  "cat": "약제실"
  },
  {
   "src": "images/real/r5-street-snow.webp",

@@ -363,7 +363,7 @@ NAV = [
     ("진료 방식", "first.html", [("처음 오시나요?", "first.html"), ("진맥 이야기", "pulse.html"), ("우리가 말하는 회복", "about.html#recovery"),
                                ("침 치료·사암침", "acupuncture.html"), ("교정추나", G + "chuna/chuna-correction-guide.html"),
                                ("체외충격파", G + "shockwave/shockwave-guide.html"), ("초음파 진단", G + "ultrasound/ultrasound-guide.html"),
-                               ("인바디 이야기", "inbody.html"), ("공진단 이야기", "gongjindan.html"), ("원내 탕전 기록", "herbal-room.html"),
+                               ("인바디 이야기", "inbody.html"), ("공진단 이야기", "gongjindan.html"), ("원내 탕전 기록", "herbal-room.html"), ("방문진료", "homevisit.html"),
                                ("다시 오시나요?", "again.html"), ("나의 회복지도", "again.html#map"), ("자주 묻는 질문", "faq.html")]),
     ("건강 칼럼", G + "index.html", [("한방가이드 전체", G + "index.html"), ("오늘의 리듬", "today.html"),
                                    ("원장 칼럼: 두 손목 이야기", "column-pulse.html"), ("원장 칼럼: 낙상과 걷기", "column-fall-walking.html"),
@@ -1326,7 +1326,7 @@ def build_sitemap(posts):
         print("[안내] site.json 의 base_url 이 비어 있어 sitemap.xml 은 만들지 않았습니다.")
         return
     urls = [("", TODAY, "1.0"), ("today.html", TODAY, "0.9"), ("sleep.html", TODAY, "0.9"), ("diet.html", TODAY, "0.9"), ("gallery.html", TODAY, "0.7"), ("videos.html", TODAY, "0.7"),
-            ("about.html", TODAY, "0.8"), ("first.html", TODAY, "0.8"), ("again.html", TODAY, "0.7"), ("faq.html", TODAY, "0.8"), ("visit.html", TODAY, "0.9"), ("network.html", TODAY, "0.6"), ("lectures.html", TODAY, "0.7"), ("herbal-room.html", TODAY, "0.7"), ("pulse.html", TODAY, "0.8"), ("column-pulse.html", TODAY, "0.7"), ("gongjindan.html", TODAY, "0.8"), ("inbody.html", TODAY, "0.7"), ("explain.html", TODAY, "0.7"), ("column-fall-walking.html", TODAY, "0.7"), ("column-keep-health.html", TODAY, "0.7"), ("acupuncture.html", TODAY, "0.8"), ("treatments.html", TODAY, "0.9"), ("doctor-lee.html", TODAY, "0.8"), ("doctor-jo.html", TODAY, "0.7"), ("doctor-jeong.html", TODAY, "0.6"), ("privacy.html", TODAY, "0.3"), ("terms.html", TODAY, "0.3"),
+            ("about.html", TODAY, "0.8"), ("first.html", TODAY, "0.8"), ("again.html", TODAY, "0.7"), ("faq.html", TODAY, "0.8"), ("visit.html", TODAY, "0.9"), ("network.html", TODAY, "0.6"), ("lectures.html", TODAY, "0.7"), ("herbal-room.html", TODAY, "0.7"), ("homevisit.html", TODAY, "0.7"), ("pulse.html", TODAY, "0.8"), ("column-pulse.html", TODAY, "0.7"), ("gongjindan.html", TODAY, "0.8"), ("inbody.html", TODAY, "0.7"), ("explain.html", TODAY, "0.7"), ("column-fall-walking.html", TODAY, "0.7"), ("column-keep-health.html", TODAY, "0.7"), ("acupuncture.html", TODAY, "0.8"), ("treatments.html", TODAY, "0.9"), ("doctor-lee.html", TODAY, "0.8"), ("doctor-jo.html", TODAY, "0.7"), ("doctor-jeong.html", TODAY, "0.6"), ("privacy.html", TODAY, "0.3"), ("terms.html", TODAY, "0.3"),
             ("guide/index.html", max([p["updated"] for p in posts] or [TODAY]), "0.9")]
     urls += [(f"guide/{c}/index.html", max(p["updated"] for p in posts if p["category"] == c), "0.7")
              for c in CATS if any(p["category"] == c for p in posts)]
@@ -1836,6 +1836,60 @@ def build_column_pulse():
                                             hero=hero_html(0, "diagnosis", title, "원장 칼럼 · 대표원장 이종호", False, img="real/pulse-director-consult-1.webp")))
 
 
+HOMEVISIT_FAQ = [
+    ("방문진료는 어떻게 신청하나요?",
+     "02-815-7510으로 전화해 주세요. 어르신의 상태와 주소, 드시는 약을 여쭙고 방문할 수 있는 날을 함께 정합니다."),
+    ("어느 지역까지 오시나요?",
+     "한의원과의 거리와 그날 진료 일정에 따라 정합니다. 전화로 주소를 알려 주시면 방문할 수 있는지 바로 안내해 드립니다."),
+    ("비용과 건강보험 적용은 어떻게 되나요?",
+     "어르신의 상황과 진료 내용에 따라 달라집니다. 전화 상담 때 미리 안내해 드리고, 방문 뒤에 따로 놀라시는 일이 없도록 하겠습니다."),
+    ("보호자가 꼭 함께 있어야 하나요?",
+     "꼭 그래야 하는 것은 아니지만, 평소 모습을 잘 아는 가족이 함께 계시면 이야기가 훨씬 정확해집니다."),
+    ("한의원에서 받던 진료를 집에서 이어서 받을 수 있나요?",
+     "한의원에 다니시다가 거동이 어려워지신 경우라면 지난 진료 기록을 보고 이어서 살펴 드립니다. 전화로 먼저 말씀해 주세요."),
+]
+
+
+def build_homevisit():
+    """방문진료 안내(homevisit.html). 2026-12-06 원장님: '합니다. 방문진료' + 왕진 사진 환자 동의 확인.
+    지역·비용·보험 적용 같은 세부는 원장님 확인 전이라 쓰지 않고 전화 안내로 둔다."""
+    body = ("<nav class='crumbs'><a href='index.html'>홈</a> › <a href='first.html'>진료 방식</a> › 방문진료</nav>"
+            "<p>거동이 불편해 한의원까지 오시기 어려운 분께는 원장이 직접 댁으로 찾아갑니다. "
+            "계단 몇 칸, 버스 한 정거장이 버거운 날에도 진료는 이어져야 한다고 생각합니다.</p>"
+            "<h2>이런 경우에 문의해 주세요</h2><ul>"
+            "<li>다리나 허리가 불편해 혼자 바깥에 나오시기 어려울 때</li>"
+            "<li>입원했다가 퇴원한 뒤 아직 외출이 힘드실 때</li>"
+            "<li>모시고 올 가족이 없거나, 모시고 오는 일이 어르신께 더 힘들 때</li>"
+            "<li>한의원에 다니시다가 몸이 불편해져 발걸음이 끊기셨을 때</li></ul>"
+            "<h2>신청은 전화 한 통으로</h2><ol>"
+            "<li>02-815-7510으로 전화해 주세요.</li>"
+            "<li>어르신의 상태, 주소, 드시는 약을 여쭙습니다.</li>"
+            "<li>방문할 수 있는지와 날짜, 비용을 미리 알려 드립니다.</li>"
+            "<li>약속한 날 원장이 댁으로 찾아갑니다.</li></ol>"
+            "<h2>댁에서는 이렇게 진료합니다</h2>"
+            "<p>한의원에서와 같습니다. 먼저 이야기를 듣고 맥을 짚습니다. 아픈 곳은 손으로 만져 보고, 팔과 다리, 어깨와 무릎이 어디까지 움직이는지 함께 확인합니다. "
+            "앉아 계시든 누워 계시든 편한 자세 그대로 괜찮습니다. 진찰 뒤 필요한 치료는 그 자리에서 하고, 다음 방문까지 생활에서 챙기실 것을 말씀드립니다.</p>"
+            "<h2>방문진료 모습</h2><div class='gallery'>"
+            + r5_figs(["r5-homevisit-hands", "r5-homevisit-talk", "r5-homevisit-knee", "r5-homevisit-arms", "r5-homevisit-shoulder", "r5-homevisit-sofa",
+                       "r5-homevisit-leg", "r5-homevisit-arm", "r5-homevisit-floor", "r5-homevisit-mat", "r5-homevisit-stretch"]) + "</div>"
+            "<p class='note'>사진은 환자분과 가족의 동의를 받아 싣습니다.</p>"
+            "<h2>미리 챙겨 두시면 좋은 것</h2><ul>"
+            "<li>지금 드시는 약 봉투나 약 이름 목록</li>"
+            "<li>최근 병원 검사 결과지나 진단서가 있다면 그것</li>"
+            "<li>누우실 수 있는 요나 매트 한 자리</li>"
+            "<li>평소 모습을 잘 아는 가족(가능하면)</li></ul>"
+            "<section class='faqblock'><h2>자주 묻는 질문</h2>"
+            + "".join(f"<details class='qa'><summary>{E(q)}</summary><p>{E(a)}</p></details>" for q, a in HOMEVISIT_FAQ) + "</section>"
+            "<p>한의원으로 오실 수 있는 분은 <a data-link-location='homevisit_first' href='first.html'>처음 오시나요?</a>와 "
+            "<a data-link-location='homevisit_visit' href='visit.html'>예약·오시는 길</a>을 보세요. 문의 02-815-7510</p>"
+            f"<p class='note'>감수: {E(CFG['clinic_name'])} 대표원장 이종호(한의사) · 마지막 확인 {TODAY} · 일반적인 건강 정보이며 진단·치료를 대신하지 않습니다.</p>")
+    desc = ("상도역 좋은꿈참사랑한의원 방문진료 안내입니다. 거동이 불편해 오시기 어려운 분께 원장이 댁으로 찾아가 진맥하고 진료합니다. "
+            "신청 방법, 준비할 것, 실제 방문진료 사진을 담았습니다.")
+    faq_ld = clinic_ld("homevisit.html", f"방문진료 안내 | {CFG['clinic_name']}", desc, "faq", {"mainEntity": faq_entities(body)})
+    write(ROOT / "homevisit.html", shell(f"방문진료 — 원장이 댁으로 찾아갑니다 | {CFG['clinic_name']}", desc, 0, body, faq_ld, "homevisit.html", "website",
+                                        hero=hero_html(0, "first-visit", "방문진료", "오시기 어려우면 저희가 찾아갑니다", False, img="real/r5-homevisit-talk.jpg")))
+
+
 def build_gongjindan():
     """공진단 이야기(gongjindan.html): 원장님 1인칭 공진단 전용 안내(유래·구성·세 가지 공진단·사향·연구·복용·주의·FAQ). 가격 없음."""
     title = "공진단 이야기"
@@ -2303,6 +2357,7 @@ def main():
     build_pulse()
     build_column_pulse()
     build_gongjindan()
+    build_homevisit()
     build_inbody()
     build_explain(posts)
     build_lecture_columns()

@@ -9,9 +9,9 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
-- 자동 실행(맥미니) · 12/07 06:55 · 오늘 발행 확인 + 조회 상위 글 1편 정리·검수 · content/posts, images/info, content/body-images.json
 
 ## 최근 끝낸 일
+- 12/07 06:55 자동 실행(맥미니, Sonnet 5.5, 서브에이전트 4 순차, Opus 0): 수험생 몰아 먹기(검수 86)·갱년기 감정 기복(85) 보강, **본문 그림 누락 고침**(주문서 '## ' 표기 탓에 공개 34편·예약 168편이 0장 → build.py). 점검·400점 통과, **로컬 main 커밋만(미배포, 앞선 06시대 커밋 포함)** — 08:36 뒤 worktree 를 main 에서 만들어 tools/wt_deploy.sh(COAUTHOR 는 Sonnet) → push_gate done → indexnow → 그림 수 확인(sleep-and-metabolism 3장). 다음: accident-before-settlement-checklist 1편, 예약 글 그림 눈 점검(뒤쪽 132편). 글 길이는 원장님 답(텔레그램) 전까지 크게 줄이지 말 것.
 - 12/07 06:33 자동 실행(맥미니, Sonnet 5.5, 서브에이전트 4 순차, Opus 0): prepare-medication-list(검수 86)·how-to-keep-sleep-diary(85) 압축·보강. **주의: 글의 소제목을 바꾸면 content/body-images.json 의 before 가 안 맞아 본문 그림이 빠집니다** — 압축 글 3편(복용 약·초음파·추나)에서 10장 되살림. 빌드 뒤 `<figure class='bodyimg'` 수를 사이트와 비교할 것. 점검·400점 통과, **로컬 main 커밋만(미배포)** — 08:36 뒤 main 에서 worktree 만들어 tools/wt_deploy.sh(COAUTHOR 는 Sonnet) → push_gate done → indexnow.
 - 12/07 06:06 자동 실행(맥미니, Sonnet 5.5, 서브에이전트 4 순차, Opus 0): ultrasound-guide(겹친 말 압축·연구 추가, 검수 85→90)·noryangjin-chuna-before-first-self-check(압축·금기/위험 안내, 81→90) + 안내 그림 2장 수정, 대사 잇는 글 3편(혈액검사·소화·통증) 안내 그림 새로 추가(공개 글 안내 그림 빠짐 0). 빌드(발행 1,259)·링크 0·ad·400점 통과. **로컬 main 에 커밋만(미배포, 앞선 06시대 커밋 포함)** — 08:36 뒤 worktree 를 main 에서 만들어 tools/wt_deploy.sh(COAUTHOR 는 Sonnet), 푸시 뒤 push_gate done·indexnow, 메인 폴더 맞추기. 다음: prepare-medication-list, how-to-keep-sleep-diary 한 편씩. 이미 긴 글은 늘리지 말고 겹침부터 덜 것.
 - 12/07 06시대 자동 실행(맥미니, Sonnet 5.5, 서브에이전트 3 순차, Opus 0): 12/06 21시대에 검수 전 끊긴 사상체질 글(sasang-constitution-overview) 보강분을 마무리(검수 82→반영), 갱년기 글(menopause-transition) 보강(검수 85→반영). 점검·400점 통과. **메인 폴더를 origin 에 맞춤(갈라짐·미커밋 197건 해소, 남은 미추적은 naver-blog 원고 등)** — 글 커밋은 로컬 main 에 있고 푸시 관문(08:36 무렵) 열리면 배포(생성 html 은 커밋 안 함: worktree 를 main 에서 만들어 tools/wt_deploy.sh, 푸시 뒤 push_gate done·indexnow). 백업 refs/hanui-backup/*-20261207-0600. 다음: 조회 상위 중 메모 없는 ultrasound-guide, noryangjin-chuna-before-first-self-check 한 편씩.
@@ -26,7 +26,6 @@
 - 12/07 03시대(두 번째) 자동 실행(맥미니, Sonnet 5.5, 서브에이전트 0, Opus 0): 점검만 — gsc 노출 상위 25개 전부 보강 메모 있음, 지점 링크 후보·플레이스 문구 초안 이미 있음. 새 보강 대상 없음, 푸시 관문 닫힘이라 로컬 커밋만.
 - 12/07 03시대 자동 실행(맥미니, Sonnet 5.5, 서브에이전트 0, Opus 0): 점검만 — 새 보강 대상 없음(월요일 표·GA4 원장님 할 일 기록 확인, 블로그 12/12~18 예약 완료 기록 확인). 데이터(홈 클릭 위치)가 쌓이면 홈 상담 클릭 개선 재개. 푸시 관문 닫힘이라 로컬 커밋만.
 - 12/07 03시대 자동 실행(맥미니, Sonnet 5.5, 서브에이전트 0, Opus 0): tools/ga4_views.py 에 클릭 위치별 집계(`_views.json` 의 cta_where) 추가 — cta_position 은 등록됨(자료 1건), link_location 은 GA4 맞춤 측정기준 등록 필요(원장님 할 일에 적음). 푸시 관문 닫힘이라 로컬 커밋만.
-- 12/07 03:03 자동 실행(맥미니, Sonnet 5.5, 서브에이전트 0, Opus 0): 점검만 — 로컬 HEAD worktree 빌드(발행 1,258·예정 805)·링크 0·final·ad_check·400점 전부 100. 드립 1,092편 전부 검수 장부에 있음(공개 막힘 없음). 대사 묶음·노출 상위 글 한 바퀴 끝, 새 보강 대상 없음(홈 클릭 위치 데이터 쌓이는 중). 푸시 관문 닫힘, 메인 폴더 타 세션 미커밋 197건이라 pull·푸시 안 함.
 - (12/07 정리) 이 구역은 최근 15건만 둡니다. 더 오래된 기록은 `git log -p -- tools/handoff.md` 로 봅니다(맥미니에는 content/research/handoff_archive_20261207.md 사본).
 
 ## 윈도우 PC만 할 수 있는 일

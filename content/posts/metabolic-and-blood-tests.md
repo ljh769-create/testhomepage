@@ -224,6 +224,7 @@ summary: 당화혈색소·중성지방·콜레스테롤·간 수치·신장 수�
 - [건강검진 혈액검사 결과지를 가져가면 무엇을 같이 보나요?](blood-test-results-bring-to-visit)
 - [건강검진에서 중성지방이 높다고 했을 때 무엇을 알아두면 좋을까요?](high-triglycerides)
 - [건강검진에서 간 수치(AST·ALT)가 높게 나왔을 때는 무엇을 나눠 살피나요?](high-liver-enzyme-ast-alt-guide)
+- [식후 더부룩함·역류·변비가 대사증후군 검진 수치와 같이 있을 때, 소화와 대사증후군은 어떻게 이어져 있나요?](metabolic-and-digestion)
 - [대사증후군·식욕 안내](/diet.html)
 
 ## 참고한 자료

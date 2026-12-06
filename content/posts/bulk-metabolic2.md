@@ -1718,6 +1718,7 @@ summary: 짧은 잠과 밤 식사, 코골이, 야간 근무가 식욕·혈당·�
 ## 함께 읽으면 좋은 글
 
 - [대사증후군과 통증은 어떻게 이어져 있나요?](metabolic-and-pain)
+- [식후 더부룩함·역류·변비가 대사증후군 검진 수치와 같이 있을 때, 소화와 대사증후군은 어떻게 이어져 있나요?](metabolic-and-digestion)
 - [야식을 끊기 어려울 때는 어떤 점을 먼저 살펴보나요?](late-night-eating)
 - [잠과 컨디션을 위해 식사 시간과 목욕부터 바꾸라는 이유는 뭔가요?](meal-time-walk-warm-bath-routine)
 - [코를 크게 골고 자다가 숨이 멎는 것 같을 때는 어떻게 하나요?](snoring-sleep-apnea)

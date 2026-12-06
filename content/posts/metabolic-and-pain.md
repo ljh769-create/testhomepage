@@ -178,6 +178,7 @@ summary: 무릎·허리 통증과 체중, 어깨 굳음·발 저림과 혈당, �
 - [무릎이 아파 살을 빼라는 말을 들었는데 운동은 엄두가 나지 않을 때, 무엇부터 하나요?](../pain/knee-pain-weight-loss-eating-first.html)
 - [체중은 정상인데 인바디에서 근육량이 적게 나왔다면 무엇부터 살피나요?](inbody-muscle-low-weight-normal)
 - [당뇨 전단계·공복혈당장애라는 말을 들었을 때 무엇부터 살피나요?](prediabetes-blood-sugar)
+- [식후 더부룩함·역류·변비가 대사증후군 검진 수치와 같이 있을 때, 소화와 대사증후군은 어떻게 이어져 있나요?](metabolic-and-digestion)
 - [대사증후군·식욕 안내](/diet.html)
 
 ## 참고한 자료

@@ -123,6 +123,7 @@ summary: 오래 이어지는 소화 불편은 더부룩함·속쓰림·식후 �
 - [식사 뒤에 속이 더부룩한 것은 무엇 때문이고, 속쓰림과는 어떻게 다른가요?](bloating-after-meals)
 - [속쓰림과 신물이 오래 갈 때 어떤 점을 살펴보고, 언제 검사를 받아야 하나요?](heartburn-acid-reflux)
 - [속쓰림인지 더부룩함인지 헷갈릴 때는 어떤 말로 설명하면 좋을까요?](heartburn-or-fullness-words-to-describe)
+- [식후 더부룩함·역류·변비가 대사증후군 검진 수치와 같이 있을 때, 소화와 대사증후군은 어떻게 이어져 있나요?](metabolic-and-digestion)
 
 ::: faq
 Q: 만성 소화불량은 한의원에서 어떻게 살피나요?

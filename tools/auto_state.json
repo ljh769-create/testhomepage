@@ -555,6 +555,7 @@
   12
  ],
  "boost": {
+  "normal-weight-obesity-checkup": {"count": 1, "dates": ["2026-12-07"]},
   "abdominal-obesity-waist": {"count": 1, "dates": ["2026-12-07"]},
   "digestion-guide": {
    "count": 1,

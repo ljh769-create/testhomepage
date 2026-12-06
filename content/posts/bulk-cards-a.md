@@ -569,6 +569,7 @@ summary: 허리 통증이 되풀이될 때는 아픈 자리만이 아니라 엉�
 - [다친 적도 없는데 허리가 아플 때, 통증이라는 경고등은 어떻게 읽어야 하나요?](back-pain-warning-light-no-injury)
 - [몇 달·몇 년째 좋아졌다 나빠졌다를 반복하는 만성 요통은 어떻게 살피나요?](chronic-low-back-pain-recurring-guide)
 - [아침에 일어나면 허리가 뻣뻣한 것은 왜 그런가요?](morning-low-back-stiffness)
+- [무릎·허리가 아프면서 검진 수치도 걱정될 때, 대사증후군과 통증은 어떻게 이어져 있나요?](../metabolic/metabolic-and-pain.html)
 
 ::: faq
 Q: 허리가 아픈데 엉덩이는 왜 눌러 보나요?

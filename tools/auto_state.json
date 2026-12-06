@@ -1,5 +1,5 @@
 {
- "last_run": "12/07 07:2x 실행(Sonnet 5.5, 서브에이전트 8: 동시 최대 3, Opus 0): accident-before-settlement-checklist(검수 76→90)·prediabetes-meal-order(74→90) 보강, 예약 글 본문 그림 523장 점검·9장 제외, 티로 새 통화 8건(새 재료 거의 없음), 사고 글 보험 설명 점검·맞춤. 점검·400점 통과, 로컬 커밋(푸시 관문 08:36 무렵)",
+ "last_run": "12/07 07:2x 실행(Sonnet 5.5, 서브에이전트 7: 동시 최대 3, Opus 0): accident-before-settlement-checklist(검수 76→90)·prediabetes-meal-order(74→90) 보강, 예약 글 본문 그림 523장 점검·9장 제외, 티로 새 통화 8건(새 재료 거의 없음), 사고 글 보험 설명 점검·맞춤. 점검·400점 통과, 로컬 커밋(푸시 관문 08:36 무렵)",
  "last_task": "12/06 자동 실행(Sonnet 5.5, 서브에이전트 2, Opus 0): tired-vs-sleepy-how-to-tell 보강(검수 84→반영). 푸시 관문 닫힘이라 로컬 커밋만.",
  "last_note": "다음: ① 08:36 뒤 첫 실행이 배포(worktree 를 main 에서, tools/wt_deploy.sh, COAUTHOR Sonnet) → push_gate done → indexnow → 그림 수 확인(sleep-and-metabolism 3장) ② 글 보강 다음 후보: heartburn-acid-reflux 또는 대사 묶음의 hba1c-test-day-prep ③ 텔레그램 12/07 질문 답 반영 ④ 교통사고 hubs 에 4주·8주 안내 한 줄과 치료 흐름 글 링크(선택)",
  "days": {
@@ -3511,7 +3511,7 @@
  "last_check_haiku_20261205_1804": "저녁 자체평가 F: 진단 100/100/100/100, 빌드·링크·final·ad·local 통과, 관문 대기, 글 수정 없음",
  "last_check_haiku_20261205_1812": "12/05 18:12 자동 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 점검 — 빌드·링크 0(1,300쪽)·final 0·ad_check 차단 0·site_audit --local --compare 400점 하락 없음(100/100/100/100). GA4·서치콘솔 갱신. 다음 공개 12편 검수 기록 있음(검수 백로그 0). 조회 상위 글(before-sleep-reading 등)은 이미 1만자 이상이라 B5 보강 불필요, 보강 안 함. 푸시 관문 닫힘(2시간 18분 남음) → 미푸시 5커밋(상태 기록) 그대로 대기, 푸시 안 함.",
  "last_check_haiku_20261205_1825": "12/05 18:25 자동 실행(Haiku 5.5, auto_prompt 읽음, 서브에이전트 0·Opus 0): 점검만 — pull 새 변경 없음(자동 스태시 적용), build 발행 1,247·예정 812, 끊긴 링크 0(1,300쪽), final 0, ad_check 차단 0, local 400점 하락 없음, 실사이트 100/100/100/100. 노량진점은 바닥글·legalName 만. GA4·서치콘솔 자료 갱신. 드립 앞 12편 검수 기록 전부, 발행 1,247편 안내 그림 전부 있음. B6 12주제·B3 18섹션 완료 확인. 글 대량 수정·새 글 없음(Haiku 점검 규칙). 푸시 관문 닫힘(2시간 5분 남음)이라 푸시 안 함, 미푸시 커밋 누적. F(저녁 자체평가)는 오늘 18:0x 에 이미 함.",
- "last": "12/07 07:2x~07:5x",
+ "last": "12/07 07:21~07:46",
  "metabolic_bundle_done": [
   "1:diet.html"
  ],
@@ -3527,5 +3527,5 @@
  "run_1207_0606": "12/07 06:06 실행(Sonnet 5.5, 서브에이전트 4 순차(작성2·검수2), Opus 0): ultrasound-guide(검수 85→90)·noryangjin-chuna-before-first-self-check(81→90) 압축·보강, 빌드·링크 0·ad_check·400점 통과, 로컬 커밋(푸시 관문 닫힘). 티로 12/5~12/7 새 노트는 목록만 확인(통화·설교·개인 대화 제목, 정독 안 함)",
  "run_1207_0633": "12/07 06:33 실행(Sonnet 5.5, 서브에이전트 4 순차(작성2·검수2), Opus 0): prepare-medication-list(검수 86)·how-to-keep-sleep-diary(85) 압축·보강, 압축으로 빠지던 본문 그림 10장 위치 수정, 상태 파일 옛 기록 보관 이동. 점검·400점 통과, 로컬 커밋(푸시 관문 닫힘, 08:36 무렵)",
  "run_1207_0655": "12/07 06:55 실행(Sonnet 5.5, 서브에이전트 4 순차(작성2·검수2), Opus 0): skipping-meals-binge-at-night-student(검수 86)·menopause-mood-swings-depression-guide(85) 보강, 본문 그림 누락 고침(주문서 '## ' 표기 탓에 공개 34편·예약 168편 0장 → build.py 수정, 어색한 그림 5장 제외). 점검·400점 통과, 로컬 커밋(푸시 관문 08:36 무렵)",
- "run_1207_0725": "12/07 07:2x 실행(Sonnet 5.5, 서브에이전트 8: 동시 최대 3, Opus 0): accident-before-settlement-checklist(검수 76→90)·prediabetes-meal-order(74→90) 보강, 예약 글 본문 그림 523장 점검·9장 제외, 티로 새 통화 8건(새 재료 거의 없음), 사고 글 보험 설명 점검·맞춤. 점검·400점 통과, 로컬 커밋(푸시 관문 08:36 무렵)"
+ "run_1207_0725": "12/07 07:2x 실행(Sonnet 5.5, 서브에이전트 7: 동시 최대 3, Opus 0): accident-before-settlement-checklist(검수 76→90)·prediabetes-meal-order(74→90) 보강, 예약 글 본문 그림 523장 점검·9장 제외, 티로 새 통화 8건(새 재료 거의 없음), 사고 글 보험 설명 점검·맞춤. 점검·400점 통과, 로컬 커밋(푸시 관문 08:36 무렵)"
 }

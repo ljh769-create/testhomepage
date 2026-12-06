@@ -199,6 +199,7 @@ summary: 잠이 잘 오지 않을 때는 잠드는 데 걸리는 시간, 자다 
 - [잠들기까지 한 시간 넘게 걸릴 때 한의원에서는 무엇을 먼저 묻나요?](sleep-onset-difficulty)
 - [새벽에 자꾸 잠이 깨는 이유는 무엇이고, 어떤 점을 살펴보나요?](waking-at-dawn)
 - [수면제를 줄이고 싶을 때 무엇을 먼저 알아야 하나요?](reducing-sleeping-pills)
+- [잠이 부족하면 체중과 혈당에도 영향이 있나요?](../metabolic/sleep-and-metabolism.html)
 
 ::: faq
 Q: 불면은 한의원에서 어떻게 살피나요?

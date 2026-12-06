@@ -250,6 +250,7 @@ summary: 계단을 내려갈 때 무릎이 아픈 까닭, 난간·발 순서·�
 - [김장 때 바닥에 쪼그려 앉아 일한 뒤 허리와 무릎이 아프면](../pain/kimjang-squat-floor-work-low-back-knee.html)
 - [체외충격파는 어떤 진료이고, 어떤 통증에 어떻게 사용하나요?](../shockwave/shockwave-guide.html)
 - [50대에 계단을 오르내릴 때 무릎이 불안한 느낌이 들면 어떻게 대비하나요?](../pain/fifties-knee-stairs-uneasy-routine.html)
+- [무릎·허리가 아프면서 검진 수치도 걱정될 때, 대사증후군과 통증은 어떻게 이어져 있나요?](../metabolic/metabolic-and-pain.html)
 - [무릎에 물이 찼을 때 초음파로는 무엇을 확인할 수 있나요?](../ultrasound/ultrasound-knee-fluid.html)
 - [전신 체형 검사와 족저 검사는 무엇을 살피나요?](../chuna/body-posture-foot-exam-what-it-checks.html)
 

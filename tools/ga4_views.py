@@ -86,10 +86,29 @@ def main():
         a["engage_sec_per_view"] = round(sec / a["views"], 1) if a["views"] else 0
     for p in pages.values():
         p["cta"] = sum(p.get(e, 0) for e in CTA_EVENTS)
+    # 클릭 위치별(홈 상담 클릭 개선용). GA4 에 맞춤 측정기준으로 등록된 것만 조회되고, 없으면 건너뛴다.
+    cta_where = {}
+    for dim in ("customEvent:cta_position", "customEvent:link_location"):
+        try:
+            for row in report(tok, prop, {"dateRanges": rng,
+                                           "dimensions": [{"name": "pagePath"}, {"name": dim}, {"name": "eventName"}],
+                                           "metrics": [{"name": "eventCount"}],
+                                           "dimensionFilter": {"filter": {"fieldName": "eventName", "inListFilter": {"values": list(CTA_EVENTS)}}},
+                                           "limit": 5000}):
+                path, loc, ev = (x["value"] for x in row["dimensionValues"])
+                if loc in ("", "(not set)"):
+                    continue
+                if path == "/index.html":
+                    path = "/"
+                d = cta_where.setdefault(dim.split(":")[1], {}).setdefault(path, {})
+                d[f"{loc} · {ev}"] = d.get(f"{loc} · {ev}", 0) + int(row["metricValues"][0]["value"])
+        except urllib.error.HTTPError:
+            pass
     order = sorted(pages, key=lambda k: (-pages[k]["views"], k))
     out = {"generated": time.strftime("%Y-%m-%d %H:%M"), "days": days, "property": prop,
            "note": "GA4 최근 N일. views=조회, cta=카톡+예약+전화 클릭. 보강 순서는 views 순(auto_prompt 4-2-1), 문의 개선은 cta/views 비율로.",
            "by_views": [slug_of(k) for k in order if "/guide/" in k and slug_of(k) != "index"],   # 글만(분류 대표 페이지 제외)
+           "cta_where": cta_where,   # {측정기준: {경로: {"위치 · 이벤트": 횟수}}} — 비어 있으면 GA4 맞춤 정의 미등록
            "pages": {k: pages[k] for k in order}}
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     tv = sum(p["views"] for p in pages.values()); tc = sum(p["cta"] for p in pages.values())

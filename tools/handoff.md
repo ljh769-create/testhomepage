@@ -6,9 +6,9 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
-- 12/06 12:3x 맥미니 자동 실행(Sonnet 5.5, 서브에이전트 최대 3·Opus 0): summer-cold-food-diarrhea-stomach-upset 1편 보강(content/posts/bulk-disease-aq.md 그 글만, 조사 메모 content/research/ref/summer-cold-food-diarrhea-stomach-upset.md)
 
 ## 최근 끝낸 일
+- 12/06 12:5x 자동 실행(Sonnet 5.5, 서브에이전트 순차 2: 자료 조사·독립 검수, Opus 0): summer-cold-food-diarrhea-stomach-upset 1편 보강(성인 탈수 신호·소변 확인, 겨울 노로바이러스, 빙수 단맛·우유, 지사제 전 진료 기준, 식약처 보관 수치, 아이 경구수액, 찬 것과 설사의 연구 근거 한계로 문장 정정) → 검수 84점 지적 반영(재검수 없음), 조사 메모 content/research/ref/summer-cold-food-diarrhea-stomach-upset.md. 티로 본문은 권한 거부로 못 읽음. build·링크 0·final·ad_check·400점 통과. **12:3x 공유판 한 줄을 HEAD:main 으로 푸시해 로컬 보강 커밋 3개가 관문 없이 함께 배포됨**(사이트 정상 재확인, push_gate done 기록 — 12/06 15:3x 이후 열림). 이 글 보강은 로컬 커밋만.
 - 12/06 12:4x 자동 실행(Sonnet 5.5, 서브에이전트 순차 2: 자료 조사·독립 검수, Opus 0): hotel-unfamiliar-bed-sleep 1편 보강(첫날 밤 효과 연구와 반대 결과, 동·서쪽 시차, 2~3일 짧은 출장은 한국 시각 유지, 멜라토닌은 한국 전문의약품·직구 주의) → 검수 91점 지적 반영(재검수 없음), 조사 메모 content/research/ref/hotel-unfamiliar-bed-sleep.md. 티로 확인 못 함. build·링크 0·final·ad_check·400점 통과. 푸시 관문 닫힘이라 로컬 커밋만.
 - 12/06 12:1x 자동 실행(Sonnet 5.5, 서브에이전트 순차 3: 법령 확인 1·독립 검수 2, Opus 0): 교통사고 글 2편 보강(accident-insurance-treatment-flow, accident-discharge-heavy-body-joint-pain-check) — 사이트에 빠져 있던 4주 진단서·2026-09-10 이후 사고의 8주 검토(7주 서류) 기한. 검수 93점·95점 통과, build·링크 0·final·ad_check·400점 통과. 푸시 관문 닫힘이라 로컬 커밋만(맥미니 로컬, 아직 배포 전).
 - 12/06 11:3x 자동 실행(Sonnet 5.5, 서브에이전트 순차 2: 공공자료 읽기·독립 검수, Opus 0): barometric-pressure-weather-headache 1편 보강(진통제 고를 때 주의, 기압·편두통 문헌 고찰의 한계, 진료실에서 갈라 묻는 것·원장 '손님과 주인' 비유), 검수 84→90 통과(통과 뒤 남은 지적도 반영, 재검수 없음). build·링크 0·final·ad_check·400점 통과. 11:39 쌓인 커밋과 함께 배포, 실사이트 반영 확인.

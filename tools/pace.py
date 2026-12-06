@@ -280,7 +280,7 @@ def next_plan(s, w, w_reset, now):
             p["tier"], p["tier_t"] = new, now
     s["plan"] = p
     tier = 0 if w >= 98 and hours > 3 else p["tier"]   # 너무 일찍 100% 에 닿아 멈추지 않게
-    msg = f"이번 주 {w}%, 100%(금 03시)까지 시간당 {need:.2f}% 필요" + (f", 최근 {rate:.2f}%" if rate is not None else "") + f", 단계 {tier}"
+    msg = f"이번 주 {w}%, 100%(금 01시)까지 시간당 {need:.2f}% 필요" + (f", 최근 {rate:.2f}%" if rate is not None else "") + f", 단계 {tier}"
     return tier, msg
 
 

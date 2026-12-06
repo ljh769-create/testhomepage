@@ -3467,7 +3467,8 @@
    "dates": [
     "2026-12-06"
    ]
-  }
+  },
+  "cold-medicine-daytime-foggy-night-light-sleep": "12/07 보강, 검수 86"
  },
  "director_confirm_pending": [
   "원장님 확인: late-night-eating 의 '진료 늦게 마친 날 따뜻한 국물이 생각난다'는 원장님 개인 이야기 — 원천자료에서 확인 안 됨(해가 없어 둠)",
@@ -4080,5 +4081,6 @@
   "review": 89
  },
  "run_1206_2300": "Sonnet 5.5, 서브에이전트 2, Opus 0: before-sleep-reading 보강, 빌드·링크0·final·ad_check·400점 통과, 푸시 안 함(관문 닫힘)",
- "run_1206_2340": "12/06 23시대 Sonnet 5.5, 서브에이전트 2(조사·초안, 독립 검수 85→반영), Opus 0: heat-intolerance-easy-sweating-guide 1편 보강. 빌드·링크0·final·ad_check·400점 통과, 푸시 관문 닫힘이라 로컬 커밋만."
+ "run_1206_2340": "12/06 23시대 Sonnet 5.5, 서브에이전트 2(조사·초안, 독립 검수 85→반영), Opus 0: heat-intolerance-easy-sweating-guide 1편 보강. 빌드·링크0·final·ad_check·400점 통과, 푸시 관문 닫힘이라 로컬 커밋만.",
+ "run_1207_0100": "12/07 Sonnet 5.5, 서브에이전트 2, Opus 0: cold-medicine-daytime-foggy-night-light-sleep 1편 보강(검수 86), 빌드·링크0·final·ad_check·400점 통과, 푸시 관문 닫힘이라 로컬 커밋만"
 }

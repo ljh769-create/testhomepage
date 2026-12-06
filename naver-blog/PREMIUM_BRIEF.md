@@ -121,3 +121,5 @@ review: pending
 - `r6-gjd-done.jpg` (공진단) 위생복을 입고 완성된 환을 살피는 대표원장
 - `r6-director-early.jpg` (의료진) 개원 무렵(약 12년 전) 이종호 대표원장 스튜디오 프로필
 - `r6-director-desk-early.jpg` (의료진) 접수대 옆에 선 이종호 대표원장(옛 사진, 뒤 현수막 효능 문구 흐림)
+
+- photos/r6-blood-analyzer.jpg — 원내 혈액 검사 장비(마인드레이 BC-1800 자동 혈구 분석기). 대사증후군·혈액검사·빈혈 글용. 위 careSURE 기기는 용도 확인 전이라 캡션에 쓰지 않는다.

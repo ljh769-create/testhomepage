@@ -1,7 +1,7 @@
 {
  "run_1206_0730": "Haiku 점검: build·링크·final·ad_check 0, site_audit 전부 100, 푸시 관문 닫힘(1시간 8분)",
  "run_1206_0724": "Haiku 점검: build·링크·final·ad_check 0, site_audit 전부 100, 푸시 관문 닫힘",
- "last_run": "2026-12-07 05시대: 조회 9위 글 salty-food-blood-pressure 1편 보강(독립 검수 86점→지적 반영), 푸시 관문 닫힘이라 로컬 커밋만",
+ "last_run": "2026-12-07 05시대(두 번째): 조회 10위 글 facial-muscle-twitching 1편 보강(독립 검수 84점→지적 반영), 푸시 관문 닫힘이라 로컬 커밋만",
  "last_task": "12/06 자동 실행(Sonnet 5.5, 서브에이전트 2, Opus 0): tired-vs-sleepy-how-to-tell 보강(검수 84→반영). 푸시 관문 닫힘이라 로컬 커밋만.",
  "run_1055": "12/1 10:53~11:32 Sonnet 5.5, 서브에이전트 동시 최대 2개, Opus 0: 공개 글 교차 검수 366편(묶음 A~K, 고친 글 346), 교차 검수 남은 공개 글 274편(batch-L~U 목록 /tmp/hanui-auto-1055). 2/9~2/12 예정 글 20편 본문 그림 100장(눈 검수, 11장 다시 만들고 1장 잘라 냄). 합칠 때 일산화탄소 중독·기도 막힘의 119 안내가 약해진 두 곳을 되돌림. 티로 새 노트는 통화·회의뿐(제외 기록). 텔레그램 질문 17~21. build·링크 0·final·ad_check·400점 통과. 푸시 관문 닫힘(12:57 무렵) → 로컬 main 커밋만. 다음: 관문 열리면 pull --rebase → 빌드·점검 → push → push_gate done → IndexNow, 교차 검수 계속(남은 274), 그림 2/13부터, 18시 이후 F.",
  "last_note": "12/07 04시대 맥미니: palpitations-anxiety 보강(dd14fdd2a). 조회 상위 중 보강 메모 없는 글 남음: salty-food-blood-pressure, facial-muscle-twitching, ultrasound-guide, menopause-transition 등. 다음 실행은 그중 한 편.",

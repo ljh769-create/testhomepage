@@ -6,6 +6,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
+- 12/06 14:4x 자동 실행(맥미니, Sonnet 5.5·Opus 0): 대사 묶음 3번째 — 잇는 글 ⓑ 대사증후군과 수면장애: 기존 sleep-and-metabolism(content/posts/bulk-metabolic2.md 안 해당 글만) 끌어올리기 · content/research/ref/sleep-and-metabolism.md
 
 ## 최근 끝낸 일
 - 12/06 자동 실행(맥미니, Sonnet 5.5, 서브에이전트 순차 2: 조사·초안, 독립 검수, Opus 0): **대사 묶음 2번째 완료 — 잇는 글 ⓐ 대사증후군과 통증 새 글 1편**(metabolic-and-pain, 본문 약 8,300자, 11개 내부 링크, diet.html 에서 연결). 검수 90점, 고친 곳 5(침 효과 암시·후기체 문장, 추나 보험 문구, 링크 맺음 반복). 논문(Messier 2005·Shiri 2010·Zreik 2016·Choudhry 2016·Kendzerska 2018·Finan 2013)은 초록 요약까지만 대조, 원문 미열람. 어깨·당뇨·대사증후군과 통증을 한꺼번에 설명한 원장님 티로 노트는 없어 원장님 검토 필요. review_ledger 기록. build·링크 0·final·ad_check·400점 통과, 푸시 관문 닫힘(1시간 7분)이라 로컬 커밋 f7a848a16만. 다음: ⓑ 대사증후군과 수면장애(기존 sleep-and-metabolism 끌어올리기) → ⓒ 대사증후군과 혈액검사. 통증·수면 대표 글에서 이 글로 링크는 아직 안 함.

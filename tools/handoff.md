@@ -9,6 +9,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
+- 자동 실행(맥미니) · 12/07 06:55 · 오늘 발행 확인 + 조회 상위 글 1편 정리·검수 · content/posts, images/info, content/body-images.json
 
 ## 최근 끝낸 일
 - 12/07 06:33 자동 실행(맥미니, Sonnet 5.5, 서브에이전트 4 순차, Opus 0): prepare-medication-list(검수 86)·how-to-keep-sleep-diary(85) 압축·보강. **주의: 글의 소제목을 바꾸면 content/body-images.json 의 before 가 안 맞아 본문 그림이 빠집니다** — 압축 글 3편(복용 약·초음파·추나)에서 10장 되살림. 빌드 뒤 `<figure class='bodyimg'` 수를 사이트와 비교할 것. 점검·400점 통과, **로컬 main 커밋만(미배포)** — 08:36 뒤 main 에서 worktree 만들어 tools/wt_deploy.sh(COAUTHOR 는 Sonnet) → push_gate done → indexnow.

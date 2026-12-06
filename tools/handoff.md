@@ -9,6 +9,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
+- 12/06 23시대 자동 실행(맥미니, Sonnet 5.5): 노출 글 heat-intolerance-easy-sweating-guide(더위 못 참음·땀) 1편 보강 — 건드리는 파일: content/posts/bulk-disease-bd.md 의 해당 글, content/research/ref/heat-intolerance-easy-sweating-guide.md (23:07 시작)
 - 12/06 20:3x 자동 실행(맥미니): 노출 글 herbal-taste-difficult-tips 1편 보강 — content/posts/bulk-r11-c.md(해당 글 구간), content/research/ref/herbal-taste-difficult-tips.md (worktree /tmp/hanui-auto-2020/wt)
 
 ## 최근 끝낸 일

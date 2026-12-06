@@ -106,7 +106,10 @@ case "$AGENTS" in [1-6]) ;; *) AGENTS=2 ;; esac
 log "모델: $MODEL (생각 $EFF, 서브에이전트 ${AGENTS}개까지) · $(tail -1 "$PLAN_ERR")"; rm -f "$PLAN_ERR"
 PROMPT="$PROMPT 이번 실행의 사용량 조절(auto_prompt.md 의 서브에이전트 개수보다 우선): 동시에 띄우는 서브에이전트는 최대 ${AGENTS}개이고, Opus 모델은 쓰지 않는다."
 export CLAUDE_CODE_SUBAGENT_MODEL="$MODEL"
-if [ "$MODEL" = haiku ]; then OUT="$(claude -p "$PROMPT" --model haiku 2>&1)"; else OUT="$(claude -p "$PROMPT" --model sonnet --effort "$EFF" 2>&1)"; fi
+# 원장님 12/6 효율: 쓰지 않는 스킬 목록(요청마다 약 15k 토큰)을 빼고(--disable-slash-commands), 보조 작업 모델을 이번 단계 모델로 고정한다
+# (사용자 설정의 기본값 sonnet 이 Haiku 단계에서도 적용되지 않도록 --settings 로 덮어씀).
+CLAUDE_FLAGS=(--disable-slash-commands --settings "{\"env\":{\"CLAUDE_CODE_SUBAGENT_MODEL\":\"$MODEL\"}}")
+if [ "$MODEL" = haiku ]; then OUT="$(claude -p "$PROMPT" --model haiku "${CLAUDE_FLAGS[@]}" 2>&1)"; else OUT="$(claude -p "$PROMPT" --model sonnet --effort "$EFF" "${CLAUDE_FLAGS[@]}" 2>&1)"; fi
 ALL="$OUT"
 LAST="$(echo "$OUT" | grep -v '^[[:space:]]*$' | tail -3 | tr '\n' ' ' | cut -c1-400)"
 log "끝: $LAST"

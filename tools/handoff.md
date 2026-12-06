@@ -9,6 +9,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
+- 12/07 07:2x 자동 실행(맥미니, Sonnet 5.5): accident-before-settlement-checklist 1편 보강(content/posts 해당 글·그림), 티로 녹음 읽기(content/research/tiro_drafts 만), 예약 글 본문 그림 눈 점검(보고만)
 
 ## 최근 끝낸 일
 - 12/07 06:55 자동 실행(맥미니, Sonnet 5.5, 서브에이전트 4 순차, Opus 0): 수험생 몰아 먹기(검수 86)·갱년기 감정 기복(85) 보강, **본문 그림 누락 고침**(주문서 '## ' 표기 탓에 공개 34편·예약 168편이 0장 → build.py). 점검·400점 통과, **로컬 main 커밋만(미배포, 앞선 06시대 커밋 포함)** — 08:36 뒤 worktree 를 main 에서 만들어 tools/wt_deploy.sh(COAUTHOR 는 Sonnet) → push_gate done → indexnow → 그림 수 확인(sleep-and-metabolism 3장). 다음: accident-before-settlement-checklist 1편, 예약 글 그림 눈 점검(뒤쪽 132편). 글 길이는 원장님 답(텔레그램) 전까지 크게 줄이지 말 것.

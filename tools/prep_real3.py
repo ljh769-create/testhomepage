@@ -4,14 +4,15 @@
 결과: images/real/<이름>.jpg(1600)·-sm.jpg(1024)·.webp·-sm.webp, images/thumb/real_<이름>.jpg(640x360), content/real_photos.json(사진 목록·설명)
 - 위치 정보 등 사진 속 기록(EXIF)은 지운다(다시 저장할 때 넣지 않음).
 - 가림: 효과·'본원만의 특별한'·가격 문구 포스터, '명확한 효과' 입간판 글자를 흐리게(좌표는 가로·세로 10분율).
-- 뺀 것(쓰지 않음): 이미 사이트에 있는 사진 23장, 왕진·상담 중 환자 얼굴, 열화상 화면(환자 몸), 회식·개인 사진, 아이,
+- 왕진 사진(r5-homevisit-*)은 2026-12-06 원장님이 '환자 동의받음'을 확인해 주셔서 얼굴을 가리지 않고 쓴다(거의 같은 4장은 뺌).
+- 뺀 것(쓰지 않음): 이미 사이트에 있는 사진 23장, 상담 중 환자 얼굴, 열화상 화면(환자 몸), 회식·개인 사진, 아이,
   다른 지점·예전 이름 간판(4층 5334, 상도동 명함), 공사 중 사진, 효과 문구가 큰 방송 화면, 환자 편지 벽(치료 경험담), 현금이 보이는 사진."""
 import json, os, sys
 from PIL import Image, ImageOps, ImageFilter, ImageDraw
 Image.MAX_IMAGE_PIXELS = None
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CAT = {"doctor": "의료진", "chuna": "추나·진료", "space": "원내 공간", "herb": "약제실·탕전", "gongjin": "공진단 만들기",
-       "exterior": "찾아오는 길", "media": "방송·언론", "farm": "약초밭"}
+       "exterior": "찾아오는 길", "media": "방송·언론", "farm": "약초밭", "homevisit": "왕진"}
 R6CAT = {"의료진": "doctor", "진료 공간": "space", "치료실": "space", "약제실": "herb", "진료 모습": "chuna", "편의 시설": "space", "오시는 길": "exterior"}
 PICK = {
     'r5-director-scrubs-hall': ('01.jpg', 'doctor', '진료복 차림으로 원내 복도에 선 대표원장', []),
@@ -95,6 +96,17 @@ PICK = {
     'r5-farm-peony-3': ('KakaoTalk_Photo_2026-12-05-23-02-01 004.jpeg', 'farm', '약초밭에서 작약을 살피는 대표원장', []),
     'r5-farm-herb': ('KakaoTalk_Photo_2026-12-05-23-02-03 007.jpeg', 'farm', '약초밭 이랑 사이의 대표원장', []),
     'r5-farm-wide': ('KakaoTalk_Photo_2026-12-05-23-02-05 011.jpeg', 'farm', '약초밭 전경과 대표원장', []),
+    'r5-homevisit-hands': ('KakaoTalk_Photo_2026-12-05-22-52-15 001.jpeg', 'homevisit', '왕진 가서 어르신의 손을 잡고 살피는 원장', []),
+    'r5-homevisit-leg': ('KakaoTalk_Photo_2026-12-05-22-52-16 003.jpeg', 'homevisit', '방바닥에 누운 어르신의 다리를 살피는 원장', []),
+    'r5-homevisit-arms': ('KakaoTalk_Photo_2026-12-05-22-52-16 004.jpeg', 'homevisit', '어르신과 두 손을 맞잡고 팔 움직임을 보는 왕진', []),
+    'r5-homevisit-knee': ('KakaoTalk_Photo_2026-12-05-22-52-16 005.jpeg', 'homevisit', '침대에 나란히 앉아 무릎을 살피는 왕진', []),
+    'r5-homevisit-floor': ('KakaoTalk_Photo_2026-12-05-22-52-16 006.jpeg', 'homevisit', '방바닥에 누운 어르신을 살피는 왕진', []),
+    'r5-homevisit-talk': ('KakaoTalk_Photo_2026-12-05-22-52-16 007.jpeg', 'homevisit', '방에 앉은 어르신과 눈을 맞추며 이야기하는 원장', []),
+    'r5-homevisit-shoulder': ('KakaoTalk_Photo_2026-12-05-22-52-16 008.jpeg', 'homevisit', '소파에 앉은 어르신의 목과 어깨를 살피는 원장', []),
+    'r5-homevisit-sofa': ('KakaoTalk_Photo_2026-12-05-22-52-16 009.jpeg', 'homevisit', '소파에 앉은 어르신 곁에서 무릎을 살피는 원장', []),
+    'r5-homevisit-arm': ('KakaoTalk_Photo_2026-12-05-22-52-16 012.jpeg', 'homevisit', '누운 어르신의 팔을 살피는 원장', []),
+    'r5-homevisit-mat': ('KakaoTalk_Photo_2026-12-05-22-52-16 018.jpeg', 'homevisit', '매트에 누운 어르신 곁에서 치료하는 왕진', []),
+    'r5-homevisit-stretch': ('KakaoTalk_Photo_2026-12-05-22-52-16 019.jpeg', 'homevisit', '앉은 어르신의 팔을 당겨 움직임을 보는 원장', []),
 }
 
 
@@ -135,7 +147,7 @@ def main(src):
             out.append({"name": n, "src": g["src"], "cat": R6CAT.get(g["cat"], "space"), "cat_ko": g["cat"], "alt": g["alt"], "w": w, "h": h, "masked": False})
     with open(f"{ROOT}/content/real_photos.json", "w", encoding="utf-8") as fp:
         json.dump({"_설명": "실제 한의원 사진 목록(2026-12-05 원장님 제공분, tools/prep_real3.py). 글에 넣을 때 alt 를 그대로 쓰고, 사진에 없는 내용을 설명에 덧붙이지 않는다. "
-                   "doctor 의 '대표원장'은 이종호 원장. 'r5-doctor-*'·공진단 사진의 다른 원장은 이름을 쓰지 않는다. media 는 방송·영상 화면이라 작게, 출처(방송)를 밝혀 쓴다.",
+                   "doctor 의 '대표원장'은 이종호 원장. 'r5-doctor-*'·'r5-homevisit-*'(왕진, 환자 동의 확인 2026-12-06)·공진단 사진의 다른 원장은 이름을 쓰지 않는다. media 는 방송·영상 화면이라 작게, 출처(방송)를 밝혀 쓴다.",
                    "photos": out}, fp, ensure_ascii=False, indent=1)
     print("done", len(out))
 

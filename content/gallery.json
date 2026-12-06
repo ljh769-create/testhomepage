@@ -538,5 +538,60 @@
   "src": "images/real/r5-gongjin-clean-1.webp",
   "alt": "위생복을 입고 공진단을 빚는 대표원장",
   "cat": "약제실"
+ },
+ {
+  "src": "images/real/r5-homevisit-hands.webp",
+  "alt": "왕진 가서 어르신의 손을 잡고 살피는 원장",
+  "cat": "왕진"
+ },
+ {
+  "src": "images/real/r5-homevisit-leg.webp",
+  "alt": "방바닥에 누운 어르신의 다리를 살피는 원장",
+  "cat": "왕진"
+ },
+ {
+  "src": "images/real/r5-homevisit-arms.webp",
+  "alt": "어르신과 두 손을 맞잡고 팔 움직임을 보는 왕진",
+  "cat": "왕진"
+ },
+ {
+  "src": "images/real/r5-homevisit-knee.webp",
+  "alt": "침대에 나란히 앉아 무릎을 살피는 왕진",
+  "cat": "왕진"
+ },
+ {
+  "src": "images/real/r5-homevisit-floor.webp",
+  "alt": "방바닥에 누운 어르신을 살피는 왕진",
+  "cat": "왕진"
+ },
+ {
+  "src": "images/real/r5-homevisit-talk.webp",
+  "alt": "방에 앉은 어르신과 눈을 맞추며 이야기하는 원장",
+  "cat": "왕진"
+ },
+ {
+  "src": "images/real/r5-homevisit-shoulder.webp",
+  "alt": "소파에 앉은 어르신의 목과 어깨를 살피는 원장",
+  "cat": "왕진"
+ },
+ {
+  "src": "images/real/r5-homevisit-sofa.webp",
+  "alt": "소파에 앉은 어르신 곁에서 무릎을 살피는 원장",
+  "cat": "왕진"
+ },
+ {
+  "src": "images/real/r5-homevisit-arm.webp",
+  "alt": "누운 어르신의 팔을 살피는 원장",
+  "cat": "왕진"
+ },
+ {
+  "src": "images/real/r5-homevisit-mat.webp",
+  "alt": "매트에 누운 어르신 곁에서 치료하는 왕진",
+  "cat": "왕진"
+ },
+ {
+  "src": "images/real/r5-homevisit-stretch.webp",
+  "alt": "앉은 어르신의 팔을 당겨 움직임을 보는 원장",
+  "cat": "왕진"
  }
 ]

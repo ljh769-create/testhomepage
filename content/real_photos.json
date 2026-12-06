@@ -1,5 +1,5 @@
 {
- "_설명": "실제 한의원 사진 목록(2026-12-05 원장님 제공분, tools/prep_real3.py). 글에 넣을 때 alt 를 그대로 쓰고, 사진에 없는 내용을 설명에 덧붙이지 않는다. doctor 의 '대표원장'은 이종호 원장. 'r5-doctor-*'·공진단 사진의 다른 원장은 이름을 쓰지 않는다. media 는 방송·영상 화면이라 작게, 출처(방송)를 밝혀 쓴다.",
+ "_설명": "실제 한의원 사진 목록(2026-12-05 원장님 제공분, tools/prep_real3.py). 글에 넣을 때 alt 를 그대로 쓰고, 사진에 없는 내용을 설명에 덧붙이지 않는다. doctor 의 '대표원장'은 이종호 원장. 'r5-doctor-*'·'r5-homevisit-*'(왕진, 환자 동의 확인 2026-12-06)·공진단 사진의 다른 원장은 이름을 쓰지 않는다. media 는 방송·영상 화면이라 작게, 출처(방송)를 밝혀 쓴다.",
  "photos": [
   {
    "name": "r5-director-scrubs-hall",
@@ -809,6 +809,116 @@
    "alt": "약초밭 전경과 대표원장",
    "w": 1600,
    "h": 1200,
+   "masked": false
+  },
+  {
+   "name": "r5-homevisit-hands",
+   "src": "images/real/r5-homevisit-hands.webp",
+   "cat": "homevisit",
+   "cat_ko": "왕진",
+   "alt": "왕진 가서 어르신의 손을 잡고 살피는 원장",
+   "w": 1428,
+   "h": 1075,
+   "masked": false
+  },
+  {
+   "name": "r5-homevisit-leg",
+   "src": "images/real/r5-homevisit-leg.webp",
+   "cat": "homevisit",
+   "cat_ko": "왕진",
+   "alt": "방바닥에 누운 어르신의 다리를 살피는 원장",
+   "w": 1075,
+   "h": 1428,
+   "masked": false
+  },
+  {
+   "name": "r5-homevisit-arms",
+   "src": "images/real/r5-homevisit-arms.webp",
+   "cat": "homevisit",
+   "cat_ko": "왕진",
+   "alt": "어르신과 두 손을 맞잡고 팔 움직임을 보는 왕진",
+   "w": 1428,
+   "h": 1075,
+   "masked": false
+  },
+  {
+   "name": "r5-homevisit-knee",
+   "src": "images/real/r5-homevisit-knee.webp",
+   "cat": "homevisit",
+   "cat_ko": "왕진",
+   "alt": "침대에 나란히 앉아 무릎을 살피는 왕진",
+   "w": 1440,
+   "h": 1081,
+   "masked": false
+  },
+  {
+   "name": "r5-homevisit-floor",
+   "src": "images/real/r5-homevisit-floor.webp",
+   "cat": "homevisit",
+   "cat_ko": "왕진",
+   "alt": "방바닥에 누운 어르신을 살피는 왕진",
+   "w": 1075,
+   "h": 1428,
+   "masked": false
+  },
+  {
+   "name": "r5-homevisit-talk",
+   "src": "images/real/r5-homevisit-talk.webp",
+   "cat": "homevisit",
+   "cat_ko": "왕진",
+   "alt": "방에 앉은 어르신과 눈을 맞추며 이야기하는 원장",
+   "w": 1428,
+   "h": 1075,
+   "masked": false
+  },
+  {
+   "name": "r5-homevisit-shoulder",
+   "src": "images/real/r5-homevisit-shoulder.webp",
+   "cat": "homevisit",
+   "cat_ko": "왕진",
+   "alt": "소파에 앉은 어르신의 목과 어깨를 살피는 원장",
+   "w": 1075,
+   "h": 1428,
+   "masked": false
+  },
+  {
+   "name": "r5-homevisit-sofa",
+   "src": "images/real/r5-homevisit-sofa.webp",
+   "cat": "homevisit",
+   "cat_ko": "왕진",
+   "alt": "소파에 앉은 어르신 곁에서 무릎을 살피는 원장",
+   "w": 1075,
+   "h": 1428,
+   "masked": false
+  },
+  {
+   "name": "r5-homevisit-arm",
+   "src": "images/real/r5-homevisit-arm.webp",
+   "cat": "homevisit",
+   "cat_ko": "왕진",
+   "alt": "누운 어르신의 팔을 살피는 원장",
+   "w": 1075,
+   "h": 1428,
+   "masked": false
+  },
+  {
+   "name": "r5-homevisit-mat",
+   "src": "images/real/r5-homevisit-mat.webp",
+   "cat": "homevisit",
+   "cat_ko": "왕진",
+   "alt": "매트에 누운 어르신 곁에서 치료하는 왕진",
+   "w": 1428,
+   "h": 1075,
+   "masked": false
+  },
+  {
+   "name": "r5-homevisit-stretch",
+   "src": "images/real/r5-homevisit-stretch.webp",
+   "cat": "homevisit",
+   "cat_ko": "왕진",
+   "alt": "앉은 어르신의 팔을 당겨 움직임을 보는 원장",
+   "w": 1428,
+   "h": 1075,
    "masked": false
   },
   {

@@ -11,7 +11,7 @@ bad = []
 for p in pages:
     src = p.read_text(encoding="utf-8")
     for attr, url in re.findall(r"""(href|src)=['"]([^'"]+)['"]""", src):
-        if re.match(r"^(https?:|mailto:|tel:|#|data:|javascript:)", url) or url.startswith("{"):
+        if re.match(r"^(https?:|mailto:|tel:|#|data:|javascript:|tmap:|nmap:|kakaomap:)", url) or url.startswith("{"):
             continue
         path_part = unquote(url.split("#")[0].split("?")[0])
         target = ((ROOT / path_part.lstrip("/")) if path_part.startswith("/") else (p.parent / path_part)).resolve()

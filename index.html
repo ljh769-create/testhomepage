@@ -191,6 +191,7 @@
       },
       "hasMap": [
         "https://map.naver.com/p/entry/place/13157244",
+        "https://map.kakao.com/link/to/%EC%A2%8B%EC%9D%80%EA%BF%88%EC%B0%B8%EC%82%AC%EB%9E%91%ED%95%9C%EC%9D%98%EC%9B%90,37.5062,126.9475",
         "https://www.google.com/maps/search/?api=1&query=서울+동작구+만양로2길+2+좋은꿈참사랑한의원"
       ],
       "potentialAction": {
@@ -575,6 +576,12 @@
       <a class="btn primary" data-link-location="hero" href="https://booking.naver.com/booking/13/bizes/311933" target="_blank" rel="noopener">네이버 예약</a>
       <a class="btn" data-link-location="hero" href="tel:02-815-7510" aria-label="전화 02-815-7510">전화 02-815-7510</a>
       <a class="btn" data-link-location="hero" href="#visit">오시는 길</a>
+    </nav>
+    <nav class="hero2-maps" aria-label="지도 앱으로 바로 길찾기">
+      <span class="maps-label">지도로 바로 가기</span>
+      <a class="map-btn" data-link-location="hero_map_naver" href="https://map.naver.com/p/entry/place/13157244" target="_blank" rel="noopener">네이버지도</a>
+      <a class="map-btn" data-link-location="hero_map_kakao" href="https://map.kakao.com/link/to/%EC%A2%8B%EC%9D%80%EA%BF%88%EC%B0%B8%EC%82%AC%EB%9E%91%ED%95%9C%EC%9D%98%EC%9B%90,37.5062,126.9475" target="_blank" rel="noopener">카카오맵</a>
+      <a class="map-btn" id="tmap-link" data-link-location="hero_map_tmap" href="tmap://route?goalname=%EC%A2%8B%EC%9D%80%EA%BF%88%EC%B0%B8%EC%82%AC%EB%9E%91%ED%95%9C%EC%9D%98%EC%9B%90&amp;goalx=126.9475&amp;goaly=37.5062">티맵</a>
     </nav>
     <p class="hero-areas"><b>주요 진료 분야</b> <a data-link-location="hero_area" href="sleep.html">잠</a> · <a data-link-location="hero_area" href="guide/digestion/index.html">소화</a> · <a data-link-location="hero_area" href="guide/pain/index.html">통증·추나</a> · <a data-link-location="hero_area" href="guide/accident/index.html">교통사고 후</a> · <a data-link-location="hero_area" href="diet.html">대사·식욕</a><br><a data-link-location="hero" href="#first">처음 오시나요?</a> · <a data-link-location="hero" href="#again">다시 오시나요?</a></p>
   </div>
@@ -1110,6 +1117,11 @@
 <script src="comfort.js"></script>
 <script src="extras.js" defer></script>
 <script src="today.js"></script>
+<script>
+(function(){var a=document.getElementById("tmap-link");if(!a)return;
+a.addEventListener("click",function(){var t=setTimeout(function(){if(!document.hidden){window.location.href="https://www.tmap.co.kr/";}},1600);
+document.addEventListener("visibilitychange",function(){if(document.hidden)clearTimeout(t);},{once:true});});})();
+</script>
 <!--sbar--><nav class='sbar' data-cta='sticky_bar' aria-label='네이버 예약·전화·카톡 상담 바로가기'><a class='sb-book' href='https://booking.naver.com/booking/13/bizes/311933' target='_blank' rel='noopener' data-link-location='sticky_bar'>네이버 예약</a><a class='sb-tel' href='tel:028157510' data-link-location='sticky_bar' aria-label='전화 02-815-7510'>전화<small>02-815-7510</small></a><a class='sb-kakao' href='https://pf.kakao.com/_UWxnvb/chat' target='_blank' rel='noopener' data-link-location='sticky_bar'>카톡 상담</a></nav><!--/sbar-->
 </body>
 </html>

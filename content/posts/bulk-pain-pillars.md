@@ -341,6 +341,7 @@ summary: 오십견은 어깨 관절을 감싼 주머니가 두꺼워지고 굳�
 - [옆으로 누우면 어깨가 아파 잠을 설칠 때는 어떻게 하나요?](shoulder-pain-side-lying)
 - [어르신이 팔을 위로 올리기 힘들고 밤에 어깨가 아플 때는 어떻게 살피나요?](older-adult-shoulder-raise-night-pain)
 - [팔을 들 때 어깨가 걸리듯 아픈 충돌증후군·회전근개 문제는 어떻게 살피나요?](shoulder-impingement-rotator-cuff)
+- [어깨가 굳어 가는데 혈당 검진 수치도 걱정될 때, 대사증후군과 통증은 어떻게 이어져 있나요?](../metabolic/metabolic-and-pain.html)
 
 ::: faq
 Q: 오십견은 그냥 두면 저절로 풀린다던데 기다려도 되나요?
@@ -515,6 +516,7 @@ summary: 무릎 퇴행성 관절염은 연골이 닳고 관절 주변이 함께 
 - [계단을 내려갈 때 무릎이 아프면 한의원에서는 무엇을 먼저 묻나요?](knee-stairs-down)
 - [무릎이 아프면 운동을 완전히 쉬어야 할까요?](knee-pain-rest-or-keep-moving)
 - [한파가 오면 무릎과 손가락 관절이 시리고 뻣뻣한 것은 왜 그런가요?](cold-weather-joint-stiffness)
+- [무릎·허리가 아프면서 검진 수치도 걱정될 때, 대사증후군과 통증은 어떻게 이어져 있나요?](../metabolic/metabolic-and-pain.html)
 
 ::: faq
 Q: 연골이 닳았다고 하면 걷기를 그만둬야 하나요?

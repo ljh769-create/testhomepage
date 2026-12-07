@@ -132,7 +132,7 @@
    "still": true
   },
   {
-   "before": "생활과 이어 보기",
+   "before": "처음 오시면 이렇게",
    "scene": "a calm wooden consultation table with two empty chairs and a cup of tea, soft window light, warm neutral tones, no people, no hands, no faces, no text, no letters, no numbers, no logos",
    "alt": "차분한 상담 자리",
    "still": true
@@ -791,7 +791,7 @@
    "done_still": true
   },
   {
-   "before": "이렇게 적어 오",
+   "before": "무릎 앞쪽이 아프다면",
    "scene": "a sturdy wooden handrail along a short flight of plain stairs in a quiet bright stairwell at midday, bare steps with nothing on them, bare walls, no signs, no people",
    "still": true,
    "done_still": true
@@ -4660,7 +4660,7 @@
    "still": true
   },
   {
-   "before": "생활과 이어 보기",
+   "before": "처음 오시면 이렇게",
    "scene": "a quiet wooden desk with a blank notebook, a cup of tea and two chairs, tidy, soft window light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
    "alt": "상담 책상",
    "still": true
@@ -5492,11 +5492,11 @@
    "scene": "a warm cup of barley tea on a small wooden tray beside a folded linen napkin on a light table, soft afternoon light, nothing else, still life only, no people, no hands, nobody in frame, no text, no letters, no numbers, no logos, no labels"
   },
   {
-   "before": "생활과 이어 보기",
+   "before": "처음 오시면",
    "scene": "a quiet treatment room with a simple padded table covered with a clean white sheet, a clean white pillow and a folded light blue blanket, a plain wooden stool beside it, soft diffused light through a frosted window, no attachments, no medical equipment, no machines, still life only, no people, no hands, nobody in frame, no text, no letters, no numbers, no logos, no labels"
   },
   {
-   "before": "이런 분들을 자주 뵙습니다",
+   "before": "두근거림이 신경 쓰이는 밤",
    "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a quiet bed with a folded quilt and a pillow beside a lamp and a glass of water, calm evening glow, warm grey palette",
    "still": true
   },
@@ -22902,7 +22902,7 @@
    "scene": "A clear glass of water and a small bowl of fresh green salad on a light wooden table, plain wall"
   },
   {
-   "before": "",
+   "before": "정체기에 운동은",
    "scene": "a winding empty trail through a quiet park in early morning, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos",
    "before_off": "## 정체기와 실패는 어떻게 다른가요? (12/7 눈 검수에서 제외: 어색하거나 글과 안 맞음)"
   },
@@ -28790,7 +28790,7 @@
    "still": true
   },
   {
-   "before": "생활과 이어 보기",
+   "before": "처음 오시면 이렇게",
    "scene": "an ultrasound examination room with a clean bed, a small ultrasound machine with its screen off and a rolling stool, calm light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
    "alt": "초음파 진료실",
    "still": true

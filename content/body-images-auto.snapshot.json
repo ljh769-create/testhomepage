@@ -609,7 +609,7 @@
 },
 {
 "alt": "초음파 진료실",
-"before": "처음 오시면",
+"before": "처음 오시면 이렇게",
 "scene": "an ultrasound examination room with a clean bed, a small ultrasound machine with its screen off and a rolling stool, calm light, no people, no hands, no faces, no text, no letters, no numbers, no logos",
 "still": true
 },
@@ -10170,12 +10170,12 @@
 "still": true
 },
 {
-"before": "더위를 많이 탄다는 것은",
+"before": "몸은 열을 어떻게",
 "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a standing fan beside a glass of iced barley tea in a bright room, bright morning sun, white and soft yellow palette",
 "still": true
 },
 {
-"before": "더위를 타는 분들이 자주",
+"before": "땀 냄새, 사우나",
 "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a bowl of cold watermelon slices and a water pitcher on a patio table, soft natural window light, white and beige palette",
 "still": true
 }
@@ -19785,7 +19785,7 @@
 "scene": "a traditional Korean medicine cabinet with various herbs and containers, placed on a wooden desk in a simple living room, no people's faces, no text, no letters, no numbers, no logos"
 },
 {
-"before": "네 가지 유형",
+"before": "태양인·태음인",
 "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: four small ceramic bowls in different earthy glazes lined up on a wooden tray, soft natural window light, white and beige palette",
 "still": true
 },
@@ -23318,7 +23318,7 @@
 "still": true
 },
 {
-"before": "졸림과 지침, 이렇게 나눠",
+"before": "졸림과 피곤함, 이렇게 구분",
 "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a bedroom with a dented pillow and blanket on one side, a worn armchair with a dropped tote bag on the other, dusk light, lilac and grey palette",
 "still": true
 }
@@ -24594,7 +24594,7 @@
 "scene": "a person holding a water bottle and a small notebook, sitting on a couch with a laptop open, no people's faces, no text, no letters, no numbers, no logos"
 },
 {
-"before": "이렇게 기록해 ",
+"before": "정체기에 운동은",
 "done_still": true,
 "scene": "A pair of running shoes, a jump rope and a bowl of mixed grain rice with vegetables arranged on a wooden floor, no people, no hands, no faces, no text, no letters, no numbers, no logos",
 "still": true

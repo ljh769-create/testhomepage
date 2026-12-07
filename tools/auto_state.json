@@ -1,7 +1,7 @@
 {
- "last_run": "12/07 12:56~13:12 실행(Sonnet 5.5, 서브에이전트: 원문 확인 1·검수 2, 동시 1, Opus 0): 혈압 언덕길 걷기 글(검수 78→90)·연말 모임 다음 날 공복혈당 글(80→93) 보강, 점검·400점 통과, 로컬 커밋(푸시 관문 14:38 무렵)",
- "last_task": "대사 sangdo-hill-walking-blood-pressure-start, after-year-end-dinner-next-morning-fasting-glucose-high 보강",
- "last_note": "다음: ① 관문(14:38 무렵) 열리면 배포(worktree 를 main 에서 만들어 tools/wt_deploy.sh, COAUTHOR Sonnet → push_gate done → indexnow) ② 12/08 abdominal-obesity-waist 공개 확인 뒤 diet.html 링크 ③ 간수치 두 글 역할 나누기(2027-05-01 전) ④ 저녁 자체평가(12/07, 18시 이후 첫 실행) ⑤ 원장 답 대기: 마황 사용·비만 주사 병용, 당화혈색소 기준 설명·원내 채혈 방식 등 앞선 질문 ⑥ 응급 안내 줄 목록 content/research/er_line_audit_20261207.md — 대량 수정하지 말고 글 보강 때 응급/진료 권유를 나눌 것 / 12/07 13시 실행: 12/08·12/09 공개분 10편은 검수·안내 그림·본문 그림 주문 있음",
+ "last_run": "12/07 13:17 실행(Sonnet 5.5, 서브에이전트: 원문 확인 1·검수 1, 동시 1, Opus 0): 연말 단 술(하이볼·막걸리) 글 보강(검수 86→92)·안내 그림, 점검·400점 통과, 로컬 커밋(푸시 관문 14:38 무렵)",
+ "last_task": "대사 year-end-highball-makgeolli-sweet-alcohol-glucose-triglyceride 보강",
+ "last_note": "다음: ① 관문(14:38 무렵) 열리면 배포(worktree 를 main 에서 만들어 tools/wt_deploy.sh, COAUTHOR Sonnet → push_gate done → indexnow) ② 12/08 abdominal-obesity-waist 공개 확인 뒤 diet.html 링크 ③ 간수치 두 글 역할 나누기(2027-05-01 전) ④ 저녁 자체평가(12/07, 18시 이후 첫 실행) ⑤ 원장 답 대기: 마황·비만 주사, 술 대신할 것 문장 등 ⑥ 응급 안내 줄 목록 content/research/er_line_audit_20261207.md — 글 보강 때만 ⑦ 계절 글 후보 year-end-tangerine-rice-cake-snack-blood-sugar. 주간 사용 54%(12/07 13시)로 직선보다 약간 앞 — 실행당 글 1편 안팎",
  "days": {
   "2026-12-05": {
    "A": "확인(00:1x) - 홈 200. 12/05 첫 글(leftover-herbal-pouches-share-or-take-later)은 로컬 빌드에 있고 라이브는 아직 404(06:00 매일 빌드 또는 02:20 뒤 배포 때 공개). 06시 이후 다시 확인할 것",
@@ -3304,6 +3304,12 @@
    "dates": [
     "2026-12-07"
    ]
+  },
+  "year-end-highball-makgeolli-sweet-alcohol-glucose-triglyceride": {
+   "count": 1,
+   "dates": [
+    "2026-12-07"
+   ]
   }
  },
  "director_confirm_pending": [
@@ -3464,7 +3470,8 @@
   "원장님 확인(12/07): 마른 비만 글의 '굶으면 근육이 아쉬워질 수 있다'는 말씀과 단백질 체중 1kg당 1.2g(질병관리청 근 손실 안내) 소개",
   "원장님 확인(12/07): 혈압약 글의 '저는 혈압약을 큰일을 막아 두는 대비책이라고 봐요'(9/7 녹음, 내용으로 원장님 말로 판단·음성 확인 안 함)",
   "원장님 확인(12/07): 당뇨약 글의 1인칭 '약하게, 오래, 매일을 권해요', '첫 숙제는 식후 걷기'",
-  "원장님 확인: 혈압 언덕길 걷기 글에 '느리게 오래 걷기=신입사원에게 쉬운 일부터' 비유와 '복지관 강연에서 …말씀드린 적' 문장을 혈압 맥락으로 옮겨 씀"
+  "원장님 확인: 혈압 언덕길 걷기 글에 '느리게 오래 걷기=신입사원에게 쉬운 일부터' 비유와 '복지관 강연에서 …말씀드린 적' 문장을 혈압 맥락으로 옮겨 씀",
+  "원장님 확인(12/07): 연말 단 술 글의 '대신할 것부터 같이 찾자(탄산수에 레몬, 작은 캔)'와 '할 수 있는 만큼 하나씩 빠지는 길' — 4/11 상담 녹음(화자 표시 없음, 문맥으로 원장님 말로 판단)"
  ],
  "점검5": "12/3 06:4x 수동 실행 점검만(Haiku, 서브에이전트 0, Opus 0): build 0, 링크 0, final 0, ad 0, audit 100×4 하락 없음, GA4·GSC 갱신, 드립 앞 20 검수·그림 확인, 글 수정 없음, 푸시 관문 닫힘.",
  "tiro_status": "2026-12-06 05:xx: auth_status 통과(12/05 거절 해소). 노트 목록 1페이지(12/02~12/05) 확인, 통화 위주라 제외. 정독 0. 다음: 4월~11월 강의·진료 녹음을 list_notes 페이지 순회해 source_ledger 에 없는 것부터 정독.",
@@ -3543,7 +3550,7 @@
  "last_check_haiku_20261205_1804": "저녁 자체평가 F: 진단 100/100/100/100, 빌드·링크·final·ad·local 통과, 관문 대기, 글 수정 없음",
  "last_check_haiku_20261205_1812": "12/05 18:12 자동 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 점검 — 빌드·링크 0(1,300쪽)·final 0·ad_check 차단 0·site_audit --local --compare 400점 하락 없음(100/100/100/100). GA4·서치콘솔 갱신. 다음 공개 12편 검수 기록 있음(검수 백로그 0). 조회 상위 글(before-sleep-reading 등)은 이미 1만자 이상이라 B5 보강 불필요, 보강 안 함. 푸시 관문 닫힘(2시간 18분 남음) → 미푸시 5커밋(상태 기록) 그대로 대기, 푸시 안 함.",
  "last_check_haiku_20261205_1825": "12/05 18:25 자동 실행(Haiku 5.5, auto_prompt 읽음, 서브에이전트 0·Opus 0): 점검만 — pull 새 변경 없음(자동 스태시 적용), build 발행 1,247·예정 812, 끊긴 링크 0(1,300쪽), final 0, ad_check 차단 0, local 400점 하락 없음, 실사이트 100/100/100/100. 노량진점은 바닥글·legalName 만. GA4·서치콘솔 자료 갱신. 드립 앞 12편 검수 기록 전부, 발행 1,247편 안내 그림 전부 있음. B6 12주제·B3 18섹션 완료 확인. 글 대량 수정·새 글 없음(Haiku 점검 규칙). 푸시 관문 닫힘(2시간 5분 남음)이라 푸시 안 함, 미푸시 커밋 누적. F(저녁 자체평가)는 오늘 18:0x 에 이미 함.",
- "last": "12/07 12:56~13:12",
+ "last": "12/07 13:17~13:5x",
  "metabolic_bundle_done": [
   "1:diet.html",
   "abdominal-obesity-waist",
@@ -3557,7 +3564,8 @@
   "hba1c-what-the-number-means",
   "diet-consultation-what-we-check",
   "sangdo-hill-walking-blood-pressure-start",
-  "after-year-end-dinner-next-morning-fasting-glucose-high"
+  "after-year-end-dinner-next-morning-fasting-glucose-high",
+  "year-end-highball-makgeolli-sweet-alcohol-glucose-triglyceride"
  ],
  "run_1207_0310": "12/07 03시대 자동 실행(Sonnet, 서브에이전트 0, Opus 0): 점검만 — 푸시 관문 닫힘(약 2시간 45분), 로컬·원격 갈라짐(origin 에 배포 커밋 91d4a5d59)이라 pull --rebase 가 오류(작업 폴더 이상 없음, 197건 미커밋 그대로), 다른 세션 변경 건드리지 않음. 글 작업 없음",
  "run_1207_0250": "12/07 02시대 자동 실행(Sonnet, 서브에이전트 0, Opus 0): 점검만 — gsc 갱신, 노출 상위 30쪽 모두 ref 메모 있음(보강 한 바퀴 끝). 푸시 관문 닫힘(약 2시간 35분), origin 에 배포 커밋 91d4a5d59 가 있어 로컬과 갈라짐, 같은 폴더에 다른 세션(Opus)의 미커밋 변경 197건이라 pull --rebase 안 함·건드리지 않음. 글 작업 없음",

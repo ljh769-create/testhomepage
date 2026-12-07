@@ -1,7 +1,7 @@
 {
  "last_run": "12/07 12:10~12:18 실행(Sonnet 5.5, 서브에이전트 2: 검수만·순차, Opus 0): 콜레스테롤 걷기 글(검수 87)·체중 정체기 글(84) 보강, 필수 지적 반영, 점검·400점 통과, 로컬 커밋(푸시 관문 14:38 무렵)",
  "last_task": "대사 cholesterol-start-walking·weight-plateau 보강",
- "last_note": "다음: ① 관문(14:38 무렵) 열리면 배포(worktree 를 main 에서 만들어 tools/wt_deploy.sh, COAUTHOR Sonnet → push_gate done → indexnow) ② 12/08 abdominal-obesity-waist 공개 확인 뒤 diet.html 링크 ③ 간수치 두 글 역할 나누기(2027-05-01 전) ④ 저녁 자체평가(12/07) ⑤ 원장 답 대기: 당화혈색소 기준 설명·원내 채혈 방식 등 앞선 질문",
+ "last_note": "다음: ① 관문(14:38 무렵) 열리면 배포(worktree 를 main 에서 만들어 tools/wt_deploy.sh, COAUTHOR Sonnet → push_gate done → indexnow) ② 12/08 abdominal-obesity-waist 공개 확인 뒤 diet.html 링크 ③ 간수치 두 글 역할 나누기(2027-05-01 전) ④ 저녁 자체평가(12/07) ⑤ 원장 답 대기: 당화혈색소 기준 설명·원내 채혈 방식 등 앞선 질문 ⑥ 읽기 점검 후보: 대사 글 '먼저 확인' 구역에서 체중 변화·갈증·소변 등이 '병원이나 응급실' 맺음 문장 아래 묶인 줄 약 115개(단순 낱말 검색, 하나씩 확인 전). 대량 수정하지 말고, 글을 보강할 때 응급과 진료 권유를 나눌 것",
  "days": {
   "2026-12-05": {
    "A": "확인(00:1x) - 홈 200. 12/05 첫 글(leftover-herbal-pouches-share-or-take-later)은 로컬 빌드에 있고 라이브는 아직 404(06:00 매일 빌드 또는 02:20 뒤 배포 때 공개). 06시 이후 다시 확인할 것",

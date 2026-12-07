@@ -1,7 +1,7 @@
 {
- "last_run": "12/07 09:53~10:15 실행(Sonnet 5.5, 서브에이전트 3 순차: 작성·검수·사실 확인, Opus 0): 겨울 아침 혈압 글 보강(검수 83→반영)+고혈압 글 당뇨 목표 최신화, 점검·400점 통과, 로컬 커밋(푸시 관문 11:36 무렵)",
- "last_task": "대사 ③ cold-morning-home-blood-pressure-check-habit 보강",
- "last_note": "다음: ① 푸시 관문(11:36 무렵) 열린 뒤 첫 실행이 로컬 main 배포(origin/main 에서가 아니라 main 에서 worktree → tools/wt_deploy.sh, COAUTHOR Sonnet → push_gate done → indexnow) ② 12/08 abdominal-obesity-waist 공개 확인 뒤 diet.html 링크 ③ 대사 보강 다음 후보: statin-muscle-ache-cholesterol-medicine(⑤), hba1c-fasting-glucose-mismatch(④), year-end-checkup-several-values-crept-up(⑨) ④ 간수치 두 글 역할 나누기(2027-05-01 전) ⑤ salty-food 의 집혈압 '1~2주' 안내는 겨울 혈압 글(5~7일)과 목적이 달라 둠 — 다음 보강 때 맞추기",
+ "last_run": "12/07 10:11~10:32 실행(Sonnet 5.5, 서브에이전트 3: 작성·검수 순차 + 지침 대조 1, Opus 0): 콜레스테롤 약 근육통 글 보강(검수 86→필수 반영), 2026 이상지질혈증 진료지침 원문 대조로 3편 갱신, 점검·400점 통과, 로컬 커밋(푸시 관문 11:36 무렵)",
+ "last_task": "대사 ⑤ statin-muscle-ache-cholesterol-medicine 보강 + 2026 지질 지침 반영",
+ "last_note": "다음: ① 푸시 관문(11:36 무렵) 열린 뒤 첫 실행이 로컬 main 배포(main 에서 worktree → tools/wt_deploy.sh, COAUTHOR Sonnet → push_gate done → indexnow) ② 12/08 abdominal-obesity-waist 공개 확인 뒤 diet.html 링크 ③ 대사 보강 다음 후보: hba1c-fasting-glucose-mismatch(④), year-end-checkup-several-values-crept-up(⑨) ④ 간수치 두 글 역할 나누기(2027-05-01 전) ⑤ salty-food 의 집혈압 '1~2주' 안내를 다음 보강 때 맞추기 ⑥ 콜레스테롤 글은 이제 2026 이상지질혈증 진료지침 기준(비공복 중성지방 400 이상 공복 재검은 high-triglycerides 에 아직 안 넣음, 원문 35쪽 확인 후)",
  "days": {
   "2026-12-05": {
    "A": "확인(00:1x) - 홈 200. 12/05 첫 글(leftover-herbal-pouches-share-or-take-later)은 로컬 빌드에 있고 라이브는 아직 404(06:00 매일 빌드 또는 02:20 뒤 배포 때 공개). 06시 이후 다시 확인할 것",
@@ -3526,14 +3526,15 @@
  "last_check_haiku_20261205_1804": "저녁 자체평가 F: 진단 100/100/100/100, 빌드·링크·final·ad·local 통과, 관문 대기, 글 수정 없음",
  "last_check_haiku_20261205_1812": "12/05 18:12 자동 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 점검 — 빌드·링크 0(1,300쪽)·final 0·ad_check 차단 0·site_audit --local --compare 400점 하락 없음(100/100/100/100). GA4·서치콘솔 갱신. 다음 공개 12편 검수 기록 있음(검수 백로그 0). 조회 상위 글(before-sleep-reading 등)은 이미 1만자 이상이라 B5 보강 불필요, 보강 안 함. 푸시 관문 닫힘(2시간 18분 남음) → 미푸시 5커밋(상태 기록) 그대로 대기, 푸시 안 함.",
  "last_check_haiku_20261205_1825": "12/05 18:25 자동 실행(Haiku 5.5, auto_prompt 읽음, 서브에이전트 0·Opus 0): 점검만 — pull 새 변경 없음(자동 스태시 적용), build 발행 1,247·예정 812, 끊긴 링크 0(1,300쪽), final 0, ad_check 차단 0, local 400점 하락 없음, 실사이트 100/100/100/100. 노량진점은 바닥글·legalName 만. GA4·서치콘솔 자료 갱신. 드립 앞 12편 검수 기록 전부, 발행 1,247편 안내 그림 전부 있음. B6 12주제·B3 18섹션 완료 확인. 글 대량 수정·새 글 없음(Haiku 점검 규칙). 푸시 관문 닫힘(2시간 5분 남음)이라 푸시 안 함, 미푸시 커밋 누적. F(저녁 자체평가)는 오늘 18:0x 에 이미 함.",
- "last": "12/07 09:53~10:15",
+ "last": "12/07 10:11~10:32",
  "metabolic_bundle_done": [
   "1:diet.html",
   "abdominal-obesity-waist",
   "normal-weight-obesity-checkup",
   "hypertension-medication-daily-care",
   "diabetes-medication-daily-care",
-  "cold-morning-home-blood-pressure-check-habit"
+  "cold-morning-home-blood-pressure-check-habit",
+  "statin-muscle-ache-cholesterol-medicine"
  ],
  "run_1207_0310": "12/07 03시대 자동 실행(Sonnet, 서브에이전트 0, Opus 0): 점검만 — 푸시 관문 닫힘(약 2시간 45분), 로컬·원격 갈라짐(origin 에 배포 커밋 91d4a5d59)이라 pull --rebase 가 오류(작업 폴더 이상 없음, 197건 미커밋 그대로), 다른 세션 변경 건드리지 않음. 글 작업 없음",
  "run_1207_0250": "12/07 02시대 자동 실행(Sonnet, 서브에이전트 0, Opus 0): 점검만 — gsc 갱신, 노출 상위 30쪽 모두 ref 메모 있음(보강 한 바퀴 끝). 푸시 관문 닫힘(약 2시간 35분), origin 에 배포 커밋 91d4a5d59 가 있어 로컬과 갈라짐, 같은 폴더에 다른 세션(Opus)의 미커밋 변경 197건이라 pull --rebase 안 함·건드리지 않음. 글 작업 없음",
@@ -3547,5 +3548,6 @@
  "run_1207_0606": "12/07 06:06 실행(Sonnet 5.5, 서브에이전트 4 순차(작성2·검수2), Opus 0): ultrasound-guide(검수 85→90)·noryangjin-chuna-before-first-self-check(81→90) 압축·보강, 빌드·링크 0·ad_check·400점 통과, 로컬 커밋(푸시 관문 닫힘). 티로 12/5~12/7 새 노트는 목록만 확인(통화·설교·개인 대화 제목, 정독 안 함)",
  "run_1207_0633": "12/07 06:33 실행(Sonnet 5.5, 서브에이전트 4 순차(작성2·검수2), Opus 0): prepare-medication-list(검수 86)·how-to-keep-sleep-diary(85) 압축·보강, 압축으로 빠지던 본문 그림 10장 위치 수정, 상태 파일 옛 기록 보관 이동. 점검·400점 통과, 로컬 커밋(푸시 관문 닫힘, 08:36 무렵)",
  "run_1207_0655": "12/07 06:55 실행(Sonnet 5.5, 서브에이전트 4 순차(작성2·검수2), Opus 0): skipping-meals-binge-at-night-student(검수 86)·menopause-mood-swings-depression-guide(85) 보강, 본문 그림 누락 고침(주문서 '## ' 표기 탓에 공개 34편·예약 168편 0장 → build.py 수정, 어색한 그림 5장 제외). 점검·400점 통과, 로컬 커밋(푸시 관문 08:36 무렵)",
- "run_1207_0725": "12/07 07:2x 실행(Sonnet 5.5, 서브에이전트 7: 동시 최대 3, Opus 0): accident-before-settlement-checklist(검수 76→90)·prediabetes-meal-order(74→90) 보강, 예약 글 본문 그림 523장 점검·9장 제외, 티로 새 통화 8건(새 재료 거의 없음), 사고 글 보험 설명 점검·맞춤. 점검·400점 통과, 로컬 커밋(푸시 관문 08:36 무렵)"
+ "run_1207_0725": "12/07 07:2x 실행(Sonnet 5.5, 서브에이전트 7: 동시 최대 3, Opus 0): accident-before-settlement-checklist(검수 76→90)·prediabetes-meal-order(74→90) 보강, 예약 글 본문 그림 523장 점검·9장 제외, 티로 새 통화 8건(새 재료 거의 없음), 사고 글 보험 설명 점검·맞춤. 점검·400점 통과, 로컬 커밋(푸시 관문 08:36 무렵)",
+ "run_1207_1011": "12/07 10:11~10:32 실행(Sonnet 5.5, 서브에이전트 3: 작성·검수 순차 + 지침 대조 1, Opus 0): 콜레스테롤 약 근육통 글 보강(검수 86→필수 반영), 2026 이상지질혈증 진료지침 원문 대조로 3편 갱신, 점검·400점 통과, 로컬 커밋(푸시 관문 11:36 무렵)"
 }

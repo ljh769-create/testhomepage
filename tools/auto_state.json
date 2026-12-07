@@ -3327,6 +3327,18 @@
    "dates": [
     "2026-12-07"
    ]
+  },
+  "high-uric-acid-year-end-meat-beer-seafood": {
+   "count": 1,
+   "dates": [
+    "2026-12-07"
+   ]
+  },
+  "year-end-party-sweet-soft-drinks-instead-of-alcohol-glucose": {
+   "count": 1,
+   "dates": [
+    "2026-12-07"
+   ]
   }
  },
  "director_confirm_pending": [
@@ -3589,7 +3601,9 @@
   "fruit-and-blood-sugar",
   "emotional-eating-stress-binge",
   "year-end-checkup-kidney-creatinine-egfr-borderline",
-  "borderline-blood-pressure"
+  "borderline-blood-pressure",
+  "high-uric-acid-year-end-meat-beer-seafood",
+  "year-end-party-sweet-soft-drinks-instead-of-alcohol-glucose"
  ],
  "run_1207_0310": "12/07 03시대 자동 실행(Sonnet, 서브에이전트 0, Opus 0): 점검만 — 푸시 관문 닫힘(약 2시간 45분), 로컬·원격 갈라짐(origin 에 배포 커밋 91d4a5d59)이라 pull --rebase 가 오류(작업 폴더 이상 없음, 197건 미커밋 그대로), 다른 세션 변경 건드리지 않음. 글 작업 없음",
  "run_1207_0250": "12/07 02시대 자동 실행(Sonnet, 서브에이전트 0, Opus 0): 점검만 — gsc 갱신, 노출 상위 30쪽 모두 ref 메모 있음(보강 한 바퀴 끝). 푸시 관문 닫힘(약 2시간 35분), origin 에 배포 커밋 91d4a5d59 가 있어 로컬과 갈라짐, 같은 폴더에 다른 세션(Opus)의 미커밋 변경 197건이라 pull --rebase 안 함·건드리지 않음. 글 작업 없음",

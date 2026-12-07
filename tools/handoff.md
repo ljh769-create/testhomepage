@@ -9,9 +9,9 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
-- 맥미니 자동 실행(Sonnet 5.5) · 대사 묶음 27번째 · 겨울 실내 식후 움직임 글(winter-skipped-after-dinner-walk-indoor-glucose-movement): content/posts/bulk-auto-2026-11-25-o.md·안내 그림 · 12/07 18:25~
 
 ## 최근 끝낸 일
+- 12/07 18:24~18:37 자동 실행(Sonnet 5.5, 서브에이전트 2: 작성→검수·재검수, Opus 0): 대사 묶음 27번째 완료 — 겨울 실내 식후 움직임 글(winter-skipped-after-dinner-walk-indoor-glucose-movement, 공개 글) 보강, 검수 87→반영 후 94. 9/28 녹음 대목은 화자 미확정이라 뺌(원장님 확인 대기). 빌드·링크 0·ad·400점 통과. 로컬 커밋만(미배포), 20:40 무렵 이후 첫 실행이 배포(worktree → tools/wt_deploy.sh → push_gate done → indexnow)
 - 12/07 18:07~18:18 자동 실행(Sonnet 5.5, 서브에이전트 2: 작성→검수·재검수, Opus 0): 대사 묶음 26번째 완료 — 가정 혈압 재기 글(home-blood-pressure-measuring, 예약 글·2027-03-08 공개 예정) 보강, 검수 86→반영 후 94. 로컬 커밋만(미배포), 20:40 무렵 이후 첫 실행이 배포. **다음 보강 대상은 이미 공개된 대사 글에서 먼저**(예: high-liver-enzyme-ast-alt-guide, guilt-after-eating, winter-skipped-after-dinner-walk-indoor-glucose-movement). 12/08·09 공개분 검수·안내 그림 확인 끝
 - 12/07 17:48~18:10 자동 실행(Sonnet 5.5, 서브에이전트 2: 작성→검수 순차, Opus 0): 대사 묶음 25번째 완료 — 겨울 체지방률 글(winter-less-activity-same-weight-body-fat-up, 12/09 공개 예정) 보강, 검수 80→지적 반영(재채점 없음)·안내 그림 정정, 저녁 자체평가 작성. 로컬 커밋만(미배포), 20:40 무렵 이후 첫 실행이 배포(worktree → tools/wt_deploy.sh → push_gate done → indexnow). 12/08 첫 실행은 공개 글 확인. 공유판만 푸시할 때는 origin/main 에서 딴 worktree 로
 - 12/07 17:12~17:45 자동 실행(Sonnet 5.5, 서브에이전트 4: 작성2·검수2 순차, Opus 0): 대사 묶음 23·24번째 완료 — 요산·연말 회식 글(검수 89), 송년회 단 음료 글(검수 84, 당뇨약 중 저혈당 대처 보강). 쌓인 커밋까지 17:39 배포(0ad999ea4), 라이브 반영 확인·indexnow 99개·실사이트 100×4. 검수 뒤 반영분 재검수는 안 함, 다른 한의원 상위 글 비교는 못 함. 다음: 18시 이후 첫 실행은 저녁 자체평가, 12/08 첫 실행은 공개 글 확인. 식후 혈당 글은 예약 글이라 404가 정상
@@ -26,7 +26,6 @@
 - 12/07 15:36~15:55 자동 실행(Sonnet 5.5, 서브에이전트 0): 글 수정 없음. 티로 백업 중 원천 장부에 없는 4월 이후 41편을 낱말로 추려 대사 대목 상위 5편 확인(전문 정독 아님) → content/research/tiro_drafts/_metabolic_unread_20261207.md(비공개). 바로 쓸 원장님 설명 없음, 4/26 다이어트 강의는 말한 분 확인 필요. 미배포, 17:40 무렵 이후 첫 실행이 배포(worktree → tools/wt_deploy.sh → push_gate done → indexnow). 18시 이후 첫 실행은 저녁 자체평가
 - 12/07 15:29~15:35 자동 실행(Sonnet 5.5, 서브에이전트 0): 월요일 주간 표(조회·문의 클릭·검색어)를 운영일지 맨 위에 추가. 보강 1순위 상위 5편은 조사 메모 있음(12/06~07)·UTM 붙은 색인 주소는 canonical 정상. 글 수정 없음. 미배포, 17:40 무렵 이후 첫 실행이 배포(worktree → tools/wt_deploy.sh → push_gate done → indexnow). 18시 이후 첫 실행은 저녁 자체평가
 - 12/07 15:23 자동 실행(Sonnet 5.5, 서브에이전트 0): 점검만 — 원격 변경 없음, 홈 200, 예약 순서(drip) 미검수 0, 오늘 고친 64편의 반복 문장은 표준 안전 문장·링크뿐. 미배포 유지, 17:40 무렵 이후 첫 실행이 배포(worktree → tools/wt_deploy.sh → push_gate done → indexnow)
-- 12/07 15:16~15:20 실행(Sonnet 5.5, 서브에이전트 0): 직전 두 커밋의 맺음 수정 6곳 다시 읽음(고칠 곳 없음), 안내 그림 누락 0, 홈·today 200. 미배포, 17:40 무렵 이후 배포 — 다음 실행: 관문 닫힌 동안 같은 글 재검수 반복하지 말 것(배포 대기).
 - (12/07 정리) 이 구역은 최근 15건만 둡니다. 더 오래된 기록은 `git log -p -- tools/handoff.md` 로 봅니다(맥미니에는 content/research/handoff_archive_20261207.md 사본).
 
 ## 윈도우 PC만 할 수 있는 일

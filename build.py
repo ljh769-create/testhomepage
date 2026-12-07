@@ -1315,9 +1315,9 @@ def build_lists(posts):
                         + f"<p class='note'>감수: {E(CFG['clinic_name'])} 대표원장 이종호 · 마지막 확인 {TODAY} · 일반적인 건강 정보이며 진단·치료를 대신하지 않습니다.</p>"
                         + f"<h2>{E(name)} 글 모아 보기 ({len(items)}편)</h2>")
             hub_ld = jsonld({"@context": "https://schema.org", "@type": "FAQPage",
-                             "mainEntity": [{"@type": "Question", "name": q["q"], "acceptedAnswer": {"@type": "Answer", "text": q["a"]}} for q in hub.get("faq", [])]})
+                             "mainEntity": [{"@type": "Question", "name": q["q"], "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", q["a"])}} for q in hub.get("faq", [])]})
             title = f"{hub.get('title', name)} | {CFG['clinic_name']}"
-            desc = re.sub(r"\s+", " ", hub["lead"])[:150]
+            desc = re.sub(r"\s+", " ", re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", hub["lead"]))[:150]
         cbody = (f"<nav class='crumbs'><a href='../../index.html'>홈</a> › <a href='../../treatments.html'>진료안내</a> › <a href='../index.html'>한방가이드</a></nav>"
                  + (hub_html or cta_box(name, "hub")) + hub_groups_html(hub, items) + "<div class='cardgrid'>" + "".join(card(x, "../../", j) for j, x in enumerate(items)) + "</div>")
         write(ROOT / "guide" / slug / "index.html",

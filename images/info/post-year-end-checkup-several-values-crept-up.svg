@@ -37,9 +37,9 @@
 <circle cx="820" cy="315" r="4.5" fill="#E8A33D"/>
 <text x="834" y="321" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">갑자기 한쪽 팔다리 힘이</tspan><tspan x="834" dy="21">빠지거나 말이 어눌함</tspan></text>
 <text x="834" y="381" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">이럴 땐 가까운 병원이나</tspan><tspan x="834" dy="21">응급실을 먼저</tspan></text>
-<rect x="814" y="428" width="302" height="118" rx="14" fill="#FFFFFF"/>
-<text x="832" y="456" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="800" fill="#8A5A12" text-anchor="start"><tspan x="832" dy="0">'질환의심'이 찍혔다면</tspan></text>
-<text x="832" y="482" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="600" fill="#5E4520" text-anchor="start"><tspan x="832" dy="0">병·의원 확진검사가 먼저</tspan><tspan x="832" dy="20">검진 다음 해 3월 31일까지</tspan><tspan x="832" dy="20">(한의원은 검사 기관 아님)</tspan></text>
 <text x="816" y="587" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="13" font-weight="700" fill="#8A5A12" text-anchor="start"><tspan x="816" dy="0">약은 처방한 의사와</tspan><tspan x="816" dy="19">상의 없이 바꾸지 않기</tspan></text>
+<rect x="90" y="530" width="380" height="84" rx="14" fill="#E9F1FA"/>
+<text x="112" y="556" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="800" fill="#1E3554" text-anchor="start"><tspan x="112" dy="0">'질환의심'이 찍혔다면 병·의원 확진검사 먼저</tspan></text>
+<text x="112" y="580" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="600" fill="#2F4A6D" text-anchor="start"><tspan x="112" dy="0">검진 다음 해 3월 31일까지</tspan><tspan x="112" dy="20">(한의원은 확진검사 기관이 아닙니다)</tspan></text>
 <text x="600" y="652" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="400" fill="#5B6E86" text-anchor="middle"><tspan x="600" dy="0">좋은꿈참사랑한의원 · 02-815-7510 · 일반 건강 정보이며 진단·치료를 대신하지 않습니다</tspan></text>
 </svg>

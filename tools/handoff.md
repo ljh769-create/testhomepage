@@ -9,6 +9,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
+- 자동 실행(맥미니, Sonnet) · 대사 글 1편 보강: home-blood-pressure-measuring(content/posts/bulk-r2-b.md 의 해당 글, 안내 그림) · 18:10 시작
 
 ## 최근 끝낸 일
 - 12/07 17:48~18:10 자동 실행(Sonnet 5.5, 서브에이전트 2: 작성→검수 순차, Opus 0): 대사 묶음 25번째 완료 — 겨울 체지방률 글(winter-less-activity-same-weight-body-fat-up, 12/09 공개 예정) 보강, 검수 80→지적 반영(재채점 없음)·안내 그림 정정, 저녁 자체평가 작성. 로컬 커밋만(미배포), 20:40 무렵 이후 첫 실행이 배포(worktree → tools/wt_deploy.sh → push_gate done → indexnow). 12/08 첫 실행은 공개 글 확인. 공유판만 푸시할 때는 origin/main 에서 딴 worktree 로

@@ -34,8 +34,8 @@
       "fix": "위험 신호 줄 점검(하나만 있어도 병원으로·과잉 안내 정리)·기침 2주 기준, 교차 검수"
     },
     "high-triglycerides": {
-      "date": "2026-12-04",
-      "fix": "12/04 녹음 반영 문단 교차 검수: 비유 겹침 문장 다듬음"
+      "date": "2026-12-07",
+      "fix": "500 이상 금주 문장에 오래 많이 마신 분 주의 추가"
     },
     "borderline-fasting-glucose": {
       "date": "2026-12-04",
@@ -754,8 +754,8 @@
       "fix": "재검수: 전문 읽음, 고칠 곳 없음"
     },
     "cholesterol-triglyceride-numbers-daily-life": {
-      "date": "2026-12-05",
-      "fix": "재검수: summary의 중복 응급실 안내 삭제"
+      "date": "2026-12-07",
+      "fix": "술·500 표현을 중성지방 글과 맞춤, 갑자기 금주 주의 추가"
     },
     "chuna-after-moving-house-lifting": {
       "date": "2026-12-04",
@@ -7110,8 +7110,8 @@
       "fix": "재검수: 문장·응급 안내 수정"
     },
     "elevated-liver-enzymes-checkup-lifestyle": {
-      "date": "2026-12-04",
-      "fix": "12/04 공개 전 재검수: 문제 없음"
+      "date": "2026-12-07",
+      "fix": "보강+독립 검수 84: 항목별 차이·검사 전 운동·B/C형 추가, 한약 복용 중 안내 안전 쪽으로, 지난 연도 표기 삭제"
     },
     "father-hides-fatigue-family-notice": {
       "date": "2026-12-04",

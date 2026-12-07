@@ -1,7 +1,7 @@
 {
- "last_run": "12/07 12:24~12:35 실행(Sonnet 5.5, 서브에이전트 2: 작성·검수 순차, Opus 0): 당화혈색소 수치 글 보강(검수 88→필수 반영), 이웃 두 글 응급·진료 안내 분리, 점검·400점 통과, 로컬 커밋(푸시 관문 14:38 무렵)",
- "last_task": "대사 hba1c-what-the-number-means 보강",
- "last_note": "다음: ① 관문(14:38 무렵) 열리면 배포(worktree 를 main 에서 만들어 tools/wt_deploy.sh, COAUTHOR Sonnet → push_gate done → indexnow) ② 12/08 abdominal-obesity-waist 공개 확인 뒤 diet.html 링크 ③ 간수치 두 글 역할 나누기(2027-05-01 전) ④ 저녁 자체평가(12/07, 18시 이후 첫 실행) ⑤ 원장 답 대기: 당화혈색소 기준 설명·원내 채혈 방식 등 앞선 질문 ⑥ 읽기 점검 후보: 대사 글 '먼저 확인' 구역에서 체중 변화·갈증·소변 등이 '병원이나 응급실' 맺음 문장 아래 묶인 줄 약 115개(단순 낱말 검색, 하나씩 확인 전). 대량 수정하지 말고, 글을 보강할 때 응급과 진료 권유를 나눌 것",
+ "last_run": "12/07 12:40~12:51 실행(Sonnet 5.5, 서브에이전트 2: 작성·검수 순차, Opus 0): 다이어트 상담 글 보강(검수 82→필수 6건 반영), 점검·400점 통과, 로컬 커밋(푸시 관문 14:38 무렵)",
+ "last_task": "대사 diet-consultation-what-we-check 보강",
+ "last_note": "다음: ① 관문(14:38 무렵) 열리면 배포(worktree 를 main 에서 만들어 tools/wt_deploy.sh, COAUTHOR Sonnet → push_gate done → indexnow) ② 12/08 abdominal-obesity-waist 공개 확인 뒤 diet.html 링크 ③ 간수치 두 글 역할 나누기(2027-05-01 전) ④ 저녁 자체평가(12/07, 18시 이후 첫 실행) ⑤ 원장 답 대기: 마황 사용·비만 주사 병용, 당화혈색소 기준 설명·원내 채혈 방식 등 앞선 질문 ⑥ 응급 안내 줄 목록 content/research/er_line_audit_20261207.md — 대량 수정하지 말고 글 보강 때 응급/진료 권유를 나눌 것",
  "days": {
   "2026-12-05": {
    "A": "확인(00:1x) - 홈 200. 12/05 첫 글(leftover-herbal-pouches-share-or-take-later)은 로컬 빌드에 있고 라이브는 아직 404(06:00 매일 빌드 또는 02:20 뒤 배포 때 공개). 06시 이후 다시 확인할 것",
@@ -1739,10 +1739,8 @@
    ]
   },
   "diet-consultation-what-we-check": {
-   "count": 1,
-   "dates": [
-    "2026-12-02"
-   ]
+   "n": 2,
+   "date": "2026-12-07"
   },
   "exam-morning-breakfast-caffeine-plan": {
    "count": 1,
@@ -3532,7 +3530,7 @@
  "last_check_haiku_20261205_1804": "저녁 자체평가 F: 진단 100/100/100/100, 빌드·링크·final·ad·local 통과, 관문 대기, 글 수정 없음",
  "last_check_haiku_20261205_1812": "12/05 18:12 자동 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 점검 — 빌드·링크 0(1,300쪽)·final 0·ad_check 차단 0·site_audit --local --compare 400점 하락 없음(100/100/100/100). GA4·서치콘솔 갱신. 다음 공개 12편 검수 기록 있음(검수 백로그 0). 조회 상위 글(before-sleep-reading 등)은 이미 1만자 이상이라 B5 보강 불필요, 보강 안 함. 푸시 관문 닫힘(2시간 18분 남음) → 미푸시 5커밋(상태 기록) 그대로 대기, 푸시 안 함.",
  "last_check_haiku_20261205_1825": "12/05 18:25 자동 실행(Haiku 5.5, auto_prompt 읽음, 서브에이전트 0·Opus 0): 점검만 — pull 새 변경 없음(자동 스태시 적용), build 발행 1,247·예정 812, 끊긴 링크 0(1,300쪽), final 0, ad_check 차단 0, local 400점 하락 없음, 실사이트 100/100/100/100. 노량진점은 바닥글·legalName 만. GA4·서치콘솔 자료 갱신. 드립 앞 12편 검수 기록 전부, 발행 1,247편 안내 그림 전부 있음. B6 12주제·B3 18섹션 완료 확인. 글 대량 수정·새 글 없음(Haiku 점검 규칙). 푸시 관문 닫힘(2시간 5분 남음)이라 푸시 안 함, 미푸시 커밋 누적. F(저녁 자체평가)는 오늘 18:0x 에 이미 함.",
- "last": "12/07 12:24~12:35",
+ "last": "12/07 12:40~12:51",
  "metabolic_bundle_done": [
   "1:diet.html",
   "abdominal-obesity-waist",
@@ -3543,7 +3541,8 @@
   "statin-muscle-ache-cholesterol-medicine",
   "hba1c-fasting-glucose-mismatch",
   "hba1c-test-day-prep",
-  "hba1c-what-the-number-means"
+  "hba1c-what-the-number-means",
+  "diet-consultation-what-we-check"
  ],
  "run_1207_0310": "12/07 03시대 자동 실행(Sonnet, 서브에이전트 0, Opus 0): 점검만 — 푸시 관문 닫힘(약 2시간 45분), 로컬·원격 갈라짐(origin 에 배포 커밋 91d4a5d59)이라 pull --rebase 가 오류(작업 폴더 이상 없음, 197건 미커밋 그대로), 다른 세션 변경 건드리지 않음. 글 작업 없음",
  "run_1207_0250": "12/07 02시대 자동 실행(Sonnet, 서브에이전트 0, Opus 0): 점검만 — gsc 갱신, 노출 상위 30쪽 모두 ref 메모 있음(보강 한 바퀴 끝). 푸시 관문 닫힘(약 2시간 35분), origin 에 배포 커밋 91d4a5d59 가 있어 로컬과 갈라짐, 같은 폴더에 다른 세션(Opus)의 미커밋 변경 197건이라 pull --rebase 안 함·건드리지 않음. 글 작업 없음",

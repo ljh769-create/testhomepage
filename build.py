@@ -1160,6 +1160,14 @@ def shockwave_xlink(p, posts):
             "<p>힘줄·근막이 오래 아픈 경우에는 진찰 뒤 필요하다고 판단될 때 체외충격파를 함께 상담합니다. 한의사가 직접 합니다.</p>"
             f"<ul>{li}<li><a data-link-location='shockwave_xlink' href='../../guide/shockwave/index.html'>부위별 체외충격파 안내 전체 보기</a></li></ul></section>")
 
+def metabolic_hublink(p):
+    """대사 글에서 중심 페이지(diet.html)로 잇는 한 줄(원장님 12/06 "각 글은 서로 링크로 묶고 diet.html 이 모두를 안내"). 본문에 이미 링크가 있으면 넣지 않는다."""
+    if p["category"] != "metabolic" or "diet.html" in p["body"]:
+        return ""
+    return ("<p class='morecol'><a data-link-location='metabolic_hub' href='../../diet.html'>"
+            "혈압·혈당·허리둘레를 함께 보는 대사증후군·식욕 안내 →</a></p>")
+
+
 def build_post(p, posts):
     cat = CATS[p["category"]]
     related = [x for x in posts if x["category"] == p["category"] and x["slug"] != p["slug"]][:4]
@@ -1216,7 +1224,7 @@ def build_post(p, posts):
 {info}
 <div class="recap">{summary_card(p['body'], '../../')}{summary_table(p['body'])}</div>
 {faq_block}
-{shockwave_xlink(p, posts)}
+{shockwave_xlink(p, posts)}{metabolic_hublink(p)}
 {cta_box(cat, 'bottom')}
 <p class="closing">{E(CFG['clinic_name'])}은 재진 때 지난번 이야기부터 이어서 여쭙니다. 진료시간과 예약은 <a href="../../index.html#visit">오시는 길</a>에서 확인하세요.</p>
 {facts}

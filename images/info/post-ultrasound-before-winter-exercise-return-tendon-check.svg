@@ -33,7 +33,7 @@
 <text x="820" y="200" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle"><tspan x="820" dy="0">!</tspan></text>
 <text x="842" y="201" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="19" font-weight="800" fill="#8A5A12" text-anchor="start"><tspan x="842" dy="0">먼저 확인이 필요한 신호</tspan></text>
 <circle cx="820" cy="234" r="4.5" fill="#E8A33D"/>
-<text x="834" y="240" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">'뚝' 뒤 발끝으로</tspan><tspan x="834" dy="21">못 서거나, 항생제 뒤</tspan><tspan x="834" dy="21">힘줄이 아플 때</tspan></text>
+<text x="834" y="240" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">'뚝' 뒤 발끝으로 못 서거나</tspan><tspan x="834" dy="21">힘줄에 팬 곳이 있거나,</tspan><tspan x="834" dy="21">항생제 뒤 아플 때</tspan></text>
 <circle cx="820" cy="315" r="4.5" fill="#E8A33D"/>
 <text x="834" y="321" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">무릎이 갑자기 붓고</tspan><tspan x="834" dy="21">안 굽혀지거나</tspan><tspan x="834" dy="21">힘줄 주변 붉고 열</tspan></text>
 <circle cx="820" cy="396" r="4.5" fill="#E8A33D"/>

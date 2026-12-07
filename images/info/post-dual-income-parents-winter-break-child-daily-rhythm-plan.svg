@@ -33,7 +33,7 @@
 <text x="820" y="200" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle"><tspan x="820" dy="0">!</tspan></text>
 <text x="842" y="201" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="19" font-weight="800" fill="#8A5A12" text-anchor="start"><tspan x="842" dy="0">먼저 확인이 필요한 신호</tspan></text>
 <circle cx="820" cy="234" r="4.5" fill="#E8A33D"/>
-<text x="834" y="240" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">열과 함께 축 처지고</tspan><tspan x="834" dy="21">소변이 줄거나, 배 아파</tspan><tspan x="834" dy="21">밤에 깨거나 토할 때</tspan></text>
+<text x="834" y="240" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">열나며 처지고 소변 감소,</tspan><tspan x="834" dy="21">밤에 깨는 배앓이, 토하며</tspan><tspan x="834" dy="21">오른쪽 아랫배가 아플 때</tspan></text>
 <circle cx="820" cy="315" r="4.5" fill="#E8A33D"/>
 <text x="834" y="321" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">체중이 줄고 숨차다 하거나</tspan><tspan x="834" dy="21">2주 넘게 눈물 잦고</tspan><tspan x="834" dy="21">흥미가 없을 때</tspan></text>
 <circle cx="820" cy="396" r="4.5" fill="#E8A33D"/>

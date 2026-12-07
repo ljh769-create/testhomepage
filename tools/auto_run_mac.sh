@@ -106,6 +106,8 @@ case "$AGENTS" in [1-6]) ;; *) AGENTS=2 ;; esac
 log "모델: $MODEL (생각 $EFF, 서브에이전트 ${AGENTS}개까지) · $(tail -1 "$PLAN_ERR")"; rm -f "$PLAN_ERR"
 PROMPT="$PROMPT 이번 실행의 사용량 조절(auto_prompt.md 의 서브에이전트 개수보다 우선): 동시에 띄우는 서브에이전트는 최대 ${AGENTS}개이고, Opus 모델은 쓰지 않는다."
 export CLAUDE_CODE_SUBAGENT_MODEL="$MODEL"
+# 12/07: -p 실행은 마지막 응답 뒤 보조 작업을 기본 10분만 기다리고 끊는다(12/07 10:55 글 보강이 11:05 에 끊겨 검수·메모 없이 남음). 40분으로 늘림.
+export CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS=2400000
 # 원장님 12/6 효율: 쓰지 않는 스킬 목록(요청마다 약 15k 토큰)을 빼고(--disable-slash-commands), 보조 작업 모델을 이번 단계 모델로 고정한다
 # (사용자 설정의 기본값 sonnet 이 Haiku 단계에서도 적용되지 않도록 --settings 로 덮어씀).
 CLAUDE_FLAGS=(--disable-slash-commands --settings "{\"env\":{\"CLAUDE_CODE_SUBAGENT_MODEL\":\"$MODEL\"}}")

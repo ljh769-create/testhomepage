@@ -2610,8 +2610,8 @@
       "fix": "숫자 기준 전수 점검(기침 2주·위험 신호·저혈당·발열·혈압 휴식 등) 수정·교차 검수"
     },
     "winter-bathhouse-hot-cold-tub-blood-pressure-check": {
-      "date": "2026-12-05",
-      "fix": "재검수: 문제 없음"
+      "date": "2026-12-07",
+      "fix": "대사 묶음 보강(입욕 온도·시간 기준 출처, 일어설 때·음주 뒤 사우나·수면제 복용 뒤 주의, 확인 안 된 주장과 겹친 구역 덜기). 독립 검수 87 → 필수 지적 반영(반영 뒤 점수는 다시 매기지 않음), 안내 그림 맞춤"
     },
     "winter-oyster-shellfish-vomiting-diarrhea-fluids-recovery": {
       "date": "2026-12-04",

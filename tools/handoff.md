@@ -11,6 +11,7 @@
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
 
 ## 최근 끝낸 일
+- 12/08 04:16~04:3x 같은 실행 이어서: 대사 묶음 45번째 — '다이어트 한약은 식욕억제제인가'(is-diet-herbal-medicine-an-appetite-suppressant, 12/17 예정) 보강, 검수 82→92. **마황 설명 원장님 확인 전까지 공개 보류(review_ledger 에서 뺌 — 다시 넣지 말 것, 질문은 텔레그램으로 보냄, 기록 content/research/held_diet_ledger_20261208.json).** 로컬 커밋만
 - 12/08 04:00~04:16 자동 실행(Sonnet 5.5, 서브에이전트 3: 작성·대조 동시 2→검수·재채점, Opus 0): 대사 묶음 44번째 완료 — 12/15 공개 예정 '체중보다 식욕' 글(why-look-at-appetite-before-weight) 보강, 검수 86→93, 안내 그림 정정. 인용 대조 15편 중 4편 보완. **화면 버그 수정:** 혈당 '100~109'의 109가 위기상담 전화 링크로 바뀌던 것(build.py, 2쪽 — hba1c 글은 실사이트에 나와 있어 다음 배포에 꼭 올릴 것). 빌드(발행 1,264)·링크 0·final·ad·로컬 400점 통과. 로컬 커밋만(미배포), 05:4x 이후 첫 실행이 배포(worktree → tools/wt_deploy.sh → push_gate done → indexnow)
 - 12/08 03:43~03:58 자동 실행(Sonnet 5.5, 서브에이전트 2: 작성→검수·재채점 순차, Opus 0): 대사 묶음 43번째 완료 — 12/11 공개 예정 '김장철 짠 음식' 글(kimchi-season-salt-intake) 보강, 검수 83→92, 안내 그림 정정. 빌드(발행 1,263)·링크 0·final·ad·로컬 400점 통과. 로컬 커밋만(미배포), 05:4x 이후 첫 실행이 배포(worktree → tools/wt_deploy.sh → push_gate done → indexnow)
 - 12/08 03:25~03:40 자동 실행(Sonnet 5.5, 서브에이전트 2: 작성→검수·재확인 순차, Opus 0): 대사 묶음 42번째 완료 — 인바디 기초대사량 낮음 글(inbody-low-basal-metabolic-rate) 보강, 검수 87→필수 반영(검수자 판단 91, 마지막 반영분 재채점 없음), 안내 그림 정정. 빌드(발행 1,263)·링크 0·final·ad·로컬 400점 통과, 본문 그림 4장 라이브와 같음. 로컬 커밋만(미배포), 05:4x 이후 첫 실행이 배포(worktree → tools/wt_deploy.sh → push_gate done → indexnow)

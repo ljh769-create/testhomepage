@@ -1,7 +1,7 @@
 {
- "last_run": "12/08 03:25~03:40(Sonnet 5.5, 서브에이전트 2 작성→검수, Opus 0): 대사 묶음 42번째(inbody-low-basal-metabolic-rate), 점검 통과·400점, 로컬 커밋(푸시 관문 05:4x)",
- "last_task": "대사 묶음 42번째 보강",
- "last_note": "12/08 03:25~03:40(Sonnet 5.5, 서브에이전트 2 작성→검수, Opus 0): 대사 묶음 42번째(inbody-low-basal-metabolic-rate), 점검 통과·400점, 로컬 커밋(푸시 관문 05:4x). 05:4x 이후 첫 실행이 배포(worktree → tools/wt_deploy.sh → push_gate done → indexnow), 06시 이후 12/08 새 글 200 확인",
+ "last_run": "12/08 03:43~03:58(Sonnet 5.5, 서브에이전트 2 작성→검수, Opus 0): 대사 묶음 43번째(kimchi-season-salt-intake), 점검 통과·400점, 로컬 커밋(푸시 관문 05:4x)",
+ "last_task": "대사 묶음 43번째 보강",
+ "last_note": "12/08 03:43~03:58(Sonnet 5.5, 서브에이전트 2 작성→검수, Opus 0): 대사 묶음 43번째(kimchi-season-salt-intake), 점검 통과·400점, 로컬 커밋(푸시 관문 05:4x). 05:4x 이후 첫 실행이 배포(worktree → tools/wt_deploy.sh → push_gate done → indexnow), 06시 이후 12/08 새 글 200 확인",
  "days": {
   "2026-12-05": {
    "A": "확인(00:1x) - 홈 200. 12/05 첫 글(leftover-herbal-pouches-share-or-take-later)은 로컬 빌드에 있고 라이브는 아직 404(06:00 매일 빌드 또는 02:20 뒤 배포 때 공개). 06시 이후 다시 확인할 것",

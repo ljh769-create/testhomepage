@@ -4190,8 +4190,8 @@
       "fix": "위험 신호 줄 점검(하나만 있어도 병원으로·과잉 안내 정리)·기침 2주 기준, 교차 검수"
     },
     "high-liver-enzyme-ast-alt-guide": {
-      "date": "2026-12-05",
-      "fix": "재검수: 문제 없음"
+      "date": "2026-12-07",
+      "fix": "재검 전 운동 쉬는 기간·건강식품 문장을 간수치 보강 글과 맞춤(전체 재검수 아님)"
     },
     "navel-area-stabbing-abdominal-pain-guide": {
       "date": "2026-12-05",

@@ -1,7 +1,7 @@
 {
- "last_run": "12/07 10:11~10:32 실행(Sonnet 5.5, 서브에이전트 3: 작성·검수 순차 + 지침 대조 1, Opus 0): 콜레스테롤 약 근육통 글 보강(검수 86→필수 반영), 2026 이상지질혈증 진료지침 원문 대조로 3편 갱신, 점검·400점 통과, 로컬 커밋(푸시 관문 11:36 무렵)",
- "last_task": "대사 ⑤ statin-muscle-ache-cholesterol-medicine 보강 + 2026 지질 지침 반영",
- "last_note": "다음: ① 푸시 관문(11:36 무렵) 열린 뒤 첫 실행이 로컬 main 배포(main 에서 worktree → tools/wt_deploy.sh, COAUTHOR Sonnet → push_gate done → indexnow) ② 12/08 abdominal-obesity-waist 공개 확인 뒤 diet.html 링크 ③ 대사 보강 다음 후보: hba1c-fasting-glucose-mismatch(④), year-end-checkup-several-values-crept-up(⑨) ④ 간수치 두 글 역할 나누기(2027-05-01 전) ⑤ salty-food 의 집혈압 '1~2주' 안내를 다음 보강 때 맞추기 ⑥ 콜레스테롤 글은 이제 2026 이상지질혈증 진료지침 기준(비공복 중성지방 400 이상 공복 재검은 high-triglycerides 에 아직 안 넣음, 원문 35쪽 확인 후)",
+ "last_run": "12/07 11:10~11:40 실행(Sonnet 5.5, 서브에이전트 3: 검수·작성·검수 순차, Opus 0): 끊겼던 연말 검진 수치 글 마무리, 겨울 목욕탕 혈압 글 보강, 대기 한도 40분, 점검·400점 통과, 배포",
+ "last_task": "대사 ⑨ year-end-checkup-several-values-crept-up 마무리, ③ winter-bathhouse-hot-cold-tub-blood-pressure-check 보강",
+ "last_note": "다음: ① 12/08 abdominal-obesity-waist 공개 확인 뒤 diet.html 링크 ② 대사 보강 후보 weight-plateau·cholesterol-start-walking·hba1c-test-day-prep ③ 간수치 두 글 역할 나누기(2027-05-01 전) ④ 비공복 중성지방 400 이상 공복 재검은 high-triglycerides 에 아직(2026 지침 원문 35쪽 확인 후) ⑤ 원장 답 대기: 연말 검진 글의 '함께 움직인 숫자' 문장·본인부담 안내",
  "days": {
   "2026-12-05": {
    "A": "확인(00:1x) - 홈 200. 12/05 첫 글(leftover-herbal-pouches-share-or-take-later)은 로컬 빌드에 있고 라이브는 아직 404(06:00 매일 빌드 또는 02:20 뒤 배포 때 공개). 06시 이후 다시 확인할 것",

@@ -9,6 +9,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
+- 맥미니 자동 실행(Sonnet 5.5) · 대사 묶음 27번째 · 겨울 실내 식후 움직임 글(winter-skipped-after-dinner-walk-indoor-glucose-movement): content/posts/bulk-auto-2026-11-25-o.md·안내 그림 · 12/07 18:25~
 
 ## 최근 끝낸 일
 - 12/07 18:07~18:18 자동 실행(Sonnet 5.5, 서브에이전트 2: 작성→검수·재검수, Opus 0): 대사 묶음 26번째 완료 — 가정 혈압 재기 글(home-blood-pressure-measuring, 예약 글·2027-03-08 공개 예정) 보강, 검수 86→반영 후 94. 로컬 커밋만(미배포), 20:40 무렵 이후 첫 실행이 배포. **다음 보강 대상은 이미 공개된 대사 글에서 먼저**(예: high-liver-enzyme-ast-alt-guide, guilt-after-eating, winter-skipped-after-dinner-walk-indoor-glucose-movement). 12/08·09 공개분 검수·안내 그림 확인 끝

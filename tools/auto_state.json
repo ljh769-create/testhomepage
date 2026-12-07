@@ -3381,6 +3381,12 @@
    "dates": [
     "2026-12-08"
    ]
+  },
+  "sangdo-solo-living-convenience-meals-weight": {
+   "count": 1,
+   "dates": [
+    "2026-12-08"
+   ]
   }
  },
  "director_confirm_pending": [
@@ -3552,7 +3558,8 @@
   "원장님 확인(12/07 밤, 텔레그램 보냄): gongjindan 페이지에 '저희 약으로 한 연구는 아닙니다' 문장을 넣을지(연구 표 축소 여부)",
   "원장님 확인(12/08): 연말 검진 재검 글의 1인칭 당화혈색소 문장(3/7 녹음, 화자 문맥 판단), 확진검사 본인부담 면제 문장 유지, 간 수치 재검 전 근력 운동 '일주일 남짓' 쉬기 안내",
   "원장님 확인(12/08 01시): 겨울 간식 글의 1인칭 '처음부터 끊으라 하기보다 당화혈색소를 보고 정한다'(11/28 녹음, 화자 문맥 판단) / 겨울 체지방률 글의 인바디 전 안정 '10분'·'식사 2시간' (제조사 안내는 더 김)",
-  "원장님 확인: heartburn-acid-reflux — 위산억제제 복용 시각·중단 뒤 증상 설명을 글에 둬도 되는지 / 속쓰림의 한의학적 설명 녹음 요청"
+  "원장님 확인: heartburn-acid-reflux — 위산억제제 복용 시각·중단 뒤 증상 설명을 글에 둬도 되는지 / 속쓰림의 한의학적 설명 녹음 요청",
+  "원장님 확인(12/08 02시): 자취·편의점 글의 1인칭 4곳(제때 배고프고 제때 자기 / 중성지방은 생활 습관 칸 / 계란·우유 자주 먹음 / 안 고프면 억지로 안 먹어도 됨, 화자 문맥 판단) / 원내 혈액 검사에 HDL 포함 여부"
  ],
  "점검5": "12/3 06:4x 수동 실행 점검만(Haiku, 서브에이전트 0, Opus 0): build 0, 링크 0, final 0, ad 0, audit 100×4 하락 없음, GA4·GSC 갱신, 드립 앞 20 검수·그림 확인, 글 수정 없음, 푸시 관문 닫힘.",
  "tiro_status": "2026-12-06 05:xx: auth_status 통과(12/05 거절 해소). 노트 목록 1페이지(12/02~12/05) 확인, 통화 위주라 제외. 정독 0. 다음: 4월~11월 강의·진료 녹음을 list_notes 페이지 순회해 source_ledger 에 없는 것부터 정독.",
@@ -3660,7 +3667,8 @@
   "drinking-less-moderation-start-guide",
   "fake-hunger-vs-real-hunger",
   "year-end-checkup-recheck-advised-before-retest",
-  "winter-street-snacks-sweet-potato-bungeoppang-glucose-log"
+  "winter-street-snacks-sweet-potato-bungeoppang-glucose-log",
+  "sangdo-solo-living-convenience-meals-weight"
  ],
  "run_1207_0310": "12/07 03시대 자동 실행(Sonnet, 서브에이전트 0, Opus 0): 점검만 — 푸시 관문 닫힘(약 2시간 45분), 로컬·원격 갈라짐(origin 에 배포 커밋 91d4a5d59)이라 pull --rebase 가 오류(작업 폴더 이상 없음, 197건 미커밋 그대로), 다른 세션 변경 건드리지 않음. 글 작업 없음",
  "run_1207_0250": "12/07 02시대 자동 실행(Sonnet, 서브에이전트 0, Opus 0): 점검만 — gsc 갱신, 노출 상위 30쪽 모두 ref 메모 있음(보강 한 바퀴 끝). 푸시 관문 닫힘(약 2시간 35분), origin 에 배포 커밋 91d4a5d59 가 있어 로컬과 갈라짐, 같은 폴더에 다른 세션(Opus)의 미커밋 변경 197건이라 pull --rebase 안 함·건드리지 않음. 글 작업 없음",

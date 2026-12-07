@@ -1,7 +1,7 @@
 {
- "last_run": "12/07 13:17 실행(Sonnet 5.5, 서브에이전트: 원문 확인 1·검수 1, 동시 1, Opus 0): 연말 단 술(하이볼·막걸리) 글 보강(검수 86→92)·안내 그림, 점검·400점 통과, 로컬 커밋(푸시 관문 14:38 무렵) / 귤·떡 간식 글은 안전 문장·안내 그림만 수정(전면 보강 아님)",
- "last_task": "대사 year-end-highball-makgeolli-sweet-alcohol-glucose-triglyceride 보강",
- "last_note": "다음: ① 관문(14:38 무렵) 열리면 배포(worktree 를 main 에서 만들어 tools/wt_deploy.sh, COAUTHOR Sonnet → push_gate done → indexnow) ② 12/08 abdominal-obesity-waist 공개 확인 뒤 diet.html 링크 ③ 간수치 두 글 역할 나누기(2027-05-01 전) ④ 저녁 자체평가(12/07, 18시 이후 첫 실행) ⑤ 원장 답 대기: 마황·비만 주사, 술 대신할 것 문장 등 ⑥ 응급 안내 줄 목록 content/research/er_line_audit_20261207.md — 글 보강 때만 ⑦ year-end-tangerine 글은 안전 문장만 고침 — 겹치는 구역 정리와 새 정보 보강은 남음. 주간 사용 54%(12/07 13시)로 직선보다 약간 앞 — 실행당 글 1편 안팎",
+ "last_run": "12/07 13:32 실행(Sonnet 5.5, 서브에이전트 1: 검수, Opus 0): 연말 귤·떡 간식 글 전면 보강(검수 86, 필수 5건 반영)·안내 그림, 저혈당 주스 양 정정 2편, 점검·400점 통과, 로컬 커밋(푸시 관문 14:38 무렵)",
+ "last_task": "대사 year-end-tangerine-rice-cake-snack-blood-sugar 보강",
+ "last_note": "다음: ① 관문(14:38 무렵) 열리면 배포(worktree 를 main 에서 만들어 tools/wt_deploy.sh, COAUTHOR Sonnet → push_gate done → indexnow) ② 12/08 abdominal-obesity-waist 공개 확인 뒤 diet.html 링크 ③ 간수치 두 글 역할 나누기(2027-05-01 전) ④ 저녁 자체평가(12/07, 18시 이후 첫 실행) ⑤ 원장 답 대기: 마황·비만 주사, 술 대신할 것 문장, 과일도 간식 문장(답이 '아니오'면 귤 글에서 뺌) ⑥ 응급 안내 줄 목록 content/research/er_line_audit_20261207.md — 글 보강 때만. 주간 사용 54%(12/07 13시), 직선보다 약간 앞 — 실행당 글 1편 안팎",
  "days": {
   "2026-12-05": {
    "A": "확인(00:1x) - 홈 200. 12/05 첫 글(leftover-herbal-pouches-share-or-take-later)은 로컬 빌드에 있고 라이브는 아직 404(06:00 매일 빌드 또는 02:20 뒤 배포 때 공개). 06시 이후 다시 확인할 것",
@@ -2779,9 +2779,7 @@
   },
   "year-end-tangerine-rice-cake-snack-blood-sugar": {
    "count": 1,
-   "dates": [
-    "2026-12-02"
-   ]
+   "date": "2026-12-07"
   },
   "low-mood-depression": {
    "count": 1,

@@ -180,6 +180,7 @@ summary: 속쓰림과 신물이 두 주 넘게 반복될 때 저녁 시각과 �
 - [속쓰림인지 더부룩함인지 헷갈릴 때는 어떤 말로 설명하면 좋을까요?](../digestion/heartburn-or-fullness-words-to-describe.html)
 - [식사 뒤에 속이 더부룩한 것은 무엇 때문이고, 속쓰림과는 어떻게 다른가요?](../digestion/bloating-after-meals.html)
 - [퇴근이 늦어 밤 10시 넘어 배달 음식으로 저녁을 먹으면 속이 쓰리고 잠이 얕을 때는 어떻게 살피나요?](../digestion/late-delivery-dinner-heartburn-night.html)
+- [더부룩함·역류·변비가 검진 수치 걱정과 같이 있을 때, 대사증후군과 소화](../metabolic/metabolic-and-digestion.html)
 
 ::: faq
 Q: 속쓰림과 신물은 한의원에서 어떻게 살피나요?

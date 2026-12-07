@@ -288,6 +288,7 @@ summary: 식후 더부룩함은 먹는 속도, 변, 자세, 잠과 긴장이 겹
 - [속쓰림인지 더부룩함인지 헷갈릴 때는 어떤 말로 설명하면 좋을까요?](../digestion/heartburn-or-fullness-words-to-describe.html)
 - [조금만 먹어도 금방 배가 부를 때는 무엇을 살펴보나요?](../digestion/early-fullness-small-meals.html)
 - [트림이 하루 종일 잦을 때는 무엇 때문이고 어떻게 살피나요?](../digestion/frequent-belching-guide.html)
+- [더부룩함·역류·변비가 검진 수치 걱정과 같이 있을 때, 대사증후군과 소화](../metabolic/metabolic-and-digestion.html)
 
 ::: faq
 Q: 식후 더부룩함은 한의원에서 어떻게 살피나요?

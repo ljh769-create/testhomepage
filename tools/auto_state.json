@@ -1,7 +1,7 @@
 {
- "last_run": "12/07 09:12~09:22 실행(Sonnet 5.5, 서브에이전트 3: 동시 최대 2, Opus 0): 중성지방 글 보강(검수 84→86+필수 2건 반영), 05-30·07-09 화자 점검(원장 본인 판단), 점검·400점 통과, 로컬 커밋(푸시 관문 11:36 무렵)",
+ "last_run": "12/07 09:27~09:47 실행(Sonnet 5.5, 서브에이전트 4·동시 최대 1, Opus 0): 간수치·공복혈당 경계 글 보강+이웃 글 정정, 점검·400점 통과, 로컬 커밋(푸시 관문 11:36 무렵)",
  "last_task": "12/06 자동 실행(Sonnet 5.5, 서브에이전트 2, Opus 0): tired-vs-sleepy-how-to-tell 보강(검수 84→반영). 푸시 관문 닫힘이라 로컬 커밋만.",
- "last_note": "다음: ① 푸시 관문 열린 뒤 로컬 main 커밋 배포(worktree 를 main 에서 만들어 tools/wt_deploy.sh, COAUTHOR Sonnet → push_gate done → indexnow) ② 12/08 abdominal-obesity-waist 공개 확인 뒤 diet.html 링크 ③ 대사 묶음 다음은 ⑥ 지방간(fatty-liver-checkup) ④ 텔레그램 답 반영(혈압약 '대비책', 흘린 콜라 비유, 과일 방침) ⑤ cholesterol-triglyceride-numbers-daily-life 의 술·500 표현을 중성지방 글과 맞추기(검수자 제안)",
+ "last_note": "다음: ① 푸시 관문 열린 뒤 로컬 main 배포(tools/wt_deploy.sh, COAUTHOR Sonnet → push_gate done → indexnow) ② 12/08 abdominal-obesity-waist 공개 확인 뒤 diet.html 링크 ③ 대사 보강은 '공개 중'이고 ref 메모 없는 글부터(예: cold-morning-home-blood-pressure-check-habit, diet 쪽) — 지방간 fatty-liver-checkup 은 12/06 완료 ④ 간수치 두 글 역할 나누기(elevated-liver ref 메모, 2027-05-01 전) ⑤ 텔레그램 답 반영",
  "days": {
   "2026-12-05": {
    "A": "확인(00:1x) - 홈 200. 12/05 첫 글(leftover-herbal-pouches-share-or-take-later)은 로컬 빌드에 있고 라이브는 아직 404(06:00 매일 빌드 또는 02:20 뒤 배포 때 공개). 06시 이후 다시 확인할 것",
@@ -538,7 +538,8 @@
   "postpartum-wrist-pain-holding-baby",
   "restless-legs-at-night",
   "speak-up-during-treatment-discomfort",
-  "teen-exam-stress-stomachache"
+  "teen-exam-stress-stomachache",
+  "elevated-liver-enzymes-checkup-lifestyle"
  ],
  "director_topics_done": [
   1,

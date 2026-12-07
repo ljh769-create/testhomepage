@@ -1,7 +1,7 @@
 {
- "last_run": "12/08 05:08~05:2x 자동 실행(Sonnet 5.5, 서브에이전트 2: 작성→검수·재채점 순차, Opus 0): 대사 묶음 48번째 완료 — 공개 글 '인바디는 얼마 간격으로 다시 재면'(inbody-remeasure-interval) 보강(반복 측정 폭·재기 전 조건 연구·재면 안 되는 경우), 검수 86→93, 안내 그림 정정. 빌드(발행 1,264)·링크 0·final·ad·로컬 400점 통과, 본문 그림 4장 라이브와 같음 / 05:42 배포·indexnow 완료, 실사이트 100",
- "last_task": "대사 묶음 48번째(인바디 재측정 간격 글)",
- "last_note": "05:42 배포 완료. 06시 이후 12/08 새 글 3편(ultrasound-winter-boots-top-of-foot-pain, abdominal-obesity-waist, winter-heavy-duvet-laundry-shoulder-front-ache) 200 확인. 다음 배포는 08:42 이후",
+ "last_run": "12/08 05:52~06:05 자동 실행(Sonnet 5.5, 서브에이전트 2: 작성→검수·재채점 순차, Opus 0): 대사 묶음 49번째 완료 — 공개 글 '야근할 때 책상 서랍 간식'(desk-drawer-snacks-overtime-office) 보강(머리 쓴 뒤 섭취·저혈당 구분·저녁 나눠 먹기·간식 거리), 검수 87→94, 안내 그림 정정. 빌드(발행 1,264)·링크 0·final·ad·로컬 400점 통과, 본문 그림 4장. 로컬 커밋만(미배포), 08:42 이후 첫 실행이 배포(worktree → tools/wt_deploy.sh → push_gate done → indexnow). 12/08 새 글은 하루에 나눠 공개(06시 2편, 나머지 3편은 이후 빌드)",
+ "last_task": "대사 묶음 49번째(야근 서랍 간식 글)",
+ "last_note": "로컬 커밋만. 08:42 이후 첫 실행이 배포. 12/08 새 글 나머지 3편은 시간대별 공개(10·15·20시 무렵 빌드부터)라 배포 뒤 200 확인",
  "days": {
   "2026-12-05": {
    "A": "확인(00:1x) - 홈 200. 12/05 첫 글(leftover-herbal-pouches-share-or-take-later)은 로컬 빌드에 있고 라이브는 아직 404(06:00 매일 빌드 또는 02:20 뒤 배포 때 공개). 06시 이후 다시 확인할 것",
@@ -23,7 +23,7 @@
    "F": "완료(18:0x 저녁 자체평가, 알림 1회)"
   },
   "2026-12-08": {
-   "A": "진행 - 05:46 기준 2편 200, 나머지 3편은 아직 빌드 목록에 없음(06시 이후 확인)",
+   "A": "06:02 확인 - 홈 200. 오늘 몫 5편은 시간에 나눠 공개(drip_due_today), 06시 2편, 나머지 3편은 이후 빌드에서",
    "B": "완료 - 05:4x 배포 뒤 실사이트 100/100/100/100"
   }
  },
@@ -2019,7 +2019,7 @@
   "desk-drawer-snacks-overtime-office": {
    "count": 1,
    "dates": [
-    "2026-12-02"
+    "2026-12-08"
    ]
   },
   "pregnancy-planning-couple-lifestyle": {
@@ -3698,7 +3698,8 @@
   "inbody-low-basal-metabolic-rate",
   "why-look-at-appetite-before-weight",
   "is-diet-herbal-medicine-an-appetite-suppressant",
-  "waist-smaller-weight-same"
+  "waist-smaller-weight-same",
+  "desk-drawer-snacks-overtime-office"
  ],
  "run_1207_0310": "12/07 03시대 자동 실행(Sonnet, 서브에이전트 0, Opus 0): 점검만 — 푸시 관문 닫힘(약 2시간 45분), 로컬·원격 갈라짐(origin 에 배포 커밋 91d4a5d59)이라 pull --rebase 가 오류(작업 폴더 이상 없음, 197건 미커밋 그대로), 다른 세션 변경 건드리지 않음. 글 작업 없음",
  "run_1207_0250": "12/07 02시대 자동 실행(Sonnet, 서브에이전트 0, Opus 0): 점검만 — gsc 갱신, 노출 상위 30쪽 모두 ref 메모 있음(보강 한 바퀴 끝). 푸시 관문 닫힘(약 2시간 35분), origin 에 배포 커밋 91d4a5d59 가 있어 로컬과 갈라짐, 같은 폴더에 다른 세션(Opus)의 미커밋 변경 197건이라 pull --rebase 안 함·건드리지 않음. 글 작업 없음",
@@ -3715,5 +3716,6 @@
  "run_1207_0725": "12/07 07:2x 실행(Sonnet 5.5, 서브에이전트 7: 동시 최대 3, Opus 0): accident-before-settlement-checklist(검수 76→90)·prediabetes-meal-order(74→90) 보강, 예약 글 본문 그림 523장 점검·9장 제외, 티로 새 통화 8건(새 재료 거의 없음), 사고 글 보험 설명 점검·맞춤. 점검·400점 통과, 로컬 커밋(푸시 관문 08:36 무렵)",
  "run_1207_1011": "12/07 10:11~10:32 실행(Sonnet 5.5, 서브에이전트 3: 작성·검수 순차 + 지침 대조 1, Opus 0): 콜레스테롤 약 근육통 글 보강(검수 86→필수 반영), 2026 이상지질혈증 진료지침 원문 대조로 3편 갱신, 점검·400점 통과, 로컬 커밋(푸시 관문 11:36 무렵)",
  "held_posts_note": "is-diet-herbal-medicine-an-appetite-suppressant 는 원장님 답 전에는 review_ledger 에 넣지 않는다(검수 백로그로 보고 기록하지 말 것)",
- "원장님 확인(12/08 허리둘레 글)": "waist-smaller-weight-same(2027-05-11 예정): '혈당 때문에 살을 빼기 시작한 분이면 저울보다 당화혈색소 흐름을 더 눈여겨본다'는 1인칭 문장이 원장님 생각과 맞는지(11/23 회의 원칙을 일반화)"
+ "원장님 확인(12/08 허리둘레 글)": "waist-smaller-weight-same(2027-05-11 예정): '혈당 때문에 살을 빼기 시작한 분이면 저울보다 당화혈색소 흐름을 더 눈여겨본다'는 1인칭 문장이 원장님 생각과 맞는지(11/23 회의 원칙을 일반화)",
+ "원장님 확인(12/08 야근 간식 글)": "desk-drawer-snacks-overtime-office: ① '체중을 걱정하며 오시면 저는 언제 가장 배가 고프신지 여쭤요'가 실제로 하시는 질문인지(이전 판부터 있던 문장) ② '먹어 줘야 힘이 난다를 돌아보기'·'간식은 때를 정하자'(티로, 화자는 문맥 판단)를 지금도 하시는 말씀인지"
 }

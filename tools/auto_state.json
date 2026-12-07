@@ -1,7 +1,7 @@
 {
- "last_run": "12/07 11:50~12:10 실행(Sonnet 5.5, 서브에이전트 2: 작성·검수 순차, Opus 0): 당화혈색소 검사 날 글 보강(검수 89→필수 반영), 중성지방 글에 비공복 400 재검 추가(지침 원문 대조), 점검·400점 통과, 로컬 커밋(푸시 관문 14:38 무렵)",
- "last_task": "대사 hba1c-test-day-prep 보강, high-triglycerides 두 문장 추가",
- "last_note": "다음: ① 관문 열리면 배포(worktree 를 main 에서 만들어 tools/wt_deploy.sh, COAUTHOR Sonnet → push_gate done → indexnow) ② 12/08 abdominal-obesity-waist 공개 확인 뒤 diet.html 링크 ③ 대사 보강 후보 cholesterol-start-walking·weight-plateau ④ 간수치 두 글 역할 나누기(2027-05-01 전) ⑤ 원장 답 대기: 당화혈색소 기준 설명(6.0/6.5)·원내 채혈 방식, 앞선 질문들",
+ "last_run": "12/07 12:10~12:18 실행(Sonnet 5.5, 서브에이전트 2: 검수만·순차, Opus 0): 콜레스테롤 걷기 글(검수 87)·체중 정체기 글(84) 보강, 필수 지적 반영, 점검·400점 통과, 로컬 커밋(푸시 관문 14:38 무렵)",
+ "last_task": "대사 cholesterol-start-walking·weight-plateau 보강",
+ "last_note": "다음: ① 관문(14:38 무렵) 열리면 배포(worktree 를 main 에서 만들어 tools/wt_deploy.sh, COAUTHOR Sonnet → push_gate done → indexnow) ② 12/08 abdominal-obesity-waist 공개 확인 뒤 diet.html 링크 ③ 간수치 두 글 역할 나누기(2027-05-01 전) ④ 저녁 자체평가(12/07) ⑤ 원장 답 대기: 당화혈색소 기준 설명·원내 채혈 방식 등 앞선 질문",
  "days": {
   "2026-12-05": {
    "A": "확인(00:1x) - 홈 200. 12/05 첫 글(leftover-herbal-pouches-share-or-take-later)은 로컬 빌드에 있고 라이브는 아직 404(06:00 매일 빌드 또는 02:20 뒤 배포 때 공개). 06시 이후 다시 확인할 것",
@@ -539,7 +539,8 @@
   "restless-legs-at-night",
   "speak-up-during-treatment-discomfort",
   "teen-exam-stress-stomachache",
-  "elevated-liver-enzymes-checkup-lifestyle"
+  "elevated-liver-enzymes-checkup-lifestyle",
+  "weight-plateau"
  ],
  "director_topics_done": [
   1,

@@ -11,6 +11,7 @@
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
 
 ## 최근 끝낸 일
+- 12/07 14:18~14:40 자동 실행(맥미니, Sonnet 5.5, 서브에이전트 2: 검수만·동시, Opus 0): 새 보강 없음(오늘 20편 넘음, 편수 상한 질문의 추천 5편을 넘겨 멈춤). 미배포 17편 배포 전 독립 검수 → 저혈당 때 의식 저하 대처·아카보스 주의·케톤산증 응급 안내 범위·체중 정체기 끼니 주의·안내 그림 5장 어긋남 반영(반영 뒤 재검수 없음). 14:38 이후 배포.
 - 12/07 14:09~14:13 자동 실행(맥미니, Sonnet 5.5, 서브에이전트 1: 검수, Opus 0): **대사 묶음 20번째 완료** — 갈증 글(constant-thirst-check) 보강(검수 86→필수 5건 반영, 재채점 없음)·안내 그림. 빌드(발행 1,261)·링크 0·final·ad·400점 통과. **로컬 main 커밋만(미배포, 11:50 이후 실행분 모두)** — 14:38 무렵 이후 첫 실행이 배포(main 에서 worktree → tools/wt_deploy.sh, COAUTHOR Sonnet → push_gate done → indexnow). 원장님께 '하루 보강 편수 상한' 텔레그램 질문 보냄(추천 5편).
 - 12/07 13:55~14:05 자동 실행(맥미니, Sonnet 5.5, 서브에이전트 2: 검수만·순차, Opus 0): **대사 묶음 18·19번째 완료** — 감정적 폭식 글(emotional-eating-stress-binge, 검수 88)·검진 콩팥 수치 경계 글(year-end-checkup-kidney-creatinine-egfr-borderline, 86) 보강, 필수 지적 반영(반영 뒤 재채점 없음)·안내 그림. 빌드(발행 1,261)·링크 0·final·ad·400점 통과. **로컬 main 커밋만(미배포, 11:50 이후 실행분 모두)** — 14:38 무렵 이후 첫 실행이 배포(main 에서 worktree → tools/wt_deploy.sh, COAUTHOR Sonnet → push_gate done → indexnow). 이 실행의 글 한도(2편)는 다 씀.
 - 12/07 13:43~13:53 자동 실행(맥미니, Sonnet 5.5, 서브에이전트 2: 검수만·순차, Opus 0): **대사 묶음 16·17번째 완료** — 비만 판정 글(obesity-weight-care, 검수 87)·과일과 혈당 글(fruit-and-blood-sugar, 83) 보강, 필수 지적 반영(반영 뒤 재채점 없음)·안내 그림. 빌드(발행 1,260)·링크 0·final·ad·400점 통과. **로컬 main 커밋만(미배포, 11:50 이후 실행분 모두)** — 14:38 무렵 이후 첫 실행이 배포(main 에서 worktree → tools/wt_deploy.sh, COAUTHOR Sonnet → push_gate done → indexnow). 이 실행의 글 한도(2편)는 다 씀.

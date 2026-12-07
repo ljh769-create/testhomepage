@@ -234,7 +234,7 @@ summary: 당화혈색소·중성지방·콜레스테롤·간 수치·신장 수�
 - 질병관리청 국가건강정보포털, 이상지질혈증(채혈 전 금식, 중성지방 500mg/dL 이상 췌장염 위험). [건강정보](https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6709)
 - 질병관리청 국가건강정보포털, 만성콩팥병(사구체여과율 60 미만 3개월 이상). [건강정보](https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5457)
 - 대한당뇨병학회, 2023 당뇨병 진료지침(당화혈색소 6.5% 이상, 5.7~6.4% 전단계). [대한당뇨병학회](https://www.diabetes.or.kr)
-- 한국지질·동맥경화학회, 이상지질혈증 진료지침 제5판(위험군별 LDL 목표). [학회](https://www.lipid.or.kr)
+- 한국지질·동맥경화학회, 이상지질혈증 진료지침 2026(위험군별 LDL 목표). [학회](https://www.lipid.or.kr)
 - 보건복지부 건강검진 실시기준 판정기준표(AST, ALT 정상 구간). [국가법령정보센터](https://www.law.go.kr)
 
 

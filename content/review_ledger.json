@@ -3002,8 +3002,8 @@
       "fix": "재검수: 응급 안내 반복 삭제"
     },
     "year-end-checkup-kidney-creatinine-egfr-borderline": {
-      "date": "2026-12-05",
-      "fix": "재검수: 문제 없음"
+      "date": "2026-12-07",
+      "fix": "보강(검수 86, 필수 2건·권장 3건 반영 — 반영 뒤 재채점 없음): 소변·알부민뇨, 약 겹침, 조영제, 안내 그림 응급 구역"
     },
     "year-end-checkup-date-overlaps-period-scheduling": {
       "date": "2026-12-05",

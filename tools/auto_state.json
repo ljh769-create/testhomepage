@@ -1,7 +1,7 @@
 {
- "last_run": "12/08 03:11~03:25(Sonnet 5.5, 서브에이전트 2 읽기 대조, Opus 0): 인용 원문 대조 22편 → 6편 정정(대상·기준 보완), 새 보강 없음, 점검 통과·400점, 로컬 커밋(푸시 관문 05:4x)",
- "last_task": "연구 인용 원문 대조·정정",
- "last_note": "12/08 03:11~03:25(Sonnet 5.5, 서브에이전트 2 읽기 대조, Opus 0): 인용 원문 대조 22편 → 6편 정정(대상·기준 보완), 새 보강 없음, 점검 통과·400점, 로컬 커밋(푸시 관문 05:4x). 연구 인용이 있는데 대조 기록 없던 글은 이번에 모두 한 번 봄(일부 기관 페이지 미열람). 05:4x 이후 첫 실행이 배포(worktree → tools/wt_deploy.sh → push_gate done → indexnow), 06시 이후 12/08 새 글 200 확인",
+ "last_run": "12/08 03:25~03:40(Sonnet 5.5, 서브에이전트 2 작성→검수, Opus 0): 대사 묶음 42번째(inbody-low-basal-metabolic-rate), 점검 통과·400점, 로컬 커밋(푸시 관문 05:4x)",
+ "last_task": "대사 묶음 42번째 보강",
+ "last_note": "12/08 03:25~03:40(Sonnet 5.5, 서브에이전트 2 작성→검수, Opus 0): 대사 묶음 42번째(inbody-low-basal-metabolic-rate), 점검 통과·400점, 로컬 커밋(푸시 관문 05:4x). 05:4x 이후 첫 실행이 배포(worktree → tools/wt_deploy.sh → push_gate done → indexnow), 06시 이후 12/08 새 글 200 확인",
  "days": {
   "2026-12-05": {
    "A": "확인(00:1x) - 홈 200. 12/05 첫 글(leftover-herbal-pouches-share-or-take-later)은 로컬 빌드에 있고 라이브는 아직 404(06:00 매일 빌드 또는 02:20 뒤 배포 때 공개). 06시 이후 다시 확인할 것",
@@ -3387,6 +3387,12 @@
    "dates": [
     "2026-12-08"
    ]
+  },
+  "inbody-low-basal-metabolic-rate": {
+   "count": 1,
+   "dates": [
+    "2026-12-08"
+   ]
   }
  },
  "director_confirm_pending": [
@@ -3638,7 +3644,7 @@
  "last_check_haiku_20261205_1804": "저녁 자체평가 F: 진단 100/100/100/100, 빌드·링크·final·ad·local 통과, 관문 대기, 글 수정 없음",
  "last_check_haiku_20261205_1812": "12/05 18:12 자동 실행(Haiku 5.5, 서브에이전트 0·Opus 0): 점검 — 빌드·링크 0(1,300쪽)·final 0·ad_check 차단 0·site_audit --local --compare 400점 하락 없음(100/100/100/100). GA4·서치콘솔 갱신. 다음 공개 12편 검수 기록 있음(검수 백로그 0). 조회 상위 글(before-sleep-reading 등)은 이미 1만자 이상이라 B5 보강 불필요, 보강 안 함. 푸시 관문 닫힘(2시간 18분 남음) → 미푸시 5커밋(상태 기록) 그대로 대기, 푸시 안 함.",
  "last_check_haiku_20261205_1825": "12/05 18:25 자동 실행(Haiku 5.5, auto_prompt 읽음, 서브에이전트 0·Opus 0): 점검만 — pull 새 변경 없음(자동 스태시 적용), build 발행 1,247·예정 812, 끊긴 링크 0(1,300쪽), final 0, ad_check 차단 0, local 400점 하락 없음, 실사이트 100/100/100/100. 노량진점은 바닥글·legalName 만. GA4·서치콘솔 자료 갱신. 드립 앞 12편 검수 기록 전부, 발행 1,247편 안내 그림 전부 있음. B6 12주제·B3 18섹션 완료 확인. 글 대량 수정·새 글 없음(Haiku 점검 규칙). 푸시 관문 닫힘(2시간 5분 남음)이라 푸시 안 함, 미푸시 커밋 누적. F(저녁 자체평가)는 오늘 18:0x 에 이미 함.",
- "last": "12/08 03:05",
+ "last": "12/08 03:40",
  "metabolic_bundle_done": [
   "1:diet.html",
   "abdominal-obesity-waist",
@@ -3668,7 +3674,8 @@
   "fake-hunger-vs-real-hunger",
   "year-end-checkup-recheck-advised-before-retest",
   "winter-street-snacks-sweet-potato-bungeoppang-glucose-log",
-  "sangdo-solo-living-convenience-meals-weight"
+  "sangdo-solo-living-convenience-meals-weight",
+  "inbody-low-basal-metabolic-rate"
  ],
  "run_1207_0310": "12/07 03시대 자동 실행(Sonnet, 서브에이전트 0, Opus 0): 점검만 — 푸시 관문 닫힘(약 2시간 45분), 로컬·원격 갈라짐(origin 에 배포 커밋 91d4a5d59)이라 pull --rebase 가 오류(작업 폴더 이상 없음, 197건 미커밋 그대로), 다른 세션 변경 건드리지 않음. 글 작업 없음",
  "run_1207_0250": "12/07 02시대 자동 실행(Sonnet, 서브에이전트 0, Opus 0): 점검만 — gsc 갱신, 노출 상위 30쪽 모두 ref 메모 있음(보강 한 바퀴 끝). 푸시 관문 닫힘(약 2시간 35분), origin 에 배포 커밋 91d4a5d59 가 있어 로컬과 갈라짐, 같은 폴더에 다른 세션(Opus)의 미커밋 변경 197건이라 pull --rebase 안 함·건드리지 않음. 글 작업 없음",

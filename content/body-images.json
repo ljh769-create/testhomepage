@@ -21481,23 +21481,25 @@
  ],
  "exam-after-csat-letdown-body": [
   {
-   "before": "## 왜 이런 불편이 생길 수 있나요",
+   "before": "## 왜 시험이 끝난 뒤에 더 피곤할까요",
    "scene": "a stack of closed books and a mug on a bare desk by a grey winter window, wide view, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
   },
   {
-   "before": "## 왜 시험이 끝난 뒤에 오히려 더 피곤할까요",
+   "before": "## 왜 몰아서 자도 개운하지 않을까요",
    "scene": "an unmade bed in late morning light with closed curtains half open, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
   },
   {
-   "before": "## 두 주에 걸쳐 리듬을 되찾는 방법",
+   "before": "## 두 주에 걸쳐 리듬을 되돌리는 방법",
    "scene": "a tidy bare desk with a small green plant in bright morning sun, wide view, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
   },
   {
-   "before": "## 잠들기 전 한 시간은 이렇게 보내 보세요",
+   "before": "",
+   "skip": true,
    "scene": "a warm bedside lamp, a paper book and a cup of warm tea at night, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
   },
   {
-   "before": "## 식사와 몸 움직임은 이렇게",
+   "before": "",
+   "skip": true,
    "scene": "a breakfast table with covered bowls of rice and soup by a window, wide view of an empty room, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
   }
  ],

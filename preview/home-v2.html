@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>[미리보기] 좋은꿈참사랑한의원 홈페이지 개편안</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --porcelain:#F5F6F2;   /* 백자 바탕 */
+  --ink:#1E2220;         /* 먹 */
+  --ink-soft:#4A504C;
+  --jjok:#27408B;        /* 쪽빛 */
+  --jjok-deep:#1B2D66;
+  --dawn:#DCE3EF;        /* 새벽 */
+  --songhwa:#D9B23A;     /* 송화 */
+  --night:#141B33;       /* 밤 */
+  --line:#D5D9D2;
+  --serif:"Gowun Batang",serif;
+  --sans:"IBM Plex Sans KR","Apple SD Gothic Neo",sans-serif;
+  --wrap:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--porcelain);color:var(--ink);font:400 17px/1.75 var(--sans);word-break:keep-all;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--songhwa);outline-offset:3px;border-radius:4px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.3;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(28px,3.4vw,40px)}
+h3{font-size:22px}
+p{margin:0 0 1em}
+.preview-flag{background:var(--songhwa);color:var(--ink);font-size:14px;text-align:center;padding:6px 12px}
+
+/* 머리 */
+.top{position:sticky;top:0;z-index:20;background:rgba(245,246,242,.86);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid transparent;transition:border-color .3s}
+.top.scrolled{border-bottom-color:var(--line)}
+.top .wrap{display:flex;align-items:center;gap:28px;height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--serif);font-weight:700;font-size:19px}
+.brand svg{flex:none}
+.top nav{display:flex;gap:22px;margin-left:auto;font-size:15px}
+.top nav a{text-decoration:none;color:var(--ink-soft);padding:6px 0}
+.top nav a:hover{color:var(--jjok)}
+.top .call{font-weight:600;text-decoration:none;color:var(--jjok);font-size:15px;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font:600 16px/1 var(--sans);text-decoration:none;transition:background .2s,color .2s,transform .2s}
+.btn-main{background:var(--jjok);color:#fff}
+.btn-main:hover{background:var(--jjok-deep)}
+.btn-line{border:1.5px solid var(--jjok);color:var(--jjok)}
+.btn-line:hover{background:var(--jjok);color:#fff}
+.top .btn{min-height:40px;padding:0 18px;font-size:14px}
+
+/* 첫 화면 */
+.hero{position:relative;padding:40px 0 0;overflow:hidden}
+.hero .grid{display:grid;grid-template-columns:6fr 6fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(36px,4.6vw,64px);line-height:1.25;margin-bottom:28px}
+.hero h1 span{display:block;white-space:nowrap}
+.hero .lead{font-size:18px;color:var(--ink-soft);max-width:30em;margin-bottom:28px}
+.status{display:inline-flex;align-items:center;gap:10px;font-size:15px;margin-bottom:22px;color:var(--ink-soft)}
+.status .dot{width:9px;height:9px;border-radius:50%;background:#9AA19C}
+.status.open .dot{background:#2F8F5B;box-shadow:0 0 0 0 rgba(47,143,91,.5);animation:ping 2.4s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 9px rgba(47,143,91,0)}100%{box-shadow:0 0 0 0 rgba(47,143,91,0)}}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.hero figure{margin:0;position:relative;border-radius:200px 200px 24px 24px;overflow:hidden;aspect-ratio:1/1;max-height:520px;width:100%;justify-self:end;background:var(--dawn)}
+.hero figure img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;transform:scale(1.08);transition:transform 2.4s cubic-bezier(.2,.7,.2,1)}
+.hero.ready figure img{transform:scale(1)}
+.hero figcaption{position:absolute;left:20px;bottom:18px;background:rgba(20,27,51,.72);color:#fff;font-size:13px;padding:6px 12px;border-radius:999px;backdrop-filter:blur(6px)}
+.pulse{display:block;width:100%;height:110px;margin-top:28px}
+.pulse path{fill:none;stroke:var(--jjok);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.pulse .trace{stroke:var(--songhwa);stroke-width:3.2}
+.pulse-note{display:flex;justify-content:space-between;gap:24px;font-size:14px;color:var(--ink-soft);border-top:1px solid var(--line);padding:14px 0 22px}
+.pulse-note q{font-family:var(--serif);font-size:16px;color:var(--ink);quotes:"“" "”"}
+
+/* 빠른 정보 */
+.facts{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts dl{display:grid;grid-template-columns:repeat(3,1fr);margin:0}
+.facts div{padding:22px 28px 22px 0}
+.facts div+div{padding-left:28px;border-left:1px solid var(--line)}
+.facts dt{font-size:14px;color:var(--ink-soft);margin-bottom:4px}
+.facts dd{margin:0;font-weight:500}
+.facts dd a{text-decoration:none;color:var(--jjok)}
+
+/* 증상 찾기 */
+section{padding:104px 0}
+.find .head{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:36px}
+.find .head p{max-width:26em;color:var(--ink-soft);margin:0}
+.search{display:flex;gap:10px;margin-bottom:28px;max-width:640px}
+.search input{flex:1;min-height:54px;border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:0 24px;font:400 17px var(--sans);color:var(--ink)}
+.search input:focus{outline:none;border-color:var(--jjok)}
+.topics{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:0;border-top:1.5px solid var(--ink)}
+.topics a{display:block;text-decoration:none;padding:22px 24px 24px 0;border-bottom:1px solid var(--line)}
+.topics a:hover h3{color:var(--jjok)}
+.topics a span{display:block;font-size:15px;color:var(--ink-soft);margin-top:4px}
+.topics .feature{grid-row:span 3;padding:28px 36px 28px 0;border-right:1px solid var(--line);margin-right:28px}
+.topics .feature h3{font-size:30px;margin-bottom:12px}
+.topics .feature span{font-size:16px;max-width:22em}
+.topics .feature em{display:inline-block;font-style:normal;font-size:13px;background:var(--songhwa);color:var(--ink);padding:3px 10px;border-radius:999px;margin-bottom:14px}
+
+/* 잠과 식욕 */
+.rhythm{padding:0;display:grid;grid-template-columns:1fr 1fr;min-height:560px}
+.rhythm .half{padding:96px clamp(28px,6vw,88px);position:relative;overflow:hidden}
+.rhythm .night{background:var(--night);color:#E9ECF5}
+.rhythm .day{background:var(--dawn)}
+.rhythm .half p{max-width:24em}
+.rhythm .night p{color:#B9C1D6}
+.rhythm h2{margin:14px 0 20px}
+.rhythm .tag{font-size:15px;opacity:.8}
+.rhythm a.more{font-weight:600;text-decoration:underline;text-underline-offset:5px}
+.moon{position:absolute;right:12%;top:70px;width:86px;height:86px;border-radius:50%;box-shadow:-18px 10px 0 0 #EFE6C4;transform:translateY(40px) rotate(-12deg);opacity:0;transition:transform 1.6s cubic-bezier(.2,.7,.2,1),opacity 1.6s}
+.sun{position:absolute;right:12%;top:70px;width:72px;height:72px;border-radius:50%;background:var(--songhwa);transform:translateY(40px);opacity:0;transition:transform 1.6s .2s cubic-bezier(.2,.7,.2,1),opacity 1.6s .2s}
+.rhythm.in .moon{transform:translateY(0) rotate(-12deg);opacity:1}
+.rhythm.in .sun{transform:translateY(0);opacity:1}
+.rhythm .bridge{grid-column:1/-1;background:var(--porcelain);text-align:center;padding:26px 28px;font-size:16px;color:var(--ink-soft)}
+
+/* 처음 오시는 날 */
+.steps{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);position:relative}
+.steps::before{content:"";position:absolute;left:0;right:0;top:21px;height:2px;background:linear-gradient(90deg,var(--jjok) var(--p,0%),var(--line) var(--p,0%))}
+.steps li{position:relative;padding:0 18px 0 0}
+.steps b{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--porcelain);border:2px solid var(--jjok);color:var(--jjok);font:700 17px var(--serif);margin-bottom:18px;position:relative}
+.steps h3{font-size:20px;margin-bottom:8px}
+.steps p{font-size:15px;color:var(--ink-soft)}
+.bring{margin-top:48px;display:grid;grid-template-columns:auto 1fr;gap:32px;align-items:start;padding-top:28px;border-top:1px solid var(--line)}
+.bring strong{font-family:var(--serif);font-size:19px}
+.bring p{margin:0;color:var(--ink-soft);max-width:44em}
+
+/* 진맥 */
+.pulse-sec{background:#fff}
+.pulse-sec .grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.pulse-sec blockquote{margin:0 0 28px;font:700 clamp(26px,3vw,36px)/1.45 var(--serif)}
+.pulse-sec blockquote cite{display:block;font:400 15px var(--sans);color:var(--ink-soft);margin-top:14px}
+.signs{margin:28px 0 0;display:grid;grid-template-columns:auto 1fr;column-gap:24px}
+.signs dt,.signs dd{padding:14px 0;border-top:1px solid var(--line);margin:0}
+.signs dt{font-family:var(--serif);font-weight:700;font-size:19px;color:var(--jjok)}
+.signs dd{color:var(--ink-soft);font-size:16px}
+.pulse-sec figure{margin:0}
+.pulse-sec figure img{aspect-ratio:910/500;object-fit:cover;width:100%;border-radius:24px}
+.pulse-sec .cap{font-size:15px;color:var(--ink-soft);margin-top:14px}
+
+/* 의료진 */
+.team .grid{display:grid;grid-template-columns:7fr 5fr;gap:56px;align-items:start;margin-top:40px}
+.team figure{margin:0;border-radius:24px;overflow:hidden}
+.docs{list-style:none;margin:0;padding:0}
+.docs li{padding:22px 0;border-top:1px solid var(--line)}
+.docs li:last-child{border-bottom:1px solid var(--line)}
+.docs h3{font-size:22px}
+.docs h3 small{font:400 15px var(--sans);color:var(--ink-soft);margin-left:8px}
+.docs p{margin:8px 0 10px;font-size:15px;color:var(--ink-soft)}
+.docs a{font-size:15px;font-weight:600;color:var(--jjok);text-decoration:none}
+.docs a:hover{text-decoration:underline}
+
+/* 공간 */
+.space{padding-bottom:72px}
+.strip{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:36px 28px 18px;margin:0 auto;max-width:calc(var(--wrap) + 56px);scrollbar-width:thin}
+.strip figure{flex:0 0 min(78vw,420px);margin:0;scroll-snap-align:start}
+.strip img{border-radius:18px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.strip figcaption{font-size:14px;color:var(--ink-soft);margin-top:10px}
+
+/* 오시는 길 */
+.visit{background:var(--night);color:#E9ECF5}
+.visit .grid{display:grid;grid-template-columns:1fr 1fr;gap:72px}
+.visit h2{margin-bottom:28px}
+.visit p,.visit li{color:#C4CBDD}
+.visit strong{color:#fff;font-weight:600}
+.hours{width:100%;border-collapse:collapse;margin-bottom:28px}
+.hours th,.hours td{text-align:left;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.14);font-weight:400}
+.hours th{color:#fff;width:42%}
+.hours tr.today th,.hours tr.today td{color:var(--songhwa)}
+.route{list-style:none;padding:0;margin:0 0 28px}
+.route li{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+.visit .actions .btn-line{border-color:#E9ECF5;color:#E9ECF5}
+.visit .actions .btn-line:hover{background:#E9ECF5;color:var(--night)}
+.visit .btn-main{background:var(--songhwa);color:var(--ink)}
+.visit .btn-main:hover{background:#E8C553}
+footer{padding:40px 0 96px;font-size:14px;color:var(--ink-soft)}
+
+/* 움직임 */
+.rise{opacity:0;transform:translateY(18px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}
+.rise.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .rise{opacity:1;transform:none;transition:none}
+  .hero figure img,.moon,.sun{transition:none}
+  .moon,.sun{opacity:1;transform:none}
+  .status.open .dot{animation:none}
+}
+
+/* 휴대폰 */
+.dock{display:none}
+@media (max-width:900px){
+  .top nav,.top .btn{display:none}
+  .brand{font-size:17px}
+  .wrap{padding:0 20px}
+  .top .wrap{gap:14px}
+  .top .call{margin-left:auto}
+  .hero{padding-top:28px}
+  .hero .grid,.pulse-sec .grid,.team .grid,.visit .grid{grid-template-columns:1fr;gap:36px}
+  .hero figure{aspect-ratio:4/3.4;border-radius:140px 140px 20px 20px}
+  .pulse{height:80px;margin-top:24px}
+  .pulse-note{flex-direction:column;gap:6px}
+  .facts dl{grid-template-columns:1fr}
+  .facts div,.facts div+div{padding:16px 0;border-left:0}
+  .facts div+div{border-top:1px solid var(--line)}
+  section{padding:72px 0}
+  .find .head{flex-direction:column;align-items:start}
+  .topics{grid-template-columns:1fr}
+  .topics .feature{grid-row:auto;border-right:0;margin-right:0;padding-right:0}
+  .rhythm{grid-template-columns:1fr}
+  .rhythm .half{padding:72px 28px}
+  .steps{grid-template-columns:1fr;gap:26px}
+  .steps::before{left:21px;right:auto;top:0;bottom:0;width:2px;height:auto;background:linear-gradient(180deg,var(--jjok) var(--p,0%),var(--line) var(--p,0%))}
+  .steps li{display:grid;grid-template-columns:44px 1fr;column-gap:18px;padding:0}
+  .steps b{grid-row:span 2;margin:0}
+  .bring{grid-template-columns:1fr;gap:8px}
+  .dock{display:grid;grid-template-columns:repeat(3,1fr);position:fixed;left:12px;right:12px;bottom:12px;z-index:30;background:rgba(20,27,51,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-radius:999px;padding:6px}
+  .dock a{color:#fff;text-decoration:none;text-align:center;font-weight:600;font-size:15px;padding:12px 0;border-radius:999px}
+  .dock a:first-child{background:var(--songhwa);color:var(--ink)}
+}
+</style>
+</head>
+<body>
+<div class="preview-flag">홈페이지 개편 미리보기입니다. 지금 사이트에는 아직 반영되지 않았습니다.</div>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="#">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="14" fill="#141B33"/><path d="M19 8a8 8 0 1 0 3 11 6.4 6.4 0 0 1-3-11z" fill="#D9B23A"/></svg>
+      좋은꿈참사랑한의원
+    </a>
+    <nav aria-label="메뉴">
+      <a href="#find">증상으로 찾기</a>
+      <a href="#first">처음 오시나요</a>
+      <a href="#team">의료진</a>
+      <a href="#visit">진료시간·오시는 길</a>
+    </nav>
+    <a class="call" href="tel:02-815-7510">02-815-7510</a>
+    <a class="btn btn-main" href="https://booking.naver.com/booking/13/bizes/311933">네이버 예약</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <p class="status" id="status"><span class="dot"></span><span id="status-text">진료시간을 확인하고 있습니다</span></p>
+        <h1 id="hero-title"><span>손목을 짚는 데서</span><span>진료가 시작됩니다</span></h1>
+        <p class="lead">상도역 3번 출구에서 걸어서 오시는 한의원입니다. 오시는 모든 분께 진맥을 하고, 잠·소화·통증을 몸 전체의 리듬과 함께 살핍니다.</p>
+        <div class="actions">
+          <a class="btn btn-main" href="https://booking.naver.com/booking/13/bizes/311933">네이버로 예약하기</a>
+          <a class="btn btn-line" href="tel:02-815-7510">전화로 묻기</a>
+        </div>
+      </div>
+      <figure>
+        <img src="../images/real/yoon-director-seated-1.webp" alt="원장실 앞에 앉아 미소 짓는 이종호 대표원장" width="960" height="1600" fetchpriority="high">
+        <figcaption>이종호 대표원장</figcaption>
+      </figure>
+    </div>
+    <svg class="pulse" id="pulse" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
+      <path id="pulse-base" d=""/>
+      <path id="pulse-trace" class="trace" d=""/>
+    </svg>
+    <div class="pulse-note">
+      <q>모든 치료의 시작과 끝에 진맥이 있어야 한다.</q>
+      <span>대표원장 이종호의 진료 원칙</span>
+    </div>
+  </div>
+</section>
+
+<div class="facts">
+  <div class="wrap">
+    <dl>
+      <div><dt>오늘 진료</dt><dd id="today-hours">평일 09:30~20:00 · 주말·공휴일 09:30~15:00</dd></div>
+      <div><dt>찾아오시는 곳</dt><dd>동작구 만양로2길 2 신성빌딩 3층·5층</dd></div>
+      <div><dt>전화</dt><dd><a href="tel:02-815-7510">02-815-7510</a></dd></div>
+    </dl>
+  </div>
+</div>
+
+<section class="find" id="find" aria-labelledby="find-title">
+  <div class="wrap">
+    <div class="head rise">
+      <h2 id="find-title">어디가 불편하신가요</h2>
+      <p>증상을 적거나 아래에서 고르시면 증상별 안내 글로 이어집니다.</p>
+    </div>
+    <form class="search rise" action="../index.html" role="search">
+      <label for="q" class="sr" style="position:absolute;left:-9999px">증상 검색</label>
+      <input id="q" name="q" type="search" placeholder="예: 새벽에 자꾸 깨요, 식후 더부룩함">
+      <button class="btn btn-main" type="submit">찾기</button>
+    </form>
+    <div class="topics rise">
+      <a class="feature" href="../diet.html">
+        <em>대표원장 진료 분야</em>
+        <h3>대사증후군·식욕</h3>
+        <span>혈압·혈당·중성지방·허리둘레가 걱정될 때. 수치보다 먼저 식욕과 식사, 잠의 리듬을 살핍니다. 드시는 약은 임의로 끊지 않습니다.</span>
+      </a>
+      <a href="../guide/insomnia/index.html"><h3>잠</h3><span>잠들기 어렵고, 자주 깨고, 자도 개운하지 않을 때</span></a>
+      <a href="../guide/digestion/index.html"><h3>소화</h3><span>식후 더부룩함, 속쓰림, 입맛이 없을 때</span></a>
+      <a href="../guide/pain/index.html"><h3>통증·추나</h3><span>목·허리·어깨·무릎, 건강보험 추나</span></a>
+      <a href="../guide/accident/index.html"><h3>교통사고 후</h3><span>사고 뒤 남은 목·허리 불편</span></a>
+      <a href="../guide/women/index.html"><h3>여성·소아</h3><span>생리통, 갱년기, 아이 성장과 잠</span></a>
+      <a href="../guide/neuro/index.html"><h3>두통·어지럼</h3><span>긴장성 두통, 어지럼, 손발 저림</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="rhythm" id="rhythm" aria-label="잠과 식욕">
+  <div class="half night">
+    <span class="moon" aria-hidden="true"></span>
+    <span class="tag">수면욕</span>
+    <h2>잠이 보약입니다</h2>
+    <p>잠들기 어렵다, 자주 깬다, 새벽에 깬다, 자도 개운하지 않다. 잠의 모양을 먼저 여쭙고 하루 전체의 리듬과 함께 살핍니다.</p>
+    <a class="more" href="../sleep.html">불면 진료 안내</a>
+  </div>
+  <div class="half day">
+    <span class="sun" aria-hidden="true"></span>
+    <span class="tag">식욕</span>
+    <h2>맛있게 먹고, 편하게 소화하고</h2>
+    <p>체중과 혈압, 혈당, 콜레스테롤이 걱정될 때 숫자보다 먼저 식사와 식욕, 잠을 봅니다. 진료실에서 혈압을 재고, 필요하면 체성분과 당화혈색소도 확인합니다.</p>
+    <a class="more" href="../diet.html">대사증후군 진료 안내</a>
+  </div>
+  <p class="bridge">잠이 부족하면 식욕이 커지는 경향이 있어, 두 가지는 함께 오는 경우가 많습니다.</p>
+</section>
+
+<section class="first" id="first" aria-labelledby="first-title">
+  <div class="wrap">
+    <h2 id="first-title" class="rise">처음 오시는 날은 이렇게 진행됩니다</h2>
+    <ol class="steps" id="steps">
+      <li><b>1</b><h3>접수</h3><p>성함과 불편한 곳을 간단히 적어 주세요.</p></li>
+      <li><b>2</b><h3>상담</h3><p>언제부터, 어떤 동작에서 불편한지 충분히 듣습니다.</p></li>
+      <li><b>3</b><h3>진찰</h3><p>모든 분께 진맥을 하고, 필요할 때 혀를 보거나 초음파로 확인합니다.</p></li>
+      <li><b>4</b><h3>치료</h3><p>오늘 받을 치료와 그 이유를 먼저 설명드린 뒤 시작합니다.</p></li>
+      <li><b>5</b><h3>귀가 전 안내</h3><p>집에서 지켜볼 점과 다음 방문 계획을 알려드립니다.</p></li>
+    </ol>
+    <div class="bring rise">
+      <strong>가져오시면 좋은 것</strong>
+      <p>다른 병원 검사 결과(MRI·혈액검사 등)와 지금 드시는 약의 목록이 있으면 가져와 주세요. 없으셔도 괜찮습니다. 처음 오시는 날은 진찰 시간이 있어 조금 더 걸리니 여유 있게 오시면 편합니다.</p>
+    </div>
+  </div>
+</section>
+
+<section class="pulse-sec" aria-labelledby="pulse-title">
+  <div class="wrap grid">
+    <div class="rise">
+      <h2 id="pulse-title" style="position:absolute;left:-9999px">진맥과 네 가지 신호</h2>
+      <blockquote>“허리가 아파서 왔는데<br>왜 잠을 물어보시나요?”<cite>처음 오신 분들이 자주 하시는 질문입니다.</cite></blockquote>
+      <p>몸은 따로따로 움직이지 않습니다. 잠을 못 자면 통증을 더 크게 느끼고, 긴장이 풀리지 않으면 소화도 무거워집니다. 그래서 진료할 때마다 아픈 곳과 함께 네 가지를 여쭙습니다.</p>
+      <dl class="signs">
+        <dt>체온</dt><dd>손발이 찬지, 얼굴에 열이 오르는지</dd>
+        <dt>소화</dt><dd>식욕이 있는지, 먹고 나서 편안한지</dd>
+        <dt>수면</dt><dd>쉽게 잠드는지, 일어날 때 개운한지</dd>
+        <dt>배설</dt><dd>대변·소변이 편안한지</dd>
+      </dl>
+    </div>
+    <figure class="rise"><img src="img/wrist-rest.webp" alt="진료실 책상의 손목 받침대 위에서 맥을 짚는 손" width="910" height="500" loading="lazy"><figcaption class="cap">진맥은 모든 분께 합니다. 손목 안쪽 세 자리에 손가락을 얹고, 가볍게 닿았을 때와 깊이 눌렀을 때를 비교합니다.</figcaption></figure>
+  </div>
+</section>
+
+<section class="team" id="team" aria-labelledby="team-title">
+  <div class="wrap">
+    <h2 id="team-title" class="rise">진료하는 원장들</h2>
+    <div class="grid">
+      <figure class="rise"><img src="../images/real/team-smile-sm.webp" srcset="../images/real/team-smile-sm.webp 800w, ../images/real/team-smile.webp 1600w" sizes="(max-width:900px) 100vw, 640px" alt="나란히 선 세 원장" width="1600" height="1067" loading="lazy"></figure>
+      <ul class="docs rise">
+        <li><h3>이종호<small>대표원장</small></h3><p>당뇨·대사증후군·다이어트, 불면증, 만성 소화불량, 공진단</p><a href="../doctor-lee.html">소개 보기</a></li>
+        <li><h3>조영기<small>수석진료원장</small></h3><p>척추관절 기능검사, 기능조율 추나요법, 만성통증·만성피로</p><a href="../doctor-jo.html">소개 보기</a></li>
+        <li><h3>정원영<small>진료원장</small></h3><p>체형분석·스포츠 손상, 관절재활 추나요법, 내장복부 추나요법</p><a href="../doctor-jeong.html">소개 보기</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="space" aria-labelledby="space-title">
+  <div class="wrap"><h2 id="space-title" class="rise">진료 공간</h2></div>
+  <div class="strip" tabindex="0" aria-label="진료 공간 사진, 옆으로 넘겨 보세요">
+    <figure><img src="../images/real/r6-reception-sm.webp" alt="나무 바닥의 접수 데스크와 대기 공간" width="1600" height="1122" loading="lazy"><figcaption>접수와 대기 공간</figcaption></figure>
+    <figure><img src="../images/real/r5-consult-room-d-sm.webp" alt="진료 책상·초음파·추나대가 있는 진료실" width="1600" height="1200" loading="lazy"><figcaption>진료실</figcaption></figure>
+    <figure><img src="../images/real/r5-gongjin-clean-1-sm.webp" alt="위생복을 입고 공진단을 빚는 대표원장" width="1200" height="1600" loading="lazy"><figcaption>공진단을 빚는 날</figcaption></figure>
+    <figure><img src="../images/real/herbs-sm.webp" alt="저울 위에 나누어 놓은 약재" width="1600" height="1187" loading="lazy"><figcaption>약재 확인</figcaption></figure>
+    <figure><img src="../images/real/r6-sign-alley-sm.webp" alt="골목 입구의 한의원 3층 안내 간판" width="1600" height="1200" loading="lazy"><figcaption>골목 입구의 3층 안내판</figcaption></figure>
+  </div>
+  <div class="wrap"><a class="btn btn-line" href="../gallery.html" style="margin-top:20px">공간 사진 더 보기</a></div>
+</section>
+
+<section class="visit" id="visit" aria-labelledby="visit-title">
+  <div class="wrap grid">
+    <div>
+      <h2 id="visit-title">진료시간</h2>
+      <table class="hours">
+        <tr data-days="1,2,3,4,5"><th>평일</th><td>09:30~20:00<br><small>점심시간 13:00~14:00</small></td></tr>
+        <tr data-days="6,0"><th>토·일·공휴일</th><td>09:30~15:00<br><small>점심시간 없음</small></td></tr>
+      </table>
+      <p>원장별 진료 일정과 임시 휴진은 방문 전 전화로 확인해 주세요.</p>
+      <div class="actions">
+        <a class="btn btn-main" href="https://booking.naver.com/booking/13/bizes/311933">네이버로 예약하기</a>
+        <a class="btn btn-line" href="https://pf.kakao.com/_UWxnvb/chat">카카오톡 상담</a>
+      </div>
+    </div>
+    <div>
+      <h2>오시는 길</h2>
+      <p><strong>서울 동작구 만양로2길 2 신성빌딩 3층·5층 (상도동)</strong></p>
+      <ul class="route">
+        <li><strong>상도역 3번 출구</strong>에서 직진해 오거리에서 상도노빌리티 상가를 끼고 우회전, 약 200m 올라오시면 됩니다.</li>
+        <li><strong>노량진역 3번 출구</strong> 앞에서 마을버스 동작01을 타고 신동아리버파크 정류장에서 내리세요.</li>
+        <li>건물에 엘리베이터가 있습니다. 주차는 전화 주시면 지정 자리로 안내해 드립니다.</li>
+      </ul>
+      <div class="actions">
+        <a class="btn btn-line" href="https://map.naver.com/p/entry/place/13157244">네이버지도</a>
+        <a class="btn btn-line" href="https://map.kakao.com/link/to/%EC%A2%8B%EC%9D%80%EA%BF%88%EC%B0%B8%EC%82%AC%EB%9E%91%ED%95%9C%EC%9D%98%EC%9B%90,37.5062,126.9475">카카오맵</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">좋은꿈참사랑한의원 · 대표원장 이종호 · 서울 동작구 만양로2길 2 신성빌딩 3층·5층 · 02-815-7510</div>
+</footer>
+
+<nav class="dock" aria-label="바로가기">
+  <a href="https://booking.naver.com/booking/13/bizes/311933">예약</a>
+  <a href="tel:02-815-7510">전화</a>
+  <a href="https://map.naver.com/p/entry/place/13157244">길찾기</a>
+</nav>
+
+<script>
+(function(){
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* 진료 중 표시 (주말·공휴일 09:30~15:00, 평일 09:30~20:00, 점심 13~14) */
+  var now = new Date(), d = now.getDay(), m = now.getHours()*60 + now.getMinutes();
+  var wk = d >= 1 && d <= 5, open = 570, close = wk ? 1200 : 900;
+  var st = document.getElementById('status'), tx = document.getElementById('status-text');
+  if (m >= open && m < close && !(wk && m >= 780 && m < 840)) { st.classList.add('open'); tx.textContent = '지금 진료 중 · ' + (wk ? '20:00' : '15:00') + '까지'; }
+  else if (wk && m >= 780 && m < 840) { tx.textContent = '점심시간 · 14:00부터 다시 진료'; }
+  else { tx.textContent = m < open ? '오늘 09:30부터 진료' : '오늘 진료가 끝났습니다 · 전화로 예약 문의'; }
+  document.getElementById('today-hours').textContent = wk ? '오늘(평일) 09:30~20:00 · 점심 13:00~14:00' : '오늘(주말) 09:30~15:00 · 점심시간 없음';
+  document.querySelectorAll('.hours tr').forEach(function(r){ if (r.dataset.days.split(',').indexOf(String(d)) > -1) r.classList.add('today'); });
+
+  /* 맥파: 가파르게 오르고, 꺾였다가, 한 번 더 작게 오르는 요골동맥 맥박 모양 */
+  function beat(x, w){
+    var y0 = 86;
+    return ' L'+(x)+','+y0+
+      ' C'+(x+w*.06)+','+y0+' '+(x+w*.09)+',18 '+(x+w*.16)+',20'+
+      ' C'+(x+w*.24)+',22 '+(x+w*.27)+',54 '+(x+w*.33)+',58'+
+      ' C'+(x+w*.37)+',60 '+(x+w*.39)+',46 '+(x+w*.44)+',47'+
+      ' C'+(x+w*.52)+',49 '+(x+w*.62)+','+y0+' '+(x+w*.8)+','+y0+
+      ' L'+(x+w)+','+y0;
+  }
+  var w = 200, dpath = 'M0,86';
+  for (var x = 0; x < 1200; x += w) dpath += beat(x, w);
+  var base = document.getElementById('pulse-base'), trace = document.getElementById('pulse-trace');
+  base.setAttribute('d', dpath); trace.setAttribute('d', dpath);
+  var len = base.getTotalLength();
+  if (reduce) { trace.style.display = 'none'; }
+  else {
+    base.style.strokeDasharray = len;
+    base.animate([{strokeDashoffset: len}, {strokeDashoffset: 0}], {duration: 2600, easing: 'cubic-bezier(.4,0,.2,1)', fill: 'forwards'});
+    var seg = 120; trace.style.strokeDasharray = seg + ' ' + len;
+    var t0 = null;
+    function run(t){ if (!t0) t0 = t; var p = ((t - t0 - 2400) / 5200) % 1; if (t - t0 > 2400) { trace.style.strokeDashoffset = -(p * (len + seg)) + seg; trace.style.opacity = 1; } else trace.style.opacity = 0; requestAnimationFrame(run); }
+    requestAnimationFrame(run);
+  }
+  requestAnimationFrame(function(){ document.querySelector('.hero').classList.add('ready'); });
+
+  /* 머리줄 */
+  var top = document.querySelector('.top');
+  addEventListener('scroll', function(){ top.classList.toggle('scrolled', scrollY > 8); }, {passive:true});
+
+  /* 나타나기 */
+  var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, {rootMargin:'0px 0px -12% 0px'});
+  document.querySelectorAll('.rise, .rhythm').forEach(function(el){ io.observe(el); });
+
+  /* 처음 오시는 날: 스크롤에 맞춰 선이 채워짐 */
+  var steps = document.getElementById('steps');
+  function fill(){ var r = steps.getBoundingClientRect(), vh = innerHeight; var p = Math.min(1, Math.max(0, (vh*.8 - r.top) / (r.height + vh*.4))); steps.style.setProperty('--p', (reduce ? 100 : Math.round(p*100)) + '%'); }
+  addEventListener('scroll', fill, {passive:true}); fill();
+})();
+</script>
+</body>
+</html>

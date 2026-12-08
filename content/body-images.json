@@ -3467,7 +3467,8 @@
    "scene": "a quiet residential uphill street in a Seoul neighborhood at winter dusk with bare trees and warm street lamps, no signs, no cars, nobody in frame, no text, no letters, no numbers, no logos"
   },
   {
-   "before": "일상에서",
+   "before": "",
+   "skip": true,
    "scene": "a pair of plain cushioned walking shoes and plain wool socks on a wooden entryway floor, soft evening lamp light, nobody in frame, no text, no letters, no numbers, no logos"
   },
   {

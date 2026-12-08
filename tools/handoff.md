@@ -9,7 +9,6 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
-- 맥미니 자동(Sonnet): 녹용 글(deer-antler-lukyong-notes) 보강 — content/posts 해당 글·안내 그림 · 12/08 22:46
 
 ## 최근 끝낸 일
 - 12/08 21:3x auto_prompt 점검(Haiku 5.5, 서브에이전트 0, Opus 0, 동시 1 지시): pull 변경 없음, build 발행 1267·예정 796, 끊긴 링크 0(1322쪽), final 0, ad_check 차단 0, site_audit --local --compare 100/100/100/100 하락 없음, 관문 닫힘(2시간 44분 남음, 푸시 안 함). 글·그림 수정 없음

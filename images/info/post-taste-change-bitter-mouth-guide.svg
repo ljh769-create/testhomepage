@@ -32,7 +32,7 @@
 <circle cx="316" cy="566" r="5" fill="#FBE78A"/>
 <text x="330" y="572" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#FFFFFF" text-anchor="start"><tspan x="330" dy="0">쓴맛이</tspan><tspan x="330" dy="20">심한 시간대</tspan></text>
 <circle cx="536" cy="566" r="5" fill="#FBE78A"/>
-<text x="550" y="572" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#FFFFFF" text-anchor="start"><tspan x="550" dy="0">드신 약과</tspan><tspan x="550" dy="20">일주일 체중</tspan></text>
+<text x="550" y="572" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#FFFFFF" text-anchor="start"><tspan x="550" dy="0">드신 약과</tspan><tspan x="550" dy="20">주 1회 잰 체중</tspan></text>
 <rect x="790" y="160" width="350" height="466" rx="22" fill="#FFF7EA" stroke="#E8A33D" stroke-width="2" filter="url(#sh)"/>
 <circle cx="820" cy="194" r="12" fill="#E8A33D"/>
 <text x="820" y="200" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle"><tspan x="820" dy="0">!</tspan></text>
@@ -40,7 +40,7 @@
 <circle cx="820" cy="234" r="4.5" fill="#E8A33D"/>
 <text x="834" y="240" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">갑자기 얼굴 한쪽이</tspan><tspan x="834" dy="21">처질 때</tspan></text>
 <circle cx="820" cy="292" r="4.5" fill="#E8A33D"/>
-<text x="834" y="298" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">말이 어눌해지거나</tspan><tspan x="834" dy="21">팔다리 힘이 빠질 때</tspan></text>
+<text x="834" y="298" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">말이 어눌해지거나</tspan><tspan x="834" dy="21">한쪽 팔다리 힘이 빠질 때</tspan></text>
 <circle cx="820" cy="350" r="4.5" fill="#E8A33D"/>
 <text x="834" y="356" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">2주 넘게 낫지 않는</tspan><tspan x="834" dy="21">입안의 헌 자리·멍울</tspan></text>
 <circle cx="820" cy="408" r="4.5" fill="#E8A33D"/>

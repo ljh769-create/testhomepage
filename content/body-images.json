@@ -9044,7 +9044,8 @@
    "scene": "a silk wrist cushion beside a plain black fabric wristband without a screen on a desk, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers"
   },
   {
-   "before": "왜 시계로",
+   "before": "",
+   "skip": true,
    "scene": "a folded soft grey fabric arm cuff and a coiled grey cord on a pale wooden table, still life, objects only, plain unbranded items, no text, no numbers, no logos, no signs"
   },
   {

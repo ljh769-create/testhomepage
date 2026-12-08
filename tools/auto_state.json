@@ -1,7 +1,7 @@
 {
-  "last_run": "12/08 14:5x 자동 실행(Haiku 5.5, 서브에이전트 0, Opus 0, 동시 1 규칙)",
-  "last_task": "점검: build 발행 1266·예정 797, 끊긴 링크 0, final 통과, ad_check 차단 0, site_audit --local --compare 100/100/100/100 하락 없음. 푸시 관문 열림이었으나 작업트리 미커밋 변경 113·새 파일 62(미검수 포함)가 있어 배포 보류, 공유판 커밋만 푸시",
-  "last_note": "Haiku 실행은 점검만(대량 수정은 Sonnet+재검수). 글 보강 후보는 12/09 이후 Sonnet 실행에서 1편: 검색 노출 순위 8~11위 — 속 더부룩 음료(편의점), 빈속 헛구역질(morning-empty-stomach-nausea-retching-guide, 노출 7·순위 9.4)",
+  "last_run": "12/08 15:2x 자동 실행(Sonnet 5.5, 서브에이전트 2 순차, Opus 0)",
+  "last_task": "대사 묶음 68: inbody-water-swelling-question 압축·보강, 검수 84→92, 점검 통과 후 배포",
+  "last_note": "배포는 git add -A 말고 빌드 결과·내 파일만 골라 커밋. 빈속 헛구역질 글은 12/06 에 이미 2차 보강됨(다시 하지 말 것). 조사 메모 없는 대사 글 후보: college-studio-cooking-meal-rhythm, inbody-morning-or-evening",
   "days": {
     "2026-12-05": {
       "A": "확인(00:1x) - 홈 200. 12/05 첫 글(leftover-herbal-pouches-share-or-take-later)은 로컬 빌드에 있고 라이브는 아직 404(06:00 매일 빌드 또는 02:20 뒤 배포 때 공개). 06시 이후 다시 확인할 것",
@@ -3784,5 +3784,5 @@
   ],
   "원장님 확인(12/08 잠·체중 새 원고)": "지금 공개 글을 둘지, 새 원고(연구 추가·졸피뎀 안내·절반 분량)로 바꿀지",
   "last_check_haiku_20261208_1431": "점검만: fetch 원격 변경 없음(로컬 미푸시 9커밋), build 발행 1266·예정 797, 끊긴 링크 0(1320쪽), final 0, ad_check 차단 0, site_audit --local --compare 100/100/100/100 하락 없음, 홈·today 200. 푸시 관문 닫힘(0시간 13분 남음)이라 푸시 안 함, 메인 폴더 타 세션 미커밋 174건 건드리지 않음. 글·그림 수정 없음",
- "last_check_haiku_20261208_1456": "점검만: fetch 원격 변경 없음(로컬 미푸시 1커밋 1d5492f9a·다른 세션 것), build 발행 1266·예정 797, 끊긴 링크 0(1321쪽), final 통과, ad_check 차단 0, site_audit --local --compare 100/100/100/100 하락 없음, 홈·today 200. 푸시 관문 열림이나 작업트리 미커밋 175건(미검수 포함) 때문에 배포 보류, 글·그림 수정 없음"
+  "last_check_haiku_20261208_1456": "점검만: fetch 원격 변경 없음(로컬 미푸시 1커밋 1d5492f9a·다른 세션 것), build 발행 1266·예정 797, 끊긴 링크 0(1321쪽), final 통과, ad_check 차단 0, site_audit --local --compare 100/100/100/100 하락 없음, 홈·today 200. 푸시 관문 열림이나 작업트리 미커밋 175건(미검수 포함) 때문에 배포 보류, 글·그림 수정 없음"
 }

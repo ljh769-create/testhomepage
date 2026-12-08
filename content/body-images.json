@@ -8931,11 +8931,12 @@
    "scene": "a heavy grocery bag with vegetables resting on a kitchen floor, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers"
   },
   {
-   "before": "통증이 가라앉은",
+   "before": "",
+   "skip": true,
    "scene": "a flat riverside walking path with soft morning shadows, empty, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers"
   },
   {
-   "before": "잠자리와 신발",
+   "before": "다시 아파졌을 때",
    "scene": "a firm mattress corner with a pillow and slippers on the floor, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers"
   },
   {

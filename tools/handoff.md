@@ -9,6 +9,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
+- 맥미니 자동(12/08 17:5x): 발기부전 글(erectile-dysfunction-guide, 대사와 잇기) 보강 — content/posts/bulk-disease-aa.md, images/info/post-erectile-dysfunction-guide.svg
 
 ## 최근 끝낸 일
 - 12/08 17:4x 같은 실행: 아토피 생활관리 글(atopic-itching-daily-care) 8,785→약 3,800자 압축·보강, 검수 89→93, 안내 그림 정정, 본문 그림 유지. 원장님 확인: 11/7 진료 영상 해설이 원장님 녹음인지. **이번 실행 글 2편 끝 — 더 쓰지 않음**

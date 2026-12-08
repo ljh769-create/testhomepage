@@ -7,7 +7,7 @@
 <text x="60" y="114" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="20" font-weight="400" fill="#38608F" text-anchor="start"><tspan x="60" dy="0">유형을 나눈 뒤 긴장·잠·음식·배변을 봅니다</tspan></text>
 <rect x="60" y="130" width="64" height="5" rx="2.5" fill="#38608F"/>
 <rect x="60" y="160" width="700" height="320" rx="22" fill="#FFFFFF" filter="url(#sh)"/>
-<text x="90" y="200" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="19" font-weight="800" fill="#1F3552" text-anchor="start"><tspan x="90" dy="0">장은 리듬을 좋아합니다</tspan></text>
+<text x="90" y="200" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="19" font-weight="800" fill="#1F3552" text-anchor="start"><tspan x="90" dy="0">장은 리듬을 좋아해요</tspan></text>
 <path d="M180 230 Q160 330 185 440 L315 440 Q340 330 320 230 Z" fill="#90B2DD"/><circle cx="250" cy="345" r="40" fill="none" stroke="#1F3552" stroke-width="5" stroke-dasharray="10 8"/><circle cx="250" cy="345" r="7" fill="#E8A33D"/><text x="140" y="455" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="12" font-weight="500" fill="#4A5D75" text-anchor="middle"><tspan x="140" dy="0">※ 단순 그림</tspan></text>
 <circle cx="484" cy="242" r="15" fill="#38608F"/>
 <text x="484" y="248" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle"><tspan x="484" dy="0">1</tspan></text>
@@ -42,8 +42,8 @@
 <circle cx="820" cy="294" r="4.5" fill="#E8A33D"/>
 <text x="834" y="300" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">이유 없이 체중이 빠지거나</tspan><tspan x="834" dy="21">50세 이후 배변이 달라질 때</tspan></text>
 <circle cx="820" cy="354" r="4.5" fill="#E8A33D"/>
-<text x="834" y="360" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">배가 심하게 아프며 토하고</tspan><tspan x="834" dy="21">딱딱하게 부풀 때</tspan></text>
+<text x="834" y="360" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">자다가 설사로 깨거나</tspan><tspan x="834" dy="21">빈혈이 있다고 들었을 때</tspan></text>
 <rect x="812" y="534" width="306" height="2" fill="#E8A33D" opacity="0.5"/>
-<text x="816" y="560" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="500" fill="#8A5A12" text-anchor="start"><tspan x="816" dy="0">이런 신호는 내과 대장 검사가 먼저.</tspan><tspan x="816" dy="20">심한 복통과 구토, 피를 많이 쏟거나</tspan><tspan x="816" dy="20">어지러우면 가까운 응급실로 가세요</tspan></text>
+<text x="816" y="560" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="500" fill="#8A5A12" text-anchor="start"><tspan x="816" dy="0">이런 신호는 내과 대장 검사가 먼저.</tspan><tspan x="816" dy="20">배가 심하게 아프며 토하거나 부풀거나,</tspan><tspan x="816" dy="20">피를 많이 쏟으면 가까운 응급실로</tspan></text>
 <text x="600" y="652" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="400" fill="#5B6E86" text-anchor="middle"><tspan x="600" dy="0">좋은꿈참사랑한의원 · 02-815-7510 · 일반 건강 정보이며 진단·치료를 대신하지 않습니다</tspan></text>
 </svg>

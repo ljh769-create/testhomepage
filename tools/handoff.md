@@ -9,9 +9,10 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
-- (없음 · 12/09 07:0x 수동 실행 끝)
+- (없음 · 12/09 07:3x 수동 실행 끝)
 
 ## 최근 끝낸 일
+- 12/09 07:3x 수동 실행(auto_prompt, Haiku 5.5, 서브에이전트 1·Sonnet, Opus 0): 조회 상위 shockwave-guide 전문 독립 재검수 88점, 수정 없음, review_ledger 기록. 원장님 확인 권고 3건(신경 눌림 문장, 수치 원문 대조, 장비 대수). 푸시 관문 닫힘이라 푸시 안 함(미푸시 11커밋과 섞이므로 로컬 커밋만).
 - 12/09 07:0x 수동 실행(auto_prompt 지시, Haiku 5.5, 서브에이전트 1·Sonnet, Opus 0): 전수 검수 대상(발행 글·예정 글 모두 검수 기록 있음 확인) 중 조회 상위 bloating-after-meals 독립 재검수(전문 읽음) 86점, 수정 없음, review_ledger 기록. 응급 신호 목록 추가는 원장님 확인 권고로 남김. 푸시 관문 닫힘이라 푸시 안 함(로컬 커밋만, 다음 관문 때 확인 후 `git push origin HEAD:main`)
 - 12/09 06:5x 수동 실행(auto_prompt, Haiku 5.5, 서브에이전트 1·Sonnet): 조회 1위 before-sleep-reading 인용 8건 PubMed 대조, 불일치·수정 없음, review_ledger 기록. build 발행 1269·예정 794, 링크 0(1324쪽), final 0, ad_check 0, site_audit --local --compare 전부 100·하락 없음. 푸시 관문 닫힘(약 2시간 남음)이라 푸시 안 함. 로컬 커밋만(공유판·검수 기록·상태), 원격 푸시 안 함(HEAD:main 은 미푸시 커밋까지 나가므로 관문 열린 뒤 확인하고 푸시)
 - 12/09 06:5x 수동 실행(auto_prompt 지시, Haiku 5.5, 서브에이전트 0, Opus 0): pull 최신(원격과 같음, 뒤처짐 0), 빌드 발행 1269·예정 794, 끊긴 링크 0(1324쪽), final 0, ad_check 차단 0, site_audit --local --compare 전부 100·하락 없음, 홈 200. 푸시 관문 닫힘(2시간 10분 남음)이라 푸시 안 함. 로컬 미푸시 6커밋(origin 과 6 차이)은 그대로 둠. 공유판 커밋도 미푸시 커밋과 섞이므로 이번엔 보내지 않음 — 다음 관문 때 `git push origin HEAD:main` 으로 전체가 나가니 확인 후 푸시

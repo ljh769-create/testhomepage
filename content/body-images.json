@@ -1686,7 +1686,8 @@
    "scene": "a neatly folded plain beige knit blanket with a pair of folded plain cream wool socks placed on top, resting on a white bed, winter window light, still life, no feet, no hands, no people, no faces"
   },
   {
-   "before": "일상에서",
+   "before": "",
+   "skip": true,
    "scene": "a plain white ceramic cup of warm ginger tea with steam rising beside a folded plain knit scarf on a wooden table, soft winter light, no people, no faces"
   },
   {
@@ -1694,7 +1695,7 @@
    "scene": "a single plain notebook with completely empty white pages and a pencil on a light wooden table, soft window light, no hands, no people, no faces"
   },
   {
-   "before": "스스로 점검해",
+   "before": "일상에서",
    "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a mug of warm ginger jujube tea beside a knitted scarf on a table, creamy neutral palette, diffused afternoon light",
    "still": true
   }

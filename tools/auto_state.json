@@ -1,6 +1,6 @@
 {
- "last_run": "12/09 06:0x 자동 실행(Haiku 5.5, 서브에이전트 1·Sonnet, Opus 0): 드립 15번 'chuna-forward-head' 독립 검수 82, 맥 단정 2곳 완화(bulk-devices.md), 빌드·링크 0·final·ad 차단 0·400점 하락 없음. 재검수 필요(권장 항목 미반영), 관련글 제목 '노량진 근처'(bulk-r12-d) 처리 대기. 로컬 커밋(푸시 관문 대기)",
- "last_task": "12/09 06:0x 자동 실행(Haiku 5.5, 서브에이전트 1·Sonnet, Opus 0): 드립 15번 'chuna-forward-head' 독립 검수 82, 맥 단정 2곳 완화(bulk-devices.md), 빌드·링크 0·final·ad 차단 0·400점 하락 없음. 재검수 필요(권장 항목 미반영), 관련글 제목 '노량진 근처'(bulk-r12-d) 처리 대기. 로컬 커밋(푸시 관문 대기)",
+ "last_run": "12/09 06:1x 자동 실행(Haiku 5.5, 서브에이전트 1·Sonnet, Opus 0): 조회 상위 accident-dizziness-headache(소스 bulk-metabolic-accident-first.md) 인용 원문 대조 8건 일치·수정 없음, 원장 기록 갱신. build 발행 1269·예정 794, 링크 0(1,324쪽), final 0, ad 0, 400점 하락 없음. 푸시 관문 닫힘(2시간 44분)이라 커밋만.",
+ "last_task": "12/09 06:1x 자동 실행(Haiku 5.5, 서브에이전트 1·Sonnet, Opus 0): 조회 상위 accident-dizziness-headache(소스 bulk-metabolic-accident-first.md) 인용 원문 대조 8건 일치·수정 없음, 원장 기록 갱신. build 발행 1269·예정 794, 링크 0(1,324쪽), final 0, ad 0, 400점 하락 없음. 푸시 관문 닫힘(2시간 44분)이라 커밋만.",
  "last_note": "다음 실행: 예정 글은 drip 순서대로 검수(12/17 이후 차례). 원장님 확인 대기 항목은 운영일지 참고. 배포는 push_gate 0일 때만.",
  "days": {
   "2026-12-05": {
@@ -61,7 +61,8 @@
   },
   "2026-12-09": {
    "A": "완료(00:3x) 홈 200, 발행 1268",
-   "B": "완료 100/100/100/100"
+   "B": "완료 100/100/100/100",
+   "note": "12/09 06:1x 자동 실행(Haiku 5.5, 서브에이전트 1·Sonnet, Opus 0): 조회 상위 accident-dizziness-headache(소스 bulk-metabolic-accident-first.md) 인용 원문 대조 8건 일치·수정 없음, 원장 기록 갱신. build 발행 1269·예정 794, 링크 0(1,324쪽), final 0, ad 0, 400점 하락 없음. 푸시 관문 닫힘(2시간 44분)이라 커밋만."
   }
  },
  "pages_draft_done": [

@@ -11,11 +11,11 @@
 <circle cx="250" cy="330" r="95" fill="none" stroke="#90B2DD" stroke-width="18"/><circle cx="250" cy="235" r="9" fill="#E8A33D"/><circle cx="298" cy="248" r="9" fill="#E8A33D"/><circle cx="332" cy="282" r="9" fill="#1F3552"/><circle cx="345" cy="330" r="9" fill="#1F3552"/><circle cx="332" cy="378" r="9" fill="#1F3552"/><circle cx="298" cy="412" r="9" fill="#1F3552"/><circle cx="250" cy="425" r="9" fill="#1F3552"/><circle cx="202" cy="412" r="9" fill="#1F3552"/><circle cx="168" cy="378" r="9" fill="#1F3552"/><circle cx="155" cy="330" r="9" fill="#1F3552"/><circle cx="168" cy="282" r="9" fill="#1F3552"/><circle cx="202" cy="248" r="9" fill="#1F3552"/><path d="M250 330 L250 270 M250 330 L295 345" stroke="#1F3552" stroke-width="7" stroke-linecap="round"/><text x="140" y="455" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="12" font-weight="500" fill="#4A5D75" text-anchor="middle"><tspan x="140" dy="0">※ 단순 그림</tspan></text>
 <circle cx="484" cy="242" r="15" fill="#38608F"/>
 <text x="484" y="248" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle"><tspan x="484" dy="0">1</tspan></text>
-<text x="508" y="238" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="800" fill="#1F3552" text-anchor="start"><tspan x="508" dy="0">갈증에 맞춰 나눠 마시기</tspan></text>
+<text x="508" y="238" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="800" fill="#1F3552" text-anchor="start"><tspan x="508" dy="0">갈증·소변 색 보며 나눠 마시기</tspan></text>
 <text x="508" y="260" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="13" font-weight="400" fill="#4A5D75" text-anchor="start"><tspan x="508" dy="0">억지로 많이 마시지 않기</tspan></text>
 <circle cx="484" cy="298" r="15" fill="#38608F"/>
 <text x="484" y="304" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle"><tspan x="484" dy="0">2</tspan></text>
-<text x="508" y="294" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="800" fill="#1F3552" text-anchor="start"><tspan x="508" dy="0">카페인 한 잔씩 줄이기</tspan></text>
+<text x="508" y="294" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="800" fill="#1F3552" text-anchor="start"><tspan x="508" dy="0">음료 한 잔씩 줄이기</tspan></text>
 <text x="508" y="316" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="13" font-weight="400" fill="#4A5D75" text-anchor="start"><tspan x="508" dy="0">커피·녹차·탄산·술</tspan></text>
 <circle cx="484" cy="354" r="15" fill="#38608F"/>
 <text x="484" y="360" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle"><tspan x="484" dy="0">3</tspan></text>
@@ -30,7 +30,7 @@
 <circle cx="96" cy="566" r="5" fill="#FBE78A"/>
 <text x="110" y="572" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#FFFFFF" text-anchor="start"><tspan x="110" dy="0">사흘 동안 소변 시각과</tspan><tspan x="110" dy="20">양, 마신 음료</tspan></text>
 <circle cx="316" cy="566" r="5" fill="#FBE78A"/>
-<text x="330" y="572" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#FFFFFF" text-anchor="start"><tspan x="330" dy="0">급하게 마려웠던 때와</tspan><tspan x="330" dy="20">하던 일</tspan></text>
+<text x="330" y="572" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#FFFFFF" text-anchor="start"><tspan x="330" dy="0">급하게 마려웠던 때와</tspan><tspan x="330" dy="20">샌 때</tspan></text>
 <circle cx="536" cy="566" r="5" fill="#FBE78A"/>
 <text x="550" y="572" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#FFFFFF" text-anchor="start"><tspan x="550" dy="0">밤에 깬 횟수와</tspan><tspan x="550" dy="20">최근 검사 결과</tspan></text>
 <rect x="790" y="160" width="350" height="466" rx="22" fill="#FFF7EA" stroke="#E8A33D" stroke-width="2" filter="url(#sh)"/>

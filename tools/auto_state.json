@@ -1,7 +1,7 @@
 {
-  "last_run": "12/09 08:1x 자동 실행(Sonnet 5.5, 서브에이전트 1·Sonnet, Opus 0): 앞선 실행이 남긴 미커밋 초안 winter-night-calf-cramp-wake(73점) 마무리 — 독립 검수 83→필수 7건 반영 92 통과, 커밋 cc33aa578(오늘 공개분 빌드 산출물 포함). 링크 0·final·ad 차단 0·감사 100 하락 없음. 푸시 관문 닫힘(08:55쯤 열림).",
-  "last_task": "12/09 08:1x 자동 실행(Sonnet 5.5, 서브에이전트 1·Sonnet, Opus 0): 앞선 실행이 남긴 미커밋 초안 winter-night-calf-cramp-wake(73점) 마무리 — 독립 검수 83→필수 7건 반영 92 통과, 커밋 cc33aa578(오늘 공개분 빌드 산출물 포함). 링크 0·final·ad 차단 0·감사 100 하락 없음. 푸시 관문 닫힘(08:55쯤 열림).",
-  "last_note": "다음 실행: 08:55 이후 미푸시 커밋 확인→push_gate check→빌드→site_audit --local --compare→push→done→indexnow. bulk-r13-a 미커밋 초안은 해결됨. 남은 점검: post-winter-night-calf-cramp-wake.svg 의 '먼저 확인' 4칸+응급 문장이 본문(2줄)보다 많음.",
+  "last_run": "12/09 08:3x 자동 실행(Sonnet 5.5, 서브에이전트 Sonnet 한 번에 1개, Opus 0): 대사 묶음 49·50번째 완료 — underweight-thin-gain-weight-guide(독립 검수 91), inbody-770-left-right-limb-muscle-gap-winter(92), 종아리 쥐 안내 그림 '먼저 확인' 본문에 맞춤. 링크 0·final·ad 차단 0·감사 100.",
+  "last_task": "12/09 08:3x 자동 실행(Sonnet 5.5, 서브에이전트 Sonnet 한 번에 1개, Opus 0): 대사 묶음 49·50번째 완료 — underweight-thin-gain-weight-guide(독립 검수 91), inbody-770-left-right-limb-muscle-gap-winter(92), 종아리 쥐 안내 그림 '먼저 확인' 본문에 맞춤. 링크 0·final·ad 차단 0·감사 100.",
+  "last_note": "다음 실행: 08:55 이후 미푸시 커밋 확인→git pull --rebase --autostash→빌드→site_audit --local --compare→git push→push_gate done→2분 뒤 indexnow.",
   "days": {
     "2026-12-05": {
       "A": "확인(00:1x) - 홈 200. 12/05 첫 글(leftover-herbal-pouches-share-or-take-later)은 로컬 빌드에 있고 라이브는 아직 404(06:00 매일 빌드 또는 02:20 뒤 배포 때 공개). 06시 이후 다시 확인할 것",
@@ -2382,7 +2382,7 @@
     "inbody-770-left-right-limb-muscle-gap-winter": {
       "count": 1,
       "dates": [
-        "2026-12-02"
+        "2026-12-09"
       ]
     },
     "year-end-missing-departed-family-grief-sleep-mind": {
@@ -3821,7 +3821,7 @@
   ],
   "svg_text_review": "2026-12-07(대사 묶음 24편 + 조회 상위 14편) / 12/08 07:52 낮은 겹침 70개 대조·53개 정정, 본문 19편 응급 문장 점검 남음",
   "prepublish_rereview_until": "2027-03-12 (3/13 이후는 12/4 재검수 완료 — 예정 글 한 바퀴 끝)",
-  "last": "12/09 06:3x",
+  "last": "12/09 08:3x",
   "metabolic_bundle_done": [
     "1:diet.html",
     "abdominal-obesity-waist",
@@ -3871,7 +3871,8 @@
     "unexplained-weight-loss-what-to-check",
     "leg-swelling-edema-guide",
     "morning-facial-swelling-edema-guide",
-    "underweight-thin-gain-weight-guide"
+    "underweight-thin-gain-weight-guide",
+    "inbody-770-left-right-limb-muscle-gap-winter"
   ],
   "held_posts_note": "is-diet-herbal-medicine-an-appetite-suppressant 는 원장님 답 전에는 review_ledger 에 넣지 않는다(검수 백로그로 보고 기록하지 말 것)",
   "원장님 확인(12/08 허리둘레 글)": "waist-smaller-weight-same(2027-05-11 예정): '혈당 때문에 살을 빼기 시작한 분이면 저울보다 당화혈색소 흐름을 더 눈여겨본다'는 1인칭 문장이 원장님 생각과 맞는지(11/23 회의 원칙을 일반화)",
@@ -3947,5 +3948,6 @@
   "원장님 확인(12/09 사람을 보는 진료·건강의 뜻 글)": "① '피곤해요'·밤 소변·목어깨를 나눠 살피는 설명과 '더 해 보고 싶은 일이 있으세요?' 질문이 실제 진료와 맞는지 ② 자전거 기름칠 비유(7/06 교통사고 상담 중 말씀, 화자 문맥 판단)를 일반 설명으로 써도 되는지 ③ 진료 마무리를 '졸업'이라 부르는 표현",
   "원장님 확인(12/09 기름진 음식·패딩 어깨 글)": "① '더부룩하면 다음 끼니를 줄인다'·'직원' 비유(4/3 녹음, 화자 미확정)가 원장님 말씀인지 ② 속 불편한 분께 변·잠을 함께 여쭙는지 ③ 패딩 글 응급 2줄(외상 뒤 팔 못 듦 / 가슴 조임·숨참 또는 한쪽 힘 빠짐) 괜찮은지 ④ '아픈 팔 아래 받치고 자기'(화자 불확실 녹음 참고)",
   "원장님 확인(12/09 담당 원장·가능성과 한계 글)": "① 담당 원장 지정 예약이 되는지 ② 진료기록 사본 신청 방법·비용·시간 ③ '보통 한 달 정도 보고 다시 판단해요'·'저는 그 질문이 반가워요' ④ '증상이 새로 생기거나 심해지면 정한 날을 기다리지 말고 알려 주세요' 안내를 둬도 되는지",
-  "원장님 확인(12/09 마른 체질 글)": "① '체지방이 적을수록 좋은 것은 아니다' ② '지방보다 근육을 먼저' ③ '처음 오시면 손목부터, 맥을 먼저' 1인칭 문장이 실제와 맞는지 ④ 간식 300~500kcal 예시(일반 추정)"
+  "원장님 확인(12/09 마른 체질 글)": "① '체지방이 적을수록 좋은 것은 아니다' ② '지방보다 근육을 먼저' ③ '처음 오시면 손목부터, 맥을 먼저' 1인칭 문장이 실제와 맞는지 ④ 간식 300~500kcal 예시(일반 추정)",
+  "원장님 확인(12/09 인바디 좌우 글)": "원내 인바디 770 결과지에 부위별 kg·% 두 값과 세포외수분비가 출력되는지, 진료실 상자 말투(녹음 근거 없음)"
 }

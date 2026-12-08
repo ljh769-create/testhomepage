@@ -2174,13 +2174,13 @@
 "scene": "a person holding a medical file and looking at a blood test report on a table, with soft natural light from a window, no people's faces, no text, no letters, no numbers, no logos"
 },
 {
-"before": "헷갈리기 쉬운 ",
+"before": "해마다, 기관마다",
 "done_still": true,
 "scene": "A clear plastic document folder resting on a wooden entry table next to a set of keys and a canvas tote bag, no people, no hands, no faces, no text, no letters, no numbers, no logos",
 "still": true
 },
 {
-"before": "스스로 점검해 ",
+"before": "수치는 괜찮다는데",
 "scene": "a person sitting at a desk with a notebook and pen, writing down notes about blood test results under a desk lamp, no people's faces, no text, no letters, no numbers, no logos"
 },
 {
@@ -2189,7 +2189,7 @@
 "still": true
 },
 {
-"before": "예를 들면 이런 경우입니다",
+"before": "대사증후군은 어느",
 "scene": "objects and setting only, absolutely no people and no body parts except possibly one hand: objects and setting only, no people, no hands, no legs, no feet, no text: a clear glass jar of paperclips and a stapler on a tidy wooden desk beside a small potted succulent, bright daylight, pale wood palette",
 "still": true
 }

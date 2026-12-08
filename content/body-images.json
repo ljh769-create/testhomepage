@@ -8805,7 +8805,8 @@
    "scene": "a quiet bright reception area with a wooden bench and a green plant, empty, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers"
   },
   {
-   "before": "상황별 예시",
+   "before": "",
+   "skip": true,
    "scene": "a tidy office desk in evening light with a closed laptop without logo and a scarf, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers"
   },
   {

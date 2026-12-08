@@ -37,13 +37,13 @@
 <circle cx="820" cy="194" r="12" fill="#E8A33D"/>
 <text x="820" y="200" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle"><tspan x="820" dy="0">!</tspan></text>
 <text x="842" y="201" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="19" font-weight="800" fill="#8A5A12" text-anchor="start"><tspan x="842" dy="0">먼저 확인이 필요한 신호</tspan></text>
-<circle cx="820" cy="234" r="4.5" fill="#E8A33D"/>
-<text x="834" y="240" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">'뚝' 하며 날카로운</tspan><tspan x="834" dy="21">통증, 누르면 콕 아픔,</tspan><tspan x="834" dy="21">붓고 멍이 들 때</tspan></text>
-<circle cx="820" cy="315" r="4.5" fill="#E8A33D"/>
-<text x="834" y="321" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">관절 붓고 열, 디딜수록</tspan><tspan x="834" dy="21">통증 증가, 허리 통증이</tspan><tspan x="834" dy="21">다리로 저리게 내려감</tspan></text>
-<circle cx="820" cy="396" r="4.5" fill="#E8A33D"/>
-<text x="834" y="402" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">가슴 통증이나</tspan><tspan x="834" dy="21">심한 숨참이 나타날 때</tspan><tspan x="834" dy="21">(바로 응급실)</tspan></text>
+<circle cx="820" cy="234" r="4.5" fill="#E8A33D"/><text x="834" y="240" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">운동 중 가슴 통증이나</tspan><tspan x="834" dy="21">평소와 다른 심한 숨참</tspan></text><circle cx="820" cy="294" r="4.5" fill="#E8A33D"/><text x="834" y="300" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">관절이 붓고 열이 나거나</tspan><tspan x="834" dy="21">체중 싣기 어려울 때</tspan></text><text x="816" y="587" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="13" font-weight="700" fill="#8A5A12" text-anchor="start"><tspan x="816" dy="0">이런 신호가 있으면 가까운</tspan><tspan x="816" dy="19">병원이나 응급실을 먼저 찾으세요</tspan></text>
+
+
+
+
+
 <rect x="812" y="534" width="306" height="2" fill="#E8A33D" opacity="0.5"/>
-<text x="816" y="560" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="500" fill="#8A5A12" text-anchor="start"><tspan x="816" dy="0">일반 건강 정보이며 진단·치료를 대신하지</tspan><tspan x="816" dy="20">않습니다. 이런 경우 운동을 멈추고 상담을</tspan><tspan x="816" dy="20">받으세요.</tspan></text>
+
 <text x="600" y="652" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="400" fill="#5B6E86" text-anchor="middle"><tspan x="600" dy="0">좋은꿈참사랑한의원 · 02-815-7510 · 일반 건강 정보이며 진단·치료를 대신하지 않습니다</tspan></text>
 </svg>

@@ -9,9 +9,10 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
-- (없음 · 12/09 07:3x 수동 실행 끝)
+- (없음 · 12/09 07:49 자동 실행 끝)
 
 ## 최근 끝낸 일
+- 12/09 07:49 자동 실행(auto_prompt, Haiku 5.5, 서브에이전트 1·Sonnet, Opus 0): 조회 상위 palpitations-anxiety 독립 재검수 84점, 처방약 중단 문구를 한약으로 한정·응급 목록 보강·단정 말투 순화, review_ledger 기록. 푸시 관문 닫힘이라 로컬 커밋만.
 - 12/09 08:0x 수동 실행(auto_prompt, Haiku 5.5, 서브에이전트 1·Sonnet, Opus 0): 조회 6위 sleep-onset-difficulty 독립 재검수 90점, 단정 표현 2곳 완화, review_ledger 기록. 빌드·링크 0·final·ad·감사 하락 없음. 푸시 관문 닫힘이라 로컬 커밋만(1c3afb308).
 - 12/09 07:3x 수동 실행(auto_prompt, Haiku 5.5, 서브에이전트 1·Sonnet, Opus 0): 조회 상위 shockwave-guide 전문 독립 재검수 88점, 수정 없음, review_ledger 기록. 원장님 확인 권고 3건(신경 눌림 문장, 수치 원문 대조, 장비 대수). 푸시 관문 닫힘이라 푸시 안 함(미푸시 11커밋과 섞이므로 로컬 커밋만).
 - 12/09 07:0x 수동 실행(auto_prompt 지시, Haiku 5.5, 서브에이전트 1·Sonnet, Opus 0): 전수 검수 대상(발행 글·예정 글 모두 검수 기록 있음 확인) 중 조회 상위 bloating-after-meals 독립 재검수(전문 읽음) 86점, 수정 없음, review_ledger 기록. 응급 신호 목록 추가는 원장님 확인 권고로 남김. 푸시 관문 닫힘이라 푸시 안 함(로컬 커밋만, 다음 관문 때 확인 후 `git push origin HEAD:main`)

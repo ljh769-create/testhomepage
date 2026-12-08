@@ -21,7 +21,7 @@
 <rect x="546" y="218" width="200" height="62" rx="14" fill="#2C4568"/>
 <text x="562" y="244" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="start"><tspan x="562" dy="0">아프지 않은 범위에서</tspan><tspan x="562" dy="20">살살 움직이기</tspan></text>
 <rect x="546" y="288" width="200" height="62" rx="14" fill="#2C4568"/>
-<text x="562" y="314" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="start"><tspan x="562" dy="0">목 뒤·옆에 따뜻한</tspan><tspan x="562" dy="20">찜질 15~20분</tspan></text>
+<text x="562" y="314" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="start"><tspan x="562" dy="0">온찜질·냉찜질 중</tspan><tspan x="562" dy="20">편한 쪽으로</tspan></text>
 <rect x="546" y="358" width="200" height="62" rx="14" fill="#2C4568"/>
 <text x="562" y="384" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="start"><tspan x="562" dy="0">고개 돌리기 힘들면</tspan><tspan x="562" dy="20">운전은 미루기</tspan></text>
 <rect x="546" y="428" width="200" height="62" rx="14" fill="#2C4568"/>
@@ -33,11 +33,11 @@
 <text x="820" y="200" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle"><tspan x="820" dy="0">!</tspan></text>
 <text x="842" y="201" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="19" font-weight="800" fill="#8A5A12" text-anchor="start"><tspan x="842" dy="0">먼저 확인이 필요한 신호</tspan></text>
 <circle cx="820" cy="234" r="4.5" fill="#E8A33D"/>
-<text x="834" y="240" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">팔·손가락이 저리고 감각이</tspan><tspan x="834" dy="21">둔하거나 힘이 빠질 때</tspan></text>
+<text x="834" y="240" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">팔·손가락 저림·둔함이</tspan><tspan x="834" dy="21">심해지거나 힘이 빠질 때</tspan></text>
 <circle cx="820" cy="294" r="4.5" fill="#E8A33D"/>
-<text x="834" y="300" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">처음 겪는 심한 두통이</tspan><tspan x="834" dy="21">갑자기 시작될 때</tspan></text>
+<text x="834" y="300" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">갑자기 온 심한 두통·목 통증,</tspan><tspan x="834" dy="21">말 어눌함·겹쳐 보임·심한 어지럼</tspan></text>
 <circle cx="820" cy="354" r="4.5" fill="#E8A33D"/>
-<text x="834" y="360" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">어지럼, 말 어눌함, 물체가</tspan><tspan x="834" dy="21">둘로 보이는 증상</tspan></text>
-<text x="816" y="587" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="13" font-weight="700" fill="#8A5A12" text-anchor="start"><tspan x="816" dy="0">극심한 두통·한쪽 팔다리 힘 빠짐,</tspan><tspan x="816" dy="19">열과 목 뻣뻣함·의식 흐림은 가까운 응급실</tspan></text>
+<text x="834" y="360" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">열이 나며 턱이 가슴에 안 닿게</tspan><tspan x="834" dy="21">뻣뻣하거나 의식이 흐릴 때</tspan></text>
+<text x="816" y="587" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="13" font-weight="700" fill="#8A5A12" text-anchor="start"><tspan x="816" dy="0">한쪽 팔다리 힘 빠짐·걷기 이상·대소변 문제도,</tspan><tspan x="816" dy="19">가까운 병원·응급실을 먼저 찾으세요</tspan></text>
 <text x="600" y="652" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="400" fill="#5B6E86" text-anchor="middle"><tspan x="600" dy="0">좋은꿈참사랑한의원 · 02-815-7510 · 일반 건강 정보이며 진단·치료를 대신하지 않습니다</tspan></text>
 </svg>

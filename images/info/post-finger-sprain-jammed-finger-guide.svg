@@ -38,12 +38,14 @@
 <text x="820" y="200" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle"><tspan x="820" dy="0">!</tspan></text>
 <text x="842" y="201" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="19" font-weight="800" fill="#8A5A12" text-anchor="start"><tspan x="842" dy="0">먼저 확인이 필요한 신호</tspan></text>
 <circle cx="820" cy="234" r="4.5" fill="#E8A33D"/>
-<text x="834" y="240" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">손가락이 휘거나</tspan><tspan x="834" dy="21">마디가 어긋나 보일 때</tspan></text>
-<circle cx="820" cy="292" r="4.5" fill="#E8A33D"/>
-<text x="834" y="298" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">스스로 펴거나</tspan><tspan x="834" dy="21">굽히지 못할 때</tspan></text>
-<circle cx="820" cy="350" r="4.5" fill="#E8A33D"/>
-<text x="834" y="356" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">손끝이 하얗거나 퍼렇고</tspan><tspan x="834" dy="21">감각이 둔할 때</tspan></text>
-<rect x="812" y="554" width="306" height="2" fill="#E8A33D" opacity="0.5"/>
-<text x="816" y="580" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="500" fill="#8A5A12" text-anchor="start"><tspan x="816" dy="0">이런 신호가 있으면 가까운 병원이나 응급실을</tspan><tspan x="816" dy="20">먼저 찾으세요.</tspan></text>
+<text x="834" y="240" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">모양이 달라 보이거나 굽히고</tspan><tspan x="834" dy="21">펴지 못할 때</tspan></text>
+<circle cx="820" cy="291" r="4.5" fill="#E8A33D"/>
+<text x="834" y="297" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">몹시 붓거나 멍이 넓게</tspan><tspan x="834" dy="21">번질 때</tspan></text>
+<circle cx="820" cy="348" r="4.5" fill="#E8A33D"/>
+<text x="834" y="354" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">손끝이 하얗거나 퍼렇게</tspan><tspan x="834" dy="21">변하고, 감각이 둔할 때</tspan></text>
+<circle cx="820" cy="405" r="4.5" fill="#E8A33D"/>
+<text x="834" y="411" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">상처로 뼈가 드러나 보일 때</tspan></text>
+<rect x="812" y="540" width="306" height="2" fill="#E8A33D" opacity="0.5"/>
+<text x="816" y="566" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="600" fill="#8A5A12" text-anchor="start"><tspan x="816" dy="0">이런 신호가 있으면 한의원보다</tspan><tspan x="816" dy="20">가까운 병원이나 응급실을</tspan><tspan x="816" dy="20">먼저 찾으세요.</tspan></text>
 <text x="600" y="652" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="400" fill="#5B6E86" text-anchor="middle"><tspan x="600" dy="0">좋은꿈참사랑한의원 · 02-815-7510 · 일반 건강 정보이며 진단·치료를 대신하지 않습니다</tspan></text>
 </svg>

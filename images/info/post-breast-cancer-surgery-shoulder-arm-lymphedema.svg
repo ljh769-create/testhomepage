@@ -38,14 +38,14 @@
 <text x="820" y="200" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle"><tspan x="820" dy="0">!</tspan></text>
 <text x="842" y="201" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="19" font-weight="800" fill="#8A5A12" text-anchor="start"><tspan x="842" dy="0">먼저 확인이 필요한 신호</tspan></text>
 <circle cx="820" cy="234" r="4.5" fill="#E8A33D"/>
-<text x="834" y="240" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">수술한 쪽 팔이</tspan><tspan x="834" dy="21">갑자기 붉어지고 뜨거움</tspan></text>
-<circle cx="820" cy="292" r="4.5" fill="#E8A33D"/>
-<text x="834" y="298" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">팔이 부으면서 열이 남</tspan></text>
-<circle cx="820" cy="329" r="4.5" fill="#E8A33D"/>
-<text x="834" y="335" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">팔이 갑자기 크게</tspan><tspan x="834" dy="21">붓고 아픔</tspan></text>
-<circle cx="820" cy="387" r="4.5" fill="#E8A33D"/>
-<text x="834" y="393" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">숨이 차고 가슴이 아픔</tspan></text>
-<rect x="812" y="554" width="306" height="2" fill="#E8A33D" opacity="0.5"/>
-<text x="816" y="580" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="500" fill="#8A5A12" text-anchor="start"><tspan x="816" dy="0">이런 신호가 있으면 가까운 병원이나 응급실을</tspan><tspan x="816" dy="20">먼저 찾으세요.</tspan></text>
+<text x="834" y="240" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">수술한 쪽 팔이 갑자기 붉고</tspan><tspan x="834" dy="21">뜨겁게 부을 때</tspan></text>
+<circle cx="820" cy="291" r="4.5" fill="#E8A33D"/>
+<text x="834" y="297" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">수술한 쪽 팔에 열·오한이</tspan><tspan x="834" dy="21">날 때</tspan></text>
+<circle cx="820" cy="348" r="4.5" fill="#E8A33D"/>
+<text x="834" y="354" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">팔이 갑자기 크게 부어</tspan><tspan x="834" dy="21">아플 때</tspan></text>
+<circle cx="820" cy="405" r="4.5" fill="#E8A33D"/>
+<text x="834" y="411" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">숨이 차거나 가슴이 아플 때</tspan></text>
+<rect x="812" y="540" width="306" height="2" fill="#E8A33D" opacity="0.5"/>
+<text x="816" y="566" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="600" fill="#8A5A12" text-anchor="start"><tspan x="816" dy="0">이런 신호가 있으면 한의원보다</tspan><tspan x="816" dy="20">가까운 병원이나 응급실을</tspan><tspan x="816" dy="20">먼저 찾으세요.</tspan></text>
 <text x="600" y="652" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="400" fill="#5B6E86" text-anchor="middle"><tspan x="600" dy="0">좋은꿈참사랑한의원 · 02-815-7510 · 일반 건강 정보이며 진단·치료를 대신하지 않습니다</tspan></text>
 </svg>

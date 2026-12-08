@@ -23,23 +23,20 @@
 <rect x="546" y="288" width="200" height="62" rx="14" fill="#2C4568"/>
 <text x="562" y="314" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="start"><tspan x="562" dy="0">체성분: 인바디 770</tspan><tspan x="562" dy="20">비슷한 시간·조건</tspan></text>
 <rect x="546" y="358" width="200" height="62" rx="14" fill="#2C4568"/>
-<text x="562" y="384" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="start"><tspan x="562" dy="0">허리둘레: 주 1회</tspan><tspan x="562" dy="20">배꼽 높이 줄자</tspan></text>
+<text x="562" y="384" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="start"><tspan x="562" dy="0">허리둘레: 주 1회</tspan><tspan x="562" dy="20">갈비뼈·골반뼈 가운데</tspan></text>
 <rect x="546" y="428" width="200" height="62" rx="14" fill="#2C4568"/>
 <text x="562" y="454" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="start"><tspan x="562" dy="0">하루 숫자보다</tspan><tspan x="562" dy="20">주 평균과 흐름</tspan></text>
 <rect x="546" y="500" width="200" height="104" rx="14" fill="#FFFFFF"/>
 <text x="562" y="526" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="800" fill="#38608F" text-anchor="start"><tspan x="562" dy="0">적어 오시면 좋아요</tspan></text>
-<text x="562" y="550" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="13" font-weight="600" fill="#1F3552" text-anchor="start"><tspan x="562" dy="0">잰 시각·식사·생리 주기</tspan><tspan x="562" dy="19">집 체중계 앱 화면</tspan></text>
+<text x="562" y="550" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="13" font-weight="600" fill="#1F3552" text-anchor="start"><tspan x="562" dy="0">잰 시각·식사·검진표</tspan><tspan x="562" dy="19">집 체중계 앱 화면</tspan></text>
 <rect x="790" y="160" width="350" height="466" rx="22" fill="#FFF4EA" stroke="#E8833A" stroke-width="2" filter="url(#sh)"/><circle cx="820" cy="194" r="12" fill="#E8833A"/>
 <text x="820" y="200" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle"><tspan x="820" dy="0">!</tspan></text>
 <text x="842" y="201" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="19" font-weight="800" fill="#B4541A" text-anchor="start"><tspan x="842" dy="0">먼저 확인이 필요한 신호</tspan></text>
-<circle cx="820" cy="240" r="4.5" fill="#E8833A"/>
-<text x="834" y="246" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#6B3A16" text-anchor="start"><tspan x="834" dy="0">애쓰지 않았는데 체중이</tspan><tspan x="834" dy="21">눈에 띄게 줄어들 때</tspan></text>
-<circle cx="820" cy="308" r="4.5" fill="#E8833A"/>
-<text x="834" y="314" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#6B3A16" text-anchor="start"><tspan x="834" dy="0">갈증·소변이 늘면서</tspan><tspan x="834" dy="21">체중이 빠질 때</tspan></text>
-<circle cx="820" cy="376" r="4.5" fill="#E8833A"/>
-<text x="834" y="382" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#6B3A16" text-anchor="start"><tspan x="834" dy="0">붓고 체중이 빨리 늘며</tspan><tspan x="834" dy="21">누우면 숨이 찰 때</tspan></text>
-<circle cx="820" cy="444" r="4.5" fill="#E8833A"/>
-<text x="834" y="450" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#6B3A16" text-anchor="start"><tspan x="834" dy="0">숫자 때문에 마음이</tspan><tspan x="834" dy="21">많이 힘들 때</tspan></text>
-<text x="816" y="572" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="13" font-weight="700" fill="#B4541A" text-anchor="start"><tspan x="816" dy="0">숨차서 눕기 어려우면 가까운 응급실</tspan><tspan x="816" dy="19">마음이 많이 힘들 때는 109</tspan></text>
+<circle cx="820" cy="248" r="4.5" fill="#E8833A"/>
+<text x="834" y="254" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="16" font-weight="700" fill="#6B3A16" text-anchor="start"><tspan x="834" dy="0">애쓰지 않았는데 체중이 줄거나</tspan><tspan x="834" dy="24">갈증·소변이 늘며 빠질 때</tspan></text>
+<text x="834" y="310" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#B4541A" text-anchor="start"><tspan x="834" dy="0">→ 며칠 안에 내과</tspan><tspan x="834" dy="23">토하거나 처지고, 의식이 흐리거나</tspan><tspan x="834" dy="23">숨이 가쁘면 그날 응급실</tspan></text>
+<circle cx="820" cy="418" r="4.5" fill="#E8833A"/>
+<text x="834" y="424" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="16" font-weight="700" fill="#6B3A16" text-anchor="start"><tspan x="834" dy="0">며칠 사이 체중이 빠르게 늘며</tspan><tspan x="834" dy="24">다리가 붓거나 누우면 숨찰 때</tspan></text>
+<text x="834" y="480" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#B4541A" text-anchor="start"><tspan x="834" dy="0">→ 바로 병원이나 응급실</tspan></text>
 <text x="600" y="652" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="400" fill="#5B6E86" text-anchor="middle"><tspan x="600" dy="0">좋은꿈참사랑한의원 · 02-815-7510 · 일반 건강 정보이며 진단·치료를 대신하지 않습니다</tspan></text>
 </svg>

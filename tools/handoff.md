@@ -12,6 +12,7 @@
 - (없음 · 12/09 07:49 자동 실행 끝)
 
 ## 최근 끝낸 일
+- 12/09 08:2x 자동 실행(auto_prompt, Haiku 5.5, 서브에이전트 1·Sonnet, Opus 0): 조회 19위 hoarse-voice-overuse 독립 재검수, 출처 없는 숫자 제거·마무리 질문 순화, review_ledger 기록. 빌드·링크 0·final·ad 0·감사 하락 없음. 푸시 관문 닫힘이라 로컬 커밋만.
 - 12/09 07:49 자동 실행(auto_prompt, Haiku 5.5, 서브에이전트 1·Sonnet, Opus 0): 조회 상위 palpitations-anxiety 독립 재검수 84점, 처방약 중단 문구를 한약으로 한정·응급 목록 보강·단정 말투 순화, review_ledger 기록. 푸시 관문 닫힘이라 로컬 커밋만.
 - 12/09 08:0x 수동 실행(auto_prompt, Haiku 5.5, 서브에이전트 1·Sonnet, Opus 0): 조회 6위 sleep-onset-difficulty 독립 재검수 90점, 단정 표현 2곳 완화, review_ledger 기록. 빌드·링크 0·final·ad·감사 하락 없음. 푸시 관문 닫힘이라 로컬 커밋만(1c3afb308).
 - 12/09 07:3x 수동 실행(auto_prompt, Haiku 5.5, 서브에이전트 1·Sonnet, Opus 0): 조회 상위 shockwave-guide 전문 독립 재검수 88점, 수정 없음, review_ledger 기록. 원장님 확인 권고 3건(신경 눌림 문장, 수치 원문 대조, 장비 대수). 푸시 관문 닫힘이라 푸시 안 함(미푸시 11커밋과 섞이므로 로컬 커밋만).

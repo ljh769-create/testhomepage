@@ -11,6 +11,7 @@
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
 
 ## 최근 끝낸 일
+- 12/08 20:4x auto_prompt 점검(Haiku 5.5, 서브에이전트 0, Opus 0, 동시 1 지시): fetch 원격 변경 없음(로컬 미푸시 26커밋), build 발행 1267·예정 796, 끊긴 링크 0(1322쪽), final 0, ad_check --quiet 차단 0, site_audit --local --compare 점수 하락 없음, 홈·today 200, 노량진점 화면 0(예외 제외), 예약 앞 10편 검수 기록 확인. 관문 닫힘(약 29분 남음)이라 푸시 안 함. 글·그림 수정 없음
 - 12/08 20:34 auto_prompt 점검(Haiku 5.5, 서브에이전트 0, Opus 0): build 발행 1267·예정 796, 끊긴 링크 0(1322쪽), final 0, ad_check --quiet 차단 0, site_audit --local --compare 100/100/100/100 하락 없음, 홈·today 200. 관문 닫힘(push_gate check 1, 약 35분 남음)이라 푸시 안 함, 미푸시 커밋 유지. 글·그림 수정 없음
 - 12/08 20:28 auto_prompt 점검(Haiku 5.5, 서브에이전트 0, Opus 0): build.py 빌드 1267·예정 796, check_links 끊긴 링크 0(1322쪽), final_check 0, ad_check --quiet 차단 0, site_audit --local --compare 100/100/100/100 하락 없음, 홈·today 200. 관문 닫힘(push_gate check 1, 약 41분 남음)이라 푸시 안 함, 미푸시 커밋 23개 그대로(origin 차이). 공유판 커밋은 로컬만(푸시하면 미푸시 커밋이 함께 나가는 누출 위험). 저녁 자체평가는 17:45 기록분 있어 생략. 글·그림 수정 없음
 - 12/08 20:22 자동 점검(Haiku 5.5, 서브에이전트 0, Opus 0): 빌드 1267·예정 796, 끊긴 링크 0(1322쪽), final 0, ad_check 0, site_audit --local --compare 100/100/100/100 하락 없음, 홈·today 200, 노량진점은 바닥글·legalName 예외만. 저녁 자체평가는 17:45 기록분 있어 생략. 관문 닫힘(푸시 안 함, 미푸시 커밋 유지). 글·그림 수정 없음

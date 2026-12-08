@@ -8254,6 +8254,10 @@
     "metabolic-and-digestion": {
       "date": "2026-12-07",
       "fix": "12/07 인용 연구 초록 대조: 끼니 연구 문장(두 끼·성별) 정정, 화면에 남은 조사 메모(초록으로만 확인·저자명 미확인) 정리, Gut 2008 저자·PubMed 링크 확인, 서방형 문장 좁힘"
+    },
+    "is-diet-herbal-medicine-an-appetite-suppressant": {
+      "date": "2026-12-09",
+      "fix": "12/09 PubMed 초록 대조(Shekelle 2003·Haller 2000·Maunder 2020): 2004 보조식품 판매금지 문장 삭제, 2000년 분석 근거(140건) 명시, 해외직구 통관 문장 삭제(미검증), 우울·불안 약 언급 완화"
     }
   }
 }

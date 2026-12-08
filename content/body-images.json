@@ -9064,12 +9064,14 @@
  ],
  "pulse-before-herbal-prescription": [
   {
-   "before": "같은 '피곤하다'",
-   "scene": "a dark blue silk wrist cushion on a wooden consultation desk beside a small celadon bowl in soft morning light, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+   "before": "",
+   "scene": "a dark blue silk wrist cushion on a wooden consultation desk beside a small celadon bowl in soft morning light, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs",
+   "skip": "2026-12-09 제외: 주문과 다른 두 손 장면"
   },
   {
-   "before": "왜 한약을 짓기",
-   "scene": "neatly arranged dried herb roots and sliced bark in small wooden dishes next to a folded linen cloth, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+   "before": "",
+   "scene": "neatly arranged dried herb roots and sliced bark in small wooden dishes next to a folded linen cloth, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs",
+   "skip": "2026-12-09: 이 그림을 대표(1번)로 옮김(원래 1번은 손 장면)"
   },
   {
    "before": "맥을 보고 약을",
@@ -9080,8 +9082,9 @@
    "scene": "a blank closed notebook, a pencil and a glass of water on a kitchen table near a window, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
   },
   {
-   "before": "한약을 드시는 동안",
-   "scene": "a single warm cup of dark herbal tea with gentle steam on a wooden tray beside a window, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+   "before": "",
+   "scene": "a single warm cup of dark herbal tea with gentle steam on a wooden tray beside a window, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs",
+   "skip": "2026-12-09 제외: 한약이 아니라 홍차로 보임"
   }
  ],
  "pulse-before-after-acupuncture": [
@@ -9124,8 +9127,9 @@
    "scene": "raindrops on a window pane with a grey cloudy sky and a warm cup on the sill, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
   },
   {
-   "before": "시간대마다 맥은",
-   "scene": "an empty neatly folded white duvet and pillow beside a window at pale blue dawn, still life, objects only, no people, no hands, no feet, plain unbranded items, no text, no numbers, no logos, no signs"
+   "before": "",
+   "scene": "an empty neatly folded white duvet and pillow beside a window at pale blue dawn, still life, objects only, no people, no hands, no feet, plain unbranded items, no text, no numbers, no logos, no signs",
+   "skip": "2026-12-09 제외: 새벽 장면 주문인데 바다 전망 낮 침실"
   }
  ],
  "pulse-and-tongue-together": [

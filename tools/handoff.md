@@ -12,6 +12,7 @@
 - (없음 · 12/09 07:49 자동 실행 끝)
 
 ## 최근 끝낸 일
+- 12/09 08:1x 자동 실행(Sonnet 5.5, 서브에이전트 1·Sonnet, Opus 0): 앞선 실행이 남긴 미커밋 초안 winter-night-calf-cramp-wake(73점) 마무리 — 독립 검수 83→필수 7건 반영 92 통과, 커밋 cc33aa578(오늘 공개분 빌드 산출물 포함). 링크 0·final·ad 차단 0·감사 100 하락 없음. 푸시 관문 닫힘(08:55쯤 열림).
 - 12/09 08:2x 자동 실행(auto_prompt, Haiku 5.5, 서브에이전트 1·Sonnet, Opus 0): 조회 19위 hoarse-voice-overuse 독립 재검수, 출처 없는 숫자 제거·마무리 질문 순화, review_ledger 기록. 빌드·링크 0·final·ad 0·감사 하락 없음. 푸시 관문 닫힘이라 로컬 커밋만.
 - 12/09 07:49 자동 실행(auto_prompt, Haiku 5.5, 서브에이전트 1·Sonnet, Opus 0): 조회 상위 palpitations-anxiety 독립 재검수 84점, 처방약 중단 문구를 한약으로 한정·응급 목록 보강·단정 말투 순화, review_ledger 기록. 푸시 관문 닫힘이라 로컬 커밋만.
 - 12/09 08:0x 수동 실행(auto_prompt, Haiku 5.5, 서브에이전트 1·Sonnet, Opus 0): 조회 6위 sleep-onset-difficulty 독립 재검수 90점, 단정 표현 2곳 완화, review_ledger 기록. 빌드·링크 0·final·ad·감사 하락 없음. 푸시 관문 닫힘이라 로컬 커밋만(1c3afb308).

@@ -9093,15 +9093,16 @@
    "scene": "a silk wrist cushion on a clean white treatment room side table beside a rolled towel, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
   },
   {
-   "before": "\"아픈 곳\"",
-   "scene": "two smooth river stones of different sizes resting on a folded beige linen cloth, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+   "before": "",
+   "scene": "two smooth river stones of different sizes resting on a folded beige linen cloth, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs",
+   "skip": "2026-12-09 제외: 돌 두 개 장면은 침·진맥 글과 무관"
   },
   {
    "before": "치료 전과 후",
    "scene": "an empty neatly made treatment bed with a folded grey blanket by a sunlit curtain, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
   },
   {
-   "before": "침 치료가 있는 날",
+   "before": "먼저 앉아 숨을",
    "scene": "a quiet corridor with a wooden bench, a potted plant and soft daylight on the floor, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
   },
   {
@@ -9238,8 +9239,9 @@
    "scene": "a cozy sofa with a cushion and a warm cup of water on a low table in evening light, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
   },
   {
-   "before": "생활 속에서는 어떤",
-   "scene": "a home kitchen counter with a kettle and a heavy pot, handle turned inward, in daylight, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs"
+   "before": "",
+   "scene": "a home kitchen counter with a kettle and a heavy pot, handle turned inward, in daylight, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers, no logos, no signs",
+   "skip": "2026-12-09 제외: 주방 냄비·주전자 장면은 팔꿈치·발바닥 통증 문단과 무관"
   }
  ],
  "what-is-ultrasound-guided-pharmacopuncture": [

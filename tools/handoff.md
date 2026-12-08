@@ -11,6 +11,7 @@
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
 
 ## 최근 끝낸 일
+- 12/08 11:16~11:28 자동 실행(Sonnet 5.5, 서브에이전트 4번 순차, Opus 0): 조회 상위 글 2편 보강 — '수능 뒤 생활 리듬'(after-exam-rhythm-reset, 검수 86→94), '송년 모임 사이 속 쉬기'(year-end-three-dinners-one-week-stomach-rest, 88→94, SGLT2·저혈당 주의 추가). 두 글 본문은 약 4,200~4,700자(채우기 안 함), 본문 그림 4장 유지, 안내 그림 눈 확인. 빌드(발행 1,265)·링크 0·final·ad·로컬 400점 통과, 홈·today 200. 로컬 커밋만(미배포), 11:44 뒤 첫 실행이 배포(wt_deploy.sh → push_gate done → indexnow). 다음 후보: meditation-app-sleep-music-use. **이번 실행 글 2편 끝**
 - 12/08 11:00~11:12 자동 실행(Sonnet 5.5, 서브에이전트 4번 순차, Opus 0): 조회 상위 글 2편 보강 — '과민성 장'(irritable-bowel, 검수 86→95), '버스·기차에서 졸고 난 뒤 목 결림'(year-end-bus-train-seat-nap-stiff-neck-chuna, 85→93, 본문 공백 제외 약 4,150자 — 채우기 안 함). 빌드(발행 1,265)·링크 0·final·ad·로컬 400점 통과, 본문 그림 4장 유지. 로컬 커밋만(미배포), 11:44 뒤 첫 실행이 배포(wt_deploy.sh → push_gate done → indexnow). 티로 최근 20건은 통화·장비 검토·경영이라 반영 0. 다음 후보: after-exam-rhythm-reset, meditation-app-sleep-music-use, year-end-three-dinners-one-week-stomach-rest. **이번 실행 글 2편 끝**
 - 12/08 10:40~10:54 자동 실행(Sonnet 5.5, 서브에이전트 4번 순차, Opus 0): 조회 상위 글 2편 보강 — '밤 소변과 잠'(night-urination-sleep, 검수 91→95, 대사 연관), '생생한 꿈과 개운치 않은 아침'(vivid-dreams-unrefreshed, 88→95). 연구 인용은 검수자가 PubMed 초록과 대조, 안내 그림 정정. 빌드(발행 1,265)·링크 0·final·ad·로컬 400점 통과. 로컬 커밋만(미배포), 11:44 무렵 뒤 첫 실행이 배포(wt_deploy.sh → push_gate done → indexnow). 다음 후보(조사 메모 없는 조회 상위): irritable-bowel, after-exam-rhythm-reset, meditation-app-sleep-music-use, year-end-bus-train-seat-nap-stiff-neck-chuna, year-end-three-dinners-one-week-stomach-rest. **이번 실행 글 2편 끝**
 - 12/08 같은 실행 이어서(서브에이전트 2: 작성→검수 순차): 대사 묶음 67번째 완료 — 공개 글 '다른 병원 혈액검사 결과 가져오기'(blood-test-results-bring-format) 압축·보강, 검수 87→93, 안내 그림 정정, 소제목이 바뀌어 빠진 본문 그림 3장의 주문서 위치 옮김. 점검·400점 통과. 로컬 커밋만(미배포). 대사 대상 중 조사 메모 없는 글은 /guide/metabolic 에 아직 20여 편(전립선·갑상선·부종 등 대사 밖 주제 많음). **이번 실행 글 2편 끝**
@@ -25,7 +26,6 @@
 - 12/08 08:44 밀린 커밋 모두 배포(7955e729c): 위 줄들의 '로컬 커밋만'은 올라감. 08:46 사이트 반영 확인, indexnow 68개, 실사이트 점수 4개 100. 원장님 확인 2가지(알로푸리놀 문구·2/12 강의의 발작기 통풍약 중단 발언) 텔레그램 발송
 - 12/08 08:10~08:19 같은 실행 이어서(서브에이전트 2: 작성→검수 순차): 대사 묶음 57번째 완료 — 공개 글 '편의점 도시락·라면'(convenience-store-meals-what-to-change-first) 압축·보강(소제목 24→13), 검수 85→95, 안내 그림 정정. 빌드·링크 0·final·ad·로컬 400점 통과. **이번 실행 글 2편 끝**. ad_check 는 '347명의'처럼 숫자+'명의'를 차단어로 잡으니 '명이 참여한'으로 쓸 것
 - 12/08 07:58~08:09 자동 실행(Sonnet 5.5, 서브에이전트 2: 작성→검수 순차, Opus 0): 대사 묶음 56번째 완료 — 공개 글 통풍·요산(gout-uric-acid-flare) 보강(요산약 시작 기준·초기 발작·약별 주의·대사증후군 연관), 검수 86→94, 안내 그림 정정. 빌드(발행 1,264)·링크 0·final·ad·로컬 400점 통과, 본문 그림 4장. 로컬 커밋, 08:42 이후 배포
-- 12/08 07:48~07:52 같은 실행 이어서(서브에이전트 2 동시, 그림 대조만): 공개 글 안내 그림 70개의 '먼저 확인' 칸을 본문과 대조 → 53개 정정(대부분 본문의 급한 신호가 그림에 빠짐). 낱말 겹침이 낮은 순 70개만 봄(다음 순위 약 150개는 안 봄). 급하지 않은 항목이 응급실 문장 아래 있는 본문 19편은 content/research/er_line_audit_20261207.md 끝에 적음(본문 미수정). 로컬 커밋만(미배포)
 - (12/07 정리) 이 구역은 최근 15건만 둡니다. 더 오래된 기록은 `git log -p -- tools/handoff.md` 로 봅니다(맥미니에는 content/research/handoff_archive_20261207.md 사본).
 
 ## 윈도우 PC만 할 수 있는 일

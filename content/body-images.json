@@ -8774,7 +8774,8 @@
    "scene": "a quiet empty study desk with a warm desk lamp and closed books without titles, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers"
   },
   {
-   "before": "기침이 어디에서",
+   "before": "",
+   "skip": true,
    "scene": "a small plain white humidifier releasing soft mist on a desk, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers"
   },
   {

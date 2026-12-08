@@ -8842,16 +8842,18 @@
    "scene": "a steaming earthenware pot of Korean soup on a wooden table, top view, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers"
   },
   {
-   "before": "국물을 식혀",
-   "scene": "a small empty side bowl and a wooden spoon beside a bowl of clear soup with light steam, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers"
+   "before": "",
+   "scene": "a small empty side bowl and a wooden spoon beside a bowl of clear soup with light steam, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers",
+   "skip": true
   },
   {
    "before": "점심시간이 짧을",
    "scene": "a simple lunch tray with soup and rice on a bright cafeteria table, empty seats, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers"
   },
   {
-   "before": "식사 뒤에는",
-   "scene": "a quiet winter walking path beside bare trees in midday sun, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers"
+   "before": "",
+   "scene": "a quiet winter walking path beside bare trees in midday sun, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers",
+   "skip": true
   },
   {
    "before": "이렇게 기록해",

@@ -12,6 +12,7 @@
 - (없음 · 12/09 07:49 자동 실행 끝)
 
 ## 최근 끝낸 일
+- 12/09 08:4x 자동 실행(Sonnet 5.5, 서브에이전트 Sonnet 순차 2, Opus 0): snoring-sleep-apnea(코골이·무호흡) 대사-수면 보강, 독립 검수 84→93 · 대사 묶음 잇는 글 보강. 점검·400점 통과, 로컬 커밋, 푸시 관문 08:55쯤. 대사 묶음 51번째 완료
 - 12/09 08:3x 자동 실행(Sonnet 5.5, 서브에이전트 Sonnet 한 번에 1개, Opus 0): 대사 묶음 49·50번째 완료 — underweight-thin-gain-weight-guide(독립 검수 91), inbody-770-left-right-limb-muscle-gap-winter(92), 종아리 쥐 안내 그림 '먼저 확인' 본문에 맞춤. 링크 0·final·ad 차단 0·감사 100. 로컬 커밋, 푸시 관문 대기(08:55쯤).
 - 12/09 08:1x 자동 실행(Sonnet 5.5, 서브에이전트 1·Sonnet, Opus 0): 앞선 실행이 남긴 미커밋 초안 winter-night-calf-cramp-wake(73점) 마무리 — 독립 검수 83→필수 7건 반영 92 통과, 커밋 cc33aa578(오늘 공개분 빌드 산출물 포함). 링크 0·final·ad 차단 0·감사 100 하락 없음. 푸시 관문 닫힘(08:55쯤 열림).
 - 12/09 08:2x 자동 실행(auto_prompt, Haiku 5.5, 서브에이전트 1·Sonnet, Opus 0): 조회 19위 hoarse-voice-overuse 독립 재검수, 출처 없는 숫자 제거·마무리 질문 순화, review_ledger 기록. 빌드·링크 0·final·ad 0·감사 하락 없음. 푸시 관문 닫힘이라 로컬 커밋만.

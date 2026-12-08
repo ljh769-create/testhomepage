@@ -1529,8 +1529,10 @@ R5_SUB = {  # 2026-12-05 원장님 제공 실사진: 단독 페이지 아래에 
 
 
 def build_subpages():
-    """홈(index.html)의 구역을 메뉴별 단독 페이지로도 만든다(앵커 스크롤 대신 페이지 이동)."""
-    src = (ROOT / "index.html").read_text(encoding="utf-8")
+    """홈의 구역을 메뉴별 단독 페이지로 만든다. 2026-12-08 홈 개편 뒤로는 옛 홈 원문(content/home_source.html)에서 가져온다.
+    소개·첫 방문·FAQ·오시는 길 글을 고치려면 index.html 이 아니라 content/home_source.html 을 고친다."""
+    srcf = ROOT / "content" / "home_source.html"
+    src = (srcf if srcf.exists() else ROOT / "index.html").read_text(encoding="utf-8")
     where = {sid: fn for fn, *_r, ids in SUBPAGES for sid in ids}
     for fn, title, desc, cat, sub, ids in SUBPAGES:
         parts = []

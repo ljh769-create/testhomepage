@@ -9,9 +9,10 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
-- (없음 · 12/09 06:4x 점검 끝 → 06:4x 수동 실행(auto_prompt, Haiku) 점검만)
+- (없음 · 12/09 06:5x 수동 실행(auto_prompt, Haiku) 점검 끝)
 
 ## 최근 끝낸 일
+- 12/09 06:5x 수동 실행(auto_prompt 지시, Haiku 5.5, 서브에이전트 0, Opus 0): pull 최신(원격과 같음, 뒤처짐 0), 빌드 발행 1269·예정 794, 끊긴 링크 0(1324쪽), final 0, ad_check 차단 0, site_audit --local --compare 전부 100·하락 없음, 홈 200. 푸시 관문 닫힘(2시간 10분 남음)이라 푸시 안 함. 로컬 미푸시 6커밋(origin 과 6 차이)은 그대로 둠. 공유판 커밋도 미푸시 커밋과 섞이므로 이번엔 보내지 않음 — 다음 관문 때 `git push origin HEAD:main` 으로 전체가 나가니 확인 후 푸시
 - 12/09 06:4x 수동 실행(auto_prompt 지시, Haiku 5.5, 서브에이전트 0, Opus 0): git fetch 로 원격과 같음 확인(뒤처짐 0), 홈·diet 200. 푸시 관문 닫힘(2시간 16분 남음)이라 배포 없음. 로컬 미푸시 5커밋(앞 실행 것)은 그대로 두고 공유판 커밋만 로컬로 남김. 다음 관문 때 공유판과 함께 확인 후 `git push origin HEAD:main`(전체가 나감을 확인할 것)
 - 12/09 06:2x 자동 실행(Haiku 5.5, 서브에이전트 1·Sonnet, Opus 0): 드립 15번 chuna-forward-head 재검수 82→91 통과(단정·일반화 문장 4곳 완화, 원장 확인 4건 남김). build 발행 1269·예정 794, 링크 0, final 0, ad 0, 400점 하락 없음. 로컬 커밋만(푸시 관문 닫힘 약 2시간 30분 남음). 다음 관문 때 `git push origin HEAD:main` 으로 전체가 나가니 확인 후 푸시
 - 12/09 06:2x 자동 실행(Haiku 5.5, 서브에이전트 1·Sonnet, Opus 0): 조회 상위 accident-dizziness-headache(소스 bulk-metabolic-accident-first.md) 인용 원문 대조 8건 일치·수정 없음, 원장 기록(eb498b349). build 발행 1269·예정 794, 링크 0, final 0, ad 0, 400점 하락 없음. 로컬 커밋, 푸시 관문 대기(약 2시간 42분 뒤, 06:1x 기준)

@@ -9,6 +9,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
+- 12/08 16:2x 맥미니 자동(Sonnet 5.5): '배에 가스·더부룩'(abdominal-bloating-gas-guide) 보강 — content/posts/bulk-disease-h.md, images/info/post-abdominal-bloating-gas-guide.svg
 
 ## 최근 끝낸 일
 - 12/08 16:1x 같은 실행 이어서(서브에이전트 2: 작성→검수 순차): '미각 이상·입이 씀'(taste-change-bitter-mouth-guide) 보강, 검수 88→93, 안내 그림 정정, 본문 그림 수 그대로. 점검 통과, 로컬 커밋만(18:1x 무렵 뒤 첫 실행이 배포). 원장님 확인: 설진·복진을 미각 상담에서 보는 순서. **이번 실행 글 2편 끝 — 더 쓰지 않음**

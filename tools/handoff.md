@@ -9,6 +9,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
+- 맥미니 자동(Sonnet 5.5): '저절로 체중이 줄 때'(unexplained-weight-loss-what-to-check) 조사·보강 · content/posts/bulk-disease-an.md 해당 글, images/info/post-unexplained-*.svg · 12/08 22:03
 
 ## 최근 끝낸 일
 - 12/08 21:5x auto_prompt 점검(Haiku 5.5, 서브에이전트 0, Opus 0, 동시 1 지시): git fetch·pull 원격 변경 없음(origin 차이 0, 로컬 미푸시 4커밋), build 발행 1267·예정 796(1276쪽 재생성), 끊긴 링크 0(1322쪽), final 0, ad_check 0, site_audit --local --compare 100/100/100/100 하락 없음, 홈·today 200. 관문 닫힘(약 2시간 18분 남음)이라 푸시 안 함(공유판 푸시는 HEAD:main 으로 미푸시 4커밋이 같이 나가므로 보류). 글·그림·보강 수정 없음. 메인 폴더 미커밋 272건은 다른 세션 것이라 건드리지 않음.

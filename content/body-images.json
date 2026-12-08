@@ -9030,7 +9030,8 @@
    "scene": "a rolled white sports towel and a plain water bottle on a wooden floor by a window, still life, objects only, plain unbranded items, no text, no numbers, no logos, no signs"
   },
   {
-   "before": "일상에서 먼저",
+   "before": "",
+   "skip": "2026-12-09 제외: 주문과 다른 손·흩어진 부스러기",
    "scene": "a glass pitcher of water and a bowl of porridge on a bright table, still life, objects only, no people, no hands, plain unbranded items, no text, no numbers"
   },
   {
@@ -21413,7 +21414,8 @@
    "scene": "a plain knitted scarf draped over a wooden chair beside a slightly open window in winter light, still life, objects only, no people, no hands, plain, no logos, no labels, no text, no numbers"
   },
   {
-   "before": "## 물은 왜 미지근하게, 조금씩 마시는 게 좋을까요?",
+   "before": "",
+   "skip": true,
    "scene": "a plain cup of lukewarm water and a small teapot on a wooden tray, objects and setting only, no people, no hands, no faces, plain unbranded items, no text, no numbers, no logos"
   },
   {

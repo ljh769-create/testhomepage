@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-09 19:5x",
- "last_task": "diarrhea-after-meals 독립 재검수(90)·반영",
- "last_note": "다음 실행: 푸시 관문 열리면(약 21:36 이후) → 빌드 → site_audit --local --compare → push → done → indexnow. 다음 후보: cold-drinks-stomach-upset·post-period-fatigue-dizziness 재검수, 노출 순위 8~30위 글.",
+ "last_run": "2026-12-09 20:xx",
+ "last_task": "cold-drinks-stomach-upset 독립 재검수(82)·반영",
+ "last_note": "다음 실행: 푸시 관문 열리면(약 21:36 이후) → 빌드 → site_audit --local --compare → push → done → indexnow. 다음 후보: post-period-fatigue-dizziness 재검수, 노출 순위 8~30위 글(morning-empty-stomach-nausea 등), cold-drinks 남은 제안(수분·경구수액 NIDDK 확인 후, 본문 길이 줄이기).",
  "days": {
   "2026-12-05": {
    "A": "확인(00:1x) - 홈 200. 12/05 첫 글(leftover-herbal-pouches-share-or-take-later)은 로컬 빌드에 있고 라이브는 아직 404(06:00 매일 빌드 또는 02:20 뒤 배포 때 공개). 06시 이후 다시 확인할 것",
@@ -3913,7 +3913,7 @@
  ],
  "svg_text_review": "2026-12-07(대사 묶음 24편 + 조회 상위 14편) / 12/08 07:52 낮은 겹침 70개 대조·53개 정정, 본문 19편 응급 문장 점검 남음",
  "prepublish_rereview_until": "2027-03-12 (3/13 이후는 12/4 재검수 완료 — 예정 글 한 바퀴 끝)",
- "last": "12/09 19:5x 자동 실행(Sonnet 5.5, 서브에이전트 1, Opus 0): diarrhea-after-meals 독립 재검수 90·반영. 빌드·링크0·400점 유지. 로컬 커밋.",
+ "last": "12/09 20:xx 자동 실행(Sonnet 5.5, 서브에이전트 1, Opus 0): cold-drinks-stomach-upset 독립 재검수 82·반영. 빌드·링크0·ad0·400점 유지. 로컬 커밋.",
  "metabolic_bundle_done": [
   "1:diet.html",
   "abdominal-obesity-waist",
@@ -4075,5 +4075,6 @@
   "하시모토: 진단명과 상관없이 맥부터 짚는다 / 갑상선 약과 한약 복용 간격 안내 방식 / 약 드시는 시각부터 여쭙는다는 맺음말"
  ],
  "원장님 확인(12/09 한약 맛 글)": "맛 힘든 장기 복용 때 처방에 따라 다른 형태(예: 농축환)를 상의하는 것이 지금 진료 방침과 맞는지(11/07 강의 근거, 글에는 일반 표현만)",
- "원장님 확인(12/09 외로움·원룸 글)": "장과 마음 두 문단('대변·배 반응을 함께 여쭙는다')이 11월 진료 영상 설명과 맞는지, 어르신 강연 '같이 운동' 말씀을 원룸 글에 옮겨도 되는지"
+ "원장님 확인(12/09 외로움·원룸 글)": "장과 마음 두 문단('대변·배 반응을 함께 여쭙는다')이 11월 진료 영상 설명과 맞는지, 어르신 강연 '같이 운동' 말씀을 원룸 글에 옮겨도 되는지",
+ "원장님 확인(12/09 찬 음료 글)": "clinic 상자 '맥부터 짚고 손발·배의 온기·대변·잠과 긴장까지 여쭙는다'가 실제 진료와 맞는지(소화불량 연구 분리·응급 구역 보강은 반영)"
 }

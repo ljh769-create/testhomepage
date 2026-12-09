@@ -9,6 +9,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
+- 맥미니 자동 실행(Sonnet 5.5) · 인용 원문 대조 8편(bulk-disease-ay/bk/j·auto-ze/zm/zk·director-topics·r6-e·r11-c) + 검색 노출 글 1편 보강(소화) · 12/10 07:2x
 
 ## 최근 끝낸 일
 - 12/10 06:2x~07:0x 자동 실행(Sonnet 5.5, 서브에이전트 Sonnet 동시 2, Opus 0): 조회·검색 노출 글 인용 원문 대조 묶음(마지막 4편: new-semester-child-sleep 그림 3곳·phone-notifications 문장 1개 정정, tired-vs-sleepy·urgent-bowel 일치). review_ledger 에 편별 기록. 06:50 관문 뒤 커밋 12개 푸시. 조회 상위·검색 노출 글 중 남은 것은 약 30편(대부분 12/06~09 검수분).

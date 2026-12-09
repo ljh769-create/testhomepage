@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-09 23:1x",
- "last_task": "cold-medicine-daytime-foggy-night-light-sleep 2차 보강·독립 검수 84 반영, 로컬 커밋",
- "last_note": "푸시 관문 약 01:1x. 다음 후보: about.html, heavy-padded-coat-backpack-shoulder-winter, herbal-pill-vs-decoction, bicycle-kickboard-accident-pain",
+ "last_run": "2026-12-09 23:5x",
+ "last_task": "herbal-pill-vs-decoction 2차 보강·독립 검수 82 반영, 로컬 커밋",
+ "last_note": "푸시 관문 약 01:1x. 다음 후보: about.html, heavy-padded-coat-backpack-shoulder-winter, bicycle-kickboard-accident-pain, taste-change-bitter-mouth-guide",
  "days": {
   "2026-12-05": {
    "A": "확인(00:1x) - 홈 200. 12/05 첫 글(leftover-herbal-pouches-share-or-take-later)은 로컬 빌드에 있고 라이브는 아직 404(06:00 매일 빌드 또는 02:20 뒤 배포 때 공개). 06시 이후 다시 확인할 것",
@@ -3267,8 +3267,11 @@
    "date": "2026-12-06"
   },
   "herbal-pill-vs-decoction": {
-   "count": 1,
-   "date": "2026-12-06"
+   "count": 2,
+   "dates": [
+    "2026-12-06",
+    "2026-12-09"
+   ]
   },
   "dry-mouth-xerostomia-guide": {
    "count": 1,
@@ -4135,5 +4138,6 @@
   "감기약 성분(항히스타민·슈도에페드린·카페인)과 졸음·불면 설명을 환자 상담 때 이렇게 안내해도 되는지",
   "'이미 드시는 감기약 이름을 확인하고 한약을 상의한다' 흐름과 마황 한약·코막힘 약 병용 확인 방식이 실제 진료와 맞는지",
   "감기 후 잠 리듬에 대한 원장님 설명(티로에서 찾지 못함)을 더 넣고 싶으시면 알려 주세요"
- ]
+ ],
+ "원장님 확인(12/09 탕약·환 글)": "탕약 달이기(가압/비가압 연구 초록 수준)·꿀환 순서(미국 한의대 블로그)가 진료 방침과 맞는지, 환은 천천히 풀린다는 설명, 공진단을 '환'으로 불러도 되는지(이웃 글과 용어 통일)."
 }

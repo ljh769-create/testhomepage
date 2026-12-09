@@ -11,6 +11,7 @@
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
 
 ## 최근 끝낸 일
+- 12/09 19:0x 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 Sonnet 2 순차, Opus 0): loneliness-living-alone-studio 보강·독립 검수 90 PASS·review_ledger 기록. 빌드 1272·링크 0·ad 0·400점 유지. 로컬 커밋 e03dda8de(푸시 관문 약 21:36, 공유판은 함께 나감). 원장 확인: 장과 마음 두 문단 진료 서술.
 - 12/09 18:5x 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 Sonnet 2 순차, Opus 0): herbal-taste-difficult-tips 보강(오래 드시는 약의 맛 소제목)·독립 검수 90 PASS·review_ledger 기록. 빌드·링크 0·ad 0·400점 유지. 푸시 완료(54610036f)·indexnow 84개. 원장 확인: 장기 복용 맛 힘들 때 제형 상의가 방침과 맞는지.
 - 12/09 18:3x 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 0, Opus 0): 점검만. pull 최신, 빌드 발행 1271·예정 792, 끊긴 링크 0(1326쪽), ad 차단 0, 사이트 200, 미푸시 커밋 0. 글 수정 없음.
 - 12/09 18:3x 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 0, Opus 0): 점검만. 빌드 발행 1271·예정 792, 끊긴 링크 0, ad 차단 0, 사이트 200, 미푸시 0. 글 수정 없음.

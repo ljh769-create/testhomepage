@@ -1,7 +1,7 @@
 {
-  "last_run": "2026-12-09 20:4x",
-  "last_task": "navel-pulsing-felt-lying-down-abdominal-exam 독립 재검수(76)·반영, 푸시됨(공유판 푸시에 딸려 나감)",
-  "last_note": "다음 푸시 관문 약 23:4x. 다음 후보: 노출 순위 8~30위 중 재검수 안 한 글, 홈 상담 클릭 개선, 블로그 12/12~18 묶음. 공유판만 푸시할 땐 git push 전에 git log origin/main..HEAD 로 대상 확인.",
+  "last_run": "2026-12-09 20:5x",
+  "last_task": "pulse-diagnosis-what-is-it(노출 3·순위 8.7) 독립 재검수 74점·반영, 로컬 커밋",
+  "last_note": "푸시 관문 약 23:4x(공유판만 올릴 땐 git log origin/main..HEAD 확인). 다음 후보: ibs-constipation-type(78점 뒤 재검수 없음), herbal-pill-vs-decoction(부분 검수만), hotel-unfamiliar-bed-sleep, about.html, 홈 상담 클릭 개선, 블로그 12/12~18 묶음. 원장 확인: 손 매우 차가울 때 잠시 녹인 뒤 짚는지.",
   "days": {
     "2026-12-05": {
       "A": "확인(00:1x) - 홈 200. 12/05 첫 글(leftover-herbal-pouches-share-or-take-later)은 로컬 빌드에 있고 라이브는 아직 404(06:00 매일 빌드 또는 02:20 뒤 배포 때 공개). 06시 이후 다시 확인할 것",

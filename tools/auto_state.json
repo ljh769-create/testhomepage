@@ -1,7 +1,7 @@
 {
-  "last_run": "2026-12-10 07:xx",
-  "last_task": "12/10 sleep-onset-difficulty 원문 대조 보강, 로컬 커밋",
-  "last_note": "다음 후보: salty-food-blood-pressure·before-sleep-reading·knee-stairs-down 원문 대조(조사 메모 있음, 인용 대조는 아직). 블로그 12/12~18 묶음은 Playwright 권한 없어 미착수.",
+  "last_run": "2026-12-10 05:xx",
+  "last_task": "12/10 salty-food-blood-pressure 인용 원문 대조, 로컬 커밋",
+  "last_note": "다음 후보: 대사 묶음 ⑨ reading-checkup-results·reading-hba1c 인용 대조, high-blood-pressure-daily 소금 문장 5g/6g 정리 맞추기. before-sleep-reading·knee-stairs-down 은 12/09 대조 끝. 블로그 12/12~18 묶음은 Playwright 권한 없어 미착수.",
   "days": {
     "2026-12-05": {
       "A": "확인(00:1x) - 홈 200. 12/05 첫 글(leftover-herbal-pouches-share-or-take-later)은 로컬 빌드에 있고 라이브는 아직 404(06:00 매일 빌드 또는 02:20 뒤 배포 때 공개). 06시 이후 다시 확인할 것",
@@ -91,7 +91,8 @@
       "충격파 글 보강 04:xx": "12/10 자동 실행(Sonnet 5.5, 서브에이전트 Sonnet 2(조사·수정 1·독립 검수 1), Opus 0): shockwave-guide(조회 3위) PubMed 초록 원문 대조 — 부위별 근거 문장(어깨 코크란 2020·아킬레스 2026 등) 정정, Heide 2024 시험 설계 정확히 서술, 독립 검수 84점 필수 1·권장 6 반영. 빌드·링크0·ad0·400점 유지, 로컬 커밋(푸시 관문 닫힘). 원장 확인: 아킬레스 원내 기준·원내 횟수 기준",
       "더부룩함 글 보강 05:xx": "12/10 자동 실행(Sonnet 5.5, 서브에이전트 Sonnet 2, Opus 0): bloating-after-meals(조회 상위) 원문 대조 보강, 독립 검수 82점·필수 0, 권장 6건 반영. 빌드·링크0·ad0·400점 유지, 로컬 커밋(푸시 관문 닫힘). 원장 확인: 식후 걷기 절충 문장",
       "심계항진 글 인용 대조 06:xx": "12/10 자동 실행(Sonnet 5.5, 서브에이전트 Sonnet 2, Opus 0): palpitations-anxiety(조회 7위) 외부 인용 원문 대조 — 하버드 소식지·JAHA 2024 초록 숫자·서술 정정, 독립 검수 82점·필수 0. 로컬 커밋(푸시 관문 닫힘). 원장 확인 없음.",
-      "수면 글 보강 07:xx": "12/10 자동 실행(Sonnet 5.5, 서브에이전트 Sonnet 2(조사·수정 1·독립 검수 1), Opus 0): sleep-onset-difficulty(조회 6위) 원문 대조 — ACP 2016·AASM 2021·Drake 2013·Nesbitt 2018·Wu 2023·Haghayegh 2019·Scullin 2018 초록, 대한수면의학회·국가 불면 안내 본문 대조. 운동·낮잠·항히스타민 문장 정정, CBT-I 1차 근거·카페인 시각 근거 추가. 독립 검수 85점 필수 2(Scullin 서술·수면 제한 진료 주체 문장)+권장 반영. 빌드·링크0·ad0·400점 유지, 로컬 커밋(푸시 관문 닫힘). 원장 확인: 수면 제한 상담 문장, ACP 번역(미국내과학회)"
+      "수면 글 보강 07:xx": "12/10 자동 실행(Sonnet 5.5, 서브에이전트 Sonnet 2(조사·수정 1·독립 검수 1), Opus 0): sleep-onset-difficulty(조회 6위) 원문 대조 — ACP 2016·AASM 2021·Drake 2013·Nesbitt 2018·Wu 2023·Haghayegh 2019·Scullin 2018 초록, 대한수면의학회·국가 불면 안내 본문 대조. 운동·낮잠·항히스타민 문장 정정, CBT-I 1차 근거·카페인 시각 근거 추가. 독립 검수 85점 필수 2(Scullin 서술·수면 제한 진료 주체 문장)+권장 반영. 빌드·링크0·ad0·400점 유지, 로컬 커밋(푸시 관문 닫힘). 원장 확인: 수면 제한 상담 문장, ACP 번역(미국내과학회)",
+      "짠 음식 혈압 글 인용 대조 05:xx": "12/10 자동 실행(Sonnet 5.5, 서브에이전트 Sonnet 1, Opus 0): salty-food-blood-pressure(대사 묶음 ③, 조회 9위) 인용 대조 — 2025 영양소 섭취기준·질병관리청·WHL 2025·AHA·건강iN 일치, 라면 국물 연구 서술(학생식당 라면 5종·2010년)만 정정. 변경 문장 1개라 diff 를 직접 확인(별도 검수자 없음). 빌드·링크0·final0·ad0·400점 유지, 로컬 커밋(푸시 관문 닫힘). 원장 확인 새로 없음."
     }
   },
   "pages_draft_done": [

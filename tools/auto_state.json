@@ -1,7 +1,7 @@
 {
   "last_run": "2026-12-09 21:xx",
-  "last_task": "late-delivery-dinner-heartburn-night(노출 3·순위 8.7) 독립 재검수 72점 지적 반영, 로컬 커밋",
-  "last_note": "푸시 관문 약 23:4x(공유판만 올릴 땐 git log origin/main..HEAD 확인). 다음 후보: ibs-constipation-type, herbal-pill-vs-decoction, hotel-unfamiliar-bed-sleep, new-semester-child-sleep, about.html, 홈 상담 클릭 개선",
+  "last_task": "moving-new-home-sleep(노출 6·클릭 2·순위 6.2) 독립 재검수 71점 지적 반영, 로컬 커밋",
+  "last_note": "푸시 관문 약 23:4x(공유판만 올릴 땐 git log origin/main..HEAD 확인). 다음 후보: phone-notifications-night-wake, tired-vs-sleepy-how-to-tell, herbal-medicine-discomfort-what-to-report, heavy-padded-coat-backpack-shoulder-winter, about.html, 홈 상담 클릭 개선",
   "days": {
     "2026-12-05": {
       "A": "확인(00:1x) - 홈 200. 12/05 첫 글(leftover-herbal-pouches-share-or-take-later)은 로컬 빌드에 있고 라이브는 아직 404(06:00 매일 빌드 또는 02:20 뒤 배포 때 공개). 06시 이후 다시 확인할 것",
@@ -3915,7 +3915,7 @@
   ],
   "svg_text_review": "2026-12-07(대사 묶음 24편 + 조회 상위 14편) / 12/08 07:52 낮은 겹침 70개 대조·53개 정정, 본문 19편 응급 문장 점검 남음",
   "prepublish_rereview_until": "2027-03-12 (3/13 이후는 12/4 재검수 완료 — 예정 글 한 바퀴 끝)",
-  "last": "12/09 20:xx 자동 실행(Sonnet 5.5, 서브에이전트 1, Opus 0): cold-drinks-stomach-upset 독립 재검수 82·반영. 빌드·링크0·ad0·400점 유지. 로컬 커밋.",
+  "last": "12/09 자동 실행(Sonnet 5.5, 서브에이전트 1, Opus 0): moving-new-home-sleep 독립 재검수 71·반영. 빌드·링크0·ad0·400점 유지. 로컬 커밋.",
   "metabolic_bundle_done": [
     "1:diet.html",
     "abdominal-obesity-waist",
@@ -4088,5 +4088,6 @@
   "원장님 확인(12/09 야식 배달 속쓰림 글)": [
     "맥 진찰 뒤 모든 분께 저녁 시각·먹고 눕는 시간을 여쭙는 흐름이 실제 진료와 맞는지(설진·복진·재진 서술은 삭제함)",
     "저녁 순서를 바꾼 뒤 몇 주 지켜보라는 기준을 따로 두는지"
-  ]
+  ],
+  "원장님 확인(12/09 이사 뒤 잠 글)": "첫 방문 때 이사 전후 잠 변화·몸 신호(입맛·대변)를 여쭙는 흐름, 허리 결림에 초음파로 근육·관절을 보는 서술이 맞는지"
 }

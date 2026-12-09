@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-09 19:3x",
- "last_task": "frequent-yawning-guide 재검수(84점)·지적 반영",
- "last_note": "다음 실행: 푸시 관문 열리면(약 21:36 이후) → 빌드 → site_audit --local --compare → push → done → indexnow. 다음 후보: 검수 후 재검수 없는 노출 글(diarrhea-after-meals 등), 노출 순위 8~30위 글.",
+ "last_run": "2026-12-09 19:5x",
+ "last_task": "diarrhea-after-meals 독립 재검수(90)·반영",
+ "last_note": "다음 실행: 푸시 관문 열리면(약 21:36 이후) → 빌드 → site_audit --local --compare → push → done → indexnow. 다음 후보: cold-drinks-stomach-upset·post-period-fatigue-dizziness 재검수, 노출 순위 8~30위 글.",
  "days": {
   "2026-12-05": {
    "A": "확인(00:1x) - 홈 200. 12/05 첫 글(leftover-herbal-pouches-share-or-take-later)은 로컬 빌드에 있고 라이브는 아직 404(06:00 매일 빌드 또는 02:20 뒤 배포 때 공개). 06시 이후 다시 확인할 것",
@@ -996,7 +996,11 @@
   },
   "diarrhea-after-meals": {
    "date": "2026-12-06",
-   "note": "원장 설명·약 구역"
+   "note": "원장 설명·약 구역",
+   "count": 1,
+   "dates": [
+    "2026-12-09"
+   ]
   },
   "loss-of-appetite": {
    "count": 1,
@@ -3909,7 +3913,7 @@
  ],
  "svg_text_review": "2026-12-07(대사 묶음 24편 + 조회 상위 14편) / 12/08 07:52 낮은 겹침 70개 대조·53개 정정, 본문 19편 응급 문장 점검 남음",
  "prepublish_rereview_until": "2027-03-12 (3/13 이후는 12/4 재검수 완료 — 예정 글 한 바퀴 끝)",
- "last": "12/09 19:3x 자동 실행(Sonnet 5.5, 서브에이전트 1, Opus 0): frequent-yawning-guide 독립 재검수 84→반영. 빌드·링크0·400점 유지. 로컬 커밋.",
+ "last": "12/09 19:5x 자동 실행(Sonnet 5.5, 서브에이전트 1, Opus 0): diarrhea-after-meals 독립 재검수 90·반영. 빌드·링크0·400점 유지. 로컬 커밋.",
  "metabolic_bundle_done": [
   "1:diet.html",
   "abdominal-obesity-waist",

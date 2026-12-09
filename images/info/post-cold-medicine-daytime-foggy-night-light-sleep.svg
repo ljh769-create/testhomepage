@@ -25,7 +25,7 @@
 <rect x="546" y="358" width="200" height="62" rx="14" fill="#2C4568"/>
 <text x="562" y="384" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="start"><tspan x="562" dy="0">졸린 약 먹은 날</tspan><tspan x="562" dy="20">운전 피하기</tspan></text>
 <rect x="546" y="428" width="200" height="62" rx="14" fill="#2C4568"/>
-<text x="562" y="454" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="start"><tspan x="562" dy="0">낮잠은 오후 3시 전</tspan><tspan x="562" dy="20">30분 안쪽</tspan></text>
+<text x="562" y="454" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="start"><tspan x="562" dy="0">낮잠은 짧게,</tspan><tspan x="562" dy="20">저녁 가까이는 피하기</tspan></text>
 <rect x="546" y="500" width="200" height="104" rx="14" fill="#FFFFFF"/>
 <text x="562" y="526" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="14" font-weight="800" fill="#38608F" text-anchor="start"><tspan x="562" dy="0">적어 오시면 좋아요</tspan></text>
 <text x="562" y="550" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="13" font-weight="600" fill="#1F3552" text-anchor="start"><tspan x="562" dy="0">약 이름·먹은 시각</tspan><tspan x="562" dy="19">밤에 깬 이유</tspan></text>

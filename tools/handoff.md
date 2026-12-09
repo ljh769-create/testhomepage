@@ -9,6 +9,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
+- 12/10 06:2x 자동 실행(Sonnet 5.5, Mac): 조회 상위 글 중 원문 대조 안 된 것 — accident-before-settlement-checklist(content/posts/bulk-r4-a.md)·knee-stairs-down(content/posts/knee-stairs-down.md) 대조·정정. 이 두 파일은 건드리지 마세요.
 
 ## 최근 끝낸 일
 - 12/10 06:xx 자동 실행(Sonnet 5.5, 서브에이전트 Sonnet 1, Opus 0): reading-checkup-results 건강검진 고시 별표 1·4·당뇨병학회 2025 원문 대조, 문장 3개 정정(정상B 정의·학회 출처·당화혈색소 검진 항목, diff 직접 확인). 빌드·링크0·ad0·400점 유지, 로컬 커밋(푸시 관문 닫힘). 원장 확인: 정상B 경계 숫자 보강 여부·하루를 넷으로 나눠 묻는 서술·복부 초음파 결과지 상담 흐름.

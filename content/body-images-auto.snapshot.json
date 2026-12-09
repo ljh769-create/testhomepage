@@ -10660,7 +10660,7 @@
 ],
 "herbal-medicine-discomfort-what-to-report": [
 {
-"before": "자주 하는 오해",
+"before": "복용 중 자주 ",
 "scene": "a person's hand holding a cup of herbal tea with a worried expression, sitting on a wooden chair in a traditional Korean room with soft natural light, no people's faces, no text, no letters, no numbers, no logos"
 },
 {
@@ -10670,7 +10670,7 @@
 "still": true
 },
 {
-"before": "연락하실 때는 ",
+"before": "이렇게 기록해 ",
 "done_still": true,
 "scene": "A bowl of plain rice porridge and an unopened herbal pouch set aside on a tray on a quiet kitchen counter, no people, no hands, no faces, no text, no letters, no numbers, no logos",
 "still": true
@@ -10681,7 +10681,7 @@
 "still": true
 },
 {
-"before": "스스로 점검해",
+"before": "한의원에서 함께 ",
 "scene": "objects and setting only, no people, no hands, no legs, no feet, no text: a folded soft white towel and a glass bottle of water on a wooden stool, soft sage green accents, calm bright room",
 "still": true
 }

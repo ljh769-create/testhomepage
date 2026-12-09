@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-09 22:3x",
- "last_task": "diagnosis-tongue-after-coffee-food 2차 보강·독립 검수 84 반영, 로컬 커밋",
- "last_note": "푸시 관문 약 01:1x. 다음 후보: about.html, herbal-medicine-how-to-take-general, heavy-padded-coat-backpack-shoulder-winter",
+ "last_run": "2026-12-09 23:1x",
+ "last_task": "cold-medicine-daytime-foggy-night-light-sleep 2차 보강·독립 검수 84 반영, 로컬 커밋",
+ "last_note": "푸시 관문 약 01:1x. 다음 후보: about.html, heavy-padded-coat-backpack-shoulder-winter, herbal-pill-vs-decoction, bicycle-kickboard-accident-pain",
  "days": {
   "2026-12-05": {
    "A": "확인(00:1x) - 홈 200. 12/05 첫 글(leftover-herbal-pouches-share-or-take-later)은 로컬 빌드에 있고 라이브는 아직 404(06:00 매일 빌드 또는 02:20 뒤 배포 때 공개). 06시 이후 다시 확인할 것",
@@ -3357,7 +3357,13 @@
     "2026-12-06"
    ]
   },
-  "cold-medicine-daytime-foggy-night-light-sleep": "12/07 보강, 검수 86",
+  "cold-medicine-daytime-foggy-night-light-sleep": {
+   "count": 2,
+   "dates": [
+    "2026-12-07",
+    "2026-12-09"
+   ]
+  },
   "hypertension-medication-daily-care": "12/07 보강, 검수 92",
   "diabetes-medication-daily-care": "12/07 보강, 검수 94",
   "cold-morning-home-blood-pressure-check-habit": "12/07 보강, 검수 83 반영",
@@ -4124,5 +4130,10 @@
   "보약은 데워·치료약은 시원하게 드셔도 되는지 / 쓴맛에 물을 타도 되는지",
   "교대·야간 근무자의 복용 기준 시각"
  ],
- "보강 23:xx": "herbal-medicine-how-to-take-general(노출 4·순위 7.2) 2차 — 식약처·약사 단체 자료로 식전·식후·식간 정의 정정, 근거 없는 서술(우유·두유·주스, 데우기 단정, 첫 주 익숙해지는 시기, 가상 사례 구역, 중복 구역) 정리, 놓친 복용 일반 약 원칙 명시, 독립 검수 80점 지적 반영(1인칭 근거 없는 문장·알렌드론산·야간 근무). 빌드·링크 0·ad 0·400점 유지. 참고: 사이트 공통 FAQ(build.py 1199)에 조영기 이름이 있음 — 퇴사 정리 때 일괄 처리"
+ "보강 23:xx": "herbal-medicine-how-to-take-general(노출 4·순위 7.2) 2차 — 식약처·약사 단체 자료로 식전·식후·식간 정의 정정, 근거 없는 서술(우유·두유·주스, 데우기 단정, 첫 주 익숙해지는 시기, 가상 사례 구역, 중복 구역) 정리, 놓친 복용 일반 약 원칙 명시, 독립 검수 80점 지적 반영(1인칭 근거 없는 문장·알렌드론산·야간 근무). 빌드·링크 0·ad 0·400점 유지. 참고: 사이트 공통 FAQ(build.py 1199)에 조영기 이름이 있음 — 퇴사 정리 때 일괄 처리",
+ "원장님 확인(12/09 감기약 낮 졸음·밤잠 글)": [
+  "감기약 성분(항히스타민·슈도에페드린·카페인)과 졸음·불면 설명을 환자 상담 때 이렇게 안내해도 되는지",
+  "'이미 드시는 감기약 이름을 확인하고 한약을 상의한다' 흐름과 마황 한약·코막힘 약 병용 확인 방식이 실제 진료와 맞는지",
+  "감기 후 잠 리듬에 대한 원장님 설명(티로에서 찾지 못함)을 더 넣고 싶으시면 알려 주세요"
+ ]
 }

@@ -3478,8 +3478,8 @@
       "fix": "재검수: 문제 없음"
     },
     "thyroid-nodule-after-diagnosis": {
-      "date": "2026-12-05",
-      "fix": "재검수: 수정 없음"
+      "date": "2026-12-09",
+      "fix": "재검수: 수정 없음 / 12/09 조사 보강(K-TIRADS·세포검사 분류·추적 간격, 질병관리청·학회 영문 해설·PMID 25734734 초록 대조) 후 독립 검수 87→93, 성장 기준 등 정정, 안내 그림 정정"
     },
     "hashimoto-thyroiditis-daily-care": {
       "date": "2026-12-05",

@@ -9,9 +9,9 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
-- 12/10 05:4x 맥미니 자동 실행(Sonnet 5.5): prepare-medication-list 인용 원문 대조 · posts/bulk-*.md 해당 글, content/research/ref/prepare-medication-list.md
 
 ## 최근 끝낸 일
+- 12/10 06:xx 자동 실행(Sonnet 5.5, 서브에이전트 Sonnet 2, Opus 0): prepare-medication-list 인용 5건 원문 대조(홍삼·오메가3 상호작용 문장 1개 정정), noryangjin-chuna-before-first-self-check 인용 일치·수정 없음. 빌드·링크0·ad0·400점 유지, 로컬 커밋(푸시 관문 닫힘). 원장 확인: 추나 글 '가장 아픈 곳은 원장 직접' 문장·침→추나 순서 표현·기록 문장. 주의: 시작 줄 푸시로 미푸시 커밋이 같이 나가 배포 1건 취소함.
 - 12/10 05:xx 자동 실행(Sonnet 5.5, 서브에이전트 Sonnet 1, Opus 0): ultrasound-guide(조회 11위) 인용 원문 대조 — 코크란 2013·Girish 2011·RadiologyInfo·AAOS·서울아산병원 모두 일치, 글 수정 없음(기록만). 로컬 커밋, 공유판 미푸시.
 - 12/10 05:xx 자동 실행(Sonnet 5.5, 서브에이전트 Sonnet 1, Opus 0): salty-food-blood-pressure(대사 묶음 ③) 인용 원문 대조 — 2025 섭취기준·질병관리청·WHL·AHA·건강iN 일치, 라면 국물 연구 서술만 정정(문장 1개, 직접 diff 확인). 빌드·링크0·ad0·400점 유지, 로컬 커밋(푸시 관문 닫힘, 공유판도 미푸시). 못 연 것: 대한고혈압학회·복지부 원문.
 - 12/10 07:xx 자동 실행(Sonnet 5.5, 서브에이전트 Sonnet 2, Opus 0): sleep-onset-difficulty(조회 6위) 원문 대조 보강 — ACP 2016·AASM 2021·Drake 2013 등 초록 대조, 운동·낮잠·항히스타민 문장 정정, CBT-I 1차 근거 추가. 독립 검수 85점·필수 2건 반영. 빌드·링크0·ad0·400점 유지, 로컬 커밋(푸시 관문 닫힘, 공유판도 누출 방지로 미푸시). 원장 확인: 수면 제한 상담 문장·ACP 번역.

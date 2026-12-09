@@ -9,6 +9,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
+- 맥미니 자동 실행(auto_prompt, Haiku 5.5, 서브에이전트 Sonnet 순차 1개, Opus 0) 12/09 12:4x 시작: 루푸스·쇼그렌 자가면역 글(lupus-sjogren-autoimmune-daily-care) 조사 보강 + 독립 검수. 건드리는 파일: guide/metabolic/lupus-sjogren-autoimmune-daily-care.html, content/review_ledger.json, content/research/ref/
 
 ## 최근 끝낸 일
 - 12/09 12:31 자동 실행(auto_prompt, Haiku 5.5, 서브에이전트 Sonnet 순차 2회, Opus 0): 미열 글(lingering-low-grade-fever) 조사 보강+독립 검수 86→94. 체온 부위 차이·원인 불명열 기준 정리. 빌드·링크 0·final 0·ad 차단 0·400점 하락 없음. 로컬 커밋 013f7c97d(푸시 관문 약 15시 — 그때 배포)

@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-10 02:5x",
- "last_task": "navel-pulsing-felt-lying-down-abdominal-exam 독립 검수(Sonnet 86점) 지적 8건 반영(응급 기준 넓힘·119·실신, 근거 없는 복진 1인칭 삭제, 안심 문구 완화, 손목맥 비교 삭제, USPSTF 대상 정정, 기록 반복 정리), 로컬 커밋",
- "last_note": "다음 후보: about.html(미보강), bicycle-kickboard-accident-pain, cold-drinks-stomach-upset 길이 줄이기(2.2만 자), 홈 상담 클릭 개선",
+ "last_run": "2026-12-10 03:xx",
+ "last_task": "(변경 없음) about.html 은 build.py 1510행에서 생성되는 산출물. 검색어 \"이종호 대표원장\"은 doctor-lee.html 이 맞는 페이지 — 다음에 doctor-lee 제목·첫 문단 점검",
+ "last_note": "다음 후보: doctor-lee.html 제목(검색어 이종호 대표원장), bicycle-kickboard-accident-pain, cold-drinks-stomach-upset 길이 줄이기(2.2만 자), 홈 상담 클릭 개선",
  "days": {
   "2026-12-05": {
    "A": "확인(00:1x) - 홈 200. 12/05 첫 글(leftover-herbal-pouches-share-or-take-later)은 로컬 빌드에 있고 라이브는 아직 404(06:00 매일 빌드 또는 02:20 뒤 배포 때 공개). 06시 이후 다시 확인할 것",

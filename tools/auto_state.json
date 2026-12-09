@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-09 23:5x",
- "last_task": "jet-lag-after-overseas-trip-adjust-guide 2차 보강·독립 검수 82 반영, 로컬 커밋 (직전: herbal-pill-vs-decoction)",
- "last_note": "푸시 관문 약 01:1x. 다음 후보: about.html, heavy-padded-coat-backpack-shoulder-winter, bicycle-kickboard-accident-pain, sasang-constitution-overview",
+ "last_run": "2026-12-10 00:xx",
+ "last_task": "heavy-padded-coat-backpack-shoulder-winter 2차 보강·독립 검수 84 반영, 로컬 커밋 (직전: jet-lag-after-overseas-trip-adjust-guide)",
+ "last_note": "푸시 관문 약 01:1x. 다음 후보: about.html, bicycle-kickboard-accident-pain, sasang-constitution-overview",
  "days": {
   "2026-12-05": {
    "A": "확인(00:1x) - 홈 200. 12/05 첫 글(leftover-herbal-pouches-share-or-take-later)은 로컬 빌드에 있고 라이브는 아직 404(06:00 매일 빌드 또는 02:20 뒤 배포 때 공개). 06시 이후 다시 확인할 것",
@@ -3063,10 +3063,11 @@
    ]
   },
   "heavy-padded-coat-backpack-shoulder-winter": {
-   "count": 2,
+   "count": 3,
    "dates": [
     "2026-12-02",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-10"
    ]
   },
   "decoction-pickup-day-storage": {
@@ -4143,5 +4144,11 @@
   "감기 후 잠 리듬에 대한 원장님 설명(티로에서 찾지 못함)을 더 넣고 싶으시면 알려 주세요"
  ],
  "원장님 확인(12/09 탕약·환 글)": "탕약 달이기(가압/비가압 연구 초록 수준)·꿀환 순서(미국 한의대 블로그)가 진료 방침과 맞는지, 환은 천천히 풀린다는 설명, 공진단을 '환'으로 불러도 되는지(이웃 글과 용어 통일).",
- "원장님 확인(12/09 시차 글)": "진료 흐름 문구(진맥·침·추나·한약 상의)가 맞는지. 멜라토닌은 국내 의약품 성분 관리·직구 통관 사례로만 서술(서카딘 현재 허가 상태 미확인). 티로에 시차 설명은 없었음."
+ "원장님 확인(12/09 시차 글)": "진료 흐름 문구(진맥·침·추나·한약 상의)가 맞는지. 멜라토닌은 국내 의약품 성분 관리·직구 통관 사례로만 서술(서카딘 현재 허가 상태 미확인). 티로에 시차 설명은 없었음.",
+ "원장님 확인(12/10 패딩·가방 어깨 글)": [
+  "'저는 어깨를 만지기 전에 맥부터 짚는 것으로 시작하곤 합니다' 문장이 진료 방식과 맞는지",
+  "귓구멍 위치 옆모습 확인·으쓱 버텨 보기·저림 때 목·쇄골까지 본다는 설명(12/06 확인 항목 1~5)",
+  "'겉옷은 가벼운 여러 겹이 어깨 부담이 적다'는 요령을 두어도 되는지(연구 근거 없음)",
+  "티로에 가방 직접 설명 없음"
+ ]
 }

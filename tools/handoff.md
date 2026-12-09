@@ -9,6 +9,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
+- 12/10 03:2x 맥미니 자동 실행(Sonnet): 대사 묶음 ⑤ high-triglycerides 조사 보강 — content/ guide/metabolic/high-triglycerides 글, content/research/ref/
 
 ## 최근 끝낸 일
 - 12/10 03:xx 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 Sonnet 2(조사·수정 1·독립 검수 1), Opus 0): prediabetes-blood-sugar(대사 묶음 ④ 공복혈당·전단계) 조사 보강 — DPP 대상 정정(공복·식후 혈당 모두 높은 성인)·DPPOS 15년 수치·핀란드·Tabák·Perreault·코크란 2017·ADA 2026 수면 원문 대조, 당부하검사·위험 요인·숫자가 달라지는 이유·연령대 구역 추가, 독립 검수 90점 지적(DPP 소개 순서·도둑 비유 삭제·코크란 서술·200자 단락·반복 안내) 반영. 빌드·링크 0·ad 0·400점 유지, 로컬 커밋(푸시 관문 닫힘). 원장 확인: auto_state '생각이 많으면 먹고 싶어진다' 등 3문장. 다음 후보: 대사 묶음 ⑤ 중성지방·콜레스테롤, ⑥ 지방간 조사 보강.

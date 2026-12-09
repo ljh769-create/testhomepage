@@ -1,7 +1,7 @@
 {
- "last_run": "12/09 11:5x 자동 실행(Sonnet 5.5, 서브에이전트 Sonnet 4회 순차, Opus 0): 갑상선 결절 글(87→93)·전립선비대증 글(87→93) 조사 보강+독립 검수. 링크 0·final·ad 0·400점. 대사 묶음(분류 guide/metabolic) 2편 완료",
- "last_task": "12/09 11:5x 자동 실행(Sonnet 5.5, 서브에이전트 Sonnet 4회 순차, Opus 0): 갑상선 결절 글(87→93)·전립선비대증 글(87→93) 조사 보강+독립 검수. 링크 0·final·ad 0·400점. 대사 묶음(분류 guide/metabolic) 2편 완료",
- "last_note": "다음 실행: 푸시 관문 확인 후 배포. guide/metabolic 중 12/05 검수만 한 글(hashimoto·lupus·lingering-low-grade-fever·chronic-prostatitis·low-libido·premature-ejaculation)이 다음 보강 후보",
+ "last_run": "12/09 12:2x 자동 실행(Sonnet 5.5, 서브에이전트 Sonnet 4회·동시 최대 2, Opus 0): 어른 입맛 없음 글(92→96)·하시모토 갑상선염 글(86→95) 조사 보강+독립 검수",
+ "last_task": "12/09 12:2x 자동 실행(Sonnet 5.5, 서브에이전트 Sonnet 4회·동시 최대 2, Opus 0): 어른 입맛 없음 글(92→96)·하시모토 갑상선염 글(86→95) 조사 보강+독립 검수",
+ "last_note": "다음 실행: 푸시 관문 확인(15시쯤) 후 배포. 노출·조회 상위 글은 거의 한 바퀴 끝. guide/metabolic 남은 후보 lupus·lingering-low-grade-fever·chronic-prostatitis·low-libido·premature-ejaculation",
  "days": {
   "2026-12-05": {
    "A": "확인(00:1x) - 홈 200. 12/05 첫 글(leftover-herbal-pouches-share-or-take-later)은 로컬 빌드에 있고 라이브는 아직 404(06:00 매일 빌드 또는 02:20 뒤 배포 때 공개). 06시 이후 다시 확인할 것",
@@ -3629,6 +3629,18 @@
    "dates": [
     "2026-12-09"
    ]
+  },
+  "adult-poor-appetite-guide": {
+   "count": 1,
+   "dates": [
+    "2026-12-09"
+   ]
+  },
+  "hashimoto-thyroiditis-daily-care": {
+   "count": 1,
+   "dates": [
+    "2026-12-09"
+   ]
   }
  },
  "director_confirm_pending": [
@@ -3935,7 +3947,8 @@
   "varicose-veins-heavy-legs-guide",
   "osteoporosis-diagnosis-daily-care",
   "thyroid-nodule-after-diagnosis",
-  "enlarged-prostate-daily-care"
+  "enlarged-prostate-daily-care",
+  "hashimoto-thyroiditis-daily-care"
  ],
  "held_posts_note": "is-diet-herbal-medicine-an-appetite-suppressant 는 원장님 답 전에는 review_ledger 에 넣지 않는다(검수 백로그로 보고 기록하지 말 것) (12/09 05:53 실행이 실수로 장부에 넣어 12/09 09시대 실행이 다시 뺌)",
  "원장님 확인(12/08 허리둘레 글)": "waist-smaller-weight-same(2027-05-11 예정): '혈당 때문에 살을 빼기 시작한 분이면 저울보다 당화혈색소 흐름을 더 눈여겨본다'는 1인칭 문장이 원장님 생각과 맞는지(11/23 회의 원칙을 일반화)",
@@ -4032,5 +4045,10 @@
  "원장님 확인(12/09 치료 직후 운전 글)": "①치료 뒤 대기 시간·강도 조정 방침이 있는지(근거가 없어 뺌) ②차를 가져오면 치료 전에 말해 달라는 안내가 괜찮은지",
  "원장님 확인(12/09 옷차림 글)": "갈아입을 옷·탈의 공간이 있는지(지금은 '전화로 확인'). '모든 분께 맥을 짚는다' 표현 유지 여부(돌 전 아기는 진맥 안 함)",
  "원장님 확인(12/09 부모님 방문 글)": "'예약하신 분이 말없이 오지 않으면 전화드린다'(복지관 강연 원고 근거)를 지금도 지키는지",
- "원장님 확인(12/09 갑상선 결절 글)": "원내에서 갑상선 초음파를 보는지, '필요하면 초음파로 목 주변 근육을 살펴본다' 문장이 실제 진료와 맞는지"
+ "원장님 확인(12/09 갑상선 결절 글)": "원내에서 갑상선 초음파를 보는지, '필요하면 초음파로 목 주변 근육을 살펴본다' 문장이 실제 진료와 맞는지",
+ "원장님 확인(12/09 입맛·하시모토 글)": [
+  "입맛 글: 손발 냉·더위·기력을 여쭌 뒤 혀·배를 보는 문진이 실제와 맞는지(녹취 화자 미확정)",
+  "입맛 글: 당기는 음식·느긋하게 먹기 설명이 원장님 말씀인지",
+  "하시모토: 진단명과 상관없이 맥부터 짚는다 / 갑상선 약과 한약 복용 간격 안내 방식 / 약 드시는 시각부터 여쭙는다는 맺음말"
+ ]
 }

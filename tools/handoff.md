@@ -9,6 +9,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
+- 12/10 02:3x 자동 실행(맥미니, Sonnet): navel-pulsing-felt-lying-down-abdominal-exam 독립 검수·반영 — content/posts/bulk-auto-2026-11-25-zm.md 안 이 글 한 편, content/research/ref/navel-pulsing-*.md
 
 ## 최근 끝낸 일
 - 12/10 02:xx 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 Sonnet 2(조사·수정 1·독립 검수 1), Opus 0): menopause-belly-weight-gain-guide(대사 묶음 잇는 글 ⓓ 갱년기) 조사 보강 — PubMed 초록 14건·질병관리청 폐경기·비만 안내 원문 대조(2018 메타분석 13.6~46.0%·Greendale·Lovejoy·Janssen·Thurston·Kravitz·한국 CT·WHI·NAMS), 호르몬 요법 구역·약 임의 중단 금지, 독립 검수 84점 지적 10건 반영(WHI 인원 정정·걷기 모순·갑상선 검사 안내처·반복 경고 정리). 빌드·링크 0·ad 0·400점 유지, 로컬 커밋만(푸시 관문 닫힘). 원장 확인: auto_state '12/10 대사·갱년기 글'(침술 인용 수위·호르몬 요법 수위).

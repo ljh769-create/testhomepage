@@ -12,8 +12,8 @@
 - (없음)
 
 ## 최근 끝낸 일
-- 12/09 11:4x 같은 실행 두 번째(마지막) 편: 치료 직후 운전 글(driving-right-after-treatment-check, 검색 2위) 조사 보강, 독립 검수 86→93. 이번 실행 서브에이전트 Sonnet 4회 순차, Opus 0. 로컬 커밋(푸시 관문 약 12시)
-- 12/09 11:3x 자동 실행(Sonnet 5.5, 서브에이전트 Sonnet 순차, Opus 0): 술 마신 다음 날 진료 글(visiting-clinic-after-drinking-next-day, 검색 4위) 조사 보강, 독립 검수 84→93. 점검·400점 통과, 로컬 커밋(푸시 관문 약 12시)
+- 12/09 11:2x 같은 실행 두 번째(마지막) 편: 치료 직후 운전 글(driving-right-after-treatment-check, 검색 2위) 조사 보강, 독립 검수 86→93. 이번 실행 서브에이전트 Sonnet 4회 순차, Opus 0. 로컬 커밋(푸시 관문 약 12시)
+- 12/09 11:2x 자동 실행(Sonnet 5.5, 서브에이전트 Sonnet 순차, Opus 0): 술 마신 다음 날 진료 글(visiting-clinic-after-drinking-next-day, 검색 4위) 조사 보강, 독립 검수 84→93. 점검·400점 통과, 로컬 커밋(푸시 관문 약 12시)
 - 12/09 11:1x 같은 실행 두 번째(마지막) 편: 치료 중 불편 말하기 글(speak-up-during-treatment-discomfort, 검색 14위) 보강(86→93). 이번 실행 서브에이전트 Sonnet 4회 순차, Opus 0. 로컬 커밋(푸시 관문 약 12시)
 - 12/09 11:1x 침 무서움 글(afraid-of-needles-tell-clinic-how, 검색 8위) 보강(83→93). 서브에이전트 Sonnet 2회 순차, Opus 0. 로컬 커밋(푸시 관문 약 12시). 원장님 확인 4가지는 auto_state 에 적음
 - 12/09 10:5x 같은 실행 두 번째(마지막) 편: 시험 긴장·변비·속 불편 글(exam-stress-constipation-stomachache, 구글 노출) 조사 보강, 독립 검수 87→93. 점검·400점 통과, 로컬 커밋(푸시 관문 약 12시). 이번 실행 서브에이전트 Sonnet 4회 순차, Opus 0

@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-09 21:xx",
- "last_task": "moving-new-home-sleep(노출 6·클릭 2·순위 6.2) 독립 재검수 71점 지적 반영, 로컬 커밋",
- "last_note": "푸시 관문 약 23:4x(공유판만 올릴 땐 git log origin/main..HEAD 확인). 다음 후보: phone-notifications-night-wake, tired-vs-sleepy-how-to-tell, herbal-medicine-discomfort-what-to-report, heavy-padded-coat-backpack-shoulder-winter, about.html, 홈 상담 클릭 개선",
+ "last_run": "2026-12-09 21:5x",
+ "last_task": "phone-notifications-night-wake(노출 5·순위 6.8) 근거 조사 후 재작성·독립 검수 83점 지적 반영, 로컬 커밋",
+ "last_note": "푸시 관문 약 23:0x(공유판만 올릴 땐 git log origin/main..HEAD 확인). 다음 후보: tired-vs-sleepy-how-to-tell, herbal-medicine-discomfort-what-to-report, herbal-medicine-during-cold, about.html, 홈 상담 클릭 개선",
  "days": {
   "2026-12-05": {
    "A": "확인(00:1x) - 홈 200. 12/05 첫 글(leftover-herbal-pouches-share-or-take-later)은 로컬 빌드에 있고 라이브는 아직 404(06:00 매일 빌드 또는 02:20 뒤 배포 때 공개). 06시 이후 다시 확인할 것",
@@ -3327,9 +3327,10 @@
    ]
   },
   "phone-notifications-night-wake": {
-   "count": 1,
+   "count": 2,
    "dates": [
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-09"
    ]
   },
   "herbal-medicine-discomfort-what-to-report": {
@@ -4095,5 +4096,6 @@
   "돌 이후 아이 상담에서 '잘 먹고·잘 싸고·잘 자고·마음 편하고·몸 따뜻하게' 바탕으로 먼저 살피고 필요할 때 혀·배를 보는 흐름이 맞는지",
   "'한 달 가까이 지나도 30분 넘게 걸리는 날이 주 3회 이상이면 상담'을 원장님 기준으로 써도 되는지",
   "침 무서워하는 아이는 손 소아 추나부터라는 안내를 이 글에 둬도 되는지"
- ]
+ ],
+ "원장님 확인(12/09 폰 알림 글)": "① 진료 상자 '진료에서는 제가 살피고, 생활에서는 하나만 부탁' 흐름·충전기 자리 권유가 평소 말씀과 맞는지 ② 갤럭시 반복 전화·화면 켜짐 설정 이름은 기종별 확인이 필요해 일반 안내로만 씀"
 }

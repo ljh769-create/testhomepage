@@ -9,6 +9,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
+- 12/09 22:2x 맥미니 자동 실행(Sonnet): herbal-medicine-storage-warming 압축·보강(content/posts/bulk-r6-e.md 의 이 글만, content/research/ref/herbal-medicine-storage-warming.md)
 
 ## 최근 끝낸 일
 - 12/09 22:4x 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 Sonnet 1(독립 재검수·압축), Opus 0): herbal-medicine-during-cold(노출 5·순위 7.2) 독립 재검수 62점 — 소제목 22→14 합침, 근거 없는 서술·38도 단독 응급 문구 삭제, 마황·감초 중복 상담·아세트아미노펜 중복·감기 경과 기간(질병관리청) 추가, 7,700→6,850자. 본문 그림 앵커 5개 유지. 빌드·링크 0·ad 0·400점 유지, 로컬 커밋만. 원장 확인: auto_state '감기 중 한약 글'.

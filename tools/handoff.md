@@ -9,9 +9,9 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
-- 맥미니 자동 실행(auto_prompt, Haiku 5.5, 서브에이전트 Sonnet 순차 1개, Opus 0) 12/09 12:4x 시작: 루푸스·쇼그렌 자가면역 글(lupus-sjogren-autoimmune-daily-care) 조사 보강 + 독립 검수. 건드리는 파일: guide/metabolic/lupus-sjogren-autoimmune-daily-care.html, content/review_ledger.json, content/research/ref/
 
 ## 최근 끝낸 일
+- 12/09 12:4x 자동 실행(auto_prompt, Haiku 5.5, 서브에이전트 Sonnet 순차 2회·동시 1, Opus 0): 루푸스·쇼그렌 글(lupus-sjogren-autoimmune-daily-care) 조사 보강(약 4,926→5,920자, 그림 3장 유지)+독립 검수 90점, review_ledger 기록. 빌드·링크 0·final 0·ad 차단 0·400점 하락 없음. 로컬 커밋 ee78c8d3a(푸시 관문 약 14:56 — 그때 배포)
 - 12/09 12:31 자동 실행(auto_prompt, Haiku 5.5, 서브에이전트 Sonnet 순차 2회, Opus 0): 미열 글(lingering-low-grade-fever) 조사 보강+독립 검수 86→94. 체온 부위 차이·원인 불명열 기준 정리. 빌드·링크 0·final 0·ad 차단 0·400점 하락 없음. 로컬 커밋 013f7c97d(푸시 관문 약 15시 — 그때 배포)
 - 12/09 12:2x 자동 실행(Sonnet 5.5, 서브에이전트 Sonnet 4회·동시 최대 2, Opus 0): 어른 입맛 없음 글(92→96)·하시모토 갑상선염 글(86→95) 조사 보강+독립 검수, 대사 분류(guide/metabolic) 1편 추가 완료. 링크 0·final·ad 0·400점. 로컬 커밋만(푸시 관문 약 15시)
 - 12/09 12:0x 쌓인 커밋 배포(7c5b5e1e8, 배포 성공 확인·indexnow). 다음 푸시 관문은 약 3시간 뒤

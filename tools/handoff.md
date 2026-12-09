@@ -9,6 +9,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
+- 12/09 19:5x 자동 실행(맥미니, Sonnet): post-period-fatigue-dizziness 독립 재검수·보강 — content/posts/bulk-disease-bf.md 그 글 구간, content/research/ref/post-period-fatigue-dizziness.md
 
 ## 최근 끝낸 일
 - 12/09 19:5x 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 Sonnet 1, Opus 0): acupuncture.html(검색어 '사암침' 순위 24) 독립 재검수 77점 — NCCIH 인용 대상 정정·사암침 근거 아님 명시, 횟수 연구 균형, 타 침 비교·'부담 적음·매일' 단정 삭제, 사암침 설명 순서 정리, 근거 없는 진료 장면·정격/승격 숫자 삭제, 약 임의 중단 금지·침 직후 호흡곤란 응급 문구 추가. 빌드·링크 0·ad 0·400점 유지, 로컬 커밋(푸시 관문 약 21:36). 원장 확인: 장부경락침과 사암침 관계, 간격 짧게 잡는 방침.

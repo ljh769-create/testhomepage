@@ -9,9 +9,10 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
-- 12/10 06:2x 자동 실행(Sonnet 5.5, Mac): skipping-meals-binge-at-night-student(content/posts/bulk-r12-b.md)·heel-pain-first-steps(content/posts/bulk-pain.md) 원문 대조. 이 두 파일은 건드리지 마세요.
+- 12/10 06:2x 자동 실행(Sonnet 5.5, Mac): noryangjin-instructor-standing-back-calf(content/posts/bulk-r12-b.md)·pilates-start-neck-low-back-discomfort(content/posts/bulk-disease-be.md) 원문 대조. 이 두 파일은 건드리지 마세요.
 
 ## 최근 끝낸 일
+- 12/10 06:2x 자동 실행(Sonnet 5.5, 서브에이전트 Sonnet 2, Opus 0): skipping-meals-binge(근거 없는 숫자 삭제)·heel-pain-first-steps(일치) 원문 대조. 빌드·링크0·ad0·400점 유지, 로컬 커밋.
 - 12/10 06:2x 자동 실행(Sonnet 5.5, 서브에이전트 Sonnet 2, Opus 0): irritable-bowel(로마 IV 표현 2문장 정정)·meditation-app-sleep-music-use(낱말 1개) 원문 대조. 빌드·링크0·ad0·400점 유지, 로컬 커밋.
 - 12/10 06:2x 자동 실행(Sonnet 5.5, 서브에이전트 Sonnet 2, Opus 0): how-to-keep-sleep-diary(일치, 수정 없음)·menopause-mood-swings(베타차단제 우울 서술 삭제) 원문 대조. 빌드·링크0·ad0·400점 유지, 로컬 커밋.
 - 12/10 06:2x 자동 실행(Sonnet 5.5, 서브에이전트 Sonnet 2, Opus 0): knee-stairs-down 인용 대조(문장 2개·안내 그림 정정)·accident-before-settlement-checklist 원문 대조(일치, 수정 없음). 빌드·링크0·ad0·400점 유지, 로컬 커밋(배포는 푸시 관문 뒤).

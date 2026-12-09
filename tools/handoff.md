@@ -11,6 +11,7 @@
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
 
 ## 최근 끝낸 일
+- 12/10 02:xx 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 Sonnet 2(조사·수정 1·독립 검수 1), Opus 0): menopause-belly-weight-gain-guide(대사 묶음 잇는 글 ⓓ 갱년기) 조사 보강 — PubMed 초록 14건·질병관리청 폐경기·비만 안내 원문 대조(2018 메타분석 13.6~46.0%·Greendale·Lovejoy·Janssen·Thurston·Kravitz·한국 CT·WHI·NAMS), 호르몬 요법 구역·약 임의 중단 금지, 독립 검수 84점 지적 10건 반영(WHI 인원 정정·걷기 모순·갑상선 검사 안내처·반복 경고 정리). 빌드·링크 0·ad 0·400점 유지, 로컬 커밋만(푸시 관문 닫힘). 원장 확인: auto_state '12/10 대사·갱년기 글'(침술 인용 수위·호르몬 요법 수위).
 - 12/10 02:xx 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 Sonnet 4(조사·수정 2·독립 검수 2), Opus 0): sleep-and-metabolism(bulk-metabolic2.md 안, 대사 묶음 잇는 글 ⓑ 수면) 조사 보강 — 수면 부족·무호흡·야간 근무·늦은 저녁·카페인·술 연구 17건 PubMed·질병관리청 원문 대조, 수면제 임의 중단 금지 구역 추가, 독립 검수 90점 지적 반영. 묶음 구분선 7개 그대로, 보류 중인 why-ask-sleep-in-weight-consult 는 건드리지 않음. 빌드·링크 0·ad 0(경고 1건은 같은 파일의 다른 글 걸음 수 문장)·400점 유지, 로컬 커밋만(푸시 관문 닫힘). 원장 확인: auto_state '12/10 대사·수면 글'.
 - 12/10 02:xx 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 Sonnet 2(조사·수정 1·독립 검수 1), Opus 0): metabolic-and-digestion(대사 묶음 잇는 글 소화) 2차 조사 보강 — Hampel·Chung(대상 정정)·Zhu·Park·메트포르민(속방형/서방형 정정)·질병관리청 소화불량·변비·ACG 2022·PPI 리뷰 원문 대조, 속쓰림 약·변비약·소염진통제 구역 추가, 식욕 호르몬 구역 삭제(원문 미확인), 독립 검수 86점 지적 반영. 빌드·링크 0·ad 0·400점 유지, 로컬 커밋만(푸시 관문 닫힘). 원장 확인: auto_state '12/10 대사·소화 글'.
 - 12/10 01:xx 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 Sonnet 2(조사·수정 1·독립 검수 1), Opus 0): metabolic-and-pain(대사 묶음 잇는 글 ⓐ) 조사 보강 — ACR 2019·OARSI·Messier 2018·Robson 2020·Nie·Xie·질병관리청·식약처 허가사항 대조, 소염진통제·스테로이드 주사와 혈당 구역 추가, 독립 검수 85점 지적 15건 반영. 빌드·링크 0·ad 0·400점 유지. 원장 확인: auto_state '12/10 대사·통증 글'.

@@ -1,7 +1,7 @@
 {
-  "last_run": "2026-12-09 20:xx",
-  "last_task": "post-period-fatigue-dizziness 독립 재검수(78)·반영",
-  "last_note": "다음 실행: 푸시 관문 열리면(약 21:36 이후) → 빌드 → site_audit --local --compare → push → done → indexnow. 다음 후보: post-period-fatigue-dizziness 재검수, 노출 순위 8~30위 글(morning-empty-stomach-nausea 등), cold-drinks 남은 제안(수분·경구수액 NIDDK 확인 후, 본문 길이 줄이기).",
+  "last_run": "2026-12-09 20:4x",
+  "last_task": "navel-pulsing-felt-lying-down-abdominal-exam 독립 재검수(76)·반영, 푸시됨(공유판 푸시에 딸려 나감)",
+  "last_note": "다음 푸시 관문 약 23:4x. 다음 후보: 노출 순위 8~30위 중 재검수 안 한 글, 홈 상담 클릭 개선, 블로그 12/12~18 묶음. 공유판만 푸시할 땐 git push 전에 git log origin/main..HEAD 로 대상 확인.",
   "days": {
     "2026-12-05": {
       "A": "확인(00:1x) - 홈 200. 12/05 첫 글(leftover-herbal-pouches-share-or-take-later)은 로컬 빌드에 있고 라이브는 아직 404(06:00 매일 빌드 또는 02:20 뒤 배포 때 공개). 06시 이후 다시 확인할 것",

@@ -1,7 +1,7 @@
 {
  "last_run": "2026-12-09 22:1x",
- "last_task": "herbal-medicine-discomfort-what-to-report 근거 조사 후 보강·독립 검수 80점 지적 반영, 로컬 커밋",
- "last_note": "푸시 관문 약 23:0x. 남은 권고: 이 글 1만 자 압축·구역 중복 정리(재검수). 다음 후보: herbal-medicine-during-cold 재검토, about.html, herbal-medicine-storage-warming",
+ "last_task": "herbal-medicine-discomfort-what-to-report 보강·독립 검수 80→압축 뒤 재검수 91점, 로컬 커밋",
+ "last_note": "푸시 관문 약 23:0x. 한약 불편 글은 압축·재검수 91점 완료. 다음 후보: herbal-medicine-during-cold 재검토, about.html, herbal-medicine-storage-warming",
  "days": {
   "2026-12-05": {
    "A": "확인(00:1x) - 홈 200. 12/05 첫 글(leftover-herbal-pouches-share-or-take-later)은 로컬 빌드에 있고 라이브는 아직 404(06:00 매일 빌드 또는 02:20 뒤 배포 때 공개). 06시 이후 다시 확인할 것",
@@ -4105,6 +4105,7 @@
   "임신 중·가능성 있는 분께 한약 처방 시 확인 방식 한 줄 추가 가능한지",
   "가벼운 속 불편에도 '일단 멈추고 연락'인지, 식후로 옮겨 계속 먹게 하는지",
   "불편 때 사진을 받는 경로(카톡 채널?)와 원내 간 수치 확인 흐름",
-  "'남은 포 수 세어 두기'·'남은 한약 그대로 두기' 안내가 맞는지"
+  "'남은 포 수 세어 두기'·'남은 한약 그대로 두기' 안내가 맞는지",
+  "'가벼운 속 불편 한두 번은 먼저 전화, 이틀 넘게·묽은 변·피부 변화는 복용 멈추고 연락' 단계 규칙이 실제 안내와 맞는지 / 진료 상자의 '체온 확인'·'간·신장 확인'"
  ]
 }

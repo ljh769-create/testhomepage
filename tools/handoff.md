@@ -9,6 +9,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
+- 12/10 05:4x 맥미니 자동 실행(Sonnet 5.5): prepare-medication-list 인용 원문 대조 · posts/bulk-*.md 해당 글, content/research/ref/prepare-medication-list.md
 
 ## 최근 끝낸 일
 - 12/10 05:xx 자동 실행(Sonnet 5.5, 서브에이전트 Sonnet 1, Opus 0): ultrasound-guide(조회 11위) 인용 원문 대조 — 코크란 2013·Girish 2011·RadiologyInfo·AAOS·서울아산병원 모두 일치, 글 수정 없음(기록만). 로컬 커밋, 공유판 미푸시.

@@ -1,7 +1,7 @@
 {
  "last_run": "2026-12-10 03:xx",
- "last_task": "12/10 accident-shoulder-arm(구글 노출 3위·조회 상위) 새 구역 2개+FAQ 1개 보강, 독립 검수 90점·지적 6건 반영, 빌드·링크0·ad 차단0·400점 유지, 로컬 커밋(푸시 관문 닫힘)",
- "last_note": "다음 후보: bicycle-kickboard-accident-pain(노출 4·순위 53), cold-drinks-stomach-upset 길이 줄이기(2.2만 자), 홈 상담 클릭 개선. doctor-lee 제목은 이미 검색어에 맞아 변경 없음",
+ "last_task": "12/10 홈 첫 화면 상담 버튼에 카카오톡 상담 추가(홈 조회 310·상담 클릭 15, 카톡 4), 빌드·링크0·ad 0·400점 유지, 로컬 커밋(푸시 관문 닫힘)",
+ "last_note": "다음 후보: 홈 hero 카톡 클릭은 _views.json 의 cta_where(data-link-location=hero)로 1~2주 뒤 비교. bicycle-kickboard·convenience-store 글은 12/4~12/9에 이미 보강·검수 완료라 건너뜀. cold-drinks-stomach-upset 길이 줄이기(2.2만 자). 12/12~18 블로그 묶음은 Playwright 권한 없어 미착수(원장님 창에서 필요).",
  "days": {
   "2026-12-05": {
    "A": "확인(00:1x) - 홈 200. 12/05 첫 글(leftover-herbal-pouches-share-or-take-later)은 로컬 빌드에 있고 라이브는 아직 404(06:00 매일 빌드 또는 02:20 뒤 배포 때 공개). 06시 이후 다시 확인할 것",
@@ -79,6 +79,9 @@
    "보강 20:5x": "pulse-diagnosis-what-is-it(노출 3·순위 8.7, 12/6 보강 뒤 재검수 없었음) 독립 재검수(Sonnet 1, Opus 0) 74점 — 근거 없는 진료 관찰·가상 사례·원문 밖 문장 삭제, NHS 임신 테스트 21일 조건 정정, 반복 구역 정리, 사진(四診) 문장 추가, 말투 통일, 링크 경로 정정. 빌드·링크 0·ad 0·400점 유지, 로컬 커밋(푸시 안 함, 관문 약 23:4x)",
    "보강 22:xx": "12/09 22시대 자동 실행(Sonnet 5.5, 서브에이전트 Sonnet 1, Opus 0): herbal-medicine-during-cold(노출 5·순위 7.2) 독립 재검수 62점 — 소제목 22→14, 근거 없는 서술·38도 단독 응급 삭제, 마황·감초·아세트아미노펜 중복·감기 경과(질병관리청) 추가. 본문 그림 앵커 5개 유지. 빌드·링크 0·final 0·ad 0·400점 하락 없음. 로컬 커밋(푸시 관문 약 23:0x).",
    "보강 22:3x": "12/09 22:3x 자동 실행(Sonnet 5.5, 서브에이전트 Sonnet 2·조사1·독립 검수1, Opus 0): diagnosis-tongue-after-coffee-food(노출 4·순위 7) 2차 — 티로 6건·JMIR 2020·조명 보정 연구 반영, 근거 없는 서술 삭제, 독립 검수 84 지적 반영, 빌드·링크 0·ad 0·400점 유지, 로컬 커밋(e5fe6b47f)"
+  },
+  "2026-12-10": {
+   "홈 카톡 버튼 03:xx": "12/10 자동 실행(Sonnet 5.5, 서브에이전트 0, Opus 0): 홈 hero 에 카카오톡 상담 버튼 추가(content/home_source.html 1줄, data-link-location=hero). 빌드·링크 0·final 0·ad 0·400점 하락 없음. 로컬 커밋, 푸시 관문 닫힘."
   }
  },
  "pages_draft_done": [

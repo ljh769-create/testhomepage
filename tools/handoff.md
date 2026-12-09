@@ -11,6 +11,7 @@
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
 
 ## 최근 끝낸 일
+- 12/10 03:xx 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 0, Opus 0): 홈 첫 화면(hero) 버튼에 '카카오톡 상담' 추가(홈 조회 310·상담 클릭 15 중 카톡 4, 예약 10, 전화 1 — 카톡 길이 hero 에 없었음). content/home_source.html 1줄. 빌드·링크 0·final 0·ad 0·400점 하락 없음, 로컬 커밋만(푸시 관문 닫힘). 변화는 _views.json cta_where(hero)로 1~2주 뒤 비교. bicycle-kickboard·convenience-store 글은 12/4~12/9 보강·검수 끝나 건너뜀. 12/12~18 블로그 묶음은 Playwright 권한 없어 미착수.
 - 12/10 03:xx 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 Sonnet 2(조사·수정 1·독립 검수 1), Opus 0): accident-shoulder-arm(구글 노출 3위·조회 상위) 새 구역 2개(어깨 꼭대기·쇄골 / 통증 번지는 길)+FAQ 1개, 독립 검수 90점·벨트 위치 단정·영상 설명·반복 인용 6건 반영, OrthoInfo 2건·AAFP 2008 원문 대조 통과. 빌드·링크 0·ad 차단 0·400점 유지, 로컬 커밋만(푸시 관문 닫힘). 원장 확인: auto_state '12/10 교통사고 어깨 글'. doctor-lee 제목은 이미 검색어에 맞아 변경 없음.
 - 12/10 02:5x 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 Sonnet 1(독립 검수), Opus 0): navel-pulsing-felt-lying-down-abdominal-exam 독립 검수 86점 — 응급 기준 확대·119·실신, 근거 없는 복진 1인칭 삭제, 안심 문구 완화, USPSTF 대상 정정, 기록 반복 정리. 빌드·링크 0·ad 0·400점 유지, 로컬 커밋(푸시 관문 약 1시간 48분 뒤). 원장 확인: auto_state '12/10 배 맥박 글'.
 - 12/10 02:xx 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 Sonnet 2(조사·수정 1·독립 검수 1), Opus 0): menopause-belly-weight-gain-guide(대사 묶음 잇는 글 ⓓ 갱년기) 조사 보강 — PubMed 초록 14건·질병관리청 폐경기·비만 안내 원문 대조(2018 메타분석 13.6~46.0%·Greendale·Lovejoy·Janssen·Thurston·Kravitz·한국 CT·WHI·NAMS), 호르몬 요법 구역·약 임의 중단 금지, 독립 검수 84점 지적 10건 반영(WHI 인원 정정·걷기 모순·갑상선 검사 안내처·반복 경고 정리). 빌드·링크 0·ad 0·400점 유지, 로컬 커밋만(푸시 관문 닫힘). 원장 확인: auto_state '12/10 대사·갱년기 글'(침술 인용 수위·호르몬 요법 수위).

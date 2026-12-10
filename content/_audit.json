@@ -4986,7 +4986,7 @@
  },
  {
   "tag": "진단",
-  "time": "2026-12-10 04:10",
+  "time": "2026-12-10 09:55",
   "base": "https://gooddreamclinic.com",
   "home_status": 200,
   "result": {
@@ -5204,7 +5204,7 @@
     {
      "name": "sitemap.xml 있음",
      "status": "ok",
-     "why": "주소 1321개"
+     "why": "주소 1323개"
     },
     {
      "name": "sitemap lastmod",
@@ -5506,7 +5506,7 @@
     {
      "name": "sitemap.xml 있음",
      "status": "ok",
-     "why": "주소 1321개"
+     "why": "주소 1323개"
     },
     {
      "name": "sitemap lastmod",
@@ -5713,7 +5713,7 @@
     {
      "name": "표(table) 사용",
      "status": "ok",
-     "why": "10/10 페이지"
+     "why": "9/10 페이지"
     },
     {
      "name": "감수자 표기(본문)",

@@ -11,6 +11,7 @@
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
 
 ## 최근 끝낸 일
+- 12/11 01:07 자동 실행(auto_prompt, Haiku 5.5, 서브에이전트 0, Opus 0): 점검만 — pull 뒤처짐 0, 홈·diet·today 200, build·링크 0·final·ad 0·감사 하락 없음, 관문 닫힘(약 2시간 47분 남음) → 푸시 안 함(로컬 커밋만). 블로그 12/12~18 묶음은 미착수(원장님 확인 필요).
 - 12/11 01:0x 자동 실행(auto_prompt, Haiku 5.5, 서브에이전트 0, Opus 0): 점검만 — pull 뒤처짐 0, 홈·diet·today.html 200(today/ 는 확장자 없는 주소라 404 — 사이트 문제 아님), 관문 닫힘(약 2시간 53분 남음) → 푸시 안 함. 00:5x 기록의 '대사 다음 대상 불명확'은 잘못 적은 것: cholesterol-triglyceride-numbers-daily-life 조사 메모(content/research/ref/)·검수 기록(12/10, 91점) 있음, 대사 묶음 ①~⑨ 모두 보강 완료 → 다음 대상은 보강 순위표(_gsc·_views) 기준으로 정함. 글·그림·예약 수정 없음.
 - 12/11 00:5x 자동 실행(auto_prompt, Haiku 5.5, 서브에이전트 Sonnet 1, Opus 0): 점검 통과(build·링크·final·ad·400점 하락 없음), 관문 열려 미푸시 18커밋 배포. 대사 묶음 다음 대상은 기록 대조 필요(cholesterol-triglyceride-numbers-daily-life 조사 메모 확인), 글 수정 없음.
 - 12/11 00:4x 자동 실행(auto_prompt, Haiku 5.5, 서브에이전트 Sonnet 1, Opus 0): 점검 통과 + 갱년기 글(guide/women/menopause-transition) 근거 정정 3곳(NHS 피임 기간, 질병관리청 승마·열감 15년 '최대'). 로컬 커밋, 푸시는 관문 대기.

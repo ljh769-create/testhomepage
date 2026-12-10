@@ -11,6 +11,7 @@
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
 
 ## 최근 끝낸 일
+- 12/10 16:14 자동 실행(auto_prompt, Haiku 5.5, 서브에이전트 0, Opus 0): 점검만 — pull behind 0, 관문 닫힘(2시간 39분) → 푸시 안 함, build 발행 1276·예정 787, 끊긴 링크 0/1331, final 0, ad_check 차단 0, site_audit --local --compare 100/100/100/100 하락 없음, 홈·diet·today 200. 글·그림·블로그 수정 없음(Haiku 실행은 점검만). 이 기록은 로컬 커밋만(handoff·auto_state 만 — 단독 푸시하면 HEAD 전체가 나감).
 - 12/10 16:08 자동 실행(auto_prompt, Haiku 5.5, 서브에이전트 0, Opus 0): 점검만 — build 발행 1276·예정 787, 끊긴 링크 0/1331, final 0, ad_check 0, 로컬 감사 100/100/100/100 하락 없음, 홈·diet·today 200. 관문 닫힘(2시간 45분) → 푸시 안 함, 로컬 커밋만(공유판 단독 푸시 금지: HEAD 전체가 나감). 글·그림 수정 없음.
 - 12/10 16:02 자동 실행(auto_prompt, Haiku 5.5, 서브에이전트 0, Opus 0): 점검만 — pull 최신(behind 0), 관문 닫힘(2시간 51분) → 푸시 안 함, 로컬 미푸시 1커밋(공유판 기록). build 발행 1276·예정 787, 끊긴 링크 0/1331, final 0, ad_check 0(차단 없음), site_audit --local --compare 100/100/100/100 하락 없음, 홈·diet·today 200. 글·그림·블로그 수정 없음(Haiku 실행은 점검만). 이 기록은 로컬 커밋만(공유판 단독 푸시 금지: HEAD 전체가 나감).
 - 12/10 15:5x 자동 실행(auto_prompt, Haiku 5.5, 서브에이전트 0, Opus 0, 동시 6 이하 지시): 관문 열림(마지막 푸시 후 3시간 지남) → build 발행 1276·예정 787, 끊긴 링크 0/1331, final 0, ad_check 0, site_audit --local --compare 100/100/100/100 하락 없음 → pull(변경 없음) → 푸시 cdd769c9f..a3c08c64d(미푸시 25커밋 배포, 이전 Sonnet 보강·점검 커밋 포함) → push_gate done → 2분 뒤 indexnow. 작업 트리 미커밋 106개(다른 세션 산출물 추정)는 건드리지 않음. Haiku 실행이라 글·그림 수정 없음.

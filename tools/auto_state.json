@@ -1,7 +1,7 @@
 {
-  "last_run": "12/10 15:1x (점검만, 로컬 기록)",
-  "last_task": "12/10 15:1x 자동 실행(auto_prompt, Haiku 5.5, 서브에이전트 0, Opus 0): 점검만 — build 발행 1276·예정 787, 끊긴 링크 0/1331, final 0, ad_check 차단 0(종료 0), site_audit --local --compare 100/100/100/100 하락 없음, 홈·diet·today 200. 관문 닫힘(푸시 안 함, 종료 1). 글·그림·블로그 수정 없음(Haiku 실행은 점검만). 이 기록은 로컬 커밋만(handoff·auto_state 만 — 단독 푸시하면 HEAD 전체가 나감).",
-  "last_note": "관문 닫힘. 다음 관문이 열리면 push_gate check → push → done → indexnow. 조회 상위 미보강: prepare-medication-list, menopause-mood-swings-depression-guide, skipping-meals-binge-at-night-student, hoarse-voice-overuse, year-end-bus-train-seat-nap-stiff-neck-chuna, irritable-bowel. handoff 만 단독 푸시 금지(HEAD 전체가 나감).",
+  "last_run": "12/10 15:xx (점검 + 조회 상위 1편 보강 시도)",
+  "last_task": "12/10 자동 실행(auto_prompt, Haiku 5.5): pull 최신(자동 스태시), build 발행 1276·예정 787, 끊긴 링크 0/1331, final 0, ad_check 0, site_audit --local --compare 100/100/100/100 하락 없음, 홈·diet·today 200. 조회 상위 prepare-medication-list 보강(서브에이전트 1, Sonnet) 진행 중.",
+  "last_note": "관문 닫힘(약 39분 남음) → 이번 실행은 푸시 안 함, 로컬 커밋만.",
   "days": {
     "2026-12-05": {
       "A": "확인(00:1x) - 홈 200. 12/05 첫 글(leftover-herbal-pouches-share-or-take-later)은 로컬 빌드에 있고 라이브는 아직 404(06:00 매일 빌드 또는 02:20 뒤 배포 때 공개). 06시 이후 다시 확인할 것",

@@ -11,6 +11,7 @@
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
 
 ## 최근 끝낸 일
+- 12/10 17:5x 자동 실행(auto_prompt, Haiku 5.5, 서브에이전트 Sonnet 1, Opus 0): dream7510 수영 어깨 초안 — 연구 3편 초록 대조(PubMed 20818199·PMC2953356·PMC11899141), 근거 약한 문장 고침, 독립 검수 72점(FAIL, 88 미달). 분량 약 4,000자(기준 6,000~8,000 미달)·구성 정리·원장님 확인 4건 남음. 발행·예약 없음, 로컬 커밋만(관문 닫힘, 공유판 단독 푸시 금지: HEAD 전체가 나감).
 - 12/10 17:3x 자동 실행(auto_prompt, Haiku 5.5, 서브에이전트 Sonnet 4회 순차, Opus 0): 블로그 dream7510 두 번째 편(수영 어깨) 초안 naver-blog/posts/dream7510-swimmers-shoulder-after-swim.md — 독립 검수 3회(72→73→약70, 88 미달 FAIL). 발행·예약 없음, 로컬 커밋만(관문 닫힘, 공유판 단독 푸시 금지: HEAD 전체가 나감). 다음: 연구 문장 초록 대조 뒤 재검수.
 - 12/10 17:2x 자동 실행(auto_prompt, Haiku 5.5, 서브에이전트 0, Opus 0): 점검 + cham_sr 커피 글 검수 메모의 "유일한" 표현 정정(ad_check 차단 0). 빌드·링크 0·final 0·감사 100 하락 없음. 발행·예약 없음, 로컬 커밋만(관문 닫힘).
 - 12/10 17:1x 자동 실행(auto_prompt, Haiku 5.5, 서브에이전트 Sonnet 3, Opus 0): 블로그 cham_sr 첫 편 초안(naver-blog/posts/cham_sr-coffee-cant-sleep-tonight.md) — 독립 검수 78→수정→재검수 약 89 통과, 광고 검사 차단 0. 발행·예약 없음. 로컬 커밋만(공유판 단독 푸시 금지: HEAD 전체가 나감).

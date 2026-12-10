@@ -1,7 +1,7 @@
 {
-  "last_run": "12/10 15:47 (점검만, 글 변경 없음)",
-  "last_task": "12/10 15:47 자동 실행(auto_prompt, Haiku 5.5, 서브에이전트 0, Opus 0): 점검만 — build 발행 1276·예정 787, 끊긴 링크 0/1331, final 0, ad_check 0, site_audit --local --compare 100/100/100/100 하락 없음, 홈·diet·today 200. 관문 닫힘(약 5분 남음) → 푸시 안 함, 미푸시 24커밋. 글·그림·예약 수정 없음.",
-  "last_note": "12/10 15:47 자동 실행: 점검만. build·링크·final·ad·감사 통과. 관문 닫힘 → 푸시 안 함, 로컬 커밋만.",
+  "last_run": "12/10 15:5x (관문 열림 → 푸시 완료)",
+  "last_task": "12/10 15:5x 자동 실행(auto_prompt, Haiku 5.5, 서브에이전트 0, Opus 0): build·링크 0/1331·final 0·ad 0·감사 100/100/100/100 하락 없음 → 푸시 cdd769c9f..a3c08c64d, push_gate done, indexnow 예약(2분 뒤). 글·그림 수정 없음.",
+  "last_note": "12/10 15:5x 푸시 완료. 작업 트리 미커밋 106개는 다른 세션 산출물로 보고 건드리지 않음.",
   "days": {
     "2026-12-05": {
       "A": "확인(00:1x) - 홈 200. 12/05 첫 글(leftover-herbal-pouches-share-or-take-later)은 로컬 빌드에 있고 라이브는 아직 404(06:00 매일 빌드 또는 02:20 뒤 배포 때 공개). 06시 이후 다시 확인할 것",
@@ -125,7 +125,8 @@
       "점검 15:1x": "12/10 15:1x 자동 실행(auto_prompt, Haiku 5.5, 서브에이전트 0, Opus 0): 점검만 — build 발행 1276·예정 787, 끊긴 링크 0/1331, final 0, ad_check 차단 0(종료 0), site_audit --local --compare 100/100/100/100 하락 없음, 홈·diet·today 200. 관문 닫힘(푸시 안 함, 종료 1). 글·그림·블로그 수정 없음(Haiku 실행은 점검만). 이 기록은 로컬 커밋만(handoff·auto_state 만 — 단독 푸시하면 HEAD 전체가 나감).",
       "Haiku점검 15:2x": "검수 대기 0, 조회·GSC 후보 최근 검수 완료 확인, 관문 닫힘(푸시 안 함), 글·그림 변경 없음",
       "Haiku점검 15:34": "12/10 15:34 자동 실행(auto_prompt, Haiku 5.5, 서브에이전트 0, Opus 0): 점검만 — pull 최신(자동 스태시), build 발행 1276·예정 787, 끊긴 링크 0/1331, final 0, ad_check 0, site_audit --local --compare 100/100/100/100 하락 없음, 홈·today·diet 200, 검수 대기 0(review_ledger 2065건). 관문 닫힘(17분 남음) → 푸시 안 함(HEAD 22커밋 미푸시라 공유판 단독 푸시 금지). 글·그림 변경 없음.",
-      "Haiku점검 15:4x": "12/10 15:4x 자동 실행(auto_prompt, Haiku 5.5, 서브에이전트 0, Opus 0): 점검만 — build 발행 1276·예정 787, 끊긴 링크 0/1331, final 0, ad_check 차단 0(종료 0), site_audit --local --compare 100/100/100/100 하락 없음, 홈·diet·today 200. 관문 닫힘(약 11분 남음) → 푸시 안 함, 미푸시 23커밋 그대로. 글·그림·예약 수정 없음(Haiku 실행은 점검만)."
+      "Haiku점검 15:4x": "12/10 15:4x 자동 실행(auto_prompt, Haiku 5.5, 서브에이전트 0, Opus 0): 점검만 — build 발행 1276·예정 787, 끊긴 링크 0/1331, final 0, ad_check 차단 0(종료 0), site_audit --local --compare 100/100/100/100 하락 없음, 홈·diet·today 200. 관문 닫힘(약 11분 남음) → 푸시 안 함, 미푸시 23커밋 그대로. 글·그림·예약 수정 없음(Haiku 실행은 점검만).",
+      "Haiku푸시 15:5x": "관문 열림 → 푸시 cdd769c9f..a3c08c64d (25커밋), 빌드·링크·final·ad·감사 통과, indexnow 2분 뒤 예약. Haiku 실행이라 글 수정 없음."
     }
   },
   "pages_draft_done": [

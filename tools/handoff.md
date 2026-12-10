@@ -11,6 +11,7 @@
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
 
 ## 최근 끝낸 일
+- 12/11 00:4x 자동 실행(auto_prompt, Haiku 5.5, 서브에이전트 Sonnet 1, Opus 0): 점검 통과 + 갱년기 글(guide/women/menopause-transition) 근거 정정 3곳(NHS 피임 기간, 질병관리청 승마·열감 15년 '최대'). 로컬 커밋, 푸시는 관문 대기.
 - 12/11 00:25 자동 실행(auto_prompt, Haiku 5.5, 서브에이전트 Sonnet 2, Opus 0): 점검(build 1287 pages·끊긴 링크 0·final·ad 0·감사 100/100/100/100 하락 없음) + 보강 1편 fibromyalgia(진단기준 소제목, 옛 기준 혼입 정정, 독립 검수 93 PASS). 로컬 커밋 37f4582f5, 푸시는 관문 닫힘(약 30분 남음)이라 보류 — 이 공유판 커밋도 로컬만(미푸시 커밋과 함께 다음 관문 때 배포).
 - 12/11 00:15 자동 실행(auto_prompt, Haiku 5.5, 서브에이전트 0, Opus 0): 점검만. fetch 원격 변경 0(로컬 14커밋 미푸시), build 발행 1278·예정 785(오류 0), 끊긴 링크 0/1333, final 통과, ad_check 차단 0, site_audit --local --compare 100/100/100/100 하락 없음, 홈·diet·today 200, drip 앞 40편 검수 기록 누락 0. 관문 닫힘(약 38분 남음) → 푸시 안 함. 글·그림·예약 수정 없음(Haiku 점검 전용).
 - 12/11 00:10 자동 실행(auto_prompt, Haiku 5.5, 서브에이전트 0, Opus 0, 동시 1 기준): 점검만. pull 할 원격 변경 0, build 발행 1278·예정 785(오류 0), 끊긴 링크 0/1333, final 0, ad_check 차단 0, site_audit --local --compare 100/100/100/100 하락 없음, 홈·diet·today 200, drip 앞 40편 검수 기록 누락 0, 관문 닫힘(약 40분 남음) → 푸시 안 함, 로컬 커밋만. 글·그림·예약 수정 없음(Haiku 점검 전용).

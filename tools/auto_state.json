@@ -1,7 +1,7 @@
 {
-  "last_run": "12/10 15:2x (점검만, 글 변경 없음)",
+  "last_run": "12/10 15:3x (점검만, 글 변경 없음)",
   "last_task": "12/10 자동 실행(auto_prompt, Haiku 5.5): pull 최신(자동 스태시), build 발행 1276·예정 787, 끊긴 링크 0/1331, final 0, ad_check 0, site_audit --local --compare 100/100/100/100 하락 없음, 홈·diet·today 200. 조회 상위 prepare-medication-list 보강(서브에이전트 1, Sonnet) 진행 중.",
-  "last_note": "12/10 15:2x 자동 실행(auto_prompt, Haiku 5.5, 서브에이전트 0, Opus 0): 점검·선정만. 검수 대기 0(예정 상위 30편·조회 상위 20편 모두 review_ledger 기록), GSC 순위 8~30위 후보 3편(편의점 음료·빈속 헛구역질·약속 늦음)은 12/9~12/10 검색어 맞춤 보강·검수 완료라 이번엔 새로 고치지 않음. 관문 닫힘(31분 남음) → 푸시 안 함, 로컬 커밋만. 글·그림 변경 없음.",
+  "last_note": "12/10 15:3x 자동 실행(auto_prompt, Haiku 5.5): 점검만. build·링크·final·ad·감사 통과, 검수 대기 0, 안내 그림 누락 0. 관문 닫힘 → 푸시 안 함, 로컬 커밋만.",
   "days": {
     "2026-12-05": {
       "A": "확인(00:1x) - 홈 200. 12/05 첫 글(leftover-herbal-pouches-share-or-take-later)은 로컬 빌드에 있고 라이브는 아직 404(06:00 매일 빌드 또는 02:20 뒤 배포 때 공개). 06시 이후 다시 확인할 것",

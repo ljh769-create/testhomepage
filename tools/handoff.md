@@ -9,6 +9,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
+- 12/10 22:0x 자동 실행(auto_prompt, Haiku 5.5, 서브에이전트 Sonnet 최대 2): 보강 1편(조회 상위 글 1) + 점검 — 건드리는 파일: content/ 해당 글 1편, content/review_ledger.json, tools/auto_state.json. build·배포 안 함(관문 닫힘).
 
 ## 최근 끝낸 일
 - 12/10 21:54 자동 실행(auto_prompt, Haiku 5.5, 서브에이전트 0, Opus 0): 관문 열림 → 빌드 결과 배포 1커밋(180파일, 발행 1277편, 끊긴 링크 0·final·ad 차단 0·400점 하락 없음), 실제 사이트 네이버·구글·AEO·GEO 100, 홈·diet·today 200, IndexNow 99주소. 블로그 초안(naver-blog/)·미확인 그림 폴더(images/real/ai·stock)는 커밋하지 않음(검수 전).

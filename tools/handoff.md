@@ -11,6 +11,7 @@
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
 
 ## 최근 끝낸 일
+- 12/10 17:3x 자동 실행(auto_prompt, Haiku 5.5, 서브에이전트 Sonnet 4회 순차, Opus 0): 블로그 dream7510 두 번째 편(수영 어깨) 초안 naver-blog/posts/dream7510-swimmers-shoulder-after-swim.md — 독립 검수 3회(72→73→약70, 88 미달 FAIL). 발행·예약 없음, 로컬 커밋만(관문 닫힘, 공유판 단독 푸시 금지: HEAD 전체가 나감). 다음: 연구 문장 초록 대조 뒤 재검수.
 - 12/10 17:2x 자동 실행(auto_prompt, Haiku 5.5, 서브에이전트 0, Opus 0): 점검 + cham_sr 커피 글 검수 메모의 "유일한" 표현 정정(ad_check 차단 0). 빌드·링크 0·final 0·감사 100 하락 없음. 발행·예약 없음, 로컬 커밋만(관문 닫힘).
 - 12/10 17:1x 자동 실행(auto_prompt, Haiku 5.5, 서브에이전트 Sonnet 3, Opus 0): 블로그 cham_sr 첫 편 초안(naver-blog/posts/cham_sr-coffee-cant-sleep-tonight.md) — 독립 검수 78→수정→재검수 약 89 통과, 광고 검사 차단 0. 발행·예약 없음. 로컬 커밋만(공유판 단독 푸시 금지: HEAD 전체가 나감).
 - 12/10 17:05 자동 실행(auto_prompt, Haiku 5.5, 서브에이전트 0, Opus 0): 점검·기록만 — pull 최신(자동 스태시 적용), build 발행 1276·예정 787, 끊긴 링크 0/1331, final 0, ad_check 차단 0, site_audit --local --compare 100/100/100/100 하락 없음, 홈·diet 200. 조회 상위 25편 모두 보강 이력 있음, 검색 노출 8~30위 글도 모두 보강됨(convenience-store-meals-bloating 3회·late-delivery-dinner-heartburn-night 2회) → 추가 보강은 분량만 늘릴 위험이 있어 생략. 관문 닫힘(약 18:54 열림) → 푸시 안 함. 글·그림 수정 없음. 이 기록은 로컬 커밋만.

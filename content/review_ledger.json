@@ -4087,7 +4087,7 @@
   },
   "swimmers-shoulder-pain-after-swimming": {
    "date": "2026-12-12",
-   "fix": "조사 보강(쉬는 기간·영상검사 시점·유연한 어깨·훈련량 근거) / 독립 검수 85점 필수 5건·권장 반영(재검수 없음)"
+   "fix": "조사 보강(쉬는 기간·영상검사 시점·유연한 어깨·훈련량 근거) / 독립 검수 85점 → 필수 5건 반영 → 재검수 91 PASS(문장 2곳 다듬음)"
   },
   "deadlift-squat-weight-training-low-back-stiff": {
    "date": "2026-12-10",

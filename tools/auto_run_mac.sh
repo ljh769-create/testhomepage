@@ -45,6 +45,13 @@ if [ -d "$GITDIR/rebase-merge" ] || [ -d "$GITDIR/rebase-apply" ] || [ -f "$GITD
   fi
   exit 0
 fi
+# 12/11: 직전 실행이 헛실행(10분 안에 끝나고 기록 파일 말고 바뀐 것이 없음)이면 15→30→60분 쉰다. 쉬는 동안에도 예약 글은 공개한다.
+IDLE="$GITDIR/gooddream_idle"   # 내용: "다시 시작할 시각(초) 연속횟수"
+read -r IDLE_UNTIL IDLE_N 2>/dev/null < "$IDLE" || { IDLE_UNTIL=0; IDLE_N=0; }
+if [ "$REFILL" = 0 ] && [ ! -f "$FLAG" ] && [ "${IDLE_UNTIL:-0}" -gt "$(date +%s)" ]; then
+  [ ! -f "$LOCK" ] && bash "$PROJ/tools/publish_tick.sh"
+  exit 0
+fi
 STAMP="$PROJ/tools/.last_run"
 # 원장님 지시(2026-11-25): "100% 쓸 때까지 작업을 찾아서" → 간격 제한 없음. 잠금만으로 겹침 방지, 끝나면 15분 안에 다음 실행.
 date > "$STAMP"
@@ -104,18 +111,25 @@ read -r MODEL EFF AGENTS <<< "$(python3 tools/pace.py plan 2>"$PLAN_ERR")"
 case "$EFF" in medium|high) ;; *) EFF=medium ;; esac
 case "$AGENTS" in [1-6]) ;; *) AGENTS=2 ;; esac
 log "모델: $MODEL (생각 $EFF, 서브에이전트 ${AGENTS}개까지) · $(tail -1 "$PLAN_ERR")"; rm -f "$PLAN_ERR"
-PROMPT="$PROMPT 이번 실행의 사용량 조절(auto_prompt.md 의 서브에이전트 개수보다 우선): 동시에 띄우는 서브에이전트는 최대 ${AGENTS}개이고, Opus 모델은 쓰지 않는다."
+PROMPT="$PROMPT 이번 실행의 사용량 조절(auto_prompt.md 의 서브에이전트 개수보다 우선): 동시에 띄우는 서브에이전트는 최대 ${AGENTS}개이고, Opus 모델은 쓰지 않는다. 할 일을 마치면 기다리지 말고 끝낸다(푸시 관문이 닫혀 있으면 다음 실행이 푸시한다). 글·코드가 바뀌지 않은 점검은 handoff.md·auto_state.json 에 적거나 커밋하지 않고, 실사이트 감사 기록만 바뀐 커밋 때문에 푸시하지 않는다."
 export CLAUDE_CODE_SUBAGENT_MODEL="$MODEL"
 # 12/07: -p 실행은 마지막 응답 뒤 보조 작업을 기본 10분만 기다리고 끊는다(12/07 10:55 글 보강이 11:05 에 끊겨 검수·메모 없이 남음). 40분으로 늘림.
 export CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS=2400000
 # 원장님 12/6 효율: 쓰지 않는 스킬 목록(요청마다 약 15k 토큰)을 빼고(--disable-slash-commands), 보조 작업 모델을 이번 단계 모델로 고정한다
 # (사용자 설정의 기본값 sonnet 이 Haiku 단계에서도 적용되지 않도록 --settings 로 덮어씀).
-CLAUDE_FLAGS=(--disable-slash-commands --settings "{\"env\":{\"CLAUDE_CODE_SUBAGENT_MODEL\":\"$MODEL\"}}")
+# 원장님 12/11 "비효율 고쳐": Claude 가 ScheduleWakeup 으로 스스로를 28번 다시 깨워 20시간 동안 자리를 차지한 일이 있어 막는다.
+CLAUDE_FLAGS=(--disallowedTools "ScheduleWakeup,CronCreate" --disable-slash-commands --settings "{\"env\":{\"CLAUDE_CODE_SUBAGENT_MODEL\":\"$MODEL\"}}")
+HEAD0="$(git rev-parse HEAD)"; T0=$(date +%s)
 if [ "$MODEL" = haiku ]; then OUT="$(claude -p "$PROMPT" --model haiku "${CLAUDE_FLAGS[@]}" 2>&1)"; else OUT="$(claude -p "$PROMPT" --model sonnet --effort "$EFF" "${CLAUDE_FLAGS[@]}" 2>&1)"; fi
 ALL="$OUT"
 LAST="$(echo "$OUT" | grep -v '^[[:space:]]*$' | tail -3 | tr '\n' ' ' | cut -c1-400)"
 log "끝: $LAST"
 printf '%s' "$OUT" > "$PROJ/tools/.last_out.txt"
+WORK="$(git diff --name-only "$HEAD0" HEAD -- . ':!tools/handoff.md' ':!tools/auto_state.json' ':!content/_audit.json' 2>/dev/null | head -1)"
+if [ -z "$WORK" ] && [ $(( $(date +%s) - T0 )) -lt 600 ]; then
+  IDLE_N=$(( ${IDLE_N:-0} + 1 )); case "$IDLE_N" in 1) REST=15 ;; 2) REST=30 ;; *) REST=60 ;; esac
+  echo "$(( $(date +%s) + REST * 60 )) $IDLE_N" > "$IDLE"; log "할 일이 없어 ${REST}분 뒤에 다시 봄(연속 ${IDLE_N}번)"
+else rm -f "$IDLE"; fi
 python3 tools/pace.py record "$START" "$(date +%s)" "$PROJ/tools/.last_out.txt" >/dev/null 2>&1
 log "속도: $(python3 tools/pace.py status | head -1)"
 OUT="$ALL"

@@ -11,6 +11,7 @@
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
 
 ## 최근 끝낸 일
+- 12/12 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 Sonnet 2(보강·독립 검수, 차례로), Opus 0): 검색 노출·조회 글은 모두 보강돼 있어, 곧 공개될 예약 글 「영상에 디스크가 보여도…」(disc-on-image-not-always-the-pain) 조사 보강, 검수 89 PASS 반영. 빌드·링크 0·final·ad 0·감사 100×4. 관문 닫힘이면 로컬 커밋만. 원장 확인 1건은 auto_state. naver-blog cham_sr 커피 글은 다른 창 것이라 커밋 안 함.
 - 12/12 02:3x 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 Sonnet 2(보강·독립 검수, 차례로), Opus 0): 점심 거른 미용사 글(hairdresser-skipped-lunch-standing-eating) 조사 보강 — 검수 86, 필수 4·권장 반영(재검수 없음). 빌드·링크 0·final·ad 0·감사 100×4. 관문 닫힘이면 로컬 커밋만. 원장 확인 1건(커피 안내 문구)은 auto_state. naver-blog cham_sr 커피 글은 다른 창 것이라 커밋 안 함.
 - 12/12 02:15 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 Sonnet 2(보강·독립 검수, 차례로), Opus 0): 자궁 적출 회복 글(hysterectomy-recovery-care, 검색 '자궁적출 후 몸조리') 조사 보강 — 목욕·운전·성생활 시점, 출혈·분비물, 난소, 검진 추가, 제목 변경. 검수 87 → 재검수 89 PASS(남은 2건 반영). 빌드·링크 0·final·ad 0·감사 100×4·본문 그림 5장. 관문 닫힘 → 로컬 커밋만. 원장 확인 2건은 auto_state. naver-blog cham_sr 커피 글은 다른 창 것이라 커밋 안 함.
 - 12/12 01:48 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 Sonnet 2(보강·독립 검수, 차례로), Opus 0): 갈비뼈 통증 글(rib-pain-intercostal-neuralgia-costochondritis, 검색 12.7위) 조사 보강 — 잠깐 콕 찌르고 사라지는 통증·아래 갈비뼈 딸깍·어느 과 추가. 검수 83 → 재검수 91 PASS. 빌드·링크 0·final·ad 0·감사 100×4·본문 그림 유지. 관문 닫힘 → 로컬 커밋만. 원장 확인 2건은 auto_state. naver-blog cham_sr 커피 글은 다른 창 것이라 커밋 안 함.

@@ -11,6 +11,7 @@
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
 
 ## 최근 끝낸 일
+- 12/12 02:15 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 Sonnet 2(보강·독립 검수, 차례로), Opus 0): 자궁 적출 회복 글(hysterectomy-recovery-care, 검색 '자궁적출 후 몸조리') 조사 보강 — 목욕·운전·성생활 시점, 출혈·분비물, 난소, 검진 추가, 제목 변경. 검수 87 → 재검수 89 PASS(남은 2건 반영). 빌드·링크 0·final·ad 0·감사 100×4·본문 그림 5장. 관문 닫힘 → 로컬 커밋만. 원장 확인 2건은 auto_state. naver-blog cham_sr 커피 글은 다른 창 것이라 커밋 안 함.
 - 12/12 01:48 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 Sonnet 2(보강·독립 검수, 차례로), Opus 0): 갈비뼈 통증 글(rib-pain-intercostal-neuralgia-costochondritis, 검색 12.7위) 조사 보강 — 잠깐 콕 찌르고 사라지는 통증·아래 갈비뼈 딸깍·어느 과 추가. 검수 83 → 재검수 91 PASS. 빌드·링크 0·final·ad 0·감사 100×4·본문 그림 유지. 관문 닫힘 → 로컬 커밋만. 원장 확인 2건은 auto_state. naver-blog cham_sr 커피 글은 다른 창 것이라 커밋 안 함.
 - 12/12 01:36 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 Sonnet 2(보강·독립 검수, 차례로), Opus 0): 반복 발목 접질림 글(recurrent-ankle-sprain, 검색 '발목을 접 지르다' 61위) 조사 보강 — 접질린 직후 찜질·걷기·파스, 회복 기간, 제목 변경(다른 글 링크 글자 13곳 맞춤). 검수 84 → 재검수 91 PASS. 빌드·링크 0·final·ad 0·감사 100×4·본문 그림 4장. 관문 닫힘 → 로컬 커밋만. 원장 확인 3건은 auto_state. naver-blog cham_sr 커피 글은 다른 창 것이라 커밋 안 함.
 - 12/12 01:35 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 Sonnet 2(보강·독립 검수, 차례로), Opus 0): 쌓인 커밋 푸시(01:15). 생리 전 식욕 글(premenstrual-cravings-sweet-binge-guide, 검색 '생리 식욕 감퇴') 조사 보강 — 입맛 저하·메스꺼움·임신 확인 추가, 제목 변경. 검수 85 → 재검수 91 PASS. 빌드·링크 0·final·ad 0·감사 100×4·본문 그림 4장. 로컬 커밋, 다음 푸시 때 반영. naver-blog cham_sr 커피 글은 다른 창 것이라 커밋 안 함.

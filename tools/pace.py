@@ -257,7 +257,7 @@ def record(start, end, outfile):
 
 # 원장님 11/29 "오푸스 자제, 금요일 충전까지 99% 맞춰 쓰고 멈추지는 말 것":
 # 쉬지 않는 대신 최근 몇 시간의 실측 소모 속도를 '99%까지 남은 속도'와 비교해 단계를 한 칸씩 올리고 내린다. Opus 는 쓰지 않는다.
-TIERS = [("haiku", "medium", 1), ("sonnet", "medium", 2), ("sonnet", "high", 3), ("sonnet", "high", 6)]
+TIERS = [("sonnet", "medium", 2), ("sonnet", "high", 3), ("sonnet", "high", 6), ("sonnet", "xhigh", 6)]   # 원장님 12/11 "하이쿠로 내리지말고 그냥 다 써"
 PLAN_SPAN = 3 * 3600       # 사용률이 1% 단위라 3시간은 봐야 속도가 보인다(단계 변경도 3시간에 한 번까지)
 PLAN_LOOKBACK = 6 * 3600
 
@@ -292,14 +292,6 @@ def plan():
         save(s)
     else:
         tier, msg = (s.get("plan") or {}).get("tier", 1), "실측 실패, 직전 단계 유지"
-    # 원장님 12/02 "90% 다 하이쿠로 다 내려 모든 창을": 이번 주 90% 이상이거나 ~/.hanui_force_haiku(끝 시각 epoch) 기간이면 Haiku
-    ff = os.path.expanduser("~/.hanui_force_haiku")
-    try: force = now < float(open(ff).read().strip())
-    except Exception: force = False
-    if force or (u and u.get("w", 0) >= 90):
-        # 원장님 12/3 "하이쿠로 해 ... 100% 맞춰서": 모델은 Haiku 고정, 속도가 모자라면 서브에이전트 수로 올린다
-        agents = [1, 3, 5, 6][tier]
-        return ("haiku", "medium", agents, msg + f" → Haiku 고정, 서브에이전트 {agents}")
     return (*TIERS[tier], msg)
 
 

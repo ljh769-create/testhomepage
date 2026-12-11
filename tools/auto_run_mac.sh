@@ -107,8 +107,8 @@ fi
 # 원장님 11/29 "오푸스 자제, 금요일 충전까지 99% 맞춰 쓰고 멈추지는 말 것": 모델·생각 깊이·서브에이전트 수를 pace.py plan 이 정함
 PLAN_ERR="$(mktemp)"
 read -r MODEL EFF AGENTS <<< "$(python3 tools/pace.py plan 2>"$PLAN_ERR")"
-[ "$MODEL" = haiku ] || MODEL=sonnet
-case "$EFF" in medium|high) ;; *) EFF=medium ;; esac
+MODEL=sonnet   # 원장님 12/11: Haiku 로 내리지 않는다
+case "$EFF" in medium|high|xhigh) ;; *) EFF=medium ;; esac
 case "$AGENTS" in [1-6]) ;; *) AGENTS=2 ;; esac
 log "모델: $MODEL (생각 $EFF, 서브에이전트 ${AGENTS}개까지) · $(tail -1 "$PLAN_ERR")"; rm -f "$PLAN_ERR"
 PROMPT="$PROMPT 이번 실행의 사용량 조절(auto_prompt.md 의 서브에이전트 개수보다 우선): 동시에 띄우는 서브에이전트는 최대 ${AGENTS}개이고, Opus 모델은 쓰지 않는다. 할 일을 마치면 기다리지 말고 끝낸다(푸시 관문이 닫혀 있으면 다음 실행이 푸시한다). 글·코드가 바뀌지 않은 점검은 handoff.md·auto_state.json 에 적거나 커밋하지 않고, 실사이트 감사 기록만 바뀐 커밋 때문에 푸시하지 않는다."
@@ -120,7 +120,8 @@ export CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS=2400000
 # 원장님 12/11 "비효율 고쳐": Claude 가 ScheduleWakeup 으로 스스로를 28번 다시 깨워 20시간 동안 자리를 차지한 일이 있어 막는다.
 CLAUDE_FLAGS=(--disallowedTools "ScheduleWakeup,CronCreate" --disable-slash-commands --settings "{\"env\":{\"CLAUDE_CODE_SUBAGENT_MODEL\":\"$MODEL\"}}")
 HEAD0="$(git rev-parse HEAD)"; T0=$(date +%s)
-if [ "$MODEL" = haiku ]; then OUT="$(claude -p "$PROMPT" --model haiku "${CLAUDE_FLAGS[@]}" 2>&1)"; else OUT="$(claude -p "$PROMPT" --model sonnet --effort "$EFF" "${CLAUDE_FLAGS[@]}" 2>&1)"; fi
+# 12/11: 한 번의 실행은 길어도 90분(걸리면 perl alarm 이 끝냄) — 20시간 붙잡혀 다음 실행이 막힌 일이 있었다.
+OUT="$(perl -e 'alarm shift; exec @ARGV' 5400 claude -p "$PROMPT" --model sonnet --effort "$EFF" "${CLAUDE_FLAGS[@]}" 2>&1)"
 ALL="$OUT"
 LAST="$(echo "$OUT" | grep -v '^[[:space:]]*$' | tail -3 | tr '\n' ' ' | cut -c1-400)"
 log "끝: $LAST"

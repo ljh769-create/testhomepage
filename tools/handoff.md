@@ -9,9 +9,9 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
-- 12/12 01:18 자동 실행(auto_prompt) · 입술 각질·따가움 글(cheilitis-lip-peeling-recurring) 조사 보강 · 그 글과 안내 그림
 
 ## 최근 끝낸 일
+- 12/12 01:35 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 Sonnet 2(보강·독립 검수, 차례로), Opus 0): 쌓인 커밋 푸시(01:15). 생리 전 식욕 글(premenstrual-cravings-sweet-binge-guide, 검색 '생리 식욕 감퇴') 조사 보강 — 입맛 저하·메스꺼움·임신 확인 추가, 제목 변경. 검수 85 → 재검수 91 PASS. 빌드·링크 0·final·ad 0·감사 100×4·본문 그림 4장. 로컬 커밋, 다음 푸시 때 반영. naver-blog cham_sr 커피 글은 다른 창 것이라 커밋 안 함.
 - 12/12 01:12 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 Sonnet 2(보강·독립 검수, 차례로), Opus 0): 수영 어깨 글(swimmers-shoulder-pain-after-swimming, 검색 '수영 어깨 통증' 65위) 조사 보강 — 쉬는 기간·영상검사 시점·유연한 어깨·훈련량 근거, 제목 변경. 독립 검수 85점(88 미만) → 필수 5·권장 반영 → 재검수 91 PASS, 안내 그림 글자 정정. 빌드·링크 0·final·ad 0·감사 100×4·본문 그림 5장 유지. naver-blog cham_sr 커피 글은 다른 창 것이라 커밋 안 함.
 - 12/12 00:55 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 Sonnet 2(보강·독립 검수, 차례로), Opus 0): 커피·에너지음료 불면 글(energy-drink-coffee-cant-sleep-student, 검색 '커피 마시고 잠 안올때' 66위) 조사 보강 — '이미 마신 오늘 밤' 답을 첫머리에, 제목 변경(다른 글 링크 글자 14곳 맞춤). 독립 검수 89 PASS, 필수 4·권장 반영. 빌드·링크 0·final·ad 0·감사 100×4·본문 그림 4장. 원장 확인 1건은 auto_state. naver-blog cham_sr 커피 글은 다른 창 것이라 커밋 안 함.
 - 12/12 00:50 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 Sonnet 2(보강·독립 검수, 차례로), Opus 0): 파스·찜질 글(pas-heat-ice-home-use, 12/19 공개 예정) 조사 보강, 검수 84→필수 4건·권장 반영(재검수 없음). 안내 그림 12개의 '심한 통증' 단독 응급실 문구를 '마비·의식 변화'로 정정. 빌드·링크 0·final·ad 0·감사 100×4. naver-blog cham_sr 커피 글은 다른 창 것이라 커밋 안 함.

@@ -3422,7 +3422,7 @@ A: 나중에 전화로 물어보시거나 다음 진료 때 말씀해 주세요.
 :::
 =====
 ---
-title: 침이 무서울 때는 어떻게 말하면 되나요? 침 공포와 어지럼 대처
+title: 침이 무서울 때는 어떻게 말하면 되나요? 어지럼은 어떻게 대처하나요?
 category: first-visit
 slug: afraid-of-needles-tell-clinic-how
 date: 2026-11-23

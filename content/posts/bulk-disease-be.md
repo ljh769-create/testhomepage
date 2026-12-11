@@ -146,7 +146,7 @@ summary: 주말 아침 조기축구나 퇴근 뒤 풋살을 하고 나면 발목
 
 ## 함께 읽으면 좋은 글
 
-- [발목을 자주 접질리는 반복 발목 염좌와 발목 불안정은 어떻게 살피나요?](recurrent-ankle-sprain)
+- [발목을 접질렸을 때 어떻게 하나요? 자꾸 접지르는 발목까지](recurrent-ankle-sprain)
 - [달리다가 허벅지 뒤가 뜨끔하며 당긴 햄스트링 손상(파열·당김)은 어떻게 살피나요?](hamstring-strain-back-thigh-pull)
 - [허벅지 앞을 세게 부딪혔거나 공을 차다 뜨끔했을 때, 허벅지 앞 근육 타박·파열은 어떻게 살피나요?](thigh-front-muscle-contusion-strain)
 - [운동하고 이틀째에 더 쑤시는 지연성 근육통은 왜 생기고, 회복은 어떻게 살피나요?](delayed-onset-muscle-soreness-recovery)

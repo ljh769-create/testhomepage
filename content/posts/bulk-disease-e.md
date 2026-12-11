@@ -1056,7 +1056,7 @@ summary: 무지외반은 엄지발가락이 바깥쪽으로 휘며 안쪽 뼈가
 
 - [발바닥 통증은 어떤 종류가 있고 어떻게 구분해서 살피나요?](sole-pain-types-compare)
 - [동네 공원 걷기를 새로 시작했는데 발바닥이 아플 때는 어떻게 살피나요?](sangdo-park-walk-sole-pain-start)
-- [발목을 자주 접질리는 반복 발목 염좌와 발목 불안정은 어떻게 살피나요?](recurrent-ankle-sprain)
+- [발목을 접질렸을 때 어떻게 하나요? 자꾸 접지르는 발목까지](recurrent-ankle-sprain)
 - [계단에서 시큰하고 자주 붓는 무릎 퇴행성 관절염은 어떻게 살피나요?](knee-osteoarthritis)
 
 ::: faq

@@ -1074,7 +1074,7 @@ summary: 발목을 삔 뒤에는 바로 체중을 실을 수 있었는지와 부
 
 함께 읽어 보시면 좋은 글입니다.
 
-- [발목을 자주 접질리는 반복 발목 염좌와 발목 불안정은 어떻게 살피나요?](recurrent-ankle-sprain)
+- [발목을 접질렸을 때 어떻게 하나요? 자꾸 접지르는 발목까지](recurrent-ankle-sprain)
 - [발목이 자꾸 꺾이고 불안한 만성 발목 불안정은 균형 감각부터 어떻게 다시 기르나요?](chronic-ankle-instability-guide)
 - [어르신이 계단에서 발목을 헛디뎠을 때, 붓지 않았다면 괜찮은 걸까요?](older-adult-stairs-missed-step-ankle)
 

@@ -344,7 +344,7 @@ summary: 발등이 욱신거리고 부을 때는 신발 끈의 압박, 발등 �
 
 - [발바닥 통증은 어떤 종류가 있고 어떻게 구분해서 살피나요?](sole-pain-types-compare)
 - [엄지발가락이 붓고 화끈거리는 통풍, 요산 수치와 함께 무엇을 살피나요?](gout-uric-acid-flare)
-- [발목을 자주 접질리는 반복 발목 염좌와 발목 불안정은 어떻게 살피나요?](recurrent-ankle-sprain)
+- [발목을 접질렸을 때 어떻게 하나요? 자꾸 접지르는 발목까지](recurrent-ankle-sprain)
 - [쪼그려 앉거나 오르막을 걸을 때 발목 앞이 끼이듯 아픈 발목 충돌증후군은 어떻게 살피나요?](anterior-ankle-impingement-guide)
 - [저녁마다 다리가 붓고 양말 자국이 깊게 남을 때, 부종은 무엇을 나눠 살피나요?](leg-swelling-edema-guide)
 

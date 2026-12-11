@@ -325,7 +325,7 @@ summary: 발목 골절 뒤 깁스나 보조기를 풀면 붓기, 뻣뻣함, 종�
 
 ## 함께 읽으면 좋은 글
 
-- [발목을 자주 접질리는 반복 발목 염좌와 발목 불안정은 어떻게 살피나요?](recurrent-ankle-sprain)
+- [발목을 접질렸을 때 어떻게 하나요? 자꾸 접지르는 발목까지](recurrent-ankle-sprain)
 - [발목이 자꾸 꺾이고 불안한 만성 발목 불안정은 균형 감각부터 어떻게 다시 기르나요?](chronic-ankle-instability-guide)
 - [저녁마다 다리가 붓고 양말 자국이 깊게 남을 때, 부종은 무엇을 나눠 살피나요?](leg-swelling-edema-guide)
 - [뼈가 약해졌다는 골다공증 진단을 받았을 때 생활과 한의원 진료는 어떻게 함께 살피나요?](osteoporosis-diagnosis-daily-care)

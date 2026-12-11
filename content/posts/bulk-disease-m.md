@@ -693,7 +693,7 @@ summary: 발목 터널 증후군은 안쪽 복사뼈 뒤 좁은 길에서 신경
 - [아침 첫발이 아픈 발바닥 통증은 초음파로 어떻게 확인하나요?](../ultrasound/ultrasound-heel-thickness-morning-steps.html)
 - [당뇨가 있는데 발끝이 저리고 화끈거리거나 감각이 둔해지는 말초신경병증은 어떻게 살피나요?](../neuro/diabetic-neuropathy-foot-numbness.html)
 - [걸으면 다리가 저려 자꾸 쉬어야 하는 척추관 협착증은 어떻게 살피나요?](../pain/spinal-stenosis.html)
-- [발목을 자주 접질리는 반복 발목 염좌와 발목 불안정은 어떻게 살피나요?](../pain/recurrent-ankle-sprain.html)
+- [발목을 접질렸을 때 어떻게 하나요? 자꾸 접지르는 발목까지](../pain/recurrent-ankle-sprain.html)
 
 ::: faq
 Q: 족저근막염과 발목 터널 증후군은 어떻게 구분하나요?

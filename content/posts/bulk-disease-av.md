@@ -1516,7 +1516,7 @@ summary: 발목을 위로 꺾을 때 발목 앞쪽이 무언가 끼이는 듯 �
 
 ## 함께 읽으면 좋은 글
 
-- [발목을 자주 접질리는 반복 발목 염좌와 발목 불안정은 어떻게 살피나요?](recurrent-ankle-sprain)
+- [발목을 접질렸을 때 어떻게 하나요? 자꾸 접지르는 발목까지](recurrent-ankle-sprain)
 - [발목이 자꾸 꺾이고 불안한 만성 발목 불안정은 균형 감각부터 어떻게 다시 기르나요?](chronic-ankle-instability-guide)
 - [안쪽 복사뼈 아래가 저리고 발바닥이 화끈거리는 발목 터널 증후군(족근관 증후군)은 어떻게 살피나요?](tarsal-tunnel-inner-ankle-sole-burning-numbness)
 - [예전에 발목을 자주 삐었는데 요즘 무릎과 허리가 불편하면 연관이 있나요?](chuna-old-ankle-sprain-gait)

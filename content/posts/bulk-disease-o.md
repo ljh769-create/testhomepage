@@ -358,7 +358,7 @@ summary: 손을 짚고 넘어지거나 무거운 것을 들다 손목이 꺾인 
 
 - [정형외과·물리치료를 다녀도 손목 통증이 오래갈 때, 상담에서 무엇을 같이 짚어 보나요?](../pain/wrist-pain-lingering-neck-elbow-habit-sleep-check.html)
 - [아기를 안거나 휴대폰을 쥘 때 엄지 쪽 손목이 찌릿한 드퀘르뱅 건초염은 어떻게 살피나요?](../pain/de-quervain-thumb-side-wrist-tendon-pain.html)
-- [발목을 자주 접질리는 반복 발목 염좌와 발목 불안정은 어떻게 살피나요?](../pain/recurrent-ankle-sprain.html)
+- [발목을 접질렸을 때 어떻게 하나요? 자꾸 접지르는 발목까지](../pain/recurrent-ankle-sprain.html)
 - [아이가 눈썰매나 스케이트를 타다 넘어져 손목을 아파하면 무엇부터 확인하나요?](../pediatric/child-sledding-skating-fall-wrist-check.html)
 - [새벽에 손이 저려 깨는 손목터널증후군은 어떻게 살피나요?](../pain/carpal-tunnel.html)
 

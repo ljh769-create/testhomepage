@@ -1658,7 +1658,7 @@ summary: 운동을 완전히 끊기보다 평소 걷는 정도의 일상 움직�
 
 - [40대 이후 오랜만에 운동을 다시 시작하기 전, 몸은 무엇부터 점검하면 좋을까요?](../pain/forties-restart-exercise-body-check-before.html)
 - [약침을 맞은 날 운동이나 목욕을 해도 되나요?](../pain/pharmacopuncture-day-exercise-bath.html)
-- [발목을 자주 접질리는 반복 발목 염좌와 발목 불안정은 어떻게 살피나요?](../pain/recurrent-ankle-sprain.html)
+- [발목을 접질렸을 때 어떻게 하나요? 자꾸 접지르는 발목까지](../pain/recurrent-ankle-sprain.html)
 
 ::: faq
 Q: 스트레칭은 해도 되나요?

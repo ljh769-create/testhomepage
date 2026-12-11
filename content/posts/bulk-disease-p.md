@@ -898,7 +898,7 @@ summary: 평평한 길에서도 발목이 휘청하고, 한 번 삔 뒤로 같�
 
 ## 함께 읽으면 좋은 글
 
-- [발목을 자주 접질리는 반복 발목 염좌와 발목 불안정은 어떻게 살피나요?](../pain/recurrent-ankle-sprain.html)
+- [발목을 접질렸을 때 어떻게 하나요? 자꾸 접지르는 발목까지](../pain/recurrent-ankle-sprain.html)
 - [예전에 발목을 자주 삐었는데 요즘 무릎과 허리가 불편하면 연관이 있나요?](../chuna/chuna-old-ankle-sprain-gait.html)
 - [아침마다 내리막길로 출근하는데 정강이 앞쪽과 발목이 뻐근할 때는 어떻게 살피나요?](../pain/sangdo-downhill-morning-shin-ankle.html)
 - [안쪽 복사뼈 아래가 저리고 발바닥이 화끈거리는 발목 터널 증후군(족근관 증후군)은 어떻게 살피나요?](../pain/tarsal-tunnel-inner-ankle-sole-burning-numbness.html)

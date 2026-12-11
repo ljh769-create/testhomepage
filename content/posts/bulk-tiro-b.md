@@ -1397,7 +1397,7 @@ summary: 타박이나 삔 뒤 멍과 통증이 오래 남는 경우 뼈 손상�
 ## 함께 읽으면 좋은 글
 
 - [어디에 부딪혔는지 기억도 안 나는데 팔다리에 멍이 잘 드는 몸은 무엇을 살피나요?](easy-bruising-frequent-bruises-guide)
-- [발목을 자주 접질리는 반복 발목 염좌와 발목 불안정은 어떻게 살피나요?](recurrent-ankle-sprain)
+- [발목을 접질렸을 때 어떻게 하나요? 자꾸 접지르는 발목까지](recurrent-ankle-sprain)
 - [삐끗하거나 부딪혀 다친 지 며칠 안 된 통증에도 체외충격파를 바로 받을 수 있나요?](shockwave-fresh-injury-first-days-timing)
 
 오시면 다친 자리와 걷는 모습을 같이 보면서 하나씩 정리해 드릴게요.

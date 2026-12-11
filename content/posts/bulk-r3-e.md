@@ -372,7 +372,7 @@ summary: 수능 뒤 밤낮이 바뀌었다면 일어나는 시각과 첫 끼부�
 ## 함께 읽으면 좋은 글
 
 - [수능이 끝난 뒤 밤낮이 바뀌었을 때 잠 리듬은 어떻게 되돌리나요?](after-suneung-sleep-rhythm-reset-two-weeks)
-- [커피와 에너지 음료로 버티다 밤에 잠이 안 올 때는 어떻게 하나요?](energy-drink-coffee-cant-sleep-student)
+- [커피 마시고 잠이 안 올 때, 에너지 음료로 버티는 수험생의 오늘 밤](energy-drink-coffee-cant-sleep-student)
 - [수면 일기는 어떻게 쓰면 진료에 도움이 되나요?](how-to-keep-sleep-diary)
 
 ::: faq

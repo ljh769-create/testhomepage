@@ -1704,7 +1704,7 @@ summary: 밤샘과 늦잠이 반복되면 잠드는 시간과 일어나는 시�
 ## 관련 글
 
 - [대학교 기말고사가 끝난 뒤 밤낮이 바뀐 생활은 어떻게 되돌리나요?](../insomnia/after-finals-reset-day-night-rhythm-college.html)
-- [커피와 에너지 음료로 버티다 밤에 잠이 안 올 때는 어떻게 하나요?](../insomnia/energy-drink-coffee-cant-sleep-student.html)
+- [커피 마시고 잠이 안 올 때, 에너지 음료로 버티는 수험생의 오늘 밤](../insomnia/energy-drink-coffee-cant-sleep-student.html)
 - [시험 4주 전에는 잠과 식사 리듬을 어떻게 점검하면 되나요?](../insomnia/exam-four-weeks-rhythm-check.html)
 
 ::: faq

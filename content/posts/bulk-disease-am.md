@@ -735,7 +735,7 @@ summary: 책상에 오래 앉아 있어도 집중은 짧고 몸은 늘 무거운
 ## 함께 읽으면 좋은 글
 
 - [오후만 되면 머리가 띵하고 집중이 떨어지는 수험생은 무엇을 살피나요?](afternoon-heavy-head-focus-drop-student)
-- [커피와 에너지 음료로 버티다 밤에 잠이 안 올 때는 어떻게 하나요?](energy-drink-coffee-cant-sleep-student)
+- [커피 마시고 잠이 안 올 때, 에너지 음료로 버티는 수험생의 오늘 밤](energy-drink-coffee-cant-sleep-student)
 - [시험 4주 전에는 잠과 식사 리듬을 어떻게 점검하면 되나요?](exam-four-weeks-rhythm-check)
 - [충분히 쉬어도 몸이 늘 피곤한 만성피로는 어떤 점을 살펴보나요?](chronic-fatigue)
 - [수험생 상담에서는 어떤 이야기를 나누나요?](exam-student-clinic-visit-flow)

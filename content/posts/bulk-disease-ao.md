@@ -384,7 +384,7 @@ summary: 아침 커피 없이는 눈이 안 떠지고 오후에도 한두 잔을
 
 - [커피를 끊거나 줄였더니 머리가 지끈거리는 카페인 금단 두통은 왜 생기고 어떻게 넘기나요?](caffeine-withdrawal-headache-cutting-coffee)
 - [마감을 앞둔 개발자·디자이너가 커피에 기대며 밤을 새울 때 잠은 어떻게 정리하나요?](developer-deadline-caffeine-night-sleep)
-- [커피와 에너지 음료로 버티다 밤에 잠이 안 올 때는 어떻게 하나요?](energy-drink-coffee-cant-sleep-student)
+- [커피 마시고 잠이 안 올 때, 에너지 음료로 버티는 수험생의 오늘 밤](energy-drink-coffee-cant-sleep-student)
 - [충분히 쉬어도 몸이 늘 피곤한 만성피로는 어떤 점을 살펴보나요?](chronic-fatigue)
 - [졸린 것과 피곤한 것, 어떻게 구분해서 말하면 좋을까요?](tired-vs-sleepy-how-to-tell)
 

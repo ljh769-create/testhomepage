@@ -539,7 +539,7 @@ summary: 기말고사 뒤 밤낮이 바뀐 생활은 한 번에 돌리기보다 
 ## 함께 읽으면 좋은 글
 
 - [과제와 시험으로 밤샘이 잦은 대학생의 잠 리듬이 무너졌을 때는 어떻게 되돌리나요?](../insomnia/soongsil-student-all-nighter-sleep-rhythm.html)
-- [커피와 에너지 음료로 버티다 밤에 잠이 안 올 때는 어떻게 하나요?](../insomnia/energy-drink-coffee-cant-sleep-student.html)
+- [커피 마시고 잠이 안 올 때, 에너지 음료로 버티는 수험생의 오늘 밤](../insomnia/energy-drink-coffee-cant-sleep-student.html)
 - [대학생이 혼자 처음 한의원에 올 때는 무엇을 준비하면 되나요?](../first-visit/first-visit-college-student-alone-what-to-bring.html)
 
 ::: faq

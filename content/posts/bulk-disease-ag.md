@@ -702,7 +702,7 @@ summary: 가만히 있는데 종아리나 팔, 허벅지 근육이 톡톡 튀듯
 - [컵을 들거나 글씨를 쓸 때 손이 떨리는 본태성 떨림은 어떻게 살피나요?](essential-tremor-hand-shaking)
 - [밤마다 종아리에 쥐가 나서 깨는 근육 경련은 왜 생기고 무엇을 살피나요?](night-calf-cramp-guide)
 - [얼굴 한쪽 눈가와 입꼬리가 함께 씰룩이는 반측안면경련은 어떻게 살피나요?](hemifacial-spasm-one-side-face-twitching)
-- [커피와 에너지 음료로 버티다 밤에 잠이 안 올 때는 어떻게 하나요?](energy-drink-coffee-cant-sleep-student)
+- [커피 마시고 잠이 안 올 때, 에너지 음료로 버티는 수험생의 오늘 밤](energy-drink-coffee-cant-sleep-student)
 
 ::: faq
 Q: 근육이 씰룩이면 큰 병이 있다는 뜻인가요?
@@ -1093,7 +1093,7 @@ summary: 커피를 줄이려 마음먹은 지 하루 이틀 만에 머리가 무
 ## 함께 읽으면 좋은 글
 
 - [마감을 앞둔 개발자·디자이너가 커피에 기대며 밤을 새울 때 잠은 어떻게 정리하나요?](developer-deadline-caffeine-night-sleep)
-- [커피와 에너지 음료로 버티다 밤에 잠이 안 올 때는 어떻게 하나요?](energy-drink-coffee-cant-sleep-student)
+- [커피 마시고 잠이 안 올 때, 에너지 음료로 버티는 수험생의 오늘 밤](energy-drink-coffee-cant-sleep-student)
 - [두통약을 자주 먹을수록 두통이 더 잦아지는 약물과용 두통은 어떻게 살피나요?](medication-overuse-headache-painkillers)
 - [아침에 눈뜨자마자 머리가 지끈거리는 기상 두통은 무엇 때문이고 어떻게 살피나요?](morning-headache-on-waking-guide)
 - [한약을 먹는 동안 커피나 차는 마셔도 되나요?](coffee-tea-during-herbal-medicine)

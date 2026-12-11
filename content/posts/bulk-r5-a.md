@@ -407,7 +407,7 @@ summary: 밤늦게까지 공부한 날 몸은 피곤한데 잠이 오지 않는 
 ## 함께 읽으면 좋은 글
 
 - [잠들기까지 한 시간 넘게 걸릴 때 한의원에서는 무엇을 먼저 묻나요?](sleep-onset-difficulty)
-- [커피와 에너지 음료로 버티다 밤에 잠이 안 올 때는 어떻게 하나요?](energy-drink-coffee-cant-sleep-student)
+- [커피 마시고 잠이 안 올 때, 에너지 음료로 버티는 수험생의 오늘 밤](energy-drink-coffee-cant-sleep-student)
 - [시험을 앞둔 수험생이 불안으로 가슴이 답답하고 잠을 설칠 때는 어떻게 하나요?](exam-candidate-anxiety-before-test)
 
 ::: faq
@@ -2111,7 +2111,7 @@ summary: 에너지 음료와 커피로 버티며 밤늦게 공부하면 낮의 �
 
 ## 함께 읽으면 좋은 글
 
-- [커피와 에너지 음료로 버티다 밤에 잠이 안 올 때는 어떻게 하나요?](energy-drink-coffee-cant-sleep-student)
+- [커피 마시고 잠이 안 올 때, 에너지 음료로 버티는 수험생의 오늘 밤](energy-drink-coffee-cant-sleep-student)
 - [커피 없이는 하루를 버티기 힘든 카페인 의존은 왜 생기고 어떻게 줄여 가나요?](caffeine-dependence-coffee-daily-reliance)
 - [커피를 끊거나 줄였더니 머리가 지끈거리는 카페인 금단 두통은 왜 생기고 어떻게 넘기나요?](caffeine-withdrawal-headache-cutting-coffee)
 

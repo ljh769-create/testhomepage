@@ -4194,7 +4194,7 @@ summary: 오후 졸음은 전날 잠과 기상 시각, 급한 점심, 오후 늦
 
 ## 함께 읽으면 좋은 글
 
-- [커피와 에너지 음료로 버티다 밤에 잠이 안 올 때는 어떻게 하나요?](energy-drink-coffee-cant-sleep-student)
+- [커피 마시고 잠이 안 올 때, 에너지 음료로 버티는 수험생의 오늘 밤](energy-drink-coffee-cant-sleep-student)
 - [잠과 컨디션을 위해 식사 시간과 목욕부터 바꾸라는 이유는 뭔가요?](meal-time-walk-warm-bath-routine)
 - [피곤함이 오래가면 혈액검사가 필요한가요?](fatigue-check-blood-test-when)
 

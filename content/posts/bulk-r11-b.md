@@ -3897,7 +3897,7 @@ summary: 하루 10시간 넘게 앉아 공부하는 수험생의 허리와 목�
 
 - [오래 공부하는 학생의 책상과 의자는 허리를 위해 어떻게 맞추나요?](study-chair-desk-setup-back)
 - [오래 앉아 공부하거나 일할 때 허리와 골반은 얼마 간격으로 쉬어 주나요?](long-sitting-break-interval-back)
-- [커피와 에너지 음료로 버티다 밤에 잠이 안 올 때는 어떻게 하나요?](energy-drink-coffee-cant-sleep-student)
+- [커피 마시고 잠이 안 올 때, 에너지 음료로 버티는 수험생의 오늘 밤](energy-drink-coffee-cant-sleep-student)
 
 ::: faq
 Q: 공부 시간을 줄이기 어려운데 어떻게 하나요?

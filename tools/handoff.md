@@ -11,6 +11,7 @@
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
 
 ## 최근 끝낸 일
+- 12/12 07시대 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 Sonnet 2(보강·독립 검수), Opus 0): 예약 글 「찬바람을 맞은 아침에 이마와 뒷목이 조이듯 아픈 두통」(cold-wind-morning-headache-forehead-neck) 조사 보강 — ICHD-3 찬 자극·긴장형·약물과용·카페인 금단 기준 대조, 근거 약한 동작(혀 위치·뒷목 감싸기) 완화·삭제. 검수 90 → 필수 1·권장 반영. 빌드·링크 0·final·ad 0·감사 100×4. 관문 닫힘 → 로컬 커밋만. 원장 확인 3건은 auto_state.
 - 12/12 06시대 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 Sonnet 2(보강·독립 검수), Opus 0): 예약 글 「손목 말고 다른 곳의 맥도 보나요?」(pulse-other-sites-besides-wrist) 조사 보강 — 발등 맥 부재 빈도·촉지 한계·ABI·경동맥동 마사지 위험·고전 원문 대조. 검수 82 → 필수 3·권장 반영. 빌드·링크 0·final·ad 0·감사 100×4. 관문 닫힘 → 로컬 커밋만. 원장 확인 3건은 auto_state.
 - 12/12 05:3x 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 Sonnet 2(보강·독립 검수), Opus 0): 부모님 활동 감소 글(parents-moving-less-because-of-pain) 조사 보강 — 낙상 위험 요인 메타분석·낙상 걱정과 활동 제한(한국)·CDC STEADI 선별·USPSTF 2024. 검수 84 → 필수 3·권장 반영. 빌드·링크 0·final·ad 0·감사 100×4. 관문 닫힘 → 로컬 커밋만. 원장 확인은 auto_state.
 - 12/12 02:5x 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 Sonnet 2(보강·독립 검수, 차례로), Opus 0): 12/16 공개 예정 연말 휴가 수면 글(year-end-leave-days-sleep-schedule-drift) 조사 보강 — 사회적 시차·아침빛·보충잠 한계·멜라토닌 국내 지위. 검수 82 → 필수 2·권장 반영(재검수 없음). 빌드·링크 0·final·ad 0·감사 100×4. 관문 닫힘 → 로컬 커밋만. 원장 확인 1건은 auto_state.

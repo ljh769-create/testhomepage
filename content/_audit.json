@@ -4986,7 +4986,7 @@
  },
  {
   "tag": "진단",
-  "time": "2026-12-11 13:08",
+  "time": "2026-12-11 16:11",
   "base": "https://gooddreamclinic.com",
   "home_status": 200,
   "result": {
@@ -5204,7 +5204,7 @@
     {
      "name": "sitemap.xml 있음",
      "status": "ok",
-     "why": "주소 1328개"
+     "why": "주소 1329개"
     },
     {
      "name": "sitemap lastmod",
@@ -5506,7 +5506,7 @@
     {
      "name": "sitemap.xml 있음",
      "status": "ok",
-     "why": "주소 1328개"
+     "why": "주소 1329개"
     },
     {
      "name": "sitemap lastmod",

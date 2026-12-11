@@ -520,7 +520,7 @@ summary: 월경 전 며칠 동안 예민해지고 붓고 가슴이 아프다면 
 ## 함께 읽으면 좋은 글
 
 - [생리 전 증후군(PMS)으로 생리 일주일 전마다 몸과 마음이 흔들릴 때는 무엇을 살피나요?](premenstrual-syndrome-pms)
-- [생리 전만 되면 식욕이 폭발하고 단 음식이 당길 때는 무엇을 살피나요?](premenstrual-cravings-sweet-binge-guide)
+- [생리 일주일 전 식욕이 폭발하거나 뚝 떨어질 때는 무엇을 살피나요?](premenstrual-cravings-sweet-binge-guide)
 
 매달 찾아오는 며칠을 혼자 견디고 계셨다면, 그것만으로도 충분히 애쓰신 거예요. 오시면 같이 달력부터 펼쳐 봐요. 궁금한 건 그냥 편하게 물어보세요.
 

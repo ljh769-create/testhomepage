@@ -164,7 +164,7 @@ summary: 생리 전 일주일마다 예민해지고 짜증이 는다면 증상�
 ## 함께 읽으면 좋은 글
 
 - [생리 전 증후군(PMS)으로 생리 일주일 전마다 몸과 마음이 흔들릴 때는 무엇을 살피나요?](../women/premenstrual-syndrome-pms.html)
-- [생리 전만 되면 식욕이 폭발하고 단 음식이 당길 때는 무엇을 살피나요?](../women/premenstrual-cravings-sweet-binge-guide.html)
+- [생리 일주일 전 식욕이 폭발하거나 뚝 떨어질 때는 무엇을 살피나요?](../women/premenstrual-cravings-sweet-binge-guide.html)
 - [생리 전마다 가슴이 붓고 아픈 유방통은 어떻게 살피고, 언제 검사를 받아야 하나요?](../women/cyclic-breast-pain-before-period.html)
 
 ::: faq

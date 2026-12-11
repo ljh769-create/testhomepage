@@ -11,7 +11,7 @@
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
 
 ## 최근 끝낸 일
-- 12/11 23:57 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 Sonnet 2(보강·독립 검수, 차례로), Opus 0): 성욕 저하 글(low-libido-decreased-desire, 대사 묶음 중 미보강분) 조사 보강. 독립 검수 85점(88 미만) → 필수 5·권장 2 반영(재검수 없음, 위험 신호는 흔한 증상 단독 응급 안내가 안 되게 수정). 빌드·링크 0·final·ad 0·감사 100×4·본문 그림 4장 유지. 관문 닫힘 → 로컬 커밋만. 원장 확인 2건은 auto_state. naver-blog cham_sr 커피 글은 다른 창 것이라 커밋 안 함. 참고: 상위 노출·조회 글은 한 바퀴 보강 끝, 대사 묶음 남은 미보강은 premature-ejaculation-guide.
+- 12/11 23:57 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 Sonnet 2(보강·독립 검수, 차례로), Opus 0): 성욕 저하 글(low-libido-decreased-desire, 대사 묶음 중 미보강분) 조사 보강. 독립 검수 85점(88 미만) → 필수 5·권장 2 반영 → 재검수 91 PASS(위험 신호는 흔한 증상 단독 응급 안내가 안 되게 수정). 빌드·링크 0·final·ad 0·감사 100×4·본문 그림 4장 유지. 관문 닫힘 → 로컬 커밋만. 원장 확인 2건은 auto_state. naver-blog cham_sr 커피 글은 다른 창 것이라 커밋 안 함. 참고: 상위 노출·조회 글은 한 바퀴 보강 끝, 대사 묶음 남은 미보강은 premature-ejaculation-guide.
 - 12/11 23:4x 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 Sonnet 2(보강·독립 검수, 차례로), Opus 0): 사암침 페이지(acupuncture.html, '사암침' 24위)에 이름 유래·오수혈·'침을 몇 곳에 놓나' 추가. 독립 검수 82점 → 필수 3·권장 2 반영(재검수 없음). 빌드·링크 0·final·ad 0·감사 100×4. 관문 닫힘 → 로컬 커밋만. naver-blog cham_sr 커피 글은 다른 창 것이라 커밋 안 함.
 - 12/11 23:28 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 Sonnet 2(보강·독립 검수, 차례로), Opus 0): 진맥 안내 글(pulse-diagnosis-what-is-it, 구글 8.7위)에 원장 녹음·승인 원고 설명 보강, 독립 검수 85점 → 필수 3건 반영(재검수 없음). 빌드·링크 0·final·ad 0·감사 100×4. 관문 닫힘 → 로컬 커밋만. 원장 확인 3건(맥 열두 칸 풀이, 다른 원장 진료 때 재진맥 운영, 한쪽 맥 약할 때 안내)은 content/research/ref/ 메모. naver-blog cham_sr 커피 글은 다른 창 것이라 커밋 안 함.
 - 12/11 23:3x 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 Sonnet 2(보강·독립 검수, 차례로), Opus 0): 혀 치흔 글(tongue-teeth-marks-cracks-meaning) 조사 보강, 독립 검수 91 PASS, 빌드·링크 0·final·ad 0·감사 100×4 + 저녁 자체평가 운영일지 기록. 관문 닫힘 → 로컬 커밋만. naver-blog 의 cham_sr 커피 글 변경은 다른 창 것이라 커밋 안 함.

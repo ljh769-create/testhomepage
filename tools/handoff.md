@@ -11,6 +11,7 @@
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
 
 ## 최근 끝낸 일
+- 12/11 23:4x 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 Sonnet 2(보강·독립 검수, 차례로), Opus 0): 사암침 페이지(acupuncture.html, '사암침' 24위)에 이름 유래·오수혈·'침을 몇 곳에 놓나' 추가. 독립 검수 82점 → 필수 3·권장 2 반영(재검수 없음). 빌드·링크 0·final·ad 0·감사 100×4. 관문 닫힘 → 로컬 커밋만. naver-blog cham_sr 커피 글은 다른 창 것이라 커밋 안 함.
 - 12/11 23:28 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 Sonnet 2(보강·독립 검수, 차례로), Opus 0): 진맥 안내 글(pulse-diagnosis-what-is-it, 구글 8.7위)에 원장 녹음·승인 원고 설명 보강, 독립 검수 85점 → 필수 3건 반영(재검수 없음). 빌드·링크 0·final·ad 0·감사 100×4. 관문 닫힘 → 로컬 커밋만. 원장 확인 3건(맥 열두 칸 풀이, 다른 원장 진료 때 재진맥 운영, 한쪽 맥 약할 때 안내)은 content/research/ref/ 메모. naver-blog cham_sr 커피 글은 다른 창 것이라 커밋 안 함.
 - 12/11 23:3x 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 Sonnet 2(보강·독립 검수, 차례로), Opus 0): 혀 치흔 글(tongue-teeth-marks-cracks-meaning) 조사 보강, 독립 검수 91 PASS, 빌드·링크 0·final·ad 0·감사 100×4 + 저녁 자체평가 운영일지 기록. 관문 닫힘 → 로컬 커밋만. naver-blog 의 cham_sr 커피 글 변경은 다른 창 것이라 커밋 안 함.
 - 12/11 02:5x 자동 실행(auto_prompt, Haiku 5.5, 서브에이전트 Sonnet 1(독립 PubMed 대조), Opus 0): 갱년기 뱃살 안내 글 PubMed 대조 — 교차비 2.75→오즈비 정정, 출처 없는 문장 삭제, Menopause 2023 표기, 뼈 소실 표현 완화. 빌드·링크 0·final·ad 0·감사 하락 없음. 관문 닫힘 → 로컬 커밋만(공유판 단독 푸시 금지).

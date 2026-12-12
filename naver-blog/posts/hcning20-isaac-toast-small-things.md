@@ -4,7 +4,7 @@ tags: [작은태도, 작은정성, 이삭토스트, 알바생, 작은일에충�
 blog: hcning20
 category: 진료실 이야기
 grade: premium-plus
-review: pending
+review: pass
 ---
 ![토스트를 건네는 두 손 (삽화)](01.jpg)
 

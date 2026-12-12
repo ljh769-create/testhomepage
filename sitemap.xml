@@ -30,7 +30,7 @@
   <url><loc>https://gooddreamclinic.com/privacy.html</loc><lastmod>2026-12-13</lastmod><priority>0.3</priority></url>
   <url><loc>https://gooddreamclinic.com/terms.html</loc><lastmod>2026-12-13</lastmod><priority>0.3</priority></url>
   <url><loc>https://gooddreamclinic.com/guide/index.html</loc><lastmod>2026-12-13</lastmod><priority>0.9</priority></url>
-  <url><loc>https://gooddreamclinic.com/guide/insomnia/index.html</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
+  <url><loc>https://gooddreamclinic.com/guide/insomnia/index.html</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
   <url><loc>https://gooddreamclinic.com/guide/metabolic/index.html</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
   <url><loc>https://gooddreamclinic.com/guide/pain/index.html</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
   <url><loc>https://gooddreamclinic.com/guide/shockwave/index.html</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
@@ -49,6 +49,7 @@
   <url><loc>https://gooddreamclinic.com/guide/diagnosis/index.html</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
   <url><loc>https://gooddreamclinic.com/guide/local/index.html</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
   <url><loc>https://gooddreamclinic.com/guide/diagnosis/pulse-before-herbal-prescription.html</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://gooddreamclinic.com/guide/diagnosis/pulse-before-after-acupuncture.html</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
   <url><loc>https://gooddreamclinic.com/guide/respiratory/year-end-gathering-smoky-room-throat.html</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
   <url><loc>https://gooddreamclinic.com/guide/shockwave/shockwave-stronger-is-not-better.html</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
   <url><loc>https://gooddreamclinic.com/guide/diagnosis/pulse-fast-weak-meaning.html</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
@@ -391,7 +392,7 @@
   <url><loc>https://gooddreamclinic.com/guide/pain/shoulder-impingement-rotator-cuff.html</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
   <url><loc>https://gooddreamclinic.com/guide/shockwave/shockwave-sitting-bone-hamstring-pain.html</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
   <url><loc>https://gooddreamclinic.com/guide/shockwave/shockwave-shoulder-calcific-tendinitis.html</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
-  <url><loc>https://gooddreamclinic.com/guide/shockwave/shockwave-rotator-cuff-long-shoulder-pain.html</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
+  <url><loc>https://gooddreamclinic.com/guide/shockwave/shockwave-rotator-cuff-long-shoulder-pain.html</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
   <url><loc>https://gooddreamclinic.com/guide/shockwave/shockwave-inner-knee-below-pes-anserine.html</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
   <url><loc>https://gooddreamclinic.com/guide/shockwave/shockwave-elbow-outer-inner-grip-pain.html</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
   <url><loc>https://gooddreamclinic.com/guide/shockwave/shockwave-achilles-tendon-morning-stiff.html</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
@@ -1329,7 +1330,7 @@
   <url><loc>https://gooddreamclinic.com/guide/digestion/bloating-after-meals.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
   <url><loc>https://gooddreamclinic.com/guide/metabolic/binge-eating-urge.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
   <url><loc>https://gooddreamclinic.com/guide/insomnia/before-sleep-reading.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
-  <url><loc>https://gooddreamclinic.com/guide/insomnia/bath-before-sleep.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
+  <url><loc>https://gooddreamclinic.com/guide/insomnia/bath-before-sleep.html</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
   <url><loc>https://gooddreamclinic.com/guide/insomnia/after-exam-rhythm-reset.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
   <url><loc>https://gooddreamclinic.com/guide/accident/accident-neck-back-pain.html</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
   <url><loc>https://gooddreamclinic.com/guide/accident/accident-insurance-treatment-flow.html</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>

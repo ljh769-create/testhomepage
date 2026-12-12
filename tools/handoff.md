@@ -11,6 +11,7 @@
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
 
 ## 최근 끝낸 일
+- 12/13 01시대 2차 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 Sonnet 1(독립 검수), Opus 0): 「아킬레스건·종아리 충격파」(shockwave-achilles-calf, 예정 글 drip 455번째) 조사 보강 — AAOS·NHS(근육 긴장·DVT)·Fields 2016·Rompe 2007·2008·2009·Mani-Babu·2023 네트워크 분석·Silbernagel 2011 대조, 근거 없는 문장·진료 서술 삭제·완화, 안내 그림 글자 맞춤. 검수 76 → 필수 8 반영. 빌드·링크0·ad0. site_audit --local 에서 AEO 96(원인 설명 구역 9/10, 이 글은 예정 글이라 무관) → 푸시 전 확인 필요. 관문 닫힘 → 로컬 커밋만. 원장 확인은 auto_state.
 - 12/13 01시대 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 Sonnet 2(조사·수정 1, 독립 검수 1), Opus 0): 「아킬레스건 아침 뻣뻣함·충격파」(shockwave-achilles-tendon-morning-stiff) 조사 보강 — Rompe 시험 3편·체계적 검토·AAOS·NHS·퀴놀론·전문가 합의 대조, 근거 없는 문장·진료 서술 삭제·완화, 안내 그림 글자 맞춤. 검수 81 → 필수 3·권장 반영. 빌드·링크0·ad0·본문 그림 4장 유지. 관문 닫힘 → 로컬 커밋만. 다음 후보: 이웃 글 shockwave-achilles-calf 정합. 원장 확인은 auto_state.
 - 12/13 00시대 2차 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 Sonnet 2(조사·수정 1, 독립 검수 1), Opus 0): 「어깨 석회성 건염 충격파」(shockwave-shoulder-calcific-tendinitis, 조사 메모 없던 충격파 핵심 글) 조사 보강 — JAMA 2003·코크란 2020·KALK BMJ 2023·네덜란드 지침 2026·NHS 대조, 연구 현황·주사·바늘·수술·침 근거 구역 추가, 근거 없는 문장 삭제·완화, 안내 그림 글자 맞춤. 검수 88 → 필수 2 반영. 빌드·링크0·ad0·본문 그림 4장 유지. 관문 닫힘 → 로컬 커밋만. 원장 확인은 auto_state.
 - 12/12 23시대 2차 자동 실행(auto_prompt, Sonnet 5.5, 서브에이전트 Sonnet 2(조사·수정 1, 독립 검수 1), Opus 0): 「팔꿈치 바깥쪽·안쪽 충격파」(shockwave-elbow-outer-inner-grip-pain, 조사 메모 없던 충격파 핵심 글) 조사 보강 — 코크란·Lancet 2002·BMJ 2006·JAMA 2013·NHS·AAOS 대조, 근거 구역 추가, 근거 없는 문장·진료 서술 삭제·완화, 안내 그림 글자 맞춤. 검수 89 → 필수 3 반영. 빌드·링크0·ad0·감사100×4. 관문 닫힘 → 로컬 커밋만. 원장 확인은 auto_state. (다른 창의 cham_sr-coffee 블로그 파일은 건드리지 않음)

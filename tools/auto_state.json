@@ -1,6 +1,6 @@
 {
- "last_run": "2026-12-12 12:xx",
- "last_task": "하품 글(frequent-yawning-guide) 조사 보강",
+ "last_run": "2026-12-12 11시대",
+ "last_task": "운동 뒤 소변 색 글(exercise-dark-urine-check) 조사 보강",
  "last_note": "12/12 exercise-intensity-during-treatment 조사 보강(검수 86→필수 2 반영). 두개천골추나 글은 11/28 원장님 지시로 draft 라 보강 되돌림",
  "days": {
   "2026-12-05": {
@@ -2978,9 +2978,7 @@
   },
   "exercise-dark-urine-check": {
    "count": 1,
-   "dates": [
-    "2026-12-02"
-   ]
+   "date": "2026-12-12"
   },
   "prediabetes-blood-sugar": {
    "count": 2,

@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-13 22시대(2)",
- "last_task": "12/13 22시대 구두 앞발 화끈거림 글(year-end-dress-shoes-standing-forefoot-burning) 조사 보강",
- "last_note": "뒷자리 탑승 사고 글(accident-passenger-back-seat) 조사 보강, 독립 검수 인용 84·안전 78·광고사실 86·말투 82 → 필수 6 반영. 원장님 확인: clinic 상자 진료 순서(맥→경위), 한약은 근거 확인 못 함 서술. 관문 닫힘 → 커밋만.",
+ "last_run": "2026-12-13 22시대(3)",
+ "last_task": "12/13 22시대(3) 발목 골절 깁스 해제 뒤 재활 글(ankle-fracture-rehab-after-cast) 조사 보강",
+ "last_note": "ankle-fracture-rehab-after-cast(bulk-disease-ae.md, 서치콘솔 「발목 골절 깁스」 노출) 조사 보강 — Cochrane 2024·Lin 2008·AAOS·NHS·MSD 대조, 근거 없는 기전·생활 요령 삭제, 재활 단계·상황별 예시·근거 구역 추가. 독립 검수 인용 86·안전 76·광고사실 85·말투 86 → 필수 4(붓기 응급 모순·NHS 인용 조건·한 발 서기 허락 조건·초음파 뼈 서술) 반영. 원장님 확인: 골절·수술 뒤 침·부항·추나 범위, 깁스 해제 뒤 직접 재활 안내 여부, 8/20 강연 일반화. 남은 권장: Cochrane 한계 한 줄·금속 부위 서술 완화·자매 글(wrist-fracture-rehab-after-cast) 문장 겹침·응급 안내 반복 정리.",
  "days": {
   "2026-12-05": {
    "A": "확인(00:1x) - 홈 200. 12/05 첫 글(leftover-herbal-pouches-share-or-take-later)은 로컬 빌드에 있고 라이브는 아직 404(06:00 매일 빌드 또는 02:20 뒤 배포 때 공개). 06시 이후 다시 확인할 것",
@@ -4062,6 +4062,10 @@
   "accident-passenger-back-seat": {
    "count": 1,
    "date": "2026-12-13"
+  },
+  "ankle-fracture-rehab-after-cast": {
+   "count": 1,
+   "date": "2026-12-13"
   }
  },
  "원장님 확인(12/12 이석증 글)": "한의원에서 이석 정복 수기를 직접 하는지, 비타민 D 수치 확인을 병원 검사로 안내해도 되는지(원내 혈액 검사 목록에 없음)",
@@ -4654,5 +4658,6 @@
  "보강 19시대(5)": "12/13 19시대(5) 자동 실행(Sonnet 5.5, 서브에이전트 Sonnet 2(조사·수정 1, 독립 검수 1), Opus 0): Magnific 권한 이번에도 거부(magnific_start 1회 확인) → 블로그 ②③ 삽화·예약은 권한 있는 창에서. 예정 글(drip 891번째) 「교통사고 뒤 가슴이 아픈 것은 안전벨트 때문일까요?」(accident-seatbelt-chest-pain, bulk-r2-e.md, 조사 메모 없던 글) 조사 보강 — 머크(엑스레이 갈비뼈 골절 약 50%)·NHS·메드라인플러스·서울아산병원·EAST 2012·Park 2012(한국 응급실 453명)·Heindel 2022·Odell·침 시험(Liu·Ho)·늑연골염·늑간신경통 초록 대조, 풍선·고리 비유·좌석별 아픈 부위 단정·생활 요령 삭제, 병원 먼저 확인할 때·벨트 자국·경과·침 근거 구역 추가, 안내 그림 글자 맞춤. 독립 검수 인용 88·안전 88·광고사실 91·말투 70 → 필수 5(출처 없는 '한 시간에 한 번'·미국 기준 문장·반복 맺음·줄바꿈·틀 문장)·권장 일부 반영, 재검수 생략. 빌드·링크0·final0·ad0·감사100×4. 커밋(미푸시, 관문 닫힘 — 다음 실행이 푸시). 원장 확인 4항목(풍선 비유 원문·초기 내원 간격·가슴 보호대·추나 부위)은 조사 메모·auto_state. 남은 권장: 길이 약 8,400자(심장 문단·Heindel·늑간신경통 줄이기)·문헌 요약체('NHS는…' 반복, 출처를 문장 끝으로)·'레이저 침' 서술 확인·조사 메모 출처표에 Pourmand 2024 추가. 이웃 글 어긋남: accident-passenger-back-seat·accident-older-parent-passenger-says-fine-family-watch(좌석별·긴장 호르몬 기전), cough-rib-side-pain(베개·깊은 숨 겹침 대조).",
  "원장님 확인(12/13 안전벨트 글)": "accident-seatbelt-chest-pain: ① 삭제한 풍선·위기 모드 비유가 원장님 말씀이었는지 ② 초기 내원 간격 안내를 실제로 하시는지 ③ 가슴 보호대 사용·갈비뼈 앞쪽 추나 여부 ④ 한의원 구역 진료 흐름 문장이 실제 진료와 맞는지(조사 메모 ref/accident-seatbelt-chest-pain.md)",
  "원장님 확인(12/13 수면·관절통 글)": "poor-sleep-and-joint-pain: 도입 '잠이 보약' 문장, NICE 침 비권고 문단을 둘지, 첫 진료 흐름 서술, 해요체 통일",
- "원장님 확인(12/13 물·근력 확인 글)": "drink-water-before-muscle-check: ① 티로에 '물 드시고 다시 검사' 장면 7건+(2025-12-05~2026-04-11) — 홈페이지에 두는 수위(글은 '연구로 확인된 방법 아님, 그날 조건 참고'까지) ② 원장님은 '뻣뻣하게 나온다'고 하시는데 글은 방향 미기재 ③ '이 확인 하나로 병명을 정하지 않는다' 서술 ④ 응용근신경학 인용이 원장님 검사와 같은 계열로 읽히는지 ⑤ 공복 문답·'가볍게 식사하고 오시길' 미확인. 조사 메모 content/research/ref/drink-water-before-muscle-check.md. 이웃 글 어긋남: chuna-before-meal-timing(물 한 잔 뒤 재확인), night-calf-cramp-guide·night-leg-cramps·older-adult-night-leg-cramps(쥐·물 단정), chronic-constipation, exercise-dark-urine-check, older-adult-constipation-guide(수분 1.5~2L 숫자)."
+ "원장님 확인(12/13 물·근력 확인 글)": "drink-water-before-muscle-check: ① 티로에 '물 드시고 다시 검사' 장면 7건+(2025-12-05~2026-04-11) — 홈페이지에 두는 수위(글은 '연구로 확인된 방법 아님, 그날 조건 참고'까지) ② 원장님은 '뻣뻣하게 나온다'고 하시는데 글은 방향 미기재 ③ '이 확인 하나로 병명을 정하지 않는다' 서술 ④ 응용근신경학 인용이 원장님 검사와 같은 계열로 읽히는지 ⑤ 공복 문답·'가볍게 식사하고 오시길' 미확인. 조사 메모 content/research/ref/drink-water-before-muscle-check.md. 이웃 글 어긋남: chuna-before-meal-timing(물 한 잔 뒤 재확인), night-calf-cramp-guide·night-leg-cramps·older-adult-night-leg-cramps(쥐·물 단정), chronic-constipation, exercise-dark-urine-check, older-adult-constipation-guide(수분 1.5~2L 숫자).",
+ "원장님 확인(12/13 발목 골절 글)": "ankle-fracture-rehab-after-cast: ① 골절·수술 뒤 환자에게 침·부항·추나를 하는 범위(글은 수술 상처·금속 자리는 피한다까지만) ② 깁스 해제 뒤 직접 하시는 재활 안내가 있는지(있으면 진료실 단락 추가) ③ 8/20 강연(골절보다 안 움직여 약해지는 것이 걱정)을 어르신 예시로 일반화한 것. 조사 메모 content/research/ref/ankle-fracture-rehab-after-cast.md"
 }

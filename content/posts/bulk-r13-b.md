@@ -1588,6 +1588,7 @@ summary: 한의원 예약에 10분 안팎 늦을 것 같다면 출발 전이나 
 - [한의원 예약은 네이버 예약과 전화 중 어떻게 하면 되나요?](../first-visit/booking-naver-phone-kakao.html)
 - [저녁 진료 시간에 처음 방문하려면 어떻게 준비하면 되나요?](../first-visit/evening-visit-preparation.html)
 - [뛰어서 도착했는데 바로 진맥을 해도 괜찮나요?](../diagnosis/diagnosis-pulse-after-hurrying-rest-first.html)
+- [예약 시간에 늦거나 일정을 바꿔야 할 때는 어떻게 하나요?](../first-visit/late-or-reschedule-appointment.html)
 
 ::: faq
 Q: 몇 분까지 기다려 주나요?

@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-13 22시대(3)",
- "last_task": "12/13 22시대(3) 발목 골절 깁스 해제 뒤 재활 글(ankle-fracture-rehab-after-cast) 조사 보강",
- "last_note": "ankle-fracture-rehab-after-cast(bulk-disease-ae.md, 서치콘솔 「발목 골절 깁스」 노출) 조사 보강 — Cochrane 2024·Lin 2008·AAOS·NHS·MSD 대조, 근거 없는 기전·생활 요령 삭제, 재활 단계·상황별 예시·근거 구역 추가. 독립 검수 인용 86·안전 76·광고사실 85·말투 86 → 필수 4(붓기 응급 모순·NHS 인용 조건·한 발 서기 허락 조건·초음파 뼈 서술) 반영. 원장님 확인: 골절·수술 뒤 침·부항·추나 범위, 깁스 해제 뒤 직접 재활 안내 여부, 8/20 강연 일반화. 남은 권장: Cochrane 한계 한 줄·금속 부위 서술 완화·자매 글(wrist-fracture-rehab-after-cast) 문장 겹침·응급 안내 반복 정리.",
+ "last_run": "2026-12-13 23시대",
+ "last_task": "12/13 23시대 손 습진 글(hand-eczema-frequent-washing) 조사 보강",
+ "last_note": "hand-eczema-frequent-washing(bulk-r11-a.md, 서치콘솔 「손가락 따가움」 노출·조사 메모 없던 글) 조사 보강 — Cochrane 2019·2018·대한 합의 지침 2020·독일 S2k 2026·메타분석·NHS·HSE·서울아산병원 대조, '벽돌과 시멘트' 기전·'2주 관찰'·밤 면장갑·알코올 소독제 '건조' 단정 삭제, 물접촉 기준·감별(한포진·곰팡이·건선·옴)·피부과 확인·처방 연고 안내·근거 구역 추가, 한의 치료 근거 없음 명시, 안내 그림 맞춤. 독립 검수 인용 84·안전 82·광고사실 74·말투 76 → 필수 6(만성 기준 '두 번 이상'·첩포검사 범위, 위험 신호 분리·그림 일치, 침·한약 제공처럼 읽히는 문장, 근거 탐색 범위 과장, 출처 귀속 4곳, 손 사진 비교 서술) 반영. 빌드·링크0·final0·ad0·감사 하락 없음. 로컬 커밋만(관문 닫힘). 남은 권장: 이웃 글 hand-eczema-washing(bulk-r2-e.md)·hand-eczema-housework-dermatitis(bulk-disease-n.md)에 근거 없는 문장이 남아 이 글과 모순(알코올 소독제 '건조', 밤 면장갑, 뜨거운 물 기름막, 침·약침·한약·부항·전자뜸 서술) — 다음에 한 편씩 보강. 응급·피부과 확인 기준 반복, '~는 …해요' 출처 서술 틀 단조로움, 본문 약 7,700자(줄이려면 상황별 예시·일상 구역부터).",
  "days": {
   "2026-12-05": {
    "A": "확인(00:1x) - 홈 200. 12/05 첫 글(leftover-herbal-pouches-share-or-take-later)은 로컬 빌드에 있고 라이브는 아직 404(06:00 매일 빌드 또는 02:20 뒤 배포 때 공개). 06시 이후 다시 확인할 것",
@@ -4066,6 +4066,10 @@
   "ankle-fracture-rehab-after-cast": {
    "count": 1,
    "date": "2026-12-13"
+  },
+  "hand-eczema-frequent-washing": {
+   "count": 1,
+   "date": "2026-12-13"
   }
  },
  "원장님 확인(12/12 이석증 글)": "한의원에서 이석 정복 수기를 직접 하는지, 비타민 D 수치 확인을 병원 검사로 안내해도 되는지(원내 혈액 검사 목록에 없음)",
@@ -4659,5 +4663,6 @@
  "원장님 확인(12/13 안전벨트 글)": "accident-seatbelt-chest-pain: ① 삭제한 풍선·위기 모드 비유가 원장님 말씀이었는지 ② 초기 내원 간격 안내를 실제로 하시는지 ③ 가슴 보호대 사용·갈비뼈 앞쪽 추나 여부 ④ 한의원 구역 진료 흐름 문장이 실제 진료와 맞는지(조사 메모 ref/accident-seatbelt-chest-pain.md)",
  "원장님 확인(12/13 수면·관절통 글)": "poor-sleep-and-joint-pain: 도입 '잠이 보약' 문장, NICE 침 비권고 문단을 둘지, 첫 진료 흐름 서술, 해요체 통일",
  "원장님 확인(12/13 물·근력 확인 글)": "drink-water-before-muscle-check: ① 티로에 '물 드시고 다시 검사' 장면 7건+(2025-12-05~2026-04-11) — 홈페이지에 두는 수위(글은 '연구로 확인된 방법 아님, 그날 조건 참고'까지) ② 원장님은 '뻣뻣하게 나온다'고 하시는데 글은 방향 미기재 ③ '이 확인 하나로 병명을 정하지 않는다' 서술 ④ 응용근신경학 인용이 원장님 검사와 같은 계열로 읽히는지 ⑤ 공복 문답·'가볍게 식사하고 오시길' 미확인. 조사 메모 content/research/ref/drink-water-before-muscle-check.md. 이웃 글 어긋남: chuna-before-meal-timing(물 한 잔 뒤 재확인), night-calf-cramp-guide·night-leg-cramps·older-adult-night-leg-cramps(쥐·물 단정), chronic-constipation, exercise-dark-urine-check, older-adult-constipation-guide(수분 1.5~2L 숫자).",
- "원장님 확인(12/13 발목 골절 글)": "ankle-fracture-rehab-after-cast: ① 골절·수술 뒤 환자에게 침·부항·추나를 하는 범위(글은 수술 상처·금속 자리는 피한다까지만) ② 깁스 해제 뒤 직접 하시는 재활 안내가 있는지(있으면 진료실 단락 추가) ③ 8/20 강연(골절보다 안 움직여 약해지는 것이 걱정)을 어르신 예시로 일반화한 것. 조사 메모 content/research/ref/ankle-fracture-rehab-after-cast.md"
+ "원장님 확인(12/13 발목 골절 글)": "ankle-fracture-rehab-after-cast: ① 골절·수술 뒤 환자에게 침·부항·추나를 하는 범위(글은 수술 상처·금속 자리는 피한다까지만) ② 깁스 해제 뒤 직접 하시는 재활 안내가 있는지(있으면 진료실 단락 추가) ③ 8/20 강연(골절보다 안 움직여 약해지는 것이 걱정)을 어르신 예시로 일반화한 것. 조사 메모 content/research/ref/ankle-fracture-rehab-after-cast.md",
+ "원장님 확인(12/13 손 습진 글)": "hand-eczema-frequent-washing: ① 손 습진에 침·한약·부항·전자뜸을 쓰시는지와 범위(이웃 글 housework 는 쓰는 것처럼, 이 글은 근거 없다고 써 사이트 안에서 충돌) ② 「한의 치료는 근거가 더 적어요…제가 확인하지 못했어요」 1인칭 표현이 입장과 맞는지 ③ 손 사진을 가져오면 함께 보는 진료 서술(재진 비교)이 실제와 맞는지 ④ 진물·한쪽 손만 심함·물집 반복이면 피부과 먼저 권하는 안내 ⑤ 처방 연고 확인·임의 중단 말리기를 평소대로 하시는지"
 }

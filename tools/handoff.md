@@ -9,6 +9,7 @@
 **배포 규칙(원장님 지시 2026-11-26 09:17):** 커밋은 그때그때, **푸시(=배포)는 3시간마다** — `python3 tools/push_gate.py check` 가 0일 때만 푸시하고 `done` 기록. 이 공유판만 바꾼 커밋은 배포가 안 되므로 바로 푸시(다른 파일 섞지 말 것). 자세한 것은 auto_prompt.md 4-000.
 
 ## 지금 하는 일 (누가 · 무엇 · 건드리는 파일 · 시작 시각)
+- 12/14 21시대 자동 실행(맥미니, Sonnet): 예정 글(drip 406번째) shockwave-shoulder-calcific(어깨 석회성 건염 초음파·체외충격파, content/posts/bulk-devices.md 안 해당 글 + images/info/post-shockwave-shoulder-calcific.svg + content/body-images.json) 조사 보강 — 이 글들만 건드림. (21:1x 시작)
 
 ## 최근 끝낸 일
 - 12/14 20시대(2) 자동 실행(Sonnet 5.5, 서브에이전트 Sonnet 2(조사·수정 1, 독립 검수 1), Opus 0): Magnific 이번에도 권한 거부 → 블로그 ②③ 삽화·예약은 권한 있는 창에서(12/15 12:00 dream7510 기한 임박). 예정 글(drip 405번째) 「한 해를 돌아보며 몸이 보낸 신호를 점검하려면 무엇을 적어 보면 좋을까요?」(year-end-body-signals-checklist-review, bulk-r7-a.md) 조사 보강 — Stone·Broderick·Redelmeier·Miller·Lauderdale(증상 회상 연구)·Kollias·Ockene·Tseng·DelRosso(계절 변동)·국민건강보험공단 검진 안내·복지부 고시 별표 4·NICE CG150·Tam·Alsalem(복용 약 목록)·Lally·James·Frattaroli·Nolen-Hoeksema 초록·원문 대조. 가상 사례·확인 안 된 진료 순서·계절별 증상 단정·'의지' 인과 삭제, 합쇼체 통일, 확인된 것/아직 확실하지 않은 것 절·계절·검진 판정·복용 약 절 추가, 소제목 1개 변경(body-images 앵커 맞춤)·안내 그림 글자 맞춤. 독립 검수 인용86·안전94·광고사실88·말투80 → 필수 5(당화혈색소 대상 명시·검진 판정 구분·James 근거 제한적·Stone 2003 비약·'의지' 삭제)·선택 반영, 재검수 생략. 빌드·링크0·final0·ad0·로컬 감사 100 하락 없음, 푸시 관문 닫힘(커밋만). 원장님 확인 4건은 auto_state '원장님 확인(12/14 연말 몸 신호 점검 글)'. 다음: 406번째(drip 405 다음, 보강 안 된 글).

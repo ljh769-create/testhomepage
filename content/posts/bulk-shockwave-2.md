@@ -1,5 +1,5 @@
 ---
-title: 오십견(동결견)에도 체외충격파를 하나요? 시기에 따라 다르게 보는 이유
+title: 오십견(동결견)에도 체외충격파를 하나요? 시기에 따라 어떻게 다르게 보나요?
 category: shockwave
 slug: shockwave-frozen-shoulder-by-stage
 date: 2026-11-30

@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-14 10시대(3)",
- "last_task": "12/14 예정 글 381번째 seoljin-back-papillae-tiredness 조사 보강(성곽유두 해부·혀편도 역류 연구·NIDCR 2주·MSD 피로·설진 피로 연구 한계 대조, 독립 검수 인용84·안전83·광고사실91·말투80 → 필수 3 반영·재검수 생략)",
- "last_note": "근거 없는 스트레스→돌기 인과 암시와 원장님 미확인 진료 방식 단정 삭제, 혀 부종·약 임의 중단 금지 안내 추가, 연구 인용 정정. 권장: 목록 62줄·소제목 22개 줄이기, FAQ 5→4, 고령·새 두통 신호 한 줄. 원장님 확인 필요 항목은 content/research/ref/seoljin-back-papillae-tiredness.md. 빌드·링크0·ad0·감사 하락 없음. 로컬 커밋만.",
+ "last_run": "2026-12-14 12시대",
+ "last_task": "12/14 예정 글 385번째 seoljin-chest-tightness-heart-check-first 조사 보강(독립 검수 인용88·안전83·광고사실91·말투82 → 필수 7 반영)",
+ "last_note": "빌드·링크0·ad0·감사 하락 없음. 로컬 커밋만. 다음: 386번째 seoljin-how-results-explained.",
  "days": {
   "2026-12-05": {
    "A": "확인(00:1x) - 홈 200. 12/05 첫 글(leftover-herbal-pouches-share-or-take-later)은 로컬 빌드에 있고 라이브는 아직 404(06:00 매일 빌드 또는 02:20 뒤 배포 때 공개). 06시 이후 다시 확인할 것",

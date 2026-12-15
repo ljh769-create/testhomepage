@@ -12,7 +12,7 @@
 <circle cx="484" cy="242" r="15" fill="#38608F"/>
 <text x="484" y="248" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle"><tspan x="484" dy="0">1</tspan></text>
 <text x="508" y="238" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="800" fill="#1F3552" text-anchor="start"><tspan x="508" dy="0">잠이 얕은 까닭</tspan></text>
-<text x="508" y="260" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="13" font-weight="400" fill="#4A5D75" text-anchor="start"><tspan x="508" dy="0">술기운 빠지면 얕아져요</tspan></text>
+<text x="508" y="260" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="13" font-weight="400" fill="#4A5D75" text-anchor="start"><tspan x="508" dy="0">밤 후반 잠이 흔들려요</tspan></text>
 <circle cx="484" cy="298" r="15" fill="#38608F"/>
 <text x="484" y="304" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle"><tspan x="484" dy="0">2</tspan></text>
 <text x="508" y="294" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="800" fill="#1F3552" text-anchor="start"><tspan x="508" dy="0">리듬 다시 익히기</tspan></text>
@@ -40,7 +40,7 @@
 <circle cx="820" cy="234" r="4.5" fill="#E8A33D"/>
 <text x="834" y="240" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">오래 많이 마시다 갑자기 끊었을 때</tspan></text>
 <circle cx="820" cy="271" r="4.5" fill="#E8A33D"/>
-<text x="834" y="277" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">손떨림이나 심한 불안이 올 때</tspan></text>
+<text x="834" y="277" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">떨림·식은땀·두근거림이 있을 때</tspan></text>
 <circle cx="820" cy="308" r="4.5" fill="#E8A33D"/>
 <text x="834" y="314" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">복용 중인 수면제가 있을 때</tspan></text><circle cx="820" cy="345" r="4.5" fill="#E8A33D"/><text x="834" y="351" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="500" fill="#5E4520" text-anchor="start"><tspan x="834" dy="0">환각·혼란·경련이 있거나</tspan><tspan x="834" dy="21">의식이 흐려질 때</tspan></text>
 <rect x="812" y="554" width="306" height="2" fill="#E8A33D" opacity="0.5"/>

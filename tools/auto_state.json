@@ -1,7 +1,7 @@
 {
-  "last_run": "2026-12-16 03시대",
-  "last_task": "예정 글 451번째 first-visit-with-child-guide(아이와 함께 한의원에 갈 때 보호자가 미리 알아 두면 좋은 것은 무엇인가요?) 조사 보강(PubMed 초록 50편 읽고 34편 인용·영국 NHS 허브 요법·영국 어린이병원 바늘 안내·질병관리청 복통/감기/소아 발열·식약처 어린이 감기약 대조, 근거 없는 단정·비유·요령 삭제·완화, 합쇼체 통일, 연구는 무엇을 말하나요 절(소제목 6개) 추가, 독립 검수 인용82·안전90·광고사실88·말투76 → 필수 3·권장 대부분 반영, 연구 절은 Kemper·Vermeijden·Yin 수치 삭제로 압축)",
-  "last_note": "빌드·링크0·final0·ad0·로컬 감사 100×4 하락 없음. 푸시 관문 닫힘이라 커밋만. 빌드 산출물은 되돌림(발행 예정 글이라 사이트 HTML 없음). 같은 폴더의 미커밋 블로그 파일(naver-blog cham_sr 커피 글 원고·카드·hcning20 스크린샷)은 다른 세션 것이라 건드리지 않음. Magnific·블로그 예약은 시도하지 않음. 다음: 452번째(hand-eczema-washing).",
+  "last_run": "2026-12-16 03시대(2)",
+  "last_task": "예정 글 452번째 hand-eczema-washing(손을 자주 씻어 갈라지고 따가울 때는 어떻게 하나요?, bulk-r2-e.md) 조사 보강(PubMed 초록 26편 읽고 22편 인용·NHS·HSE·AAD·질병관리청·서울아산병원·독일 S2k 2026·대한 합의 지침 대조, 근거 없는 기전·비유('기름막·물기를 데리고 나감', '3분 안에 보습', '알코올이 건조함을 더함', 밤 면장갑, 동료와 보습제 공유 등) 삭제·정정, 합쇼체 통일, 연구는 무엇을 말하나요 절(소제목 5개+3줄 요약)·침과 한약 근거 절·언제 피부과 절 추가, 안내 그림 글자 맞춤). 독립 검수 인용88·안전90·광고사실92·말투72 → 필수 3(중국 한약 과립 시험은 외용 담금 요법·화침 증례 표기·피부과 외래 표기)과 권장 대부분 반영(석 달 기준 지연 오해 문구·SVG, 기름막 문장, 제조사 소속, 중복 숫자 줄이기, 용어 풀이, 이란 시험 결과 한 줄, Plum 단락 삭제), 재검수 생략",
+  "last_note": "빌드·링크0·final0·ad0·로컬 감사 100×4 하락 없음. 푸시 관문 닫힘(2시간 남음)이라 커밋만. 빌드 산출물은 되돌림(발행 예정 글이라 사이트 HTML 없음). 같은 폴더의 미커밋 블로그 파일(naver-blog cham_sr 커피 글 원고·카드·hcning20 스크린샷)은 다른 세션 것이라 건드리지 않음. Magnific 권한 이번에도 거부(magnific_start 1회 확인) → 블로그 ③ cham_sr 12/16 21:00 삽화·예약은 권한 있는 창에서. 다음: 453번째(shockwave-achilles-calf).",
   "days": {
     "2026-12-05": {
       "A": "확인(00:1x) - 홈 200. 12/05 첫 글(leftover-herbal-pouches-share-or-take-later)은 로컬 빌드에 있고 라이브는 아직 404(06:00 매일 빌드 또는 02:20 뒤 배포 때 공개). 06시 이후 다시 확인할 것",
@@ -4268,6 +4268,11 @@
       "count": 1,
       "date": "2026-12-16",
       "note": "조사 보강, 검수 인용82·안전90·광고사실88·말투76 필수 3·권장 대부분 반영"
+    },
+    "hand-eczema-washing": {
+      "count": 1,
+      "date": "2026-12-16",
+      "note": "조사 보강, 검수 인용88·안전90·광고사실92·말투72 필수 3·권장 대부분 반영"
     }
   },
   "원장님 확인(12/12 이석증 글)": "한의원에서 이석 정복 수기를 직접 하는지, 비타민 D 수치 확인을 병원 검사로 안내해도 되는지(원내 혈액 검사 목록에 없음)",
@@ -4516,7 +4521,7 @@
   ],
   "svg_text_review": "2026-12-07(대사 묶음 24편 + 조회 상위 14편) / 12/08 07:52 낮은 겹침 70개 대조·53개 정정, 본문 19편 응급 문장 점검 남음",
   "prepublish_rereview_until": "2027-03-12 (3/13 이후는 12/4 재검수 완료 — 예정 글 한 바퀴 끝)",
-  "last": "12/16 03시대: 예정 글 first-visit-with-child-guide(451번째) 조사 보강(연구 절 소제목 6개 추가, 근거 없는 단정·요령 삭제·완화, 합쇼체 통일, 안내 그림 부제·응급 상자 정리), 로컬 감사 100×4.",
+  "last": "12/16 03시대(2): 예정 글 hand-eczema-washing(452번째) 조사 보강(연구 절 소제목 5개 추가, 근거 없는 기전·요령 삭제·정정, 합쇼체 통일, 안내 그림 글자 맞춤), 로컬 감사 100×4.",
   "metabolic_bundle_done": [
     "1:diet.html",
     "abdominal-obesity-waist",
@@ -5381,5 +5386,16 @@
     "child-first-visit-what-to-bring(이 글과 내용 겹침), family-visit-same-day-tips, abdominal-diagnosis-what-we-check, herbal-consultation-what-to-tell, chuna-with-acupuncture-order, chuna-touching-other-areas-why: 같은 근거 없는 주장·기전 점검 대상",
     "'억지로 먹이면 더 거부한다' 류: child-picky-eating-small-portions, child-appetite-after-cold, child-vegetable-refusal-mealtime-atmosphere, child-school-lunch-appetite, child-constipation-guide, teen-skips-breakfast-before-school",
     "남은 권장: 이번 글 연구 절이 압축 뒤에도 본문의 약 45% — 다음 보강 때 논문 소개 줄줄이 추가 말고 압축 유지, 근거 목록은 content/research/ref/first-visit-with-child-guide.md(비공개)"
+  ],
+  "원장님 확인(12/16 손 씻기 글)": [
+    "① 글의 '손 사진(일하는 날·쉬는 날)을 가져오시면 같이 본다'는 서술이 실제 진료와 맞는지(facts.md 에는 혀 사진만 있음, 12/16 이전 글에도 있던 문장)",
+    "② '모든 분의 맥을 먼저 짚고…필요하면 설진을 더해 침이나 한약 상담 가운데 맞는 방법을 정한다', 손목·팔·어깨 뻐근함도 함께 여쭙는 것, 손발 온도·소화·잠을 묻는 것이 실제 진료와 맞는지",
+    "③ '잘 먹고·잘 싸고·잘 자고·마음 편하고·몸 따뜻하게' 다섯 가지를 몸이 회복하는 바탕이라고 쓴 표현이 원장님 말씀과 맞는지"
+  ],
+  "이웃 글 점검(12/16 손 씻기 글)": [
+    "같은 근거 없는 주장 남은 글: winter-fingertip-split-cracks-sting-water('기름막이 씻겨 나감'·'1~3분 안에 보습'·'면장갑 끼고 자 보세요'), postpartum-rough-cracked-hands-feet('기름막이 벗겨짐'·'3분 안에 보습'), brittle-nails-dry-hands('면장갑을 끼고 주무시면'), cold-hands-feet-rough-skin-winter-circulation('손발이 차면 기름막이 얇아져 마름'), cracked-heels-calluses-hands-feet-guide·dyshidrotic-eczema('면장갑 끼고 자기'), hands-feet-peeling-recurring('종이 타월로 문지르지 말고')",
+    "hand-eczema-housework-dermatitis 에 '한약 로션'이라는 표현이 있음 — 중국 시험(Zang 2025)은 한약 과립을 물에 풀어 손을 담그는 외용 요법이라 맞는지 확인",
+    "hand-eczema-frequent-washing·hand-eczema-housework-dermatitis·hand-eczema-washing 세 글이 코크란 수치·장갑·한방 근거 문단을 비슷하게 씀 — 다음 보강 때 이 글은 씻기·소독제에 집중하고 장갑·밤 장갑은 링크로 넘기는 정리 후보. 이웃 두 글은 해요체",
+    "근거 목록은 content/research/ref/hand-eczema-washing.md(비공개)"
   ]
 }

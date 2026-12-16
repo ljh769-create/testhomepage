@@ -38,7 +38,7 @@ p{margin:0 0 1em}
 .hero h1{font-size:clamp(27px,3.4vw,44px);line-height:1.35;margin-bottom:28px}
 .hero h1 span{display:block;white-space:nowrap}
 .hero h1 .name{font:500 17px/1.4 var(--sans);color:var(--jjok);letter-spacing:0;margin-bottom:14px;white-space:normal}
-.hero h1 .sub{font-size:.62em;line-height:1.5;color:var(--jjok);margin-top:16px}
+.hero h1 .sub{font-size:clamp(17px,2.1vw,27px);line-height:1.5;color:var(--jjok);margin-top:16px}
 .hero .lead{font-size:18px;color:var(--ink-soft);max-width:30em;margin-bottom:28px}
 .status{display:inline-flex;align-items:center;gap:10px;font-size:15px;margin-bottom:18px;color:var(--ink-soft)}
 .status .dot{width:9px;height:9px;border-radius:50%;background:#9AA19C}

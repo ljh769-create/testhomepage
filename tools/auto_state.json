@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-16 12시대",
- "last_task": "예정 글 463번째 wrist-numbness-pain(손목이 저리고 아플 때 어떤 동작을 먼저 묻고 무엇을 살펴보나요?, bulk-pain.md) 조사 보강(PubMed 초록 57편 읽고 34편 인용·질병관리청 손목터널증후군·영국 NHS·AAOS 손목터널·척골신경 대조, 수도관 비유·붓기·혈액순환·밤 저림 기전 단정·'알려져 있다' 출처 없는 서술 삭제·완화, 손 털기·밤 저림·팔렌·틴넬은 하나만으로 진단하기 어렵다고 정리, 보호대는 코크란 근거로 이득이 작거나 없을 수 있음, 연구는 무엇을 말하나요 절(소제목 10개) 추가·합쇼체 통일·본문 약 9,200자, 독립 검수 인용88·안전90·광고사실82·말투74 → 필수 3·권장 대부분 반영)",
- "last_note": "빌드·링크0·final0·ad0·로컬 감사 100×4 하락 없음. 푸시 관문 닫힘(12:2x 이후 열림)이라 커밋만. 빌드 산출물(302개 변경·새 html 3개)은 되돌림(예정 글이라 이 글 html 없음). 그림 주문서 앵커 5개는 소제목 앞부분 유지로 각 1회 확인, 구분선 9개 그대로. 안내 그림(SVG) 글자 정정·해요체 1곳. Magnific 권한 이번 실행에서는 호출하지 않음(블로그 ③ cham_sr 12/16 21:00 삽화·예약은 권한 있는 창에서).",
+ "last_run": "2026-12-16 12시대(2)",
+ "last_task": "예정 글 464번째 health-checkup-sheet-which-parts-show(직장 건강검진 결과지는 한의원 상담에서 어느 부분을 보여 주면 되나요?, bulk-r9-e.md) 조사 보강(PubMed 초록 63편 읽고 34편 인용·질병관리청·국민건강보험공단 일반건강검진·영국 NHS·대한비만학회 대조, '검진 숫자는 사진에 가깝다' 비유·정상이면 안심·BMI 근육·혈압 긴장 서술 삭제·완화, 중성지방·술은 Brien 2011에 맞춰 낮춤, 허리둘레 재는 법은 대한비만학회 방법으로, 연구는 무엇을 말하나요 절(소제목 10개) 추가·합쇼체 통일·본문 약 10,200자, 독립 검수 인용86·안전84·광고사실82·말투78 → 필수 5·권장 대부분 반영, 침·한약 연구 단락 삭제)",
+ "last_note": "빌드·링크0·final0·ad0·로컬 감사 100×4 하락 없음. 푸시 관문 닫힘 → 커밋만. 빌드 산출물(302개 변경·새 html 3개)은 되돌림(예정 글이라 이 글 html 없음). 그림 주문서 앵커 5개는 소제목 앞부분 유지로 각 1회 확인. 안내 그림(SVG) 해요체 3곳 합쇼체로. Magnific 권한 호출하지 않음(블로그 ③ cham_sr 12/16 21:00 삽화·예약은 권한 있는 창에서).",
  "days": {
   "2026-12-05": {
    "A": "확인(00:1x) - 홈 200. 12/05 첫 글(leftover-herbal-pouches-share-or-take-later)은 로컬 빌드에 있고 라이브는 아직 404(06:00 매일 빌드 또는 02:20 뒤 배포 때 공개). 06시 이후 다시 확인할 것",
@@ -245,7 +245,8 @@
    "보강 08시대(2)": "459번째 loss-of-interest-low-energy 조사 보강(검수 88/82/76/74 → 필수 5·권장 대부분 반영), 빌드·링크0·final0·ad0·로컬 감사 100",
    "보강 10시대": "460번째 accident-first-week-care 조사 보강(검수 90/84/86/76 → 필수 4·권장 대부분 반영), 빌드·링크0·final0·ad0·로컬 감사 100",
    "보강 10시대(2)": "461번째 on-blood-pressure-medication 조사 보강(검수 84/86/80/76 → 필수 3·권장 대부분 반영), 빌드·링크0·final0·ad0·로컬 감사 100",
-   "보강 12시대": "463번째 wrist-numbness-pain 조사 보강(검수 88/90/82/74 → 필수 3·권장 대부분 반영), 빌드·링크0·final0·ad0·로컬 감사 100, 푸시 관문 닫힘(커밋만)"
+   "보강 12시대": "463번째 wrist-numbness-pain 조사 보강(검수 88/90/82/74 → 필수 3·권장 대부분 반영), 빌드·링크0·final0·ad0·로컬 감사 100, 푸시 관문 닫힘(커밋만)",
+   "보강 12시대(2)": "464번째 health-checkup-sheet-which-parts-show 조사 보강(검수 86/84/82/78 → 필수 5·권장 대부분 반영), 빌드·링크0·final0·ad0·로컬 감사 100, 푸시 관문 닫힘(커밋만)"
   }
  },
  "pages_draft_done": [
@@ -5481,5 +5482,7 @@
  "원장님 확인(12/16 겨울 식욕 글)": "① 겨울 식욕 상담에서 하루 변화(기상·바깥 시간·야식·잠)를 먼저 여쭙는 순서가 맞는지 ② clinic 상자의 인바디 770·원내 혈액 검사(콜레스테롤·중성지방·당화혈색소) 권유 서술 ③ '크림빵' 비유와 '먹는 때와 양을 미리 정한다' 말씀을 원장님 말로 써도 되는지 ④ 『내경』 겨울 양생법(일찍 자고 해 뜬 뒤 일어남)을 환자 글에 소개해도 되는지 ⑤ 겨울 식욕·체중 상담에서 침·한약으로 실제 하시는 것(이 글은 근거를 못 찾아 효과 서술을 뺌) ⑥ 계절성으로 일상이 힘든 분을 어디로 연결하시는지(조사 메모 content/research/ref/winter-appetite-increase.md 6절, 비공개)",
  "이웃 글 점검(12/16 겨울 식욕 글)": "late-night-eating·skipping-meals-binge-at-night-student 는 '낮에 굶으면 밤에 몰아 먹는다'(이 글은 Sievert 2019 로 아침 거르기와 저녁 과식은 확인되지 않았다고 씀), winter-less-activity-same-weight-body-fat-up 는 월급날 비유·'저장하는 쪽으로 기운다'(이 글은 Pham 2020 한국 성인 겨울 에너지 소비 오히려 높음), parents-diabetes-winter-after-meal-drowsy-weight-hba1c 의 '겨울에 탄수화물 늘어요' 일반화가 이 글과 어긋남, 이웃 글 대부분 해요체 — 다음에 그 글을 보강할 때 맞출 것(고치지 않음). 이 글 '함께 읽으면 좋은 글'에서는 late-night-eating 링크를 뺌",
  "원장님 확인(12/16 손목 저림 글)": "① 초음파로 정중신경 단면적까지 재는지(기준값은 연구마다 다름 — 글은 이 한의원 기준으로 말하지 않음) ② 당뇨가 걱정되면 원내 당화혈색소, 갑상선·류마티스는 검사 가능한 의료기관 안내 ③ 임신 중 침·추나·온열은 하고 전기 치료는 피한다는 서술 ④ 손발이 차고 지칠 때 한약 상담 ⑤ 밤 보호대 6주 뒤 재평가 안내와 '기록은 손 그림 한 장부터' 서술이 실제 진료와 맞는지 ⑥ 양손 저림·걸음 이상이면 영상 검사 가능한 의료기관으로 안내하는 흐름. 이 글에서 '차례로 눌러 봄·양손 쥐는 힘 비교·침 자극 줄임'은 확인 전이라 '함께 살핍니다'로 낮춤. 전체는 content/research/ref/wrist-numbness-pain.md",
- "이웃 글 점검(12/16 손목 저림 글)": "carpal-tunnel('털면 풀린다'를 손목터널 쪽 근거로, 안내 그림 '30~40분마다 쉬기'·한의학 기혈 설명), ultrasound-wrist-numbness-night('손목 굽힘으로 신경이 눌린다'·털면 풀리는 이유·임신 붓기·혈액순환 단정), pregnancy-hand-numbness-wrist-carpal-tunnel(몸에 물이 고인다·손을 심장보다 높이 두면 붓기가 준다), phone-thumb-wrist-tingling('통로가 좁아진다'·털면 풀리는 것이 흔하다·오래 움직이지 않으면 굳는다), neck-arm-numbness·hands-feet-numbness('밤에 깨거나 털면 나아진다'를 손목 단서로), cubital-tunnel-elbow-ring-little-finger-numbness('알려져 있습니다'·수건 감기)가 이 글과 어긋남 — 다음에 그 글을 보강할 때 맞출 것(고치지 않음). 이 글이 링크하는 4개 글이 모두 해당"
+ "이웃 글 점검(12/16 손목 저림 글)": "carpal-tunnel('털면 풀린다'를 손목터널 쪽 근거로, 안내 그림 '30~40분마다 쉬기'·한의학 기혈 설명), ultrasound-wrist-numbness-night('손목 굽힘으로 신경이 눌린다'·털면 풀리는 이유·임신 붓기·혈액순환 단정), pregnancy-hand-numbness-wrist-carpal-tunnel(몸에 물이 고인다·손을 심장보다 높이 두면 붓기가 준다), phone-thumb-wrist-tingling('통로가 좁아진다'·털면 풀리는 것이 흔하다·오래 움직이지 않으면 굳는다), neck-arm-numbness·hands-feet-numbness('밤에 깨거나 털면 나아진다'를 손목 단서로), cubital-tunnel-elbow-ring-little-finger-numbness('알려져 있습니다'·수건 감기)가 이 글과 어긋남 — 다음에 그 글을 보강할 때 맞출 것(고치지 않음). 이 글이 링크하는 4개 글이 모두 해당",
+ "원장님 확인(12/16 검진 결과지 글)": "① '진맥은 모든 분께 짚고'(원장님 11/25 말씀을 순화한 표현, facts.md 에는 없음)와 '첫 방문에는 표시해 오신 항목과 의사 소견을 함께 읽으며 충분히 여쭙는다' 서술 ② 공단 안내에 '한의원은 확진검사 기관에 해당하지 않는다'고 적혀 있다는 문장을 한의원 글에 적어도 되는지(사실 확인은 됨) ③ 본문에 원장님 의견처럼 쓴 두 문장('검진은 소용없다로도, 검진만 받으면 된다로도 읽지 않는다'·'방향은 상담의 출발점으로만 삼는다') ④ 허리둘레 재는 법을 대한비만학회 방법(갈비뼈 맨 아래와 골반뼈 맨 위의 중간)으로 안내해도 되는지(이웃 글은 '배꼽 높이') ⑤ 백의고혈압은 Fagard 2007(위험 차이 작음)과 Briasoulis 2016 사이에 연구가 갈려 본문은 Fagard만 인용. 전체는 content/research/ref/health-checkup-sheet-which-parts-show.md(비공개)",
+ "이웃 글 점검(12/16 검진 결과지 글)": "중성지방과 술: year-end-checkup-recheck-advised-before-retest, after-year-end-dinner-next-morning-fasting-glucose-high, hba1c-fasting-glucose-mismatch, year-end-highball-makgeolli-sweet-alcohol-glucose-triglyceride / 허리둘레 '배꼽 높이': pcos-weight-management, daily-weight-fluctuation, women-late-forties-sleep-body-shape, back-pain-warning-light-no-injury, metabolic-before-visit / 근거를 확인하지 못한 서술: borderline-fasting-glucose, borderline-blood-pressure, obesity-weight-care, inbody-result-sheet-how-to-read — 다음에 그 글을 보강할 때 맞출 것(고치지 않음)"
 }

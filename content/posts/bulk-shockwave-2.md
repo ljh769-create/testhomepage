@@ -372,7 +372,7 @@ A: 받은 날은 무리하지 않고 가볍게 지내시길 권합니다. 달라
 :::
 =====
 ---
-title: 어깨에 석회가 있다는데 꼭 깨야 하나요? 초음파로 확인하고 정하는 순서
+title: 어깨에 석회가 있다는데 꼭 깨야 하나요? 초음파로 확인하고 어떻게 정하나요?
 category: shockwave
 slug: shockwave-shoulder-calcium-must-break
 date: 2026-11-30

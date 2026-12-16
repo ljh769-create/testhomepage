@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-16 12시대(2)",
- "last_task": "예정 글 464번째 health-checkup-sheet-which-parts-show(직장 건강검진 결과지는 한의원 상담에서 어느 부분을 보여 주면 되나요?, bulk-r9-e.md) 조사 보강(PubMed 초록 63편 읽고 34편 인용·질병관리청·국민건강보험공단 일반건강검진·영국 NHS·대한비만학회 대조, '검진 숫자는 사진에 가깝다' 비유·정상이면 안심·BMI 근육·혈압 긴장 서술 삭제·완화, 중성지방·술은 Brien 2011에 맞춰 낮춤, 허리둘레 재는 법은 대한비만학회 방법으로, 연구는 무엇을 말하나요 절(소제목 10개) 추가·합쇼체 통일·본문 약 10,200자, 독립 검수 인용86·안전84·광고사실82·말투78 → 필수 5·권장 대부분 반영, 침·한약 연구 단락 삭제)",
- "last_note": "빌드·링크0·final0·ad0·로컬 감사 100×4 하락 없음. 푸시 관문 닫힘 → 커밋만. 빌드 산출물(302개 변경·새 html 3개)은 되돌림(예정 글이라 이 글 html 없음). 그림 주문서 앵커 5개는 소제목 앞부분 유지로 각 1회 확인. 안내 그림(SVG) 해요체 3곳 합쇼체로. Magnific 권한 호출하지 않음(블로그 ③ cham_sr 12/16 21:00 삽화·예약은 권한 있는 창에서).",
+ "last_run": "2026-12-16 13시대",
+ "last_task": "예정 글 465번째 rash-after-sweat(땀이 난 뒤 가렵고 발진이 생길 때는 어떻게 하나요?, bulk-r2-e.md) 조사 보강(PubMed 초록 71편 읽고 29편 인용·질병관리청 두드러기·알레르기·폭염·영국 NHS 땀띠·두드러기·미국 피부과학회·서울아산병원·MedlinePlus 대조, '땀 소금기'·'땀구멍을 덮는다'·'합성 섬유가 땀을 못 먹는다'·'체온이 쌓인다' 서술과 해요체·틀 문장 삭제·완화, 침·한약은 '근거를 찾지 못했다'+만성 두드러기 침 메타분석 한계, 연구는 무엇을 말하나요 절 추가·합쇼체 통일·본문 약 10,900자, 독립 검수 인용88·안전80·광고사실82·말투78 → 필수 9·권장 대부분 반영)",
+ "last_note": "빌드·링크0·final0·ad0·로컬 감사 100×4 하락 없음. 푸시 관문 닫힘(13:01 기준 2시간 54분 뒤) → 커밋만. 빌드 산출물(302개 변경·새 html 3개)은 되돌림(예정 글이라 이 글 html 없음). 그림 주문서 앵커 5개는 소제목 앞부분 유지로 각 1회 확인. Magnific 호출하지 않음(블로그 ③ cham_sr 12/16 21:00 삽화·예약은 권한 있는 창에서). 다음: 466 child-fear-of-acupuncture.",
  "days": {
   "2026-12-05": {
    "A": "확인(00:1x) - 홈 200. 12/05 첫 글(leftover-herbal-pouches-share-or-take-later)은 로컬 빌드에 있고 라이브는 아직 404(06:00 매일 빌드 또는 02:20 뒤 배포 때 공개). 06시 이후 다시 확인할 것",
@@ -246,7 +246,8 @@
    "보강 10시대": "460번째 accident-first-week-care 조사 보강(검수 90/84/86/76 → 필수 4·권장 대부분 반영), 빌드·링크0·final0·ad0·로컬 감사 100",
    "보강 10시대(2)": "461번째 on-blood-pressure-medication 조사 보강(검수 84/86/80/76 → 필수 3·권장 대부분 반영), 빌드·링크0·final0·ad0·로컬 감사 100",
    "보강 12시대": "463번째 wrist-numbness-pain 조사 보강(검수 88/90/82/74 → 필수 3·권장 대부분 반영), 빌드·링크0·final0·ad0·로컬 감사 100, 푸시 관문 닫힘(커밋만)",
-   "보강 12시대(2)": "464번째 health-checkup-sheet-which-parts-show 조사 보강(검수 86/84/82/78 → 필수 5·권장 대부분 반영), 빌드·링크0·final0·ad0·로컬 감사 100, 푸시 관문 닫힘(커밋만)"
+   "보강 12시대(2)": "464번째 health-checkup-sheet-which-parts-show 조사 보강(검수 86/84/82/78 → 필수 5·권장 대부분 반영), 빌드·링크0·final0·ad0·로컬 감사 100, 푸시 관문 닫힘(커밋만)",
+   "보강 13시대": "465번째 rash-after-sweat 조사 보강(검수 88/80/82/78 → 필수 9·권장 대부분 반영), 빌드·링크0·final0·ad0·로컬 감사 100, 푸시 관문 닫힘(커밋만)"
   }
  },
  "pages_draft_done": [
@@ -5484,5 +5485,7 @@
  "원장님 확인(12/16 손목 저림 글)": "① 초음파로 정중신경 단면적까지 재는지(기준값은 연구마다 다름 — 글은 이 한의원 기준으로 말하지 않음) ② 당뇨가 걱정되면 원내 당화혈색소, 갑상선·류마티스는 검사 가능한 의료기관 안내 ③ 임신 중 침·추나·온열은 하고 전기 치료는 피한다는 서술 ④ 손발이 차고 지칠 때 한약 상담 ⑤ 밤 보호대 6주 뒤 재평가 안내와 '기록은 손 그림 한 장부터' 서술이 실제 진료와 맞는지 ⑥ 양손 저림·걸음 이상이면 영상 검사 가능한 의료기관으로 안내하는 흐름. 이 글에서 '차례로 눌러 봄·양손 쥐는 힘 비교·침 자극 줄임'은 확인 전이라 '함께 살핍니다'로 낮춤. 전체는 content/research/ref/wrist-numbness-pain.md",
  "이웃 글 점검(12/16 손목 저림 글)": "carpal-tunnel('털면 풀린다'를 손목터널 쪽 근거로, 안내 그림 '30~40분마다 쉬기'·한의학 기혈 설명), ultrasound-wrist-numbness-night('손목 굽힘으로 신경이 눌린다'·털면 풀리는 이유·임신 붓기·혈액순환 단정), pregnancy-hand-numbness-wrist-carpal-tunnel(몸에 물이 고인다·손을 심장보다 높이 두면 붓기가 준다), phone-thumb-wrist-tingling('통로가 좁아진다'·털면 풀리는 것이 흔하다·오래 움직이지 않으면 굳는다), neck-arm-numbness·hands-feet-numbness('밤에 깨거나 털면 나아진다'를 손목 단서로), cubital-tunnel-elbow-ring-little-finger-numbness('알려져 있습니다'·수건 감기)가 이 글과 어긋남 — 다음에 그 글을 보강할 때 맞출 것(고치지 않음). 이 글이 링크하는 4개 글이 모두 해당",
  "원장님 확인(12/16 검진 결과지 글)": "① '진맥은 모든 분께 짚고'(원장님 11/25 말씀을 순화한 표현, facts.md 에는 없음)와 '첫 방문에는 표시해 오신 항목과 의사 소견을 함께 읽으며 충분히 여쭙는다' 서술 ② 공단 안내에 '한의원은 확진검사 기관에 해당하지 않는다'고 적혀 있다는 문장을 한의원 글에 적어도 되는지(사실 확인은 됨) ③ 본문에 원장님 의견처럼 쓴 두 문장('검진은 소용없다로도, 검진만 받으면 된다로도 읽지 않는다'·'방향은 상담의 출발점으로만 삼는다') ④ 허리둘레 재는 법을 대한비만학회 방법(갈비뼈 맨 아래와 골반뼈 맨 위의 중간)으로 안내해도 되는지(이웃 글은 '배꼽 높이') ⑤ 백의고혈압은 Fagard 2007(위험 차이 작음)과 Briasoulis 2016 사이에 연구가 갈려 본문은 Fagard만 인용. 전체는 content/research/ref/health-checkup-sheet-which-parts-show.md(비공개)",
- "이웃 글 점검(12/16 검진 결과지 글)": "중성지방과 술: year-end-checkup-recheck-advised-before-retest, after-year-end-dinner-next-morning-fasting-glucose-high, hba1c-fasting-glucose-mismatch, year-end-highball-makgeolli-sweet-alcohol-glucose-triglyceride / 허리둘레 '배꼽 높이': pcos-weight-management, daily-weight-fluctuation, women-late-forties-sleep-body-shape, back-pain-warning-light-no-injury, metabolic-before-visit / 근거를 확인하지 못한 서술: borderline-fasting-glucose, borderline-blood-pressure, obesity-weight-care, inbody-result-sheet-how-to-read — 다음에 그 글을 보강할 때 맞출 것(고치지 않음)"
+ "이웃 글 점검(12/16 검진 결과지 글)": "중성지방과 술: year-end-checkup-recheck-advised-before-retest, after-year-end-dinner-next-morning-fasting-glucose-high, hba1c-fasting-glucose-mismatch, year-end-highball-makgeolli-sweet-alcohol-glucose-triglyceride / 허리둘레 '배꼽 높이': pcos-weight-management, daily-weight-fluctuation, women-late-forties-sleep-body-shape, back-pain-warning-light-no-injury, metabolic-before-visit / 근거를 확인하지 못한 서술: borderline-fasting-glucose, borderline-blood-pressure, obesity-weight-care, inbody-result-sheet-how-to-read — 다음에 그 글을 보강할 때 맞출 것(고치지 않음)",
+ "원장님 확인(12/16 땀 뒤 발진 글)": "① '진맥을 기본으로 하고 필요할 때 설진을 더한다'(원문 서술, facts.md 에는 진맥 11/25 말씀만) ② 이 주제에서 침·한약을 쓰시는지·상의 방식(본문은 '근거를 찾지 못했고 효과를 약속하지 않는다'까지만) ③ 두드러기·알레르기가 의심되면 피부과·내과를 먼저 안내한다는 기준이 맞는지(자기 땀 피부검사 같은 알레르기 검사는 한의원이 한다고 쓰지 않음) ④ 운동 강도를 낮추는 쪽으로 먼저 조절해 보기도 한다는 서술(검수에서 '약하게 오래 권한다'를 완화) ⑤ 한국 자료가 Seo 2019 한 건뿐(조사 메모 content/research/ref/rash-after-sweat.md, 비공개)",
+ "이웃 글 점검(12/16 땀 뒤 발진 글)": "miliaria-heat-rash-sweat-guide(FAQ '어른은 얇게 쓰는 베이비파우더는 괜찮을 수 있다' ↔ 이 글 MedlinePlus '파우더는 도움될 가능성 낮음', '통풍 안 되는 합성섬유·꽉 끼는 옷·두꺼운 이불이 모두 원인' 단정 ↔ 이 글 '옷 소재·꽉 끼는 옷 근거 못 찾음'), heat-rash-summer-sweat-folds('합성 섬유처럼 통풍 안 되는 옷' 위험 요인·'기능성 소재' 권유), cholinergic-urticaria-sweat-prickly-hives(아세틸콜린→땀샘→비만세포 한 경로 설명 ↔ 이 글 Tokura 두 유형), night-sweats-dohan·hyperhidrosis-palms-soles-underarms(곁가지 소제목 겹침)"
 }

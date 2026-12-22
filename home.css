@@ -101,6 +101,7 @@ main>.rhythm{padding:0;display:grid;grid-template-columns:1fr 1fr;min-height:560
 .rhythm .bridge{grid-column:1/-1;background:var(--porcelain);text-align:center;padding:26px 28px;margin:0;font-size:16px;color:var(--ink-soft)}
 
 .steps{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);position:relative}
+.steps.steps3{grid-template-columns:repeat(3,1fr)}
 .steps::before{content:"";position:absolute;left:0;right:0;top:21px;height:2px;background:linear-gradient(90deg,var(--jjok) var(--p,0%),var(--line) var(--p,0%))}
 .steps li{position:relative;padding:0 18px 0 0}
 .steps b{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--porcelain);border:2px solid var(--jjok);color:var(--jjok);font:700 17px var(--serif);margin-bottom:18px;position:relative}
@@ -207,7 +208,7 @@ footer a{color:var(--ink-soft)}
   .topics .feature{grid-row:auto;border-right:0;margin-right:0;padding-right:0}
   main>.rhythm{grid-template-columns:1fr}
   .rhythm .half{padding:72px 28px}
-  .steps{grid-template-columns:1fr;gap:26px}
+  .steps,.steps.steps3{grid-template-columns:1fr;gap:26px}
   .steps::before{left:21px;right:auto;top:0;bottom:0;width:2px;height:auto;background:linear-gradient(180deg,var(--jjok) var(--p,0%),var(--line) var(--p,0%))}
   .steps li{display:grid;grid-template-columns:44px 1fr;column-gap:18px;padding:0}
   .steps b{grid-row:span 2;margin:0}

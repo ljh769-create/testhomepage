@@ -55,6 +55,7 @@ p{margin:0 0 1em}
 .pulse path{fill:none;stroke:var(--jjok);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 .pulse .trace{stroke:var(--songhwa);stroke-width:3.2;opacity:0}
 .pulse-note{display:flex;justify-content:space-between;gap:24px;font-size:14px;color:var(--ink-soft);border-top:1px solid var(--line);padding:14px 0 22px}
+.proof{font-size:14px;color:var(--ink-soft);margin:-8px 0 22px}
 .pulse-note q{font-family:var(--serif);font-size:16px;color:var(--ink);quotes:"“" "”"}
 
 .facts{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}

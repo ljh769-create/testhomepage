@@ -856,6 +856,63 @@
   <div class="card pillar"><b>가져오시면 좋은 것</b><br>다른 병원에서 받은 검사 결과(MRI·혈액검사 등)와 지금 드시는 약의 목록이 있으면 가져와 주세요. 없으셔도 괜찮습니다.</div>
   <p class="note">처음 오시는 날은 이야기를 듣고 진찰하는 시간이 있어 다시 오실 때보다 오래 걸릴 수 있습니다. 여유 있게 오시면 편합니다.</p>
 
+  <div class="card memo" id="memo">
+    <h3>진료 전 메모 만들기</h3>
+    <p>오시기 전에 몸 상태를 한 번 정리해 두면 상담이 한결 편합니다. 아래를 채우면 메모가 만들어지고, 복사해서 카카오톡 상담이나 예약 요청사항에 붙여 넣으실 수 있습니다. 모르는 칸은 비워 두셔도 됩니다.</p>
+    <form id="memoform" class="memoform" autocomplete="off">
+      <label>가장 불편한 곳과 증상<input type="text" name="main" maxlength="80" placeholder="예: 어깨가 뻐근하고 밤에 자주 깹니다"></label>
+      <label>언제부터<select name="since"><option value="">선택 안 함</option><option>며칠 전부터</option><option>몇 주 전부터</option><option>몇 달 전부터</option><option>1년 이상</option><option>교통사고 뒤로</option></select></label>
+      <label>잠<select name="sleep"><option value="">선택 안 함</option><option>잘 잡니다</option><option>잠들기 어렵습니다</option><option>자주 깹니다</option><option>일찍 깨고 다시 못 잡니다</option></select></label>
+      <label>소화<select name="digest"><option value="">선택 안 함</option><option>편합니다</option><option>더부룩합니다</option><option>속쓰림·신물이 있습니다</option><option>입맛이 없습니다</option></select></label>
+      <label>손발·체온<select name="warm"><option value="">선택 안 함</option><option>손발이 찹니다</option><option>열이 오르는 편입니다</option><option>보통입니다</option></select></label>
+      <label>대변·소변<select name="excrete"><option value="">선택 안 함</option><option>무난합니다</option><option>변이 무르거나 잦습니다</option><option>변비가 있습니다</option><option>밤에 소변으로 깹니다</option></select></label>
+      <label>드시는 약·영양제<input type="text" name="meds" maxlength="80" placeholder="예: 혈압약"></label>
+      <label>오실 수 있는 시간대<input type="text" name="time" maxlength="60" placeholder="예: 평일 저녁 7시 이후"></label>
+      <button type="submit" class="mbtn mbtn-main memo-make">메모 만들기</button>
+    </form>
+    <div id="memoout" hidden>
+      <textarea id="memotext" readonly rows="8" aria-label="만들어진 진료 전 메모"></textarea>
+      <div class="memoacts">
+        <button type="button" id="memocopy" class="mbtn mbtn-main">메모 복사하기</button>
+        <a class="mbtn mbtn-line" href="https://pf.kakao.com/_UWxnvb/chat" target="_blank" rel="noopener" data-link-location="memo_kakao">카카오톡 상담에 붙여 넣기</a>
+        <a class="mbtn mbtn-line" href="https://booking.naver.com/booking/13/bizes/311933" target="_blank" rel="noopener" data-link-location="memo_book">네이버로 예약하기</a>
+      </div>
+      <p id="memostatus" class="note" role="status"></p>
+    </div>
+    <p class="note">이 메모는 진단이나 치료 판단이 아니라 상담을 돕는 참고 자료입니다. 입력하신 내용은 이 화면 안에서만 쓰이고 서버로 보내지 않습니다.</p>
+    <style>
+      .memo .memoform{display:grid;gap:14px;margin:16px 0}
+      .memo label{display:grid;gap:6px;font-weight:700;font-size:15px}
+      .memo input,.memo select,.memo textarea{font-size:16px;line-height:1.5;font-family:inherit;padding:12px 14px;border:1.5px solid #D5D9D2;border-radius:12px;background:#fff;color:#1E2220;width:100%}
+      .memo textarea{resize:vertical}
+      .memo .memoacts{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
+      .memo .mbtn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;border:1.5px solid #1B2D66;font-weight:700;font-size:16px;line-height:1.2;font-family:inherit;cursor:pointer;text-decoration:none;text-align:center}
+      .memo .mbtn-main{background:#1B2D66;color:#fff}
+      .memo .mbtn-line{background:transparent;color:#1B2D66}
+      .memo .memo-make{width:100%}
+    </style>
+    <script>
+    (function(){
+      var f=document.getElementById('memoform'); if(!f) return;
+      var out=document.getElementById('memoout'), ta=document.getElementById('memotext'), st=document.getElementById('memostatus');
+      var L=[['main','가장 불편한 곳과 증상'],['since','시작 시기'],['sleep','잠'],['digest','소화'],['warm','손발·체온'],['excrete','대변·소변'],['meds','드시는 약·영양제'],['time','오실 수 있는 시간대']];
+      f.addEventListener('submit',function(e){
+        e.preventDefault();
+        var lines=['[진료 전 메모]'];
+        L.forEach(function(p){var v=(f.elements[p[0]].value||'').trim(); if(v) lines.push(p[1]+': '+v);});
+        if(lines.length===1){st.textContent='한 칸 이상 채워 주세요.'; out.hidden=false; ta.value=''; return;}
+        lines.push('(상담 참고용 메모입니다.)');
+        ta.value=lines.join('\n'); st.textContent=''; out.hidden=false;
+      });
+      document.getElementById('memocopy').addEventListener('click',function(){
+        function ok(){st.textContent='복사했습니다. 카카오톡이나 예약 요청사항에 붙여 넣어 주세요.';}
+        function fb(){ta.focus();ta.select();try{document.execCommand('copy');ok();}catch(x){st.textContent='메모를 길게 눌러 직접 복사해 주세요.';}}
+        if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(ta.value).then(ok,fb);}else{fb();}
+      });
+    })();
+    </script>
+  </div>
+
   <h3>치료는 이런 순서로 진행돼요</h3>
   <div class="card"><p>추나는 조원장이, 충격파와 침은 정원장이 맡습니다. 추나가 끝나면 그 자리에서 잠시 기다리시고, 충격파와 침 차례가 되면 직원이 안내해 드립니다. 기다리는 시간이 길어질 것 같으면 그사이 자기장 치료를 먼저 받으실 수 있어요.</p><p class="note">추나부터 마무리까지는 보통 12분 안팎, 충격파만 받으시면 5분 안팎이 걸립니다.</p></div>
 
